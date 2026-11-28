@@ -1,0 +1,3087 @@
+{
+  "version": "0.1.0",
+  "status": "draft_for_review",
+  "evidence_checked_on": "2026-11-28",
+  "review": {
+    "subject_matter": "pending",
+    "Nigerian_practice_and_legal": "pending",
+    "accessibility_and_pilot": "pending",
+    "publication": "not_approved",
+    "owner_material_release_authorised": true,
+    "paralearn_mixed_exam": "unverified"
+  },
+  "references": [
+    {
+      "id": "S92",
+      "author": "CHS Alliance, Groupe URD and Sphere",
+      "year": 2024,
+      "title": "Core Humanitarian Standard on Quality and Accountability",
+      "url": "https://handbook.corehumanitarianstandard.org/en/chs/2024",
+      "use": "Use the nine commitments to evaluate participation, quality, feedback, coordination, learning and resources.",
+      "kind": "practice_guidance",
+      "appraisal": "Official 2024 edition. The principles help evaluate service quality and organisational practice. Formal verification is separate.",
+      "licence": "Official standard linked. Original teaching cases and commentary.",
+      "checked_on": "2026-11-28",
+      "slide_title": "Community participation and quality",
+      "slide_limit": "Use 2024 commitment wording and local evidence.",
+      "link_label": "handbook.corehumanitarianstandard.org"
+    },
+    {
+      "id": "S93",
+      "author": "Sphere Association",
+      "year": 2018,
+      "title": "The Sphere Handbook: Humanitarian Charter and Minimum Standards in Humanitarian Response",
+      "url": "https://handbook.spherestandards.org/en/sphere/",
+      "use": "Explain rights, protection principles and the role of contextual technical standards.",
+      "kind": "practice_guidance",
+      "appraisal": "Official fourth edition. Use the charter and protection principles alongside the current CHS. Qualified sector leads assess technical compliance.",
+      "licence": "Official handbook linked. Original commentary.",
+      "checked_on": "2026-11-28",
+      "slide_title": "Rights, protection and minimum standards",
+      "slide_limit": "Use core standards with context and sector expertise.",
+      "link_label": "handbook.spherestandards.org"
+    },
+    {
+      "id": "S94",
+      "author": "United Nations OCHA",
+      "year": 2023,
+      "title": "Occupied Palestinian Territory Humanitarian Fund Operational Manual",
+      "url": "https://www.ochaopt.org/sites/default/files/oPt_HF_operational_manual_2023.pdf",
+      "use": "Use section 1.3 for the four humanitarian principles guiding pooled-fund operations.",
+      "kind": "practice_guidance",
+      "appraisal": "The principles apply more broadly. The manual’s institutional and geographical procedures are specific to its fund.",
+      "licence": "Official manual linked. Original classroom applications.",
+      "checked_on": "2026-11-28",
+      "slide_title": "Humanitarian principles",
+      "slide_limit": "Transfer the principles, check local procedures.",
+      "link_label": "www.ochaopt.org"
+    },
+    {
+      "id": "S95",
+      "author": "Inter-Agency Standing Committee",
+      "year": 2015,
+      "title": "Multi-Sector Initial Rapid Assessment Guidance",
+      "url": "https://gbvaor-dev.myunfpa.org/sites/default/files/2019-07/2015%20IASC%20MIRA%20%28EN%29.pdf",
+      "use": "Distinguish early joint assessment, secondary review, primary enquiry, findings and follow-up.",
+      "kind": "practice_guidance",
+      "appraisal": "Official sudden-onset guidance. Adapt methods to agreed local leadership, access, timing and decisions.",
+      "licence": "Official guidance linked. Original exercise design.",
+      "checked_on": "2026-11-28",
+      "slide_title": "Joint rapid needs assessment",
+      "slide_limit": "Early findings have scope and coverage limits.",
+      "link_label": "gbvaor-dev.myunfpa.org"
+    },
+    {
+      "id": "S96",
+      "author": "Inter-Agency Standing Committee",
+      "year": 2019,
+      "title": "Guidelines on Inclusion of Persons with Disabilities in Humanitarian Action",
+      "url": "https://www.ungei.org/sites/default/files/IASC-Guidelines-Inclusion-Persons-with-Disabilities-Humanitarian-Action-2019-eng.pdf",
+      "use": "Identify and remove barriers, support meaningful participation and review inclusion outcomes.",
+      "kind": "practice_guidance",
+      "appraisal": "Inter-agency guidance. Combine inclusive design with targeted support as identified with affected people.",
+      "licence": "Official guidance linked. Original classroom applications.",
+      "checked_on": "2026-11-28",
+      "slide_title": "Disability-inclusive humanitarian action",
+      "slide_limit": "Verify access with affected people.",
+      "link_label": "www.ungei.org"
+    },
+    {
+      "id": "S97",
+      "author": "United Nations OCHA",
+      "year": 2025,
+      "title": "Data Responsibility Guidelines",
+      "url": "https://data.humdata.org/dataset/2048a947-5714-4220-905b-e662cbcd14c8/resource/8bc5b848-8ece-4f1f-a78b-18dd972bb21a/download/data-responsibility-guidelines-2025.pdf",
+      "use": "Limit collection, assess disclosure risk and manage appropriate sharing across the humanitarian data lifecycle.",
+      "kind": "practice_guidance",
+      "appraisal": "OCHA implementation guidance informed by the IASC framework. Apply actual organisational and legal rules locally.",
+      "licence": "Official guidance linked. Original teaching examples.",
+      "checked_on": "2026-11-28",
+      "slide_title": "Responsible humanitarian data",
+      "slide_limit": "Match the amount and access to a defined purpose.",
+      "link_label": "data.humdata.org"
+    },
+    {
+      "id": "S98",
+      "author": "Inter-Agency Standing Committee",
+      "year": 2019,
+      "title": "Six Core Principles Relating to Sexual Exploitation and Abuse",
+      "url": "https://data.unhcr.org/en/documents/details/95896",
+      "use": "Recognise prohibited conduct, reporting responsibilities and management duties.",
+      "kind": "practice_guidance",
+      "appraisal": "Official IASC principles hosted by UNHCR. Apply verified organisational reporting and safeguarding procedures.",
+      "licence": "Official principles linked. Original scenarios.",
+      "checked_on": "2026-11-28",
+      "slide_title": "Prevention of sexual exploitation and abuse",
+      "slide_limit": "Use designated reporting and protection procedures.",
+      "link_label": "data.unhcr.org"
+    },
+    {
+      "id": "S99",
+      "author": "United Nations",
+      "year": 2024,
+      "title": "Victims Rights First",
+      "url": "https://www.un.org/en/victims-rights-first",
+      "use": "Centre safety, rights, privacy, dignity, accessible assistance and participation in support decisions.",
+      "kind": "practice_guidance",
+      "appraisal": "Official UN approach and resources. Local referral routes, confidentiality limits and specialist services must be verified.",
+      "licence": "Official programme resources linked. Original teaching cases.",
+      "checked_on": "2026-11-28",
+      "slide_title": "Victim and survivor rights",
+      "slide_limit": "Explain support choices and confidentiality limits.",
+      "link_label": "www.un.org"
+    },
+    {
+      "id": "S100",
+      "author": "UNHCR",
+      "year": 2025,
+      "title": "Humanitarian Programme Cycle (IASC)",
+      "url": "https://emergency.unhcr.org/coordination-and-communication/interagency/humanitarian-programme-cycle-iasc",
+      "use": "Understand cycle, response coordination, protection and transition in the applicable context.",
+      "kind": "practice_guidance",
+      "appraisal": "Official operational reference. Confirm the national mechanism and distinct mandates for refugee and mixed settings.",
+      "licence": "Official reference linked. Original teaching cases.",
+      "checked_on": "2026-11-28",
+      "slide_title": "Coordination through the response cycle",
+      "slide_limit": "Check local mandates, ownership and transition.",
+      "link_label": "emergency.unhcr.org"
+    },
+    {
+      "id": "R100",
+      "author": "Duygu Pamukcu, Melih Çelik and Burcu Balçık",
+      "year": 2025,
+      "title": "Integrating logistics planning and population sampling decisions for humanitarian needs assessment",
+      "url": "https://doi.org/10.1016/j.seps.2025.102204",
+      "use": "Discuss how site coverage, sampling and travel constraints shape what can be estimated.",
+      "kind": "peer_reviewed_research",
+      "appraisal": "Open research models the needs-assessment planning trade-off. The optimum under assumptions cannot replace a local coverage or safety assessment.",
+      "licence": "Publisher indexes open access. SJR 2025 Q1 Geography, Planning and Development. Original commentary and linked reference.",
+      "checked_on": "2026-11-28",
+      "slide_title": "Sampling and access constraints",
+      "slide_limit": "A model’s assumptions limit interpretation.",
+      "link_label": "doi.org/10.1016/j.seps.2025.102204"
+    },
+    {
+      "id": "R101",
+      "author": "Daniel Nguyen and colleagues",
+      "year": 2026,
+      "title": "Effectiveness of coordination in humanitarian water, sanitation, and hygiene (WASH) response: evidence from a mixed-methods evaluation of outcomes and outputs across five national coordination platforms",
+      "url": "https://link.springer.com/article/10.1186/s13031-026-00756-7",
+      "use": "Appraise coordination measures and discuss staffing, information and cross-sector collaboration.",
+      "kind": "peer_reviewed_research",
+      "appraisal": "Six-month mixed-method evaluation across five settings including Nigeria. Findings concern those WASH platforms and do not establish effects for every sector.",
+      "licence": "Open access publisher article linked. SJR 2025 Q1 Health (social science). Original educational commentary.",
+      "checked_on": "2026-11-28",
+      "slide_title": "Evaluating national WASH coordination",
+      "slide_limit": "A five-setting evaluation with limited transfer.",
+      "link_label": "link.springer.com"
+    },
+    {
+      "id": "R102",
+      "author": "Raymond Iheanyichukwu Mbata",
+      "year": 2026,
+      "title": "Compounding Vulnerabilities: An Architectural Study of the Socio-Spatial, Economic, and Environmental Characteristics of Marginalized Waterfront Communities in Port Harcourt, Nigeria, and Its Implications for Social Work and Development Practice",
+      "url": "https://doi.org/10.67007/ijsds-2026-v2_i2_002",
+      "use": "Frame questions about housing, movement and compound service barriers in Nigerian waterfront settings.",
+      "kind": "contextual_scholarship",
+      "appraisal": "IJSDS describes an architectural case study across three waterfront communities. Use it to prompt local enquiry, with no extrapolation to a flood population.",
+      "licence": "Publisher listing and DOI linked. Original commentary. No quartile claimed.",
+      "checked_on": "2026-11-28",
+      "slide_title": "Compound barriers in waterfront settlements",
+      "slide_limit": "Contextual case research informs local questions.",
+      "link_label": "doi.org/10.67007/ijsds-2026-v2_i2_002"
+    }
+  ],
+  "courses": [
+    {
+      "code": "SWP-105",
+      "title": "Humanitarian Principles and Quality Standards",
+      "slug": "humanitarian-principles-and-quality-standards",
+      "cover_title": "Humanitarian Principles\nand Quality Standards",
+      "school_code": "HDR",
+      "school_name": "School of Humanitarian Action and Disaster Response",
+      "school_display": "Humanitarian Action\nand Disaster Response",
+      "estimated_minutes": 180,
+      "audience": "Social work learners and practitioners developing disaster response and humanitarian coordination skills.",
+      "study_guidance": "Work from the fictional classroom records. In practice follow the responsible local agency protocols for emergencies, safeguarding, clinical care, data handling and referrals. Complete the activity before comparing your reasoning with the feedback.",
+      "practice_safety_note": "Work from the fictional classroom records. In practice follow the responsible local agency protocols for emergencies, safeguarding, clinical care, data handling and referrals.",
+      "outcome": "Make and document an impartial disaster response decision, assess it against quality standards and close the community feedback loop.",
+      "modules": [
+        {
+          "order": 1,
+          "title": "Apply principles to a resource decision",
+          "outcome": "Explain and apply humanity, impartiality, neutrality and independence to a fictional relief allocation.",
+          "paragraphs": [
+            "Humanity gives humanitarian action its purpose. A response seeks to prevent or alleviate suffering, protect life and health, and respect dignity. Impartiality directs assistance according to need and urgency. Neutrality guides relations with parties to a dispute so that an agency can provide aid without siding with them. Operational independence requires humanitarian decisions to remain autonomous from political, economic, military or other agendas. The principles operate together when a partner offers help with conditions that would alter who can access assistance. [S94]",
+            "Begin a planning note by naming the decision, the harm each option would address and who might be missed. A fair decision can assign more attention to residents facing the greatest urgency or access barriers. Equal distribution by district can mask severe variation in need. A registration procedure may also favour people who have phones, documentation or easy access to the intake desk. Compare the people needing help with the people shown in the demand data, and invite a correction through a safe and usable route. [S92]",
+            "Document the condition attached to an offer and who has authority to respond to it. A transport provider may offer vehicles while requesting priority for a favoured group. Explain the need criterion, seek terms that preserve that criterion and verify a feasible alternative if the restriction remains. Share the operational rationale in an appropriate form. Private details about affected families and sensitive cases belong in a protected record. [S93]",
+            "Check the decision again after new evidence arrives. A high initial rate of recorded need may partly reflect an accessible reporting route. State how the team will investigate underrepresented groups and what change in evidence would alter the priority order."
+          ],
+          "example": "Fictional case: At fictional Okele Reach, a donor offers delivery trucks if the best-connected ward receives the first two loads despite lower documented urgency.",
+          "activity": "Choose an allocation basis and explain how the team should handle the donor condition, missing data and a request for review.",
+          "feedback": "Protect priority by urgency and need. Check omitted households, document the donor condition and seek a viable arrangement under the same criteria.",
+          "sources": [
+            "S92",
+            "S93",
+            "S94"
+          ]
+        },
+        {
+          "order": 2,
+          "title": "Turn standards into observable quality checks",
+          "outcome": "Connect a humanitarian standard to a realistic outcome, indicator and local verification method.",
+          "paragraphs": [
+            "Standards make broad commitments concrete. The Sphere Humanitarian Charter and Protection Principles frame rights and humanitarian conduct. Sector standards provide outcomes and supporting indicators for fields such as water, sanitation, food security, shelter and health. Use the 2024 Core Humanitarian Standard to examine how organisations support affected people’s agency, accessible services, feedback, coordination and learning. The standards serve distinct purposes. Confirm the relevant version and work with qualified sector teams when technical requirements are involved. [S92] [S93]",
+            "Choose an outcome that matters to affected people. For a fictional relief collection point, entry on a recipient list is a process step. Practical access means intended households can receive assistance in time, at manageable cost and with dignity. Set the denominator before reading the result. Ask whether the collection record covers everyone eligible or only those who arrived. Record barriers such as language, opening hours, wait time, inaccessible entrances and the need for a supported route. [S96]",
+            "Write a short monitoring entry. It should specify the target group, period, standard or commitment, evidence source and responsibility for acting. For example, compare the same eligible population before and after a revised distribution session. Confirm whether the alternative route works for people affected by the original barrier. Track what happened to people absent from follow-up and label unverified outcomes. Explain that a classroom measure supports reflection and does not certify regulatory or sector compliance. [S92]",
+            "Record disagreements and the appropriate reviewer. If a team’s threshold conflicts with the priorities people report, examine the consequences and review the design. Public reporting can describe aggregate access failures and planned corrections. Avoid exposing personal records and use the designated review route for sensitive cases."
+          ],
+          "example": "Fictional case: Okele Reach reports 30 collection slots filled from 50 eligible households. Residents say the entry route is inaccessible after rain.",
+          "activity": "Write one outcome indicator with a denominator, two checks for access and a decision trigger for changing the collection setup.",
+          "feedback": "Verify actual receipt across all 50 eligible households and review route usability and timing with residents. Assign a corrective owner and retest.",
+          "sources": [
+            "S92",
+            "S93",
+            "S96"
+          ]
+        },
+        {
+          "order": 3,
+          "title": "Close the feedback and learning loop",
+          "outcome": "Create a usable feedback process and demonstrate how a concern changes a decision.",
+          "paragraphs": [
+            "Affected people need information about services, criteria and changes in a form that helps them act. Design communication channels and feedback routes with people who rely on them. One public notice may work for residents with easy access to the centre. Shift workers, people with sensory impairments and people outside the shelter may need another mode, time or place. Agree practical access and explain how people can request clarification without jeopardising assistance. [S92] [S96]",
+            "Separate programmatic feedback from confidential safeguarding reports. A broken ramp or collection schedule can be tracked as a service concern. A report of abuse needs a protected channel and handling by designated staff. Explain confidentiality limits and give callers a safe way to receive updates. Confirm the minimal information needed before sharing with another team. In an aggregate service report, avoid precise details that would identify a person or a small group. [S97]",
+            "Close the loop by recording what was heard, who owns the response, what decision was made, how it was communicated and whether the change worked. A notice of approval concerns a plan. A later check with intended users can show whether they can access the changed service. Keep unresolved issues visible, even if a temporary option has been arranged. Document how people can challenge an inaccurate summary or report further exclusion. [S92]",
+            "Use a short learning review to connect feedback and action. Identify patterns by time, access route or group when safe, and supplement counts with resident accounts. A rise in recorded concerns could reflect easier reporting or worsening service, so compare these possibilities. Set a dated learning action and decide who will confirm the result."
+          ],
+          "example": "Fictional case: A voice line receives repeated requests for evening collection. A public log lists case names, and staff close each entry as soon as they reply.",
+          "activity": "Redesign the log and feedback steps. Explain what a follow-up check should establish before reporting improvement.",
+          "feedback": "Protect identifiers, assign action owners and track changes from reply to effective use. Check whether evening users can actually collect.",
+          "sources": [
+            "S92",
+            "S96",
+            "S97"
+          ]
+        }
+      ],
+      "assessment": {
+        "status": "draft_for_review",
+        "assessment_id": null,
+        "version": "0.1.0",
+        "course_code": "SWP-105",
+        "course_slug": "humanitarian-principles-and-quality-standards",
+        "title": "Humanitarian Principles and Quality Standards",
+        "proposed_pass_percent": 70,
+        "minimum_correct": 11,
+        "source_hash_encoding": "canonical-json-sorted-keys-utf8",
+        "authoring_source_sha256": "3031814054562ac7a15f2012e2326aebe9caba60ff3d66e09a9ae2ba13010754",
+        "catalogue_sha256": "bfb3b2c212337ab0d364a496cd017973e449fd93835df79e5949cc8e0cc280a6",
+        "modules": [
+          {
+            "order": 1,
+            "title": "Apply principles to a resource decision",
+            "outcome": "Explain and apply humanity, impartiality, neutrality and independence to a fictional relief allocation.",
+            "teaching_points": [
+              {
+                "id": "SWP-105-M1-T1",
+                "text": "Define humanity."
+              },
+              {
+                "id": "SWP-105-M1-T2",
+                "text": "Prioritise by need."
+              },
+              {
+                "id": "SWP-105-M1-T3",
+                "text": "Recognise neutrality."
+              },
+              {
+                "id": "SWP-105-M1-T4",
+                "text": "Protect decision autonomy."
+              },
+              {
+                "id": "SWP-105-M1-T5",
+                "text": "Record reassessment."
+              }
+            ]
+          },
+          {
+            "order": 2,
+            "title": "Turn standards into observable quality checks",
+            "outcome": "Connect a humanitarian standard to a realistic outcome, indicator and local verification method.",
+            "teaching_points": [
+              {
+                "id": "SWP-105-M2-T1",
+                "text": "Choose the standard."
+              },
+              {
+                "id": "SWP-105-M2-T2",
+                "text": "Measure service outcome."
+              },
+              {
+                "id": "SWP-105-M2-T3",
+                "text": "Set the denominator."
+              },
+              {
+                "id": "SWP-105-M2-T4",
+                "text": "Check design barriers."
+              },
+              {
+                "id": "SWP-105-M2-T5",
+                "text": "Define a trigger."
+              }
+            ]
+          },
+          {
+            "order": 3,
+            "title": "Close the feedback and learning loop",
+            "outcome": "Create a usable feedback process and demonstrate how a concern changes a decision.",
+            "teaching_points": [
+              {
+                "id": "SWP-105-M3-T1",
+                "text": "Design more than one route."
+              },
+              {
+                "id": "SWP-105-M3-T2",
+                "text": "Distinguish sensitive reporting."
+              },
+              {
+                "id": "SWP-105-M3-T3",
+                "text": "Confirm outcome."
+              },
+              {
+                "id": "SWP-105-M3-T4",
+                "text": "Protect identifiable details."
+              },
+              {
+                "id": "SWP-105-M3-T5",
+                "text": "Interpret reporting change."
+              }
+            ]
+          }
+        ],
+        "questions": [
+          {
+            "id": "SWP-105-Q01",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 1,
+            "teaching_point_id": "SWP-105-M1-T1",
+            "question": "The team compares relief options after the flood. Which question most directly applies humanity?",
+            "options": [
+              {
+                "text": "Which option attracts the largest publicity campaign?",
+                "correct": false
+              },
+              {
+                "text": "How can every ward receive equal publicity?",
+                "correct": false
+              },
+              {
+                "text": "Which option reduces severe suffering and protects dignity?",
+                "correct": true
+              },
+              {
+                "text": "Which donor prefers the centre location?",
+                "correct": false
+              }
+            ],
+            "rationale": "Humanity concerns suffering, health and dignity."
+          },
+          {
+            "id": "SWP-105-Q02",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 1,
+            "teaching_point_id": "SWP-105-M1-T2",
+            "question": "In two wards of equal size, one has more urgent unmet household needs. What should drive the order?",
+            "options": [
+              {
+                "text": "Equal order regardless of severity.",
+                "correct": false
+              },
+              {
+                "text": "Number of available photographs.",
+                "correct": false
+              },
+              {
+                "text": "Which liaison attended the planning meeting.",
+                "correct": false
+              },
+              {
+                "text": "Assessed urgency with a check for populations missed.",
+                "correct": true
+              }
+            ],
+            "rationale": "Impartiality accounts for need, including missing coverage."
+          },
+          {
+            "id": "SWP-105-Q03",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 1,
+            "teaching_point_id": "SWP-105-M1-T3",
+            "question": "Two associations are in a public dispute and both have affected households. What approach best upholds neutrality?",
+            "options": [
+              {
+                "text": "Explain the same needs criteria without taking sides in the dispute.",
+                "correct": true
+              },
+              {
+                "text": "Endorse one association in exchange for a referral list.",
+                "correct": false
+              },
+              {
+                "text": "Reject everyone represented by either association.",
+                "correct": false
+              },
+              {
+                "text": "Ask each partner to choose which association deserves aid.",
+                "correct": false
+              }
+            ],
+            "rationale": "Neutrality supports access across parties without endorsing either."
+          },
+          {
+            "id": "SWP-105-Q04",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 1,
+            "teaching_point_id": "SWP-105-M1-T4",
+            "question": "A transport donor requests priority for its members. Which response protects independence?",
+            "options": [
+              {
+                "text": "Adopt donor membership as the urgency criterion.",
+                "correct": false
+              },
+              {
+                "text": "Seek terms allowing the team to allocate by assessed need.",
+                "correct": true
+              },
+              {
+                "text": "Hide the restriction in an internal note.",
+                "correct": false
+              },
+              {
+                "text": "Make membership a fixed tie-breaker without review.",
+                "correct": false
+              }
+            ],
+            "rationale": "Independent programme decisions remain governed by humanitarian need."
+          },
+          {
+            "id": "SWP-105-Q05",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 1,
+            "teaching_point_id": "SWP-105-M1-T5",
+            "question": "A ward reported no eligible households because its intake desk was closed. What belongs in the decision log?",
+            "options": [
+              {
+                "text": "Zero unmet need entered as confirmed.",
+                "correct": false
+              },
+              {
+                "text": "Removal of all prior records.",
+                "correct": false
+              },
+              {
+                "text": "The coverage gap, next evidence check and review time.",
+                "correct": true
+              },
+              {
+                "text": "A new allocation that assumes full coverage.",
+                "correct": false
+              }
+            ],
+            "rationale": "Missing reports require verification before deciding priority."
+          },
+          {
+            "id": "SWP-105-Q06",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 2,
+            "teaching_point_id": "SWP-105-M2-T1",
+            "question": "A team wants to examine whether people can influence relief decisions and raise complaints. Which framework most directly supports that review?",
+            "options": [
+              {
+                "text": "The road contractor’s purchasing checklist.",
+                "correct": false
+              },
+              {
+                "text": "A generic calendar of training dates.",
+                "correct": false
+              },
+              {
+                "text": "A hospital discharge form.",
+                "correct": false
+              },
+              {
+                "text": "The 2024 Core Humanitarian Standard.",
+                "correct": true
+              }
+            ],
+            "rationale": "The CHS covers participation, accountability and accessible complaints."
+          },
+          {
+            "id": "SWP-105-Q07",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 2,
+            "teaching_point_id": "SWP-105-M2-T2",
+            "question": "Which entry best captures practical collection access?",
+            "options": [
+              {
+                "text": "Eligible households able to receive relief in the relevant period.",
+                "correct": true
+              },
+              {
+                "text": "Number of labels printed for packages.",
+                "correct": false
+              },
+              {
+                "text": "Number of staff on the project email list.",
+                "correct": false
+              },
+              {
+                "text": "Storage space reserved for the following month.",
+                "correct": false
+              }
+            ],
+            "rationale": "Actual receipt for the eligible group reflects access."
+          },
+          {
+            "id": "SWP-105-Q08",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 2,
+            "teaching_point_id": "SWP-105-M2-T3",
+            "question": "Thirty of fifty eligible households collect supplies. What is the eligible-household collection rate?",
+            "options": [
+              {
+                "text": "30 percent.",
+                "correct": false
+              },
+              {
+                "text": "60 percent.",
+                "correct": true
+              },
+              {
+                "text": "50 percent.",
+                "correct": false
+              },
+              {
+                "text": "100 percent.",
+                "correct": false
+              }
+            ],
+            "rationale": "Divide thirty households by the fifty eligible households."
+          },
+          {
+            "id": "SWP-105-Q09",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 2,
+            "teaching_point_id": "SWP-105-M2-T4",
+            "question": "A collection booth opens on time and several people using mobility aids cannot enter. What evidence helps identify a correction?",
+            "options": [
+              {
+                "text": "The number of hours advertised.",
+                "correct": false
+              },
+              {
+                "text": "The average success among only those entering.",
+                "correct": false
+              },
+              {
+                "text": "Accessibility checks co-designed with intended users.",
+                "correct": true
+              },
+              {
+                "text": "Last month’s supply invoices.",
+                "correct": false
+              }
+            ],
+            "rationale": "Testing with affected users helps reveal a barrier and possible adjustment."
+          },
+          {
+            "id": "SWP-105-Q10",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 2,
+            "teaching_point_id": "SWP-105-M2-T5",
+            "question": "Which monitoring note lets a supervisor decide when to change a collection arrangement?",
+            "options": [
+              {
+                "text": "A report listing the provider’s initials only.",
+                "correct": false
+              },
+              {
+                "text": "A target that changes after every result.",
+                "correct": false
+              },
+              {
+                "text": "A chart of badges issued at the site.",
+                "correct": false
+              },
+              {
+                "text": "A named owner, access criterion, dated check and corrective action.",
+                "correct": true
+              }
+            ],
+            "rationale": "A trigger makes monitoring actionable."
+          },
+          {
+            "id": "SWP-105-Q11",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 3,
+            "teaching_point_id": "SWP-105-M3-T1",
+            "question": "A written notice excludes people who cannot read it. What is an appropriate adjustment?",
+            "options": [
+              {
+                "text": "Add an accessible communication route and confirm understanding.",
+                "correct": true
+              },
+              {
+                "text": "Publish the same notice twice at the same gate.",
+                "correct": false
+              },
+              {
+                "text": "Track how many sheets were printed only.",
+                "correct": false
+              },
+              {
+                "text": "Ask households to develop a public registry of impairments.",
+                "correct": false
+              }
+            ],
+            "rationale": "Equivalent accessible routes support informed choice."
+          },
+          {
+            "id": "SWP-105-Q12",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 3,
+            "teaching_point_id": "SWP-105-M3-T2",
+            "question": "Which concern should be sent through the protected safeguarding pathway?",
+            "options": [
+              {
+                "text": "A question about tomorrow’s published opening time.",
+                "correct": false
+              },
+              {
+                "text": "A report of abuse by a relief worker.",
+                "correct": true
+              },
+              {
+                "text": "A request for a larger sign on the main entrance.",
+                "correct": false
+              },
+              {
+                "text": "A routine suggestion about queuing markers.",
+                "correct": false
+              }
+            ],
+            "rationale": "Sensitive harm reports need specialist handling and restricted information."
+          },
+          {
+            "id": "SWP-105-Q13",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 3,
+            "teaching_point_id": "SWP-105-M3-T3",
+            "question": "A manager agrees to extend collection hours. What brings the feedback loop closest to closure?",
+            "options": [
+              {
+                "text": "Mark it complete when the manager approves it.",
+                "correct": false
+              },
+              {
+                "text": "Discard earlier records after posting a sign.",
+                "correct": false
+              },
+              {
+                "text": "Inform affected people and verify that the new hours work for them.",
+                "correct": true
+              },
+              {
+                "text": "Count a request as satisfied unless someone repeats it.",
+                "correct": false
+              }
+            ],
+            "rationale": "Feedback closes with action, communication and effectiveness checks."
+          },
+          {
+            "id": "SWP-105-Q14",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 3,
+            "teaching_point_id": "SWP-105-M3-T4",
+            "question": "Which public entry is appropriate when the complaint pattern includes only one identifiable household?",
+            "options": [
+              {
+                "text": "Publish the unique household description.",
+                "correct": false
+              },
+              {
+                "text": "Copy the interviewer’s full field notes.",
+                "correct": false
+              },
+              {
+                "text": "Combine the names with a neighbourhood map.",
+                "correct": false
+              },
+              {
+                "text": "Describe the general service barrier without the identifying detail.",
+                "correct": true
+              }
+            ],
+            "rationale": "A public summary can support accountability while protecting identity."
+          },
+          {
+            "id": "SWP-105-Q15",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 3,
+            "teaching_point_id": "SWP-105-M3-T5",
+            "question": "More concerns arrive after an accessible channel launches. What should the review examine?",
+            "options": [
+              {
+                "text": "Changes in reporting access and underlying service conditions.",
+                "correct": true
+              },
+              {
+                "text": "The increase as automatic proof of a worse service.",
+                "correct": false
+              },
+              {
+                "text": "The increase as settled evidence of better service quality.",
+                "correct": false
+              },
+              {
+                "text": "Whether the complaints should all be removed.",
+                "correct": false
+              }
+            ],
+            "rationale": "Reporting volume can reflect multiple mechanisms."
+          }
+        ]
+      }
+    },
+    {
+      "code": "SWP-106",
+      "title": "Rapid Needs Assessment and Inclusive Response",
+      "slug": "rapid-needs-assessment-and-inclusive-response",
+      "cover_title": "Rapid Needs Assessment\nand Inclusive Response",
+      "school_code": "HDR",
+      "school_name": "School of Humanitarian Action and Disaster Response",
+      "school_display": "Humanitarian Action\nand Disaster Response",
+      "estimated_minutes": 180,
+      "audience": "Social work learners and practitioners developing disaster response and humanitarian coordination skills.",
+      "study_guidance": "Work from the fictional classroom records. In practice follow the responsible local agency protocols for emergencies, safeguarding, clinical care, data handling and referrals. Complete the activity before comparing your reasoning with the feedback.",
+      "practice_safety_note": "Work from the fictional classroom records. In practice follow the responsible local agency protocols for emergencies, safeguarding, clinical care, data handling and referrals.",
+      "outcome": "Design a rapid assessment for a named decision and communicate its evidence limits, priority groups and inclusive follow-up.",
+      "modules": [
+        {
+          "order": 1,
+          "title": "Define the decision and assessment scope",
+          "outcome": "Draw a rapid assessment scope with defined decisions, sources, populations and review timing.",
+          "paragraphs": [
+            "Begin an assessment by naming the decision it will inform. A team allocating outreach for the next two days needs information on unmet needs, where people can access help, which groups are missed and which service capacity exists. A longer recovery plan requires different evidence. Set a reporting time so staff can distinguish observed conditions from expected changes. Coordinate with existing local agencies and assessment partners before duplicating requests to affected people. [S95]",
+            "Start a desk review with relevant, current records. Compare the date, geographical unit, children or households counted, source purpose and known omissions. A shelter roster covers people registered at that site. A health service record covers people able to attend, and a local outreach note may describe people in dispersed housing. A source can be useful for one question and unsuitable for estimating another. Map each source to the decision and identify gaps for follow-up. [S95]",
+            "Assign each item an evidence label such as confirmed, reported, estimated or unknown. Use the label consistently across updates. The Nigerian waterfront study by Mbata describes interrelated spatial and socio-economic vulnerabilities in three communities. It helps frame questions about routes and living conditions, while findings about a particular crisis require evidence from the affected locations. Avoid treating pre-crisis assumptions about settlements as verified facts after a displacement event. [R102]",
+            "Plan collection around practical decisions and information risk. Ask what can be learned from aggregate records and what new details are essential. Keep identifying data out of general planning tables. Assign a reviewer to unresolved questions and identify a condition that would change the immediate recommendation. Document who can check that condition and when a new version will be issued. [S97]"
+          ],
+          "example": "Fictional case: The Okele Reach team must allocate outreach for two days. The only map counts registered shelters and no one has included people staying with relatives.",
+          "activity": "Write a scope statement with a decision owner, reporting time, four useful sources and two coverage gaps.",
+          "feedback": "Match each source to what it can establish. Include dispersed households and changing access, and give each unknown a review owner.",
+          "sources": [
+            "R102",
+            "S95",
+            "S97"
+          ]
+        },
+        {
+          "order": 2,
+          "title": "Compare coverage, sampling and inclusion",
+          "outcome": "Design a safe approach to reaching omitted groups and distinguish descriptive signals from population estimates.",
+          "paragraphs": [
+            "A rapid assessment can use purposive enquiry to understand emerging concerns when time and access are limited. Samples chosen for convenience and interviews with key informants can identify plausible issues and missing groups. Estimates intended to describe a population need a defensible frame and sampling design. Record who could be contacted, who could not and how people were reached. Explain why any percentage applies to respondents or the observed group. [S95]",
+            "Coverage depends on logistics. A bridge closure may remove a community from the reachable group, and a phone survey may overlook people whose devices are lost or uncharged. Pamukcu and colleagues model the trade-off between logistics and population sampling. The study highlights why a travel plan and sample coverage should be considered together. It does not supply a local roster or establish that a chosen set of sites represents another response. Record the reachable frame and compare options for extending safe contact. [R100]",
+            "Ask people with disabilities and their representative organisations about barriers and workable alternatives. Design questions and response channels with accessible formats, time and locations. Consider hearing, vision, mobility and communication needs, support persons and privacy. Label what has been designed for broad access and which targeted supports are needed. For a classroom activity, compare two ways of reaching residents who cannot use the original channel, then state how you would know that the alternatives worked. [S96]",
+            "Avoid interpreting absent people as having no need. Triangulate using available record types and resident accounts, while keeping contradictory evidence visible. Set a follow-up owner and an update time. If new information shifts expected severity for a group, revisit the priority recommendation and document how the team reached the new choice."
+          ],
+          "example": "Fictional case: Interviewers reach 40 people near a centre. The bridge is closed and the team labels its percentages as representing all nearby settlements.",
+          "activity": "Identify two coverage gaps and rewrite the interpretation. Propose accessible follow-up with people unable to use the centre.",
+          "feedback": "Use the respondent group as the denominator, describe inaccessible areas and test a safe alternative designed with omitted people.",
+          "sources": [
+            "R100",
+            "S95",
+            "S96"
+          ]
+        },
+        {
+          "order": 3,
+          "title": "Translate uncertain findings into an inclusive plan",
+          "outcome": "Write a priority brief that separates urgent protective actions, remaining uncertainties and access measures.",
+          "paragraphs": [
+            "A good rapid assessment ends with a short decision brief. State the date, population, source coverage, agreed severity criteria and what the team needs to decide. Separate high-confidence findings and urgent uncertainty. A report of a serious barrier can justify a safety referral or outreach check even where the size of the affected group is unknown. Explain why the proposed action is within agency authority and what should be verified before major allocation changes. [S95] [S93]",
+            "Make the initial plan accessible. Specify how people find out what is available, which languages and modes are used, and how location and timing fit the observed barriers. Identify who will help when an ordinary route fails. Ask intended users how they can reach the proposed service, and agree how the team will collect feedback safely. If a general arrangement works for most but excludes some people, add practical targeted support and record who owns the correction. [S96]",
+            "Use more than one measure. Separate people offered a place, people reaching it and people receiving the intended service. Use defined denominators and comparison periods. A large overall improvement can hide unresolved barriers for a group. Protect small numbers and case identities in public reporting while preserving a protected review route. Record when counts refer to pathways, individuals or households so they remain comparable over time. [S97]",
+            "Set a schedule for revision. When an estimate changes, record whether new evidence, changed conditions or corrected coverage explains it. State the decision to continue, adapt or pause a specific activity and name the accountable reviewer. Share a usable update with affected people. Give them a way to report an access problem or correct a material mistake. [S92]"
+          ],
+          "example": "Fictional case: A temporary outreach route reaches 18 of 24 households on its list. Six additional shelter sites were outside the assessment frame.",
+          "activity": "Write a bounded priority brief. Name an interim action, an access measure, a protected feedback route and the next decision date.",
+          "feedback": "Use the observed list denominator, label the six unassessed sites and assign safe verification before making wider coverage claims.",
+          "sources": [
+            "S92",
+            "S93",
+            "S95",
+            "S96",
+            "S97"
+          ]
+        }
+      ],
+      "assessment": {
+        "status": "draft_for_review",
+        "assessment_id": null,
+        "version": "0.1.0",
+        "course_code": "SWP-106",
+        "course_slug": "rapid-needs-assessment-and-inclusive-response",
+        "title": "Rapid Needs Assessment and Inclusive Response",
+        "proposed_pass_percent": 70,
+        "minimum_correct": 11,
+        "source_hash_encoding": "canonical-json-sorted-keys-utf8",
+        "authoring_source_sha256": "ce070ca93656a743d744b9b7f6cdb991e33bf94a1236d702112a786d5c57e1a8",
+        "catalogue_sha256": "e20fed39a828a5ae845fb3f94506bc030ab2fef1f40006fb93e278b3018dffba",
+        "modules": [
+          {
+            "order": 1,
+            "title": "Define the decision and assessment scope",
+            "outcome": "Draw a rapid assessment scope with defined decisions, sources, populations and review timing.",
+            "teaching_points": [
+              {
+                "id": "SWP-106-M1-T1",
+                "text": "Name the decision."
+              },
+              {
+                "id": "SWP-106-M1-T2",
+                "text": "Match source to population."
+              },
+              {
+                "id": "SWP-106-M1-T3",
+                "text": "Check record timing."
+              },
+              {
+                "id": "SWP-106-M1-T4",
+                "text": "Mark reported evidence."
+              },
+              {
+                "id": "SWP-106-M1-T5",
+                "text": "Minimise new collection."
+              }
+            ]
+          },
+          {
+            "order": 2,
+            "title": "Compare coverage, sampling and inclusion",
+            "outcome": "Design a safe approach to reaching omitted groups and distinguish descriptive signals from population estimates.",
+            "teaching_points": [
+              {
+                "id": "SWP-106-M2-T1",
+                "text": "Define coverage."
+              },
+              {
+                "id": "SWP-106-M2-T2",
+                "text": "Handle access limits."
+              },
+              {
+                "id": "SWP-106-M2-T3",
+                "text": "Distinguish a model’s limits."
+              },
+              {
+                "id": "SWP-106-M2-T4",
+                "text": "Co-design accessible contact."
+              },
+              {
+                "id": "SWP-106-M2-T5",
+                "text": "Report the right denominator."
+              }
+            ]
+          },
+          {
+            "order": 3,
+            "title": "Translate uncertain findings into an inclusive plan",
+            "outcome": "Write a priority brief that separates urgent protective actions, remaining uncertainties and access measures.",
+            "teaching_points": [
+              {
+                "id": "SWP-106-M3-T1",
+                "text": "Separate action and uncertainty."
+              },
+              {
+                "id": "SWP-106-M3-T2",
+                "text": "Design fallback."
+              },
+              {
+                "id": "SWP-106-M3-T3",
+                "text": "Track delivery stages."
+              },
+              {
+                "id": "SWP-106-M3-T4",
+                "text": "Protect small groups."
+              },
+              {
+                "id": "SWP-106-M3-T5",
+                "text": "Record a decision update."
+              }
+            ]
+          }
+        ],
+        "questions": [
+          {
+            "id": "SWP-106-Q01",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 1,
+            "teaching_point_id": "SWP-106-M1-T1",
+            "question": "Which opening makes a rapid assessment useful to the outreach team?",
+            "options": [
+              {
+                "text": "List all possible questions before choosing a purpose.",
+                "correct": false
+              },
+              {
+                "text": "Begin with the format of last year’s report.",
+                "correct": false
+              },
+              {
+                "text": "Specify who must allocate capacity, for whom and by when.",
+                "correct": true
+              },
+              {
+                "text": "Start by ranking agencies by budget size.",
+                "correct": false
+              }
+            ],
+            "rationale": "A defined decision determines the useful scope."
+          },
+          {
+            "id": "SWP-106-Q02",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 1,
+            "teaching_point_id": "SWP-106-M1-T2",
+            "question": "A registration list covers one formal shelter. What can it describe directly?",
+            "options": [
+              {
+                "text": "Every displaced person in the district.",
+                "correct": false
+              },
+              {
+                "text": "The medical needs of all households.",
+                "correct": false
+              },
+              {
+                "text": "Everyone planning to return home next week.",
+                "correct": false
+              },
+              {
+                "text": "The people registered at that shelter in the stated period.",
+                "correct": true
+              }
+            ],
+            "rationale": "The list’s coverage bounds the claims."
+          },
+          {
+            "id": "SWP-106-Q03",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 1,
+            "teaching_point_id": "SWP-106-M1-T3",
+            "question": "One estimate predates a major movement of families. What belongs in the desk review?",
+            "options": [
+              {
+                "text": "Its observation date and need for a current comparison.",
+                "correct": true
+              },
+              {
+                "text": "The same estimate labelled current without review.",
+                "correct": false
+              },
+              {
+                "text": "A conclusion that all other records are invalid.",
+                "correct": false
+              },
+              {
+                "text": "Removal of its date to avoid confusion.",
+                "correct": false
+              }
+            ],
+            "rationale": "Conditions after displacement may differ from a previous count."
+          },
+          {
+            "id": "SWP-106-Q04",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 1,
+            "teaching_point_id": "SWP-106-M1-T4",
+            "question": "An outreach worker reports that transport stopped yesterday, with no corroboration. How should the briefing classify it?",
+            "options": [
+              {
+                "text": "A confirmed transport outage across all routes.",
+                "correct": false
+              },
+              {
+                "text": "A dated report requiring verification.",
+                "correct": true
+              },
+              {
+                "text": "A seasonal forecast.",
+                "correct": false
+              },
+              {
+                "text": "An unchanged transport baseline.",
+                "correct": false
+              }
+            ],
+            "rationale": "Label the evidence in proportion to its source."
+          },
+          {
+            "id": "SWP-106-Q05",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 1,
+            "teaching_point_id": "SWP-106-M1-T5",
+            "question": "A service map already answers the team’s location question. What should they collect next?",
+            "options": [
+              {
+                "text": "Full names and histories from every open clinic.",
+                "correct": false
+              },
+              {
+                "text": "Copies of all identity documents for completeness.",
+                "correct": false
+              },
+              {
+                "text": "Only additional information that serves an unresolved decision.",
+                "correct": true
+              },
+              {
+                "text": "Details from unrelated districts without a decision.",
+                "correct": false
+              }
+            ],
+            "rationale": "Defined purpose limits data burden and exposure."
+          },
+          {
+            "id": "SWP-106-Q06",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 2,
+            "teaching_point_id": "SWP-106-M2-T1",
+            "question": "Who is directly represented by an informal survey at the relief centre?",
+            "options": [
+              {
+                "text": "Every person within travel distance.",
+                "correct": false
+              },
+              {
+                "text": "Individuals missing from the centre on that day.",
+                "correct": false
+              },
+              {
+                "text": "The whole response population at equal probability.",
+                "correct": false
+              },
+              {
+                "text": "The people who responded at the centre during the survey window.",
+                "correct": true
+              }
+            ],
+            "rationale": "An informal survey’s observations apply to the respondents."
+          },
+          {
+            "id": "SWP-106-Q07",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 2,
+            "teaching_point_id": "SWP-106-M2-T2",
+            "question": "A bridge closure excludes a settlement from site visits. How should the team account for it?",
+            "options": [
+              {
+                "text": "Record a coverage gap and plan authorised alternative contact.",
+                "correct": true
+              },
+              {
+                "text": "Classify the settlement as having no unmet needs.",
+                "correct": false
+              },
+              {
+                "text": "Increase the count in another settlement and assume balance.",
+                "correct": false
+              },
+              {
+                "text": "Remove the settlement from all maps without explanation.",
+                "correct": false
+              }
+            ],
+            "rationale": "Safe alternative contact and honest coverage protect interpretation."
+          },
+          {
+            "id": "SWP-106-Q08",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 2,
+            "teaching_point_id": "SWP-106-M2-T3",
+            "question": "What does the logistics and sampling study contribute to the Okele Reach plan?",
+            "options": [
+              {
+                "text": "A verified roster of people at Okele Reach.",
+                "correct": false
+              },
+              {
+                "text": "A reason to examine how route feasibility affects assessment coverage.",
+                "correct": true
+              },
+              {
+                "text": "A representative sample already collected at the site.",
+                "correct": false
+              },
+              {
+                "text": "The local authority’s consent for field travel.",
+                "correct": false
+              }
+            ],
+            "rationale": "A planning model frames questions and cannot supply missing local observations."
+          },
+          {
+            "id": "SWP-106-Q09",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 2,
+            "teaching_point_id": "SWP-106-M2-T4",
+            "question": "A survey relies solely on spoken questions at a crowded desk. What is an appropriate improvement?",
+            "options": [
+              {
+                "text": "Increase speaking speed to shorten queues.",
+                "correct": false
+              },
+              {
+                "text": "Ask a single unrelated representative to answer for all.",
+                "correct": false
+              },
+              {
+                "text": "Agree accessible communication options and settings with intended respondents.",
+                "correct": true
+              },
+              {
+                "text": "Record everyone’s support needs in a public sheet.",
+                "correct": false
+              }
+            ],
+            "rationale": "Accessible options and direct participation improve reach and privacy."
+          },
+          {
+            "id": "SWP-106-Q10",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 2,
+            "teaching_point_id": "SWP-106-M2-T5",
+            "question": "Twenty of forty centre respondents report no transport. How should the result appear?",
+            "options": [
+              {
+                "text": "Half of all residents have no transport.",
+                "correct": false
+              },
+              {
+                "text": "All uncontacted people also lack transport.",
+                "correct": false
+              },
+              {
+                "text": "Twenty percent of the district exactly.",
+                "correct": false
+              },
+              {
+                "text": "Twenty of forty centre respondents, with the contact frame stated.",
+                "correct": true
+              }
+            ],
+            "rationale": "The observed denominator determines the defensible claim."
+          },
+          {
+            "id": "SWP-106-Q11",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 3,
+            "teaching_point_id": "SWP-106-M3-T1",
+            "question": "A credible report describes an urgent barrier but the affected population size is unknown. What should the brief do?",
+            "options": [
+              {
+                "text": "Arrange an appropriate check or referral and keep the population size unknown.",
+                "correct": true
+              },
+              {
+                "text": "Wait for a complete population estimate before any appropriate support.",
+                "correct": false
+              },
+              {
+                "text": "Estimate a number by copying another district.",
+                "correct": false
+              },
+              {
+                "text": "Close the concern due to uncertainty.",
+                "correct": false
+              }
+            ],
+            "rationale": "Serious reported barriers can justify proportionate action while facts are checked."
+          },
+          {
+            "id": "SWP-106-Q12",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 3,
+            "teaching_point_id": "SWP-106-M3-T2",
+            "question": "A relief point meets access needs on weekdays, and carers cannot attend at those times. What should the plan specify?",
+            "options": [
+              {
+                "text": "A new poster with the same weekday hours.",
+                "correct": false
+              },
+              {
+                "text": "An agreed alternative time or route and a check that carers can use it.",
+                "correct": true
+              },
+              {
+                "text": "A conclusion that carers already received the service.",
+                "correct": false
+              },
+              {
+                "text": "A priority rule based solely on arrival order.",
+                "correct": false
+              }
+            ],
+            "rationale": "A fallback responds to the actual access barrier."
+          },
+          {
+            "id": "SWP-106-Q13",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 3,
+            "teaching_point_id": "SWP-106-M3-T3",
+            "question": "Eighteen of twenty-four listed households reach a service. What is the listed-group reach rate?",
+            "options": [
+              {
+                "text": "18 percent.",
+                "correct": false
+              },
+              {
+                "text": "24 percent.",
+                "correct": false
+              },
+              {
+                "text": "75 percent.",
+                "correct": true
+              },
+              {
+                "text": "100 percent.",
+                "correct": false
+              }
+            ],
+            "rationale": "The listed-group denominator is twenty-four."
+          },
+          {
+            "id": "SWP-106-Q14",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 3,
+            "teaching_point_id": "SWP-106-M3-T4",
+            "question": "A public breakdown could identify the only household needing an unusual accommodation. How should it be handled?",
+            "options": [
+              {
+                "text": "Publish the specific accommodation and address.",
+                "correct": false
+              },
+              {
+                "text": "Remove the household from the internal follow-up too.",
+                "correct": false
+              },
+              {
+                "text": "Make the confidential record visible to all partners.",
+                "correct": false
+              },
+              {
+                "text": "Report the barrier safely in aggregate and retain authorised review detail.",
+                "correct": true
+              }
+            ],
+            "rationale": "A public summary and a protected review serve different functions."
+          },
+          {
+            "id": "SWP-106-Q15",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 3,
+            "teaching_point_id": "SWP-106-M3-T5",
+            "question": "New information adds several omitted sites to the assessment. What should be updated?",
+            "options": [
+              {
+                "text": "Scope, confidence, decision implications and date of the new version.",
+                "correct": true
+              },
+              {
+                "text": "Only the file’s visual design.",
+                "correct": false
+              },
+              {
+                "text": "The headline without identifying the changed coverage.",
+                "correct": false
+              },
+              {
+                "text": "The names of information sources’ household members.",
+                "correct": false
+              }
+            ],
+            "rationale": "Updating scope and decision links makes evolving findings traceable."
+          }
+        ]
+      }
+    },
+    {
+      "code": "SWP-107",
+      "title": "Protection Accountability and Prevention of Exploitation",
+      "slug": "protection-accountability-and-prevention-of-exploitation",
+      "cover_title": "Protection, Accountability\nand Prevention\nof Exploitation",
+      "school_code": "HDR",
+      "school_name": "School of Humanitarian Action and Disaster Response",
+      "school_display": "Humanitarian Action\nand Disaster Response",
+      "estimated_minutes": 180,
+      "audience": "Social work learners and practitioners developing disaster response and humanitarian coordination skills.",
+      "study_guidance": "Work from the fictional classroom records. In practice follow the responsible local agency protocols for emergencies, safeguarding, clinical care, data handling and referrals. Complete the activity before comparing your reasoning with the feedback.",
+      "practice_safety_note": "Work from the fictional classroom records. In practice follow the responsible local agency protocols for emergencies, safeguarding, clinical care, data handling and referrals.",
+      "outcome": "Identify safeguarding risks in a fictional relief service and design protected reporting, assistance referrals and accountable follow-up.",
+      "modules": [
+        {
+          "order": 1,
+          "title": "Recognise protection risks in service design",
+          "outcome": "Identify who may face harm or exclusion in an aid process and apply an accountable correction.",
+          "paragraphs": [
+            "Protection is part of every response function. Consider how people reach a service, what they have to disclose, whose decisions govern eligibility and what could happen after they use it. An aid queue can expose people to discrimination or unwanted disclosure. A centre’s schedule can make assistance inaccessible to residents with mobility or care obligations. Identify the actual routes through the service and ask people with different needs to check where barriers arise. The Sphere Protection Principles and the 2024 Core Humanitarian Standard offer practical grounds for examining these risks. [S93] [S92]",
+            "Sexual exploitation and abuse by humanitarian personnel are serious misconduct. The IASC principles prohibit exchange of assistance, employment, goods, money or services for sex, and sexual activity with children under 18. Safeguarding arrangements should apply to staff and others covered by relevant organisational codes. Use clear, accessible information about entitlements and expected conduct so people can recognise and safely report abuse of power. Refer policy interpretation and disciplinary decisions to competent roles. [S98]",
+            "Build a simple risk register for the service. Record a plausible hazard, who is exposed, an appropriate control, a responsible role and a test. For example, if residents believe one volunteer can change their eligibility privately, review how decisions are authorised and communicated. Check whether a person can obtain help without depending on a single individual. Avoid publishing confidential risk reports alongside general service updates. [S92]",
+            "Identify the appropriate route for operational improvements and for safeguarding incidents. Include a trusted alternative when the ordinary route is unsafe. Check how staff receive reminders, with accessible instructions and a designated contact. Test whether the service change reduces exposure for the people affected."
+          ],
+          "example": "Fictional case: A volunteer controls queue entry and offers to move one household up if they arrange a private favour. Eligibility criteria and a safe complaint route are absent.",
+          "activity": "Identify two design risks, an immediate protective step and reporting duties. Propose a check that verifies the service correction.",
+          "feedback": "Use the designated safeguarding pathway, separate eligibility from individual discretion and check that affected people can access assistance and report safely.",
+          "sources": [
+            "S92",
+            "S93",
+            "S98"
+          ]
+        },
+        {
+          "order": 2,
+          "title": "Receive concerns and refer safely",
+          "outcome": "Explain a first response that centres a survivor’s rights and uses verified reporting and assistance routes.",
+          "paragraphs": [
+            "A first contact receiving a serious concern should focus on immediate safety, dignity and support. Listen without pressing for a detailed account. Explain the limits of confidentiality and what the worker must do under the organisation’s procedures. Help the person understand the available options and agree a safe contact method. Timing, language, disability access and privacy can affect whether the person can use a service. Children and urgent situations require the designated safeguarding and emergency procedures. [S99]",
+            "Distinguish internal reporting of suspected staff misconduct from referrals for assistance. Both may be relevant and can follow different procedures. Follow the applicable reporting duty through designated safeguarding channels. Coordinate voluntary referrals for suitable support in line with consent, safety and any locally applicable requirements. Assistance should not depend on the person taking part in an investigation. Case workers should avoid promising anonymity or outcomes that the applicable protocol cannot guarantee. Never use a general group channel for a sensitive disclosure. [S98] [S99]",
+            "Collect only the information needed for the immediate role. A designated specialist can tell the first responder what the relevant procedure requires. Keep named cases out of public service records and use the authorised secure route. Record the minimum necessary information and who received it. Explain any required next steps in plain language. Arrange a fallback if the agreed receiving service has insufficient capacity, while keeping the person informed about choices. [S97]",
+            "Follow up through the approved safe method. Confirm the receiving service accepted the referral and the person could access it if they chose to do so. Document the present status and any barrier without circulating private details. Separate specialist investigation from support."
+          ],
+          "example": "Fictional case: A resident privately reports serious misconduct by an aid worker. Another staff member suggests sending the entire account to the general coordination chat.",
+          "activity": "Describe a safe first response, explain the distinct reporting and support routes, and specify an appropriate follow-up.",
+          "feedback": "Listen, explain confidentiality limits and reporting duties, and use designated protected channels. Agree support choices and verify access separately.",
+          "sources": [
+            "S97",
+            "S98",
+            "S99"
+          ]
+        },
+        {
+          "order": 3,
+          "title": "Embed protection in accountability reviews",
+          "outcome": "Test confidential complaints pathways and use safe aggregate feedback to improve a relief service.",
+          "paragraphs": [
+            "Accountability means people can get information, influence decisions, raise safe concerns and learn how the service responded. Design channels for people who cannot use a web form or public desk. Give particular attention to people who rely on someone else for transport, communication or information. Explain assistance entitlements and available options in advance. Check that a concern can be raised without losing access to a service or facing retaliation. Review the routes with affected people and designated protection staff. [S92] [S99]",
+            "Use two forms of evidence. A tabletop concern can test that staff recognise a protected report, use an appropriate channel and arrange safe follow-up. Aggregate programme monitoring can check which access routes are used, when responses are delayed and what design barriers remain. Avoid public disaggregation where details make a person identifiable. Give authorised reviewers secure access only where they require it to act. [S97]",
+            "Name the responsibilities of a supervisor. A supervisor should check that personnel understand applicable standards, that complaint channels function and that allegations reach the right role. Only authorised personnel should investigate cases or decide formal outcomes. A programme manager can improve a queue or explain access criteria while specialist processes address serious misconduct. When a concern affects service design, verify that the change works, even when individual case details cannot be discussed. [S98]",
+            "Set a correction milestone and feedback plan. Record what evidence showed a gap, which control will change, who must act and when it will be retested. Report outcomes in a safe summary. Include an alternative when a system is controlled by a person named in a concern."
+          ],
+          "example": "Fictional case: A dashboard counts thirteen reports closed. A simulated complaint cannot reach the safeguarding focal point, and users with basic phones cannot use the only reporting form.",
+          "activity": "Design a discreet alternative and an escalation test. Write a safe measure that separates acknowledgement from access to support.",
+          "feedback": "Verify timely protected handling and safe alternatives. Review reach and support stages without disclosing private cases.",
+          "sources": [
+            "S92",
+            "S97",
+            "S98",
+            "S99"
+          ]
+        }
+      ],
+      "assessment": {
+        "status": "draft_for_review",
+        "assessment_id": null,
+        "version": "0.1.0",
+        "course_code": "SWP-107",
+        "course_slug": "protection-accountability-and-prevention-of-exploitation",
+        "title": "Protection Accountability and Prevention of Exploitation",
+        "proposed_pass_percent": 70,
+        "minimum_correct": 11,
+        "source_hash_encoding": "canonical-json-sorted-keys-utf8",
+        "authoring_source_sha256": "d7d7ce1096fbe9dae7645fdab04a0a65e6a9538777c118ce7c5f0cf9e17c8f29",
+        "catalogue_sha256": "5eda491f2ab5b6f4c90636cda86546b01e9cc7132a2e70115ea5c11636de6462",
+        "modules": [
+          {
+            "order": 1,
+            "title": "Recognise protection risks in service design",
+            "outcome": "Identify who may face harm or exclusion in an aid process and apply an accountable correction.",
+            "teaching_points": [
+              {
+                "id": "SWP-107-M1-T1",
+                "text": "Trace the service journey."
+              },
+              {
+                "id": "SWP-107-M1-T2",
+                "text": "Recognise abuse of power."
+              },
+              {
+                "id": "SWP-107-M1-T3",
+                "text": "Clarify eligibility."
+              },
+              {
+                "id": "SWP-107-M1-T4",
+                "text": "Record a safeguard."
+              },
+              {
+                "id": "SWP-107-M1-T5",
+                "text": "Verify reduced exposure."
+              }
+            ]
+          },
+          {
+            "order": 2,
+            "title": "Receive concerns and refer safely",
+            "outcome": "Explain a first response that centres a survivor’s rights and uses verified reporting and assistance routes.",
+            "teaching_points": [
+              {
+                "id": "SWP-107-M2-T1",
+                "text": "Respond safely first."
+              },
+              {
+                "id": "SWP-107-M2-T2",
+                "text": "Distinguish reporting and assistance."
+              },
+              {
+                "id": "SWP-107-M2-T3",
+                "text": "Minimise information sharing."
+              },
+              {
+                "id": "SWP-107-M2-T4",
+                "text": "Agree safe follow-up."
+              },
+              {
+                "id": "SWP-107-M2-T5",
+                "text": "Verify receipt."
+              }
+            ]
+          },
+          {
+            "order": 3,
+            "title": "Embed protection in accountability reviews",
+            "outcome": "Test confidential complaints pathways and use safe aggregate feedback to improve a relief service.",
+            "teaching_points": [
+              {
+                "id": "SWP-107-M3-T1",
+                "text": "Test the protected route."
+              },
+              {
+                "id": "SWP-107-M3-T2",
+                "text": "Offer channel alternatives."
+              },
+              {
+                "id": "SWP-107-M3-T3",
+                "text": "Separate closure and support."
+              },
+              {
+                "id": "SWP-107-M3-T4",
+                "text": "Keep investigation authorised."
+              },
+              {
+                "id": "SWP-107-M3-T5",
+                "text": "Adapt using aggregate evidence."
+              }
+            ]
+          }
+        ],
+        "questions": [
+          {
+            "id": "SWP-107-Q01",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 1,
+            "teaching_point_id": "SWP-107-M1-T1",
+            "question": "Which point should a protection review examine at an aid collection site?",
+            "options": [
+              {
+                "text": "Packaging designs alone.",
+                "correct": false
+              },
+              {
+                "text": "The dimensions of the office printer.",
+                "correct": false
+              },
+              {
+                "text": "Conditions people face from learning about aid through actually receiving it.",
+                "correct": true
+              },
+              {
+                "text": "Inventory units with no user information.",
+                "correct": false
+              }
+            ],
+            "rationale": "Protection risks can arise at any contact point."
+          },
+          {
+            "id": "SWP-107-Q02",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 1,
+            "teaching_point_id": "SWP-107-M1-T2",
+            "question": "A staff member asks for a sexual favour in exchange for relief. What principle applies?",
+            "options": [
+              {
+                "text": "The ordinary queue prioritisation rule only.",
+                "correct": false
+              },
+              {
+                "text": "A permissible negotiation if aid is delivered.",
+                "correct": false
+              },
+              {
+                "text": "A private issue unrelated to organisational safeguarding.",
+                "correct": false
+              },
+              {
+                "text": "The IASC rule prohibiting exchange of assistance for sex.",
+                "correct": true
+              }
+            ],
+            "rationale": "Aid exchange for sex is prohibited."
+          },
+          {
+            "id": "SWP-107-Q03",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 1,
+            "teaching_point_id": "SWP-107-M1-T3",
+            "question": "Beneficiaries believe one volunteer can alter the list in secret. Which control addresses the risk?",
+            "options": [
+              {
+                "text": "Explain criteria and roles, and establish an independent safe concern route.",
+                "correct": true
+              },
+              {
+                "text": "Give the same volunteer authority across more sites.",
+                "correct": false
+              },
+              {
+                "text": "Remove the written criteria.",
+                "correct": false
+              },
+              {
+                "text": "Add a public list of all complainants.",
+                "correct": false
+              }
+            ],
+            "rationale": "Transparent authority and independent access reduce opportunities for misuse."
+          },
+          {
+            "id": "SWP-107-Q04",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 1,
+            "teaching_point_id": "SWP-107-M1-T4",
+            "question": "Which risk-register entry guides review of an inaccessible collection desk?",
+            "options": [
+              {
+                "text": "List the desk without discussion.",
+                "correct": false
+              },
+              {
+                "text": "State affected groups, an access adjustment, who owns it and how it will be tested.",
+                "correct": true
+              },
+              {
+                "text": "Make a general promise to improve service.",
+                "correct": false
+              },
+              {
+                "text": "File the desk’s purchase order alone.",
+                "correct": false
+              }
+            ],
+            "rationale": "A useful register links risk with a verifiable response."
+          },
+          {
+            "id": "SWP-107-Q05",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 1,
+            "teaching_point_id": "SWP-107-M1-T5",
+            "question": "An alternative complaint route is introduced. What should a supervisor confirm?",
+            "options": [
+              {
+                "text": "A sign has been printed.",
+                "correct": false
+              },
+              {
+                "text": "The new provider sent a logo.",
+                "correct": false
+              },
+              {
+                "text": "Intended users can reach it privately and understand what happens next.",
+                "correct": true
+              },
+              {
+                "text": "Its address is included in an internal list only.",
+                "correct": false
+              }
+            ],
+            "rationale": "Testing from the user’s viewpoint detects remaining barriers."
+          },
+          {
+            "id": "SWP-107-Q06",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 2,
+            "teaching_point_id": "SWP-107-M2-T1",
+            "question": "A person begins a private disclosure about a worker. Which first response best respects them?",
+            "options": [
+              {
+                "text": "Ask them to describe the event publicly.",
+                "correct": false
+              },
+              {
+                "text": "Request an exhaustive interview before discussing support.",
+                "correct": false
+              },
+              {
+                "text": "Promise that no one could ever receive any information.",
+                "correct": false
+              },
+              {
+                "text": "Listen, check immediate safety and explain available support and confidentiality limits.",
+                "correct": true
+              }
+            ],
+            "rationale": "A safe first response centres immediate needs and accurate information."
+          },
+          {
+            "id": "SWP-107-Q07",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 2,
+            "teaching_point_id": "SWP-107-M2-T2",
+            "question": "What should the practitioner explain when a disclosure triggers an agency reporting duty and the person requests support?",
+            "options": [
+              {
+                "text": "The reporting pathway and the assistance choices each available under the applicable process.",
+                "correct": true
+              },
+              {
+                "text": "That assistance depends on testimony to an investigator.",
+                "correct": false
+              },
+              {
+                "text": "That a referral automatically concludes an investigation.",
+                "correct": false
+              },
+              {
+                "text": "That a public case note is required to offer support.",
+                "correct": false
+              }
+            ],
+            "rationale": "Reporting and support are distinct and can proceed appropriately."
+          },
+          {
+            "id": "SWP-107-Q08",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 2,
+            "teaching_point_id": "SWP-107-M2-T3",
+            "question": "A coordination group wants copies of the named disclosure. Which handling is appropriate?",
+            "options": [
+              {
+                "text": "Circulate the full account to speed discussion.",
+                "correct": false
+              },
+              {
+                "text": "Use the authorised protected pathway with only necessary information.",
+                "correct": true
+              },
+              {
+                "text": "Post it to the public programme dashboard.",
+                "correct": false
+              },
+              {
+                "text": "Repeat the full account in an open service meeting.",
+                "correct": false
+              }
+            ],
+            "rationale": "Sensitive details require restricted, purpose-bound handling."
+          },
+          {
+            "id": "SWP-107-Q09",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 2,
+            "teaching_point_id": "SWP-107-M2-T4",
+            "question": "The person says the ordinary number is accessible to others at home. What should be decided?",
+            "options": [
+              {
+                "text": "A fixed callback to that number.",
+                "correct": false
+              },
+              {
+                "text": "A public announcement about the referral.",
+                "correct": false
+              },
+              {
+                "text": "An appropriate private contact method and timing with the person.",
+                "correct": true
+              },
+              {
+                "text": "No follow-up option of any kind.",
+                "correct": false
+              }
+            ],
+            "rationale": "Follow-up depends on safe and agreed access."
+          },
+          {
+            "id": "SWP-107-Q10",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 2,
+            "teaching_point_id": "SWP-107-M2-T5",
+            "question": "A referral message is sent securely and the service has not responded. What should staff record?",
+            "options": [
+              {
+                "text": "Support received automatically.",
+                "correct": false
+              },
+              {
+                "text": "Case fully investigated.",
+                "correct": false
+              },
+              {
+                "text": "Every unresolved outcome as completed.",
+                "correct": false
+              },
+              {
+                "text": "Sent, with a separate check of acceptance and access.",
+                "correct": true
+              }
+            ],
+            "rationale": "Sending a referral does not establish its outcome."
+          },
+          {
+            "id": "SWP-107-Q11",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 3,
+            "teaching_point_id": "SWP-107-M3-T1",
+            "question": "A drill report reaches a general help inbox and never reaches designated staff. What should the team record?",
+            "options": [
+              {
+                "text": "A safeguarding escalation failure with a corrective owner and retest date.",
+                "correct": true
+              },
+              {
+                "text": "A successful outcome because the first inbox received it.",
+                "correct": false
+              },
+              {
+                "text": "A complete case investigation.",
+                "correct": false
+              },
+              {
+                "text": "A performance improvement without checking design.",
+                "correct": false
+              }
+            ],
+            "rationale": "The route must work through the intended protected handoff."
+          },
+          {
+            "id": "SWP-107-Q12",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 3,
+            "teaching_point_id": "SWP-107-M3-T2",
+            "question": "People with basic phones cannot access the online concern form. Which improvement fits?",
+            "options": [
+              {
+                "text": "A longer online form.",
+                "correct": false
+              },
+              {
+                "text": "A confidential equivalent route that works on the available devices or offline.",
+                "correct": true
+              },
+              {
+                "text": "A list of devices people need to buy before reporting.",
+                "correct": false
+              },
+              {
+                "text": "A public spreadsheet of report details.",
+                "correct": false
+              }
+            ],
+            "rationale": "Practical equivalence matters for access."
+          },
+          {
+            "id": "SWP-107-Q13",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 3,
+            "teaching_point_id": "SWP-107-M3-T3",
+            "question": "A dashboard counts reports as closed after acknowledgement. What should be tracked separately?",
+            "options": [
+              {
+                "text": "Only the count of acknowledgement text messages.",
+                "correct": false
+              },
+              {
+                "text": "The number of posters on the wall.",
+                "correct": false
+              },
+              {
+                "text": "Response, referral acceptance and actual support access where appropriate.",
+                "correct": true
+              },
+              {
+                "text": "The advertising spend for an unrelated service.",
+                "correct": false
+              }
+            ],
+            "rationale": "Acknowledgement is one stage of a response."
+          },
+          {
+            "id": "SWP-107-Q14",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 3,
+            "teaching_point_id": "SWP-107-M3-T4",
+            "question": "A programme supervisor receives a serious allegation. Which step sits within their role?",
+            "options": [
+              {
+                "text": "Conduct an unauthorised independent interrogation.",
+                "correct": false
+              },
+              {
+                "text": "Announce the outcome before designated review.",
+                "correct": false
+              },
+              {
+                "text": "Publish case narratives as part of team learning.",
+                "correct": false
+              },
+              {
+                "text": "Follow designated reporting procedures and support safe access to services.",
+                "correct": true
+              }
+            ],
+            "rationale": "Formal investigation and case decisions belong to authorised personnel."
+          },
+          {
+            "id": "SWP-107-Q15",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 3,
+            "teaching_point_id": "SWP-107-M3-T5",
+            "question": "Several safe aggregate reports describe a barrier at one intake stage. What should follow?",
+            "options": [
+              {
+                "text": "Assign a correction and verify whether the stage works for affected users.",
+                "correct": true
+              },
+              {
+                "text": "Share case identities to show the reports were real.",
+                "correct": false
+              },
+              {
+                "text": "Close the issue when a meeting is scheduled.",
+                "correct": false
+              },
+              {
+                "text": "Replace every historical record with the new proposal.",
+                "correct": false
+              }
+            ],
+            "rationale": "Corrective action and retesting connect feedback to improved service."
+          }
+        ]
+      }
+    },
+    {
+      "code": "SWP-108",
+      "title": "Humanitarian Coordination and Referral Systems",
+      "slug": "humanitarian-coordination-and-referral-systems",
+      "cover_title": "Humanitarian Coordination\nand Referral Systems",
+      "school_code": "HDR",
+      "school_name": "School of Humanitarian Action and Disaster Response",
+      "school_display": "Humanitarian Action\nand Disaster Response",
+      "estimated_minutes": 180,
+      "audience": "Social work learners and practitioners developing disaster response and humanitarian coordination skills.",
+      "study_guidance": "Work from the fictional classroom records. In practice follow the responsible local agency protocols for emergencies, safeguarding, clinical care, data handling and referrals. Complete the activity before comparing your reasoning with the feedback.",
+      "practice_safety_note": "Work from the fictional classroom records. In practice follow the responsible local agency protocols for emergencies, safeguarding, clinical care, data handling and referrals.",
+      "outcome": "Draft a coordination and referral plan that assigns responsibilities, verifies service capacity and tracks outcomes safely.",
+      "modules": [
+        {
+          "order": 1,
+          "title": "Map coordination responsibilities and gaps",
+          "outcome": "Build a coordination map that shows who is responsible for which service, where and when.",
+          "paragraphs": [
+            "Coordination helps autonomous actors organise a complementary response to shared needs. Start with the applicable local leadership, agency mandates and agreed coordination structure. Identify actors already delivering services, those making allocation decisions, and those able to speak with affected people. International cluster arrangements and refugee coordination mechanisms have distinct roles. A classroom map should name the assumptions about mandates and avoid assuming the same coordination model applies across every disaster. [S100]",
+            "A practical service map identifies who does what, where and when. Add contact channels, relevant eligibility, operating hours, coverage limitations and the date the entry was confirmed. A directory may list every participating organisation while obscuring that most work in the same wards. Compare current capacity against a separately sourced map of needs and access barriers. Label a service as planned, paused or confirmed rather than assuming a directory entry means help is available now. [S92] [S100]",
+            "Nguyen and colleagues evaluated five national humanitarian WASH coordination platforms, including Nigeria. The study helps learners ask how staffing, cross-sector information, financing and monitoring affect coordination. The work does not establish that a staffing change alone will solve every local problem. Examine the functions a role is expected to perform and how evidence about gaps becomes a decision in the fictional response. [R101]",
+            "Give each unresolved gap a responsible forum or decision-maker. For overlapping services, compare which groups are reached, timing and whether duplication is beneficial for continuity or leaves another group underserved. Invite a local actor to verify the map. Record the change agreed, who owns it and the date to check whether the gap narrowed."
+          ],
+          "example": "Fictional case: Three partner teams list the same shelter as served. None has checked capacity and two neighbourhoods outside the shelter map have no outreach listing.",
+          "activity": "Draft a service map with mandate, operating status, coverage and review owner. Propose how to verify both the overlap and the gap.",
+          "feedback": "Check actual reach and capacity, include dispersed households, and route the remaining gap to a named decision-maker.",
+          "sources": [
+            "R101",
+            "S100",
+            "S92"
+          ]
+        },
+        {
+          "order": 2,
+          "title": "Make a referral with a confirmed handoff",
+          "outcome": "Apply safe referral steps with informed participation, realistic provider capacity and a documented fallback.",
+          "paragraphs": [
+            "Before referring, check what the person is requesting and which available service has the relevant role. Confirm operating hours, acceptance criteria, accessibility and capacity. A referral should be usable for the person receiving it. This may depend on language, cost, location, transport and safe ways to communicate. Explain the request, necessary information, destination, realistic next steps and relevant confidentiality limits. Follow applicable procedures for consent, protection, urgent referral and child safeguarding. [S96] [S97]",
+            "Share the minimum information required for the purpose, through a designated channel. A planning meeting may need a count of route failures. A receiving provider responding to a consented referral may need a case-specific contact and access arrangement. Keep these records distinct. Never circulate named case details in general coordination updates. If the initial contact is conflicted or unsafe, use the equivalent protected route or confirm the appropriate alternative provider with responsible staff. [S97] [S99]",
+            "Track steps separately. A service can receive a referral and still be unable to accept it. Acceptance does not show that a person reached the service or received the intended support. Give learners an operational record with statuses such as offered, sent, acknowledged, accepted, reached, supported or redirected. Name the role responsible for checking each step, while using only information required under the agency procedure. [S92]",
+            "Prepare a fallback before referring in a time-sensitive case. Check whether the alternative has actual capacity and can safely communicate under the agreed process. If access fails, record the barrier and update the referral plan through responsible roles. Let the person choose an appropriate follow-up when possible."
+          ],
+          "example": "Fictional case: A team sends 18 referrals, 15 are acknowledged and 10 people reach support. Some are redirected because the directory lists yesterday’s hours.",
+          "activity": "Make a referral record and safe follow-up plan. Explain what the three numbers establish and check the fallback service’s availability.",
+          "feedback": "Keep sent, acknowledged and reached separate. Correct the dated service listing, confirm capacity and use agreed private contact.",
+          "sources": [
+            "S92",
+            "S96",
+            "S97",
+            "S99"
+          ]
+        },
+        {
+          "order": 3,
+          "title": "Review response coverage and plan transition",
+          "outcome": "Use a coordination review to assign corrective actions and prepare a safe transition or handover.",
+          "paragraphs": [
+            "A useful coordination meeting is organised around decisions. Share a dated service and gap summary in advance, identifying which rates use comparable denominators and which locations are unobserved. Ask partners to verify changes in capacity and route failures. Include people with knowledge of groups left out of regular meetings. Keep identifying case details within authorised case channels and give community participants a way to challenge inaccurate service summaries. [S97] [S100]",
+            "Use the response cycle to connect assessment, planning, resourcing, implementation, monitoring and review. A service gap that persists needs an owner and a next decision with a trigger. A report of large operations can coexist with widespread inability to access them. Set an outcome that follows actual service use or safety rather than relying on meeting attendance. The five-country WASH evaluation points to how cross-sector cooperation and monitoring affect what coordination can achieve. Test local practice with local evidence. [R101]",
+            "Discuss transition early. A temporary service may need to hand over some functions to an agreed local provider or end them according to a communicated plan. Check mandate, staff capacity, protected information sharing and accessibility before naming the receiving provider as responsible. Keep any unconfirmed service dependency and outstanding referral visible to authorised parties. Communicate practical updates to affected people through accessible channels. [S92] [S100]",
+            "Set the conditions for transferring responsibility. Identify a date on which both sides will verify capacity, contact routes and mitigation for people whose case remains open. Record how to respond if the receiving team cannot provide a service. Retest the arrangement and document the result."
+          ],
+          "example": "Fictional case: A temporary help desk closes after Friday. An announced successor confirms the phone number but has not agreed staffing, capacity or arrangements for open referrals.",
+          "activity": "Write a transition note with readiness criteria, a safe contingency and a check of unresolved referral routes.",
+          "feedback": "Confirm mandate and readiness before handover, protect open cases, communicate the next service route and test it using the same access criteria.",
+          "sources": [
+            "R101",
+            "S100",
+            "S92",
+            "S97"
+          ]
+        }
+      ],
+      "assessment": {
+        "status": "draft_for_review",
+        "assessment_id": null,
+        "version": "0.1.0",
+        "course_code": "SWP-108",
+        "course_slug": "humanitarian-coordination-and-referral-systems",
+        "title": "Humanitarian Coordination and Referral Systems",
+        "proposed_pass_percent": 70,
+        "minimum_correct": 11,
+        "source_hash_encoding": "canonical-json-sorted-keys-utf8",
+        "authoring_source_sha256": "5f167ef1babe8ca8feb9876e30c20e9f7dddf0451af66485721cf0062d5e8f69",
+        "catalogue_sha256": "497a1373203de9aff9a5252ea6cc61139dbfe843dc3955976d9cd987434d30cb",
+        "modules": [
+          {
+            "order": 1,
+            "title": "Map coordination responsibilities and gaps",
+            "outcome": "Build a coordination map that shows who is responsible for which service, where and when.",
+            "teaching_points": [
+              {
+                "id": "SWP-108-M1-T1",
+                "text": "Identify the mandate."
+              },
+              {
+                "id": "SWP-108-M1-T2",
+                "text": "Verify directory entries."
+              },
+              {
+                "id": "SWP-108-M1-T3",
+                "text": "Compare coverage."
+              },
+              {
+                "id": "SWP-108-M1-T4",
+                "text": "Interpret a research evaluation."
+              },
+              {
+                "id": "SWP-108-M1-T5",
+                "text": "Route a gap."
+              }
+            ]
+          },
+          {
+            "order": 2,
+            "title": "Make a referral with a confirmed handoff",
+            "outcome": "Apply safe referral steps with informed participation, realistic provider capacity and a documented fallback.",
+            "teaching_points": [
+              {
+                "id": "SWP-108-M2-T1",
+                "text": "Verify capacity."
+              },
+              {
+                "id": "SWP-108-M2-T2",
+                "text": "Explain permission."
+              },
+              {
+                "id": "SWP-108-M2-T3",
+                "text": "Use restricted sharing."
+              },
+              {
+                "id": "SWP-108-M2-T4",
+                "text": "Measure route completion."
+              },
+              {
+                "id": "SWP-108-M2-T5",
+                "text": "Confirm a fallback."
+              }
+            ]
+          },
+          {
+            "order": 3,
+            "title": "Review response coverage and plan transition",
+            "outcome": "Use a coordination review to assign corrective actions and prepare a safe transition or handover.",
+            "teaching_points": [
+              {
+                "id": "SWP-108-M3-T1",
+                "text": "Set the meeting decision."
+              },
+              {
+                "id": "SWP-108-M3-T2",
+                "text": "Measure meaningful coverage."
+              },
+              {
+                "id": "SWP-108-M3-T3",
+                "text": "Plan early transition."
+              },
+              {
+                "id": "SWP-108-M3-T4",
+                "text": "Protect open cases."
+              },
+              {
+                "id": "SWP-108-M3-T5",
+                "text": "Define failure response."
+              }
+            ]
+          }
+        ],
+        "questions": [
+          {
+            "id": "SWP-108-Q01",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 1,
+            "teaching_point_id": "SWP-108-M1-T1",
+            "question": "What should a social worker establish before assuming a cluster can make a local service decision?",
+            "options": [
+              {
+                "text": "The largest agency name on the contact list.",
+                "correct": false
+              },
+              {
+                "text": "The venue used at the preceding meeting.",
+                "correct": false
+              },
+              {
+                "text": "The applicable local coordination structure and actual decision authority.",
+                "correct": true
+              },
+              {
+                "text": "A standard national mandate inferred from one unsourced note.",
+                "correct": false
+              }
+            ],
+            "rationale": "Coordination responsibilities depend on the context."
+          },
+          {
+            "id": "SWP-108-Q02",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 1,
+            "teaching_point_id": "SWP-108-M1-T2",
+            "question": "A directory entry says a clinic is planned for next week. How should it be recorded today?",
+            "options": [
+              {
+                "text": "Open and accepting every referral.",
+                "correct": false
+              },
+              {
+                "text": "Verified at full capacity.",
+                "correct": false
+              },
+              {
+                "text": "Closed permanently.",
+                "correct": false
+              },
+              {
+                "text": "Planned, pending confirmation of operations.",
+                "correct": true
+              }
+            ],
+            "rationale": "A planned service is not current capacity."
+          },
+          {
+            "id": "SWP-108-Q03",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 1,
+            "teaching_point_id": "SWP-108-M1-T3",
+            "question": "Several agencies report activity in the same shelter. What evidence helps decide whether a gap exists?",
+            "options": [
+              {
+                "text": "Who each serves and which eligible groups and locations remain uncovered.",
+                "correct": true
+              },
+              {
+                "text": "The number of organisations sending emails.",
+                "correct": false
+              },
+              {
+                "text": "The size of each organisation’s logo.",
+                "correct": false
+              },
+              {
+                "text": "The average age of the organisation records.",
+                "correct": false
+              }
+            ],
+            "rationale": "Overlap and gaps require comparable population and service information."
+          },
+          {
+            "id": "SWP-108-Q04",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 1,
+            "teaching_point_id": "SWP-108-M1-T4",
+            "question": "How should the five-platform WASH study inform a local planning note?",
+            "options": [
+              {
+                "text": "Treat its findings as a staffing formula for every sector.",
+                "correct": false
+              },
+              {
+                "text": "Ask about staffing, funding and information flow, then verify the local context.",
+                "correct": true
+              },
+              {
+                "text": "Assume its platforms matched the classroom setting.",
+                "correct": false
+              },
+              {
+                "text": "Use it to approve an unverified local service.",
+                "correct": false
+              }
+            ],
+            "rationale": "The mixed-method evaluation provides questions and bounded evidence."
+          },
+          {
+            "id": "SWP-108-Q05",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 1,
+            "teaching_point_id": "SWP-108-M1-T5",
+            "question": "A service map reveals two underserved zones. What documentation supports action?",
+            "options": [
+              {
+                "text": "A colour code with no owner or review.",
+                "correct": false
+              },
+              {
+                "text": "Meeting notes with all names removed from responsibility fields.",
+                "correct": false
+              },
+              {
+                "text": "Named decision owner, evidence question, expected action and review date.",
+                "correct": true
+              },
+              {
+                "text": "A request for every agency to assume the gap is solved.",
+                "correct": false
+              }
+            ],
+            "rationale": "Accountability links identification of a gap to the role able to act."
+          },
+          {
+            "id": "SWP-108-Q06",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 2,
+            "teaching_point_id": "SWP-108-M2-T1",
+            "question": "The directory names a service but its admissions are paused today. What should the practitioner do before referring?",
+            "options": [
+              {
+                "text": "Send everyone there and assume later availability.",
+                "correct": false
+              },
+              {
+                "text": "Remove the client’s request without discussion.",
+                "correct": false
+              },
+              {
+                "text": "Mark the service received once a form is printed.",
+                "correct": false
+              },
+              {
+                "text": "Confirm an available appropriate service and update the route.",
+                "correct": true
+              }
+            ],
+            "rationale": "Referral planning depends on actual provider capacity."
+          },
+          {
+            "id": "SWP-108-Q07",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 2,
+            "teaching_point_id": "SWP-108-M2-T2",
+            "question": "What should someone understand before a routine case-specific referral is made?",
+            "options": [
+              {
+                "text": "Its purpose, receiving service, necessary sharing and confidentiality limits.",
+                "correct": true
+              },
+              {
+                "text": "Only the agency’s annual policy title.",
+                "correct": false
+              },
+              {
+                "text": "That every partner automatically receives their details.",
+                "correct": false
+              },
+              {
+                "text": "That a referral always guarantees successful support.",
+                "correct": false
+              }
+            ],
+            "rationale": "Informed participation depends on clear operational details."
+          },
+          {
+            "id": "SWP-108-Q08",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 2,
+            "teaching_point_id": "SWP-108-M2-T3",
+            "question": "A joint meeting asks why referrals fail after closing time. What is appropriate to share?",
+            "options": [
+              {
+                "text": "Full personal records from every referral.",
+                "correct": false
+              },
+              {
+                "text": "A safe aggregate pattern about scheduling and access.",
+                "correct": true
+              },
+              {
+                "text": "Names of all people who missed the service.",
+                "correct": false
+              },
+              {
+                "text": "Unrelated confidential health histories.",
+                "correct": false
+              }
+            ],
+            "rationale": "Coordination can act on a pattern without receiving identities."
+          },
+          {
+            "id": "SWP-108-Q09",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 2,
+            "teaching_point_id": "SWP-108-M2-T4",
+            "question": "Ten of 18 people sent referrals reach support. What denominator measures reach across the sent group?",
+            "options": [
+              {
+                "text": "Only the 15 acknowledged referrals.",
+                "correct": false
+              },
+              {
+                "text": "The number of team members.",
+                "correct": false
+              },
+              {
+                "text": "All 18 sent referrals.",
+                "correct": true
+              },
+              {
+                "text": "The planned annual service capacity.",
+                "correct": false
+              }
+            ],
+            "rationale": "The question specifies the sent cohort."
+          },
+          {
+            "id": "SWP-108-Q10",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 2,
+            "teaching_point_id": "SWP-108-M2-T5",
+            "question": "If the first service is full, which fallback is operationally useful?",
+            "options": [
+              {
+                "text": "Any listed service regardless of acceptance or fit.",
+                "correct": false
+              },
+              {
+                "text": "A new note promising later care without an owner.",
+                "correct": false
+              },
+              {
+                "text": "A public referral for everyone at once.",
+                "correct": false
+              },
+              {
+                "text": "An appropriate alternative with confirmed capacity and accessible contact.",
+                "correct": true
+              }
+            ],
+            "rationale": "A fallback must be both suitable and usable."
+          },
+          {
+            "id": "SWP-108-Q11",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 3,
+            "teaching_point_id": "SWP-108-M3-T1",
+            "question": "Which agenda item best uses a coordination meeting when access is falling?",
+            "options": [
+              {
+                "text": "Decide which organisation can correct the barrier by an agreed time.",
+                "correct": true
+              },
+              {
+                "text": "Repeat every partner’s history in the same order.",
+                "correct": false
+              },
+              {
+                "text": "Review attendance without choosing a follow-up action.",
+                "correct": false
+              },
+              {
+                "text": "Publish a full list of case histories.",
+                "correct": false
+              }
+            ],
+            "rationale": "An agenda should link evidence to decisions."
+          },
+          {
+            "id": "SWP-108-Q12",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 3,
+            "teaching_point_id": "SWP-108-M3-T2",
+            "question": "Which outcome best checks whether a response gap narrowed?",
+            "options": [
+              {
+                "text": "More programme contacts appear in the directory.",
+                "correct": false
+              },
+              {
+                "text": "The defined affected group can actually reach and use an appropriate service.",
+                "correct": true
+              },
+              {
+                "text": "Staff list additional scheduled meetings.",
+                "correct": false
+              },
+              {
+                "text": "The provider printed more handbooks.",
+                "correct": false
+              }
+            ],
+            "rationale": "Coordination should improve practical response coverage."
+          },
+          {
+            "id": "SWP-108-Q13",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 3,
+            "teaching_point_id": "SWP-108-M3-T3",
+            "question": "A temporary service will close next week. What should happen before transferring its functions?",
+            "options": [
+              {
+                "text": "Count all open referrals as completed.",
+                "correct": false
+              },
+              {
+                "text": "Assume any listed partner will accept every case.",
+                "correct": false
+              },
+              {
+                "text": "Confirm successor mandate, capacity, accessible arrangements and responsibility.",
+                "correct": true
+              },
+              {
+                "text": "Announce a handover before anyone checks readiness.",
+                "correct": false
+              }
+            ],
+            "rationale": "A transition needs readiness decisions ahead of closure."
+          },
+          {
+            "id": "SWP-108-Q14",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 3,
+            "teaching_point_id": "SWP-108-M3-T4",
+            "question": "A transfer note concerns a sensitive open referral. Which route is appropriate?",
+            "options": [
+              {
+                "text": "Publish all details in the community meeting note.",
+                "correct": false
+              },
+              {
+                "text": "Send the full records to every organisation listed.",
+                "correct": false
+              },
+              {
+                "text": "Remove any record of responsibility.",
+                "correct": false
+              },
+              {
+                "text": "Share necessary information through the authorised case handover process.",
+                "correct": true
+              }
+            ],
+            "rationale": "Open cases need privacy and traceable ownership."
+          },
+          {
+            "id": "SWP-108-Q15",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 3,
+            "teaching_point_id": "SWP-108-M3-T5",
+            "question": "The receiving provider cannot open on the agreed day. What makes the plan usable?",
+            "options": [
+              {
+                "text": "A verified fallback, named owner and way to inform affected people.",
+                "correct": true
+              },
+              {
+                "text": "A promise that the original date will never change.",
+                "correct": false
+              },
+              {
+                "text": "A closed case dashboard.",
+                "correct": false
+              },
+              {
+                "text": "A document archive with no contact details.",
+                "correct": false
+              }
+            ],
+            "rationale": "A usable contingency preserves access and accountability."
+          }
+        ]
+      }
+    },
+    {
+      "code": "SWP-109",
+      "title": "Humanitarian Response Simulation",
+      "slug": "humanitarian-response-simulation",
+      "cover_title": "Humanitarian Response\nSimulation",
+      "school_code": "HDR",
+      "school_name": "School of Humanitarian Action and Disaster Response",
+      "school_display": "Humanitarian Action\nand Disaster Response",
+      "estimated_minutes": 180,
+      "audience": "Social work learners and practitioners developing disaster response and humanitarian coordination skills.",
+      "study_guidance": "Work from the fictional classroom records. In practice follow the responsible local agency protocols for emergencies, safeguarding, clinical care, data handling and referrals. Complete the activity before comparing your reasoning with the feedback.",
+      "practice_safety_note": "Work from the fictional classroom records. In practice follow the responsible local agency protocols for emergencies, safeguarding, clinical care, data handling and referrals.",
+      "outcome": "Lead a fictional tabletop response, document a phased decision and defend a safe, inclusive transition across all HDR domains.",
+      "modules": [
+        {
+          "order": 1,
+          "title": "Set operational priorities and roles",
+          "outcome": "Build a first-period action brief that names urgent needs, limits, tasks and responsible roles.",
+          "paragraphs": [
+            "Begin the tabletop with the fictional Okele Reach case packet. Two wards report flood displacement. Mobile access is intermittent, a centre has a time-limited service and some people are staying outside formal shelters. Set a planning period for the first round. Identify the response lead, information focal point, referral coordinator, safeguarding focal point and community contact. Assign roles so each participant knows their authority and the decisions reserved for qualified services. [S100]",
+            "Assemble a brief from a dated situation note, an accessible service roster and a needs coverage sketch. Identify which views represent reported observations and which evidence was confirmed. Use humanitarian principles to prioritise urgency and address differences in access. Mark dispersed households and a ward with incomplete contact. Prepare a way to test one uncertainty that could reverse the priority order. Establish a safe feedback option for people who would otherwise miss the briefing. [S92] [S95]",
+            "Use the retained courses to link early decisions. The preparedness plan supplies an activation and coordination structure. Psychological First Aid provides a frame for calm, humane practical support and linking someone to appropriate help. Follow the applicable service procedure, practise only within the scenario and avoid seeking histories for a diagnostic purpose. Recovery support introduces attention to longer-term access, livelihood priorities and outcomes. Record which short-term choices could undermine those goals. [S93]",
+            "State two immediate actions and one condition requiring further evidence. Identify who will authorise changes, document what was decided and when the team will meet again. Store only synthetic data. A table with time window, task, group, evidence and role makes the next planning round easier to audit."
+          ],
+          "example": "Fictional case: One fictional ward has visible shelter demand. Another has low reported demand and almost no reliable network coverage. A partner offers support for only one area.",
+          "activity": "Draft the first action brief. Include two priorities, an evidence gap, a humanitarian criterion, a duty allocation and a feedback channel.",
+          "feedback": "Treat low reporting as uncertain, prioritise verified urgency and assign contact, correction and consent-aware support with dated responsibilities.",
+          "sources": [
+            "S100",
+            "S92",
+            "S93",
+            "S95"
+          ]
+        },
+        {
+          "order": 2,
+          "title": "Rehearse failures and revise the response",
+          "outcome": "Test an initial plan against barrier and safeguarding scenarios, then propose specific corrections.",
+          "paragraphs": [
+            "Run the first response plan using role cards and event updates. Start with a routine request, a person who needs a different communication method, a referral whose designated receiving service is full, and a simulated confidential concern. Each card must specify the expected route, what success would look like, when an observer will record evidence and what would require escalation. Keep the exercise safe with fictional records and no disclosure of real personal experiences. [S96] [S97]",
+            "Observe the stages separately. A message can be sent without being understood, a referral can be sent without the service accepting it, and a collection place can exist without being accessible. Record where each scenario failed. Test the assumptions made about the phone, the transport option, available capacity and the safety of the contact path. Write how an operator will correct any failure and which cases will be repeated after the change. [S92]",
+            "When a fictional sensitive concern enters the exercise, follow the designated protected route and support choice within applicable procedures. The observer should verify that general planning notes omit case identities and that designated roles receive the minimum necessary simulated information. An unsuccessful protected handoff warrants correction and another test. Avoid rehearsing detailed disclosures or substituting a general discussion for a specialist process. [S98] [S99]",
+            "Compare two feasible revisions under the same criteria. Assess speed, reach, confidentiality, capacity and the likely burden on affected users. If a proposed response requires permission outside the team’s scope, identify the qualifying condition and owner. Record which interim action can proceed while the condition is checked."
+          ],
+          "example": "Fictional case: The response works for six of eight routine scenarios. A user with limited phone access misses a callback and a simulated sensitive report reaches the general inbox.",
+          "activity": "Log the two failure mechanisms and propose a corrected workflow. Assign retesting and when to pause the affected route.",
+          "feedback": "Maintain both failure records. Agree an accessible callback alternative and a protected channel, then repeat the same tests before expanding.",
+          "sources": [
+            "S92",
+            "S96",
+            "S97",
+            "S98",
+            "S99"
+          ]
+        },
+        {
+          "order": 3,
+          "title": "Present a handover and learning decision",
+          "outcome": "Defend a response decision with disaggregated outcomes, contingency ownership and recovery follow-up.",
+          "paragraphs": [
+            "A good debrief begins with the response objectives and asks what happened, why it happened and what the team should do next. Compare what was expected in the scenarios with what occurred. Keep evidence about excluded people visible, even where routine totals look encouraging. Use relevant denominators and safe reporting. Explain if an observation concerns a small fictional group and how a real public report would protect identities. [S92] [S97]",
+            "Write a handover summary that names the verified service provider, the operating hours, current capacity and how people can get help. Identify which tasks belong to recovery or longer-term social support. Include owners for unresolved cases and confirm an authorised handoff for any sensitive follow-up. Keep open questions visible through an agreed review. A local partner can accept a defined function when its mandate and capacity are confirmed. [S100]",
+            "Incorporate community feedback and learning. If residents say a service is available only at times they cannot use, show how the team will retest a revised schedule. Describe the practical outcomes you would measure after the immediate response, such as reliable access to an existing service, uptake of an agreed follow-up or a reduction in a recurring barrier. Contextual research on waterfront communities can suggest questions about interdependent pressures, but local evidence must establish the barriers and solutions. [R102]",
+            "Finish with a bounded recommendation. State a choice to continue, adapt or pause each relevant activity. Name the next check, who can update the plan and what new evidence could reverse the decision. Keep the rationale clear enough for another team to continue the response."
+          ],
+          "example": "Fictional case: Eight of ten routine tasks succeed and no one in two low-access tests reaches support. The temporary centre will close while three referrals are open.",
+          "activity": "Write a one-page handover and debrief. Preserve both test denominators, decide what can continue and set recovery and fallback checks.",
+          "feedback": "Keep the low-access failure visible. Confirm an authorised alternative and preserve open referrals with dated owners and community communication.",
+          "sources": [
+            "R102",
+            "S100",
+            "S92",
+            "S97"
+          ]
+        }
+      ],
+      "assessment": {
+        "status": "draft_for_review",
+        "assessment_id": null,
+        "version": "0.1.0",
+        "course_code": "SWP-109",
+        "course_slug": "humanitarian-response-simulation",
+        "title": "Humanitarian Response Simulation",
+        "proposed_pass_percent": 70,
+        "minimum_correct": 11,
+        "source_hash_encoding": "canonical-json-sorted-keys-utf8",
+        "authoring_source_sha256": "db4c84bd9e37007be0158b5a76829762f564078801a23b364d1ded3aa7119fc2",
+        "catalogue_sha256": "8d872ea8a731a21b09eb3cb2e0fe4a5d0f3fa0cb8b5c2c979b8cdca1478eb45b",
+        "modules": [
+          {
+            "order": 1,
+            "title": "Set operational priorities and roles",
+            "outcome": "Build a first-period action brief that names urgent needs, limits, tasks and responsible roles.",
+            "teaching_points": [
+              {
+                "id": "SWP-109-M1-T1",
+                "text": "Set an operational period."
+              },
+              {
+                "id": "SWP-109-M1-T2",
+                "text": "Check contact gaps."
+              },
+              {
+                "id": "SWP-109-M1-T3",
+                "text": "Use a phase-appropriate response."
+              },
+              {
+                "id": "SWP-109-M1-T4",
+                "text": "Keep future access visible."
+              },
+              {
+                "id": "SWP-109-M1-T5",
+                "text": "Specify the next decision."
+              }
+            ]
+          },
+          {
+            "order": 2,
+            "title": "Rehearse failures and revise the response",
+            "outcome": "Test an initial plan against barrier and safeguarding scenarios, then propose specific corrections.",
+            "teaching_points": [
+              {
+                "id": "SWP-109-M2-T1",
+                "text": "Use observable success criteria."
+              },
+              {
+                "id": "SWP-109-M2-T2",
+                "text": "Test exceptions."
+              },
+              {
+                "id": "SWP-109-M2-T3",
+                "text": "Correct protected handoff."
+              },
+              {
+                "id": "SWP-109-M2-T4",
+                "text": "Keep comparisons comparable."
+              },
+              {
+                "id": "SWP-109-M2-T5",
+                "text": "Pause a failed route."
+              }
+            ]
+          },
+          {
+            "order": 3,
+            "title": "Present a handover and learning decision",
+            "outcome": "Defend a response decision with disaggregated outcomes, contingency ownership and recovery follow-up.",
+            "teaching_points": [
+              {
+                "id": "SWP-109-M3-T1",
+                "text": "Review actual outcomes."
+              },
+              {
+                "id": "SWP-109-M3-T2",
+                "text": "Verify handover readiness."
+              },
+              {
+                "id": "SWP-109-M3-T3",
+                "text": "Protect ongoing referrals."
+              },
+              {
+                "id": "SWP-109-M3-T4",
+                "text": "Measure recovery."
+              },
+              {
+                "id": "SWP-109-M3-T5",
+                "text": "Explain revision thresholds."
+              }
+            ]
+          }
+        ],
+        "questions": [
+          {
+            "id": "SWP-109-Q01",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 1,
+            "teaching_point_id": "SWP-109-M1-T1",
+            "question": "What should a tabletop lead specify before assigning the first response tasks?",
+            "options": [
+              {
+                "text": "An indefinite time commitment with no handoff.",
+                "correct": false
+              },
+              {
+                "text": "A universal assumption that all teams have the same authority.",
+                "correct": false
+              },
+              {
+                "text": "A defined planning window, responsible roles and the decisions required.",
+                "correct": true
+              },
+              {
+                "text": "A full list of names with no role or date.",
+                "correct": false
+              }
+            ],
+            "rationale": "A bounded window and clear roles allow decisions to be checked."
+          },
+          {
+            "id": "SWP-109-Q02",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 1,
+            "teaching_point_id": "SWP-109-M1-T2",
+            "question": "A ward with disrupted communications reports very few requests. How should the team interpret that signal?",
+            "options": [
+              {
+                "text": "Treat the report as evidence every family has support.",
+                "correct": false
+              },
+              {
+                "text": "Remove the ward from future planning.",
+                "correct": false
+              },
+              {
+                "text": "Record the same demand level as another ward without evidence.",
+                "correct": false
+              },
+              {
+                "text": "Consider unmet need uncertain and assign a safe coverage check.",
+                "correct": true
+              }
+            ],
+            "rationale": "Weak contact limits the claim about actual need."
+          },
+          {
+            "id": "SWP-109-Q03",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 1,
+            "teaching_point_id": "SWP-109-M1-T3",
+            "question": "Which action best applies psychological first aid in the tabletop?",
+            "options": [
+              {
+                "text": "Offer practical supportive contact and link the person to appropriate help.",
+                "correct": true
+              },
+              {
+                "text": "Diagnose a resident from a brief report.",
+                "correct": false
+              },
+              {
+                "text": "Require a detailed emotional account.",
+                "correct": false
+              },
+              {
+                "text": "Ask residents to share symptoms in a public meeting.",
+                "correct": false
+              }
+            ],
+            "rationale": "Supportive first contact and linking are within the described role."
+          },
+          {
+            "id": "SWP-109-Q04",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 1,
+            "teaching_point_id": "SWP-109-M1-T4",
+            "question": "A relief plan may remove residents’ access to a recovery service. What belongs in the action brief?",
+            "options": [
+              {
+                "text": "A promise that recovery will need no review.",
+                "correct": false
+              },
+              {
+                "text": "The risk, affected users and who will verify or adjust the plan.",
+                "correct": true
+              },
+              {
+                "text": "Only the number of vehicles listed.",
+                "correct": false
+              },
+              {
+                "text": "An assumption every temporary route is permanent.",
+                "correct": false
+              }
+            ],
+            "rationale": "Early decisions can shape later recovery options."
+          },
+          {
+            "id": "SWP-109-Q05",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 1,
+            "teaching_point_id": "SWP-109-M1-T5",
+            "question": "What makes a tabletop action ready for the next review?",
+            "options": [
+              {
+                "text": "Only a title for the exercise.",
+                "correct": false
+              },
+              {
+                "text": "Everyone is named joint owner with no decision authority.",
+                "correct": false
+              },
+              {
+                "text": "The action, evidence, accountable role and review time are explicit.",
+                "correct": true
+              },
+              {
+                "text": "Every open issue is described as resolved.",
+                "correct": false
+              }
+            ],
+            "rationale": "Assigned follow-up makes decisions traceable."
+          },
+          {
+            "id": "SWP-109-Q06",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 2,
+            "teaching_point_id": "SWP-109-M2-T1",
+            "question": "Which result best tests whether an accessible alert worked?",
+            "options": [
+              {
+                "text": "A message count with no user observation.",
+                "correct": false
+              },
+              {
+                "text": "The sender’s account was active.",
+                "correct": false
+              },
+              {
+                "text": "A planned alert was printed in the office.",
+                "correct": false
+              },
+              {
+                "text": "The intended person understands and can act on the next step in the drill.",
+                "correct": true
+              }
+            ],
+            "rationale": "Success depends on actionable receipt rather than transmission alone."
+          },
+          {
+            "id": "SWP-109-Q07",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 2,
+            "teaching_point_id": "SWP-109-M2-T2",
+            "question": "Which scenario complements a successful routine referral?",
+            "options": [
+              {
+                "text": "A person who cannot safely receive the default callback.",
+                "correct": true
+              },
+              {
+                "text": "A repeated attempt with the same ordinary conditions only.",
+                "correct": false
+              },
+              {
+                "text": "A reminder that every partner has a logo.",
+                "correct": false
+              },
+              {
+                "text": "A discussion of unsupported traffic estimates.",
+                "correct": false
+              }
+            ],
+            "rationale": "Exception cases test material barriers and safeguards."
+          },
+          {
+            "id": "SWP-109-Q08",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 2,
+            "teaching_point_id": "SWP-109-M2-T3",
+            "question": "A simulated sensitive report reaches the general queue. What should the team do?",
+            "options": [
+              {
+                "text": "Count successful delivery because someone read it.",
+                "correct": false
+              },
+              {
+                "text": "Record the safeguard failure, assign correction and retest the protected route.",
+                "correct": true
+              },
+              {
+                "text": "Make the whole report available to all staff for training.",
+                "correct": false
+              },
+              {
+                "text": "Treat the concern as closed after moving a label.",
+                "correct": false
+              }
+            ],
+            "rationale": "Delivery through the designated pathway is the relevant success."
+          },
+          {
+            "id": "SWP-109-Q09",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 2,
+            "teaching_point_id": "SWP-109-M2-T4",
+            "question": "How should the team compare a revised contact route with the original?",
+            "options": [
+              {
+                "text": "Count routine results before and protected results after as equivalent.",
+                "correct": false
+              },
+              {
+                "text": "Remove previously failed cases from the second round.",
+                "correct": false
+              },
+              {
+                "text": "Reuse relevant scenarios and criteria and document changed conditions.",
+                "correct": true
+              },
+              {
+                "text": "Compare both by the number of announcements alone.",
+                "correct": false
+              }
+            ],
+            "rationale": "Stable scenarios allow meaningful comparison."
+          },
+          {
+            "id": "SWP-109-Q10",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 2,
+            "teaching_point_id": "SWP-109-M2-T5",
+            "question": "Which condition warrants pausing use of an affected simulated intake route?",
+            "options": [
+              {
+                "text": "A cover slide needs revision.",
+                "correct": false
+              },
+              {
+                "text": "One observer prefers a different layout.",
+                "correct": false
+              },
+              {
+                "text": "The task list appears in two formats.",
+                "correct": false
+              },
+              {
+                "text": "A protected disclosure can still reach a public or general channel.",
+                "correct": true
+              }
+            ],
+            "rationale": "Unresolved exposure in a protected process calls for correction before expansion."
+          },
+          {
+            "id": "SWP-109-Q11",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 3,
+            "teaching_point_id": "SWP-109-M3-T1",
+            "question": "Which debrief summary preserves the material access information?",
+            "options": [
+              {
+                "text": "Report eight of ten routine successes and zero of two for the low-access group separately.",
+                "correct": true
+              },
+              {
+                "text": "Describe the whole pilot as successful because most attempts passed.",
+                "correct": false
+              },
+              {
+                "text": "Combine all cases and discard the group breakdown.",
+                "correct": false
+              },
+              {
+                "text": "Replace unsuccessful attempts with planned changes.",
+                "correct": false
+              }
+            ],
+            "rationale": "Separate group outcomes show where the plan failed."
+          },
+          {
+            "id": "SWP-109-Q12",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 3,
+            "teaching_point_id": "SWP-109-M3-T2",
+            "question": "A temporary centre closes tomorrow and a successor is proposed. What must be verified for the next operating period?",
+            "options": [
+              {
+                "text": "The successor’s name alone.",
+                "correct": false
+              },
+              {
+                "text": "Mandate, capacity, hours, access arrangements and ownership of open tasks.",
+                "correct": true
+              },
+              {
+                "text": "The colour of the building.",
+                "correct": false
+              },
+              {
+                "text": "That the previous service number was once active.",
+                "correct": false
+              }
+            ],
+            "rationale": "Readiness requires a service that can actually take responsibility."
+          },
+          {
+            "id": "SWP-109-Q13",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 3,
+            "teaching_point_id": "SWP-109-M3-T3",
+            "question": "What belongs in the public handover announcement when some referrals are confidential?",
+            "options": [
+              {
+                "text": "Names of the people with open cases.",
+                "correct": false
+              },
+              {
+                "text": "Each detailed case account.",
+                "correct": false
+              },
+              {
+                "text": "Practical service details and safe ways to seek help.",
+                "correct": true
+              },
+              {
+                "text": "Direct contact histories of the previous service users.",
+                "correct": false
+              }
+            ],
+            "rationale": "Public directions can support access without identifying open cases."
+          },
+          {
+            "id": "SWP-109-Q14",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 3,
+            "teaching_point_id": "SWP-109-M3-T4",
+            "question": "Which later measure is most useful for a service-access recovery goal?",
+            "options": [
+              {
+                "text": "The number of sessions announced at launch.",
+                "correct": false
+              },
+              {
+                "text": "A budget figure with no service measure.",
+                "correct": false
+              },
+              {
+                "text": "The count of agenda documents shared.",
+                "correct": false
+              },
+              {
+                "text": "Reliable use by intended households measured over agreed periods.",
+                "correct": true
+              }
+            ],
+            "rationale": "Sustained actual use reflects the recovery objective."
+          },
+          {
+            "id": "SWP-109-Q15",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 3,
+            "teaching_point_id": "SWP-109-M3-T5",
+            "question": "What should a reviewer see in a recommendation to adapt the route?",
+            "options": [
+              {
+                "text": "The evidence, changed action, responsible role and condition for another review.",
+                "correct": true
+              },
+              {
+                "text": "Only the new title of the plan.",
+                "correct": false
+              },
+              {
+                "text": "The instruction never to alter the route again.",
+                "correct": false
+              },
+              {
+                "text": "A claim that future evidence is unnecessary.",
+                "correct": false
+              }
+            ],
+            "rationale": "Review thresholds make decisions accountable over time."
+          }
+        ]
+      }
+    }
+  ],
+  "evidence_note": "Evidence checked 28 November 2026. Cases and figures are fictional. Source notes explain how to use international guidance, open research and contextual Nigerian scholarship. Graded ParaLearn delivery needs verified configuration and unpublished assessment items."
+}

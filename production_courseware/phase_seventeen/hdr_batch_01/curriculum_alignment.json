@@ -1,0 +1,143 @@
+{
+  "school_code": "HDR",
+  "target": 8,
+  "evidence_checked_on": "2026-11-28",
+  "retained_courses": [
+    {
+      "code": "SWP-025",
+      "title": "Disaster Preparedness & Response Planning",
+      "slug": "disaster-preparedness-and-response-planning",
+      "modules": [
+        "Disaster-risk context",
+        "Preparedness planning",
+        "Response coordination"
+      ],
+      "assets": 8,
+      "existing_cbt": true
+    },
+    {
+      "code": "SWP-026",
+      "title": "Psychological First Aid",
+      "slug": "psychological-first-aid",
+      "modules": [
+        "What PFA is and is not",
+        "Look, listen, link",
+        "Referral and self-care"
+      ],
+      "assets": 8,
+      "existing_cbt": true
+    },
+    {
+      "code": "SWP-027",
+      "title": "Long-Term Disaster Recovery Support",
+      "slug": "long-term-disaster-recovery-support",
+      "modules": [
+        "Recovery over time",
+        "Case and community support",
+        "Resilience and evaluation"
+      ],
+      "assets": 8,
+      "existing_cbt": true
+    }
+  ],
+  "depth": "Short courses using original fictional social work cases and guided tabletop exercises. The benchmarks inform learning topics and assessment, alongside the academy’s internal review.",
+  "comparators": [
+    {
+      "name": "Fordham University, Humanitarian Studies HUST 5012 and 5013",
+      "url": "https://bulletin.fordham.edu/courses/hust/",
+      "fit": "Humanitarian foundations, vulnerability, accountability, management, strategic planning and coordination."
+    },
+    {
+      "name": "Core Humanitarian Standard and Sphere",
+      "source_ids": [
+        "S92",
+        "S93"
+      ],
+      "fit": "Rights, protection, service outcomes, feedback and learning."
+    },
+    {
+      "name": "IASC, OCHA and UN operational frameworks",
+      "source_ids": [
+        "S94",
+        "S95",
+        "S96",
+        "S97",
+        "S98",
+        "S99",
+        "S100"
+      ],
+      "fit": "Principled allocation, rapid assessment, disability-inclusive access, data responsibility, safeguarding, referral and coordination."
+    }
+  ],
+  "course_map": [
+    {
+      "course_code": "SWP-105",
+      "title": "Humanitarian Principles and Quality Standards",
+      "outcome": "Make and document an impartial disaster response decision, assess it against quality standards and close the community feedback loop.",
+      "source_ids": [
+        "S92",
+        "S93",
+        "S94",
+        "S96",
+        "S97"
+      ]
+    },
+    {
+      "course_code": "SWP-106",
+      "title": "Rapid Needs Assessment and Inclusive Response",
+      "outcome": "Design a rapid assessment for a named decision and communicate its evidence limits, priority groups and inclusive follow-up.",
+      "source_ids": [
+        "R100",
+        "R102",
+        "S92",
+        "S93",
+        "S95",
+        "S96",
+        "S97"
+      ]
+    },
+    {
+      "course_code": "SWP-107",
+      "title": "Protection Accountability and Prevention of Exploitation",
+      "outcome": "Identify safeguarding risks in a fictional relief service and design protected reporting, assistance referrals and accountable follow-up.",
+      "source_ids": [
+        "S92",
+        "S93",
+        "S97",
+        "S98",
+        "S99"
+      ]
+    },
+    {
+      "course_code": "SWP-108",
+      "title": "Humanitarian Coordination and Referral Systems",
+      "outcome": "Draft a coordination and referral plan that assigns responsibilities, verifies service capacity and tracks outcomes safely.",
+      "source_ids": [
+        "R101",
+        "S100",
+        "S92",
+        "S96",
+        "S97",
+        "S99"
+      ]
+    },
+    {
+      "course_code": "SWP-109",
+      "title": "Humanitarian Response Simulation",
+      "outcome": "Lead a fictional tabletop response, document a phased decision and defend a safe, inclusive transition across all HDR domains.",
+      "source_ids": [
+        "R102",
+        "S100",
+        "S92",
+        "S93",
+        "S95",
+        "S96",
+        "S97",
+        "S98",
+        "S99"
+      ]
+    }
+  ],
+  "scope": "HDR covers preparedness, aid delivery and recovery. DCS covers conflict-specific practice, displacement and peacebuilding in its own curriculum.",
+  "assessment": "The draft mixed ParaLearn blueprint covers eight courses in 40 MCQ slots, six short answers and two integrated essays."
+}

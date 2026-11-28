@@ -1,0 +1,13 @@
+# Phase 17 HDR
+
+The live baseline verified three active HDR courses, with three modules and eight resources each and existing CBT bindings. They are SWP-025 Disaster Preparedness & Response Planning, SWP-026 Psychological First Aid and SWP-027 Long-Term Disaster Recovery Support. At baseline the academy had 104 active courses, 552 published resources and 25 closed school-level enrolments.
+
+The five additions, SWP-105 through SWP-109, bring HDR to its eight-course target. The lessons apply humanitarian principles and quality standards, multi-sector needs assessment and inclusive response, safeguarding and accountability, coordination and referral, and a tabletop simulation. The original fictional Okele Reach scenarios use 15 modules, 15 practice activities and 75 review MCQs checked against 1,050 earlier question stems.
+
+The [curriculum map](production_courseware/phase_seventeen/hdr_batch_01/curriculum_alignment.json) benchmarks topic coverage against Fordham University’s Humanitarian Studies course outlines. The [evidence register](production_courseware/phase_seventeen/hdr_batch_01/research.py) identifies the 2024 Core Humanitarian Standard, Sphere and UN humanitarian frameworks. It includes two open Q1 journal articles on assessment and coordination and IJSDS context for Nigerian waterfront communities.
+
+Each addition includes a 12-point learner-guide PDF, a three-page practice worksheet PDF, an editable PowerPoint and a matching slide PDF. The draft ParaLearn school exam spans all eight courses with 40 unbound MCQ slots, six short answers and two integrated essays for 100 marks. New graded assignments need unpublished questions and verified ParaLearn bindings. School certification requires all courses, the final mixed exam, human marking and independent moderation, and authorised signatures from the Head of Learning and Founder Prof. Mina Ogbanga.
+
+Rebuild with `scripts/build_hdr_source.py`, `scripts/build_hdr_eight_course_exam.py` and `scripts/build_hdr_media.py`. Set an isolated SQLite database for local tests because the default connection is live. The scoped release workflow compares existing records and verifies private file hashes before publication. LMS copies use the academy’s authenticated download controls.
+
+Phase 18 is RDS, with an eight-course target. See the [continuation checkpoint](production_courseware/phase_seventeen/next_phase.json).

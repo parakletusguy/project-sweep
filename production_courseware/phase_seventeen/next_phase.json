@@ -1,0 +1,19 @@
+{
+  "phase": 18,
+  "school_code": "RDS",
+  "school_name": "School of Research Methods and Data for Social Impact",
+  "target_courses": 8,
+  "planned_retained_codes": [
+    "SWP-030",
+    "SWP-034"
+  ],
+  "first_step": "Check the live inventory, retained modules and CBT bindings before drafting the six additions.",
+  "proposed_additions": [
+    "Research Questions Designs and Evidence Appraisal",
+    "Qualitative Inquiry and Thematic Analysis",
+    "Quantitative Methods Statistics and Interpretation",
+    "Mixed Methods and Ethical Data Collection",
+    "Monitoring Evaluation and Learning Systems",
+    "Research Ethics Data Stewardship and Reporting"
+  ]
+}

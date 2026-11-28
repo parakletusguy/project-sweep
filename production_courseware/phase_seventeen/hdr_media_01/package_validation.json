@@ -1,0 +1,112 @@
+{
+  "profile": "pdf_slides",
+  "source_package_sha256": "a3353e53acbee366ceda96dcab95c8c2076152e1e1757bb70aeede1324a05669",
+  "summary": {
+    "assets": 20,
+    "asset_courses": 5
+  },
+  "files": [
+    {
+      "path": "pdf/SWP-105-humanitarian-principles-and-quality-standards-learner-guide.pdf",
+      "pages": 6,
+      "sha256": "afcb173a717641c8e253eb5fa700e9311939964c489a2a3f6c31d773158ce05c"
+    },
+    {
+      "path": "pdf/SWP-105-humanitarian-principles-and-quality-standards-practice-worksheet.pdf",
+      "pages": 3,
+      "sha256": "47602f59c6bb410e873e2108c453d1fe2b5aa5a21913e86f4966cc576ea1ecc8"
+    },
+    {
+      "path": "pptx/SWP-105-humanitarian-principles-and-quality-standards-course-slides.pptx",
+      "pages": null,
+      "sha256": "40adb45a7881c0dac6634437e711e6ec7c85b319b81a028ee4faa23a594f4cb8"
+    },
+    {
+      "path": "pdf/SWP-105-humanitarian-principles-and-quality-standards-course-slides.pdf",
+      "pages": 16,
+      "sha256": "78c970aa512718f6d2fc2445a3fa7de9d03e8468974d972e903f577c96f2119c"
+    },
+    {
+      "path": "pdf/SWP-106-rapid-needs-assessment-and-inclusive-response-learner-guide.pdf",
+      "pages": 6,
+      "sha256": "78f7821f9ab5f906f899a9e5ee979e998f4ee13d533ad40d5834ea7718620e34"
+    },
+    {
+      "path": "pdf/SWP-106-rapid-needs-assessment-and-inclusive-response-practice-worksheet.pdf",
+      "pages": 3,
+      "sha256": "15aaa7dfc0f729634384daaffdc9e3b263ed564d3febaed2b330eeda53caea66"
+    },
+    {
+      "path": "pptx/SWP-106-rapid-needs-assessment-and-inclusive-response-course-slides.pptx",
+      "pages": null,
+      "sha256": "12b2600daa94181dea4720d183155af916410e5c617b645c96c3c06c4ac80a09"
+    },
+    {
+      "path": "pdf/SWP-106-rapid-needs-assessment-and-inclusive-response-course-slides.pdf",
+      "pages": 17,
+      "sha256": "ce8cc7dcf2a3c9b09097f531effc9b936ce7525ffd2fbbe168e81b13f00b23f0"
+    },
+    {
+      "path": "pdf/SWP-107-protection-accountability-and-prevention-of-exploitation-learner-guide.pdf",
+      "pages": 6,
+      "sha256": "bc0d1db63049438401eb0f633248a298dd10f83a7d3a856e6cc4429be228c5fd"
+    },
+    {
+      "path": "pdf/SWP-107-protection-accountability-and-prevention-of-exploitation-practice-worksheet.pdf",
+      "pages": 3,
+      "sha256": "085ce45818a60511b54eabe65ec097bcfa82845d83bbd5b6488a368b6b8e592e"
+    },
+    {
+      "path": "pptx/SWP-107-protection-accountability-and-prevention-of-exploitation-course-slides.pptx",
+      "pages": null,
+      "sha256": "cfd96b505333e1e2a24ac55bdee6e2a14a5f1bf3ead66f13b5fe09163ef95e6e"
+    },
+    {
+      "path": "pdf/SWP-107-protection-accountability-and-prevention-of-exploitation-course-slides.pdf",
+      "pages": 16,
+      "sha256": "db8926502bce7d14694e4e0dbe07d868050d80222d4e7c7ef734dcd33943df07"
+    },
+    {
+      "path": "pdf/SWP-108-humanitarian-coordination-and-referral-systems-learner-guide.pdf",
+      "pages": 6,
+      "sha256": "83cf04f30d112176a52393fd20177abcc34d3cabec4a74928ab11789c82d8c18"
+    },
+    {
+      "path": "pdf/SWP-108-humanitarian-coordination-and-referral-systems-practice-worksheet.pdf",
+      "pages": 3,
+      "sha256": "f21490c897b8a9ad432e9c9b44c971fad25f95703609c0c800d905b7b8aa0492"
+    },
+    {
+      "path": "pptx/SWP-108-humanitarian-coordination-and-referral-systems-course-slides.pptx",
+      "pages": null,
+      "sha256": "39e11b63d86179f40bdd6218a357896f47d4e12325015d485bffdd6cacc66817"
+    },
+    {
+      "path": "pdf/SWP-108-humanitarian-coordination-and-referral-systems-course-slides.pdf",
+      "pages": 16,
+      "sha256": "1bb306c187071bae905e0dd25bbe3e8979663b8aa280c71fa438689f47a76fdc"
+    },
+    {
+      "path": "pdf/SWP-109-humanitarian-response-simulation-learner-guide.pdf",
+      "pages": 7,
+      "sha256": "3e93594af59c2202c85b45ac5cb701b48f1d8070b69e7f36e14784fa40cc578c"
+    },
+    {
+      "path": "pdf/SWP-109-humanitarian-response-simulation-practice-worksheet.pdf",
+      "pages": 3,
+      "sha256": "8c416adb7bb23b33f50f2f2f96f46ba183eda090ea8055b740b531ae58681613"
+    },
+    {
+      "path": "pptx/SWP-109-humanitarian-response-simulation-course-slides.pptx",
+      "pages": null,
+      "sha256": "8c818f4a9e59b6b749efaf0c265748e441a58b803c97e7d85661f95fa65993ff"
+    },
+    {
+      "path": "pdf/SWP-109-humanitarian-response-simulation-course-slides.pdf",
+      "pages": 18,
+      "sha256": "d6ec629e175c5ed08c34649fd8935282043e6f145bfe67046ffafda75592d737"
+    }
+  ],
+  "video_status": "not_produced",
+  "academic_review": "pending"
+}
