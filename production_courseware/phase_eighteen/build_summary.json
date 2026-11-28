@@ -1,0 +1,50 @@
+{
+  "phase": 18,
+  "school_code": "RDS",
+  "live_verified": true,
+  "production_ready": true,
+  "school_courses": 8,
+  "retained_courses": [
+    "SWP-030",
+    "SWP-034"
+  ],
+  "preserved_prior_records_verified": true,
+  "paralearn_provider_read_verified": false,
+  "paralearn_verification_note": "Both existing CBT bindings were verified in the live LMS. A fresh ParaLearn workspace check requires an active credential.",
+  "new_courses": 6,
+  "new_modules": 18,
+  "review_mcqs": 90,
+  "prior_question_stems_checked": 1125,
+  "active_courses": 115,
+  "published_resources": 596,
+  "closed_school_enrolments": 25,
+  "published_new_resources": 24,
+  "private_hashes_verified": 24,
+  "public_pages_verified": 116,
+  "guest_download_guards_verified": 24,
+  "published_rds_pages_verified": 8,
+  "isolated_tests": 232,
+  "test_seconds": 172.174,
+  "protected_courseware_files": 1007,
+  "pdf_pages_reviewed": 155,
+  "slide_pages_reviewed": 100,
+  "native_powerpoint_checked": false,
+  "source_package_sha256": "d4b98b478eb088f864f8aa38f0595b191aeff60f1b39506b0ae6a61c5f6cf304",
+  "pushed_source_commit": "4ab639d6ac52723e44882871c92067e798b281bc",
+  "production_domains": [
+    "sweepacademy.org",
+    "www.sweepacademy.org"
+  ],
+  "delivery": "Production LMS publication.",
+  "github_ci_status": "not_started_account_billing",
+  "github_ci_url": "https://github.com/remikeks/project-sweep/actions/runs/46195849465",
+  "github_ci_annotation": "The job was not started because your account is locked due to a billing issue.",
+  "authoring_progress": {
+    "completed": 81,
+    "planned": 150,
+    "remaining": 69
+  },
+  "school_exam_status": "Draft mixed exam. Private graded items, ParaLearn bindings, written moderation and authorised signatures are pending.",
+  "verified_on": "2026-11-28T22:20:10.737525+00:00",
+  "report_date": "28 November 2026"
+}
