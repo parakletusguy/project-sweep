@@ -1,0 +1,58 @@
+{
+  "phase": 17,
+  "school_code": "HDR",
+  "live_verified": true,
+  "production_ready": true,
+  "school_courses": 8,
+  "retained_courses": [
+    "SWP-025",
+    "SWP-026",
+    "SWP-027"
+  ],
+  "preserved_prior_records_verified": true,
+  "new_courses": 5,
+  "new_modules": 15,
+  "review_mcqs": 75,
+  "prior_question_stems_checked": 1050,
+  "active_courses": 109,
+  "published_resources": 572,
+  "closed_school_enrolments": 25,
+  "published_new_resources": 20,
+  "private_hashes_verified": 20,
+  "public_pages_verified": 110,
+  "guest_download_guards_verified": 20,
+  "published_hdr_pages_verified": 8,
+  "isolated_tests": 231,
+  "test_seconds": 186.921,
+  "protected_courseware_files": 968,
+  "pdf_pages_reviewed": 129,
+  "slide_pages_reviewed": 83,
+  "native_powerpoint_checked": false,
+  "source_package_sha256": "a3353e53acbee366ceda96dcab95c8c2076152e1e1757bb70aeede1324a05669",
+  "pushed_source_commit": "6c59f799e33718c7ca1a93ce910505f9a5c5d9dd",
+  "production_domains": [
+    "sweepacademy.org",
+    "www.sweepacademy.org"
+  ],
+  "vercel": {
+    "status": "management_api_unreachable",
+    "attempted_source_commit": "6c59f799e33718c7ca1a93ce910505f9a5c5d9dd",
+    "project": "sweep-academy",
+    "method": "Direct Vercel CLI production build with domain promotion held",
+    "cli_error": "fetch failed",
+    "connectivity": "Official API HTTPS timed out on IPv4 and was unreachable on IPv6.",
+    "deployment_verified": false,
+    "report_text": "The release went live through the LMS. The direct Vercel build could not reach the management API."
+  },
+  "github_ci_status": "not_started_account_billing",
+  "github_ci_url": "https://github.com/remikeks/project-sweep/actions/runs/46191726365",
+  "github_ci_annotation": "The job was not started because your account is locked due to a billing issue.",
+  "authoring_progress": {
+    "completed": 75,
+    "planned": 150,
+    "remaining": 75
+  },
+  "school_exam_status": "Draft mixed exam. Assessor moderation, ParaLearn bindings and authorised signatures are pending.",
+  "verified_on": "2026-11-28T21:28:11.420149+00:00",
+  "report_date": "28 November 2026"
+}

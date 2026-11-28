@@ -11,3 +11,11 @@ Each addition includes a 12-point learner-guide PDF, a three-page practice works
 Rebuild with `scripts/build_hdr_source.py`, `scripts/build_hdr_eight_course_exam.py` and `scripts/build_hdr_media.py`. Set an isolated SQLite database for local tests because the default connection is live. The scoped release workflow compares existing records and verifies private file hashes before publication. LMS copies use the academy’s authenticated download controls.
 
 Phase 18 is RDS, with an eight-course target. See the [continuation checkpoint](production_courseware/phase_seventeen/next_phase.json).
+
+## Verified release
+
+Phase 17 was approved and published through the production LMS on 28 November 2026. Both academy domains returned the 109-course catalogue. Live verification confirmed eight HDR courses, 572 published resources, all 20 new file hashes and all 20 guest download redirects. The original HDR courses and their CBT bindings passed before-and-after checks. All 231 isolated Django tests passed. Editable PowerPoint files were checked structurally and through their rendered slide PDFs.
+
+The source build was pushed to SWEEP main as `6c59f799e33718c7ca1a93ce910505f9a5c5d9dd`. GitHub Actions could not start because the account was billing-locked. The direct Vercel production build could not reach the management API. The verified live LMS release is available on [sweepacademy.org](https://sweepacademy.org/courses/) and [www.sweepacademy.org](https://www.sweepacademy.org/courses/).
+
+See the [one-page report for Prof. Mina](production_courseware/phase_seventeen/SWEEP_Phase_17_Report_Prof_Mina.pdf) and the [release record](production_courseware/phase_seventeen/build_summary.json).
