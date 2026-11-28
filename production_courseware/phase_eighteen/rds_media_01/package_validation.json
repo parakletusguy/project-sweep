@@ -1,0 +1,132 @@
+{
+  "profile": "pdf_slides",
+  "source_package_sha256": "d4b98b478eb088f864f8aa38f0595b191aeff60f1b39506b0ae6a61c5f6cf304",
+  "summary": {
+    "assets": 24,
+    "asset_courses": 6
+  },
+  "files": [
+    {
+      "path": "pdf/SWP-110-research-questions-designs-and-evidence-appraisal-learner-guide.pdf",
+      "pages": 6,
+      "sha256": "b384fefe4fac52009c978adbb3eafd0cb553e2b8ae960acce9361afae0ceacc9"
+    },
+    {
+      "path": "pdf/SWP-110-research-questions-designs-and-evidence-appraisal-practice-worksheet.pdf",
+      "pages": 3,
+      "sha256": "e3fa0409c5b823d37bf137a413fe14d767c7acf8f553d9399be8b3e2782c0d4a"
+    },
+    {
+      "path": "pptx/SWP-110-research-questions-designs-and-evidence-appraisal-course-slides.pptx",
+      "pages": null,
+      "sha256": "c966662a1b71ec0d6ef12009f9c38ce9040460e7093c4de0898973826390cd43"
+    },
+    {
+      "path": "pdf/SWP-110-research-questions-designs-and-evidence-appraisal-course-slides.pdf",
+      "pages": 16,
+      "sha256": "832d5fb0fc6743636fe2a165ba2e33df654175d31b195ec54a56838c3b74976a"
+    },
+    {
+      "path": "pdf/SWP-111-qualitative-inquiry-and-thematic-analysis-learner-guide.pdf",
+      "pages": 6,
+      "sha256": "118623ca5d8a5478e143337871fffeab81941f097d13ec61fb9668b0dd32d2d7"
+    },
+    {
+      "path": "pdf/SWP-111-qualitative-inquiry-and-thematic-analysis-practice-worksheet.pdf",
+      "pages": 3,
+      "sha256": "4d99241c042a69d712f8f94be0a7e97261b9ed932960902aa194d626d0fdcb97"
+    },
+    {
+      "path": "pptx/SWP-111-qualitative-inquiry-and-thematic-analysis-course-slides.pptx",
+      "pages": null,
+      "sha256": "1277dca6142c20a454e5c792d015b8a2d4f667b973dcca04a5989f1e18d8b0aa"
+    },
+    {
+      "path": "pdf/SWP-111-qualitative-inquiry-and-thematic-analysis-course-slides.pdf",
+      "pages": 16,
+      "sha256": "afeb4ea0b844e2d3bc875e4e5588eb800fe303f386bedd5711db4c3abb1b3798"
+    },
+    {
+      "path": "pdf/SWP-112-quantitative-methods-statistics-and-interpretation-learner-guide.pdf",
+      "pages": 6,
+      "sha256": "e949ab98af2a3bdd43a42f9531c9ebcdc81efbd0fbcaf607ae1899d9114d1418"
+    },
+    {
+      "path": "pdf/SWP-112-quantitative-methods-statistics-and-interpretation-practice-worksheet.pdf",
+      "pages": 3,
+      "sha256": "ba7fe5fbf824c5ec86508b956f0ba5d0e0717a3395caae3152a545fea10f6c59"
+    },
+    {
+      "path": "pptx/SWP-112-quantitative-methods-statistics-and-interpretation-course-slides.pptx",
+      "pages": null,
+      "sha256": "0aecedd397735de1202a811b619f28530d285d8e96e5e213cdddad9e587993f0"
+    },
+    {
+      "path": "pdf/SWP-112-quantitative-methods-statistics-and-interpretation-course-slides.pdf",
+      "pages": 16,
+      "sha256": "0912209b944367ee197fd31a97e91cf970b0b85c9d8a6a05cc3433746af18987"
+    },
+    {
+      "path": "pdf/SWP-113-mixed-methods-and-ethical-data-collection-learner-guide.pdf",
+      "pages": 6,
+      "sha256": "49fb5a1fafc779676b3a3a075c552b5d8cb7b1374c63f562d45884446d935f6c"
+    },
+    {
+      "path": "pdf/SWP-113-mixed-methods-and-ethical-data-collection-practice-worksheet.pdf",
+      "pages": 3,
+      "sha256": "0f2ac7b4cb6a05f201d532730522d019d650774bfcfb5ee59c365ce72688037a"
+    },
+    {
+      "path": "pptx/SWP-113-mixed-methods-and-ethical-data-collection-course-slides.pptx",
+      "pages": null,
+      "sha256": "8f1cc2f2caec547a6b2b8696474e5b99c18b13f71201cdce7265e2032545c00b"
+    },
+    {
+      "path": "pdf/SWP-113-mixed-methods-and-ethical-data-collection-course-slides.pdf",
+      "pages": 17,
+      "sha256": "be2194eccb2c75f3487b352f88a44e86ba5c48bc3c5031fbcda25fbea98b14b5"
+    },
+    {
+      "path": "pdf/SWP-114-monitoring-evaluation-and-learning-systems-learner-guide.pdf",
+      "pages": 6,
+      "sha256": "defdfaeb5922ce17da1b0d71932729f85d9ca836a88a7221f7af689a22247e72"
+    },
+    {
+      "path": "pdf/SWP-114-monitoring-evaluation-and-learning-systems-practice-worksheet.pdf",
+      "pages": 3,
+      "sha256": "07af289d3f4adfed0ab898daeb73bb5bde1ace70d9509e442408f056252f2387"
+    },
+    {
+      "path": "pptx/SWP-114-monitoring-evaluation-and-learning-systems-course-slides.pptx",
+      "pages": null,
+      "sha256": "5bdf01b7cefce89d4b9d0de2971a947e01531a5db0fadb9753939173da6afa29"
+    },
+    {
+      "path": "pdf/SWP-114-monitoring-evaluation-and-learning-systems-course-slides.pdf",
+      "pages": 17,
+      "sha256": "759c627c7506fd632dd5efab83898ff61dd31c9e110b43043080a893f860764e"
+    },
+    {
+      "path": "pdf/SWP-115-research-ethics-data-stewardship-and-reporting-learner-guide.pdf",
+      "pages": 7,
+      "sha256": "1c620ff8acbdfa1d36d22f29bece89524eefe13caa67d4367e6f462ef3fd9c16"
+    },
+    {
+      "path": "pdf/SWP-115-research-ethics-data-stewardship-and-reporting-practice-worksheet.pdf",
+      "pages": 3,
+      "sha256": "84110cedba387711e7ee5464cb29a9ecb76869240577c68d3127098059d793ac"
+    },
+    {
+      "path": "pptx/SWP-115-research-ethics-data-stewardship-and-reporting-course-slides.pptx",
+      "pages": null,
+      "sha256": "6e63d3c12c861f323a5864c79b5a8a76e64ba36b5048aec4ad20e6494f9d3c05"
+    },
+    {
+      "path": "pdf/SWP-115-research-ethics-data-stewardship-and-reporting-course-slides.pdf",
+      "pages": 18,
+      "sha256": "4287cbf573cb9f084d9561ff1643837c117ee23a15340cb3e19b52959061ecf5"
+    }
+  ],
+  "video_status": "not_produced",
+  "academic_review": "pending"
+}

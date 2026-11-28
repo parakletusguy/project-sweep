@@ -1,0 +1,267 @@
+{
+  "school_code": "RDS",
+  "target": 8,
+  "evidence_checked_on": "2026-11-28",
+  "retained_courses": [
+    {
+      "code": "SWP-030",
+      "title": "Using Data to Drive Policy Change",
+      "slug": "using-data-to-drive-policy-change",
+      "modules": [
+        "Data foundations",
+        "Finding the story",
+        "Policy communication"
+      ],
+      "assets": 8,
+      "existing_cbt": true
+    },
+    {
+      "code": "SWP-034",
+      "title": "Participatory Research and Practice Innovation",
+      "slug": "participatory-research-and-practice-innovation",
+      "modules": [
+        "Practice questions and meaningful participation",
+        "Ethical inquiry and interpretation",
+        "Responsible innovation and learning"
+      ],
+      "assets": 8,
+      "existing_cbt": true
+    }
+  ],
+  "depth": "Applied short courses with worked service cases, original exercises, feedback and a review bank. Benchmarking establishes topic coverage.",
+  "comparators": [
+    {
+      "name": "University of Michigan School of Social Work, Program Evaluation and Applied Research",
+      "url": "https://ssw.umich.edu/academic-programs/msw/pathways/program-evaluation-and-research",
+      "fit": "SW507 research foundations, SW670 qualitative inquiry, SW671 quantitative inquiry and SW678 evaluation."
+    },
+    {
+      "name": "Boston University School of Social Work, Social Work Research",
+      "url": "https://www.bu.edu/academics/ssw/courses/social-work-research/",
+      "fit": "SR743 measurement, sampling, design and ethics. SR744 theories of change, evaluation, dissemination and evidence use."
+    },
+    {
+      "name": "Primary methodological and professional sources",
+      "source_ids": [
+        "S103",
+        "S104",
+        "S105",
+        "S106",
+        "S107",
+        "S108",
+        "R103",
+        "R104",
+        "R105",
+        "R106",
+        "R107"
+      ],
+      "fit": "Research fit and design, interpretation, participation, evaluation, ethical data stewardship, reporting and contextual Nigerian scholarship."
+    }
+  ],
+  "course_map": [
+    {
+      "course_code": "SWP-110",
+      "title": "Research Questions, Designs and Evidence Appraisal",
+      "outcome": "Frame a decision-ready question, choose a defensible study design and appraise the resulting claim.",
+      "modules": [
+        {
+          "title": "Frame questions around decisions",
+          "sources": [
+            "R103",
+            "R107",
+            "S103",
+            "S104"
+          ]
+        },
+        {
+          "title": "Choose designs and bound causal claims",
+          "sources": [
+            "R103",
+            "S103",
+            "S104"
+          ]
+        },
+        {
+          "title": "Appraise and communicate evidence",
+          "sources": [
+            "R103",
+            "R105",
+            "R107",
+            "S103",
+            "S104"
+          ]
+        }
+      ]
+    },
+    {
+      "course_code": "SWP-111",
+      "title": "Qualitative Inquiry and Thematic Analysis",
+      "outcome": "Design a qualitative service inquiry, develop interpretive themes and report how the analysis was produced.",
+      "modules": [
+        {
+          "title": "Plan a reflexive qualitative inquiry",
+          "sources": [
+            "R104",
+            "R107",
+            "S104"
+          ]
+        },
+        {
+          "title": "Move from codes to interpretive themes",
+          "sources": [
+            "R104",
+            "S104"
+          ]
+        },
+        {
+          "title": "Report themes with an audit trail",
+          "sources": [
+            "R104",
+            "S104",
+            "S105",
+            "S106"
+          ]
+        }
+      ]
+    },
+    {
+      "course_code": "SWP-112",
+      "title": "Quantitative Methods, Statistics and Interpretation",
+      "outcome": "Calculate and interpret descriptive measures and effect estimates from synthetic service data.",
+      "modules": [
+        {
+          "title": "Define variables and inspect data quality",
+          "sources": [
+            "R105",
+            "S103",
+            "S105"
+          ]
+        },
+        {
+          "title": "Summarise distributions and compare groups",
+          "sources": [
+            "R105",
+            "S103",
+            "S105"
+          ]
+        },
+        {
+          "title": "Interpret estimates and uncertainty",
+          "sources": [
+            "R103",
+            "R105",
+            "S104",
+            "S108"
+          ]
+        }
+      ]
+    },
+    {
+      "course_code": "SWP-113",
+      "title": "Mixed Methods and Ethical Data Collection",
+      "outcome": "Select an integrated design, pilot accessible collection tools and interpret convergent and divergent findings.",
+      "modules": [
+        {
+          "title": "Design how the methods will connect",
+          "sources": [
+            "R106",
+            "S103",
+            "S104"
+          ]
+        },
+        {
+          "title": "Pilot accessible and ethical tools",
+          "sources": [
+            "S103",
+            "S104",
+            "S105",
+            "S106",
+            "S108"
+          ]
+        },
+        {
+          "title": "Integrate findings without forcing agreement",
+          "sources": [
+            "R106",
+            "R107",
+            "S103",
+            "S104",
+            "S105"
+          ]
+        }
+      ]
+    },
+    {
+      "course_code": "SWP-114",
+      "title": "Monitoring, Evaluation and Learning Systems",
+      "outcome": "Build an evaluation and learning plan with a theory of change, defined indicators and review decisions.",
+      "modules": [
+        {
+          "title": "Build a testable theory of change",
+          "sources": [
+            "S103",
+            "S104",
+            "S107"
+          ]
+        },
+        {
+          "title": "Specify and quality-check indicators",
+          "sources": [
+            "R105",
+            "S103",
+            "S105",
+            "S106"
+          ]
+        },
+        {
+          "title": "Use evaluation findings in decisions",
+          "sources": [
+            "R103",
+            "R106",
+            "S103",
+            "S104",
+            "S107"
+          ]
+        }
+      ]
+    },
+    {
+      "course_code": "SWP-115",
+      "title": "Research Ethics, Data Stewardship and Reporting",
+      "outcome": "Plan ethics and data governance, assess disclosure risks and produce an accountable research brief.",
+      "modules": [
+        {
+          "title": "Plan ethics before recruiting",
+          "sources": [
+            "S103",
+            "S104",
+            "S105",
+            "S106"
+          ]
+        },
+        {
+          "title": "Steward data across the lifecycle",
+          "sources": [
+            "S105",
+            "S106",
+            "S108"
+          ]
+        },
+        {
+          "title": "Report findings and limitations transparently",
+          "sources": [
+            "R103",
+            "R104",
+            "R105",
+            "R106",
+            "S103",
+            "S104",
+            "S105",
+            "S108"
+          ]
+        }
+      ]
+    }
+  ],
+  "assessment": "Draft ParaLearn blueprint with 40 multiple-choice slots, six short answers and two integrated essays across all eight courses."
+}

@@ -1,0 +1,3677 @@
+{
+  "version": "0.1.0",
+  "status": "draft_for_review",
+  "evidence_checked_on": "2026-11-28",
+  "review": {
+    "subject_matter": "pending",
+    "Nigerian_practice_and_legal": "pending",
+    "accessibility_and_pilot": "pending",
+    "publication": "not_approved",
+    "owner_material_release_authorised": true,
+    "paralearn_mixed_exam": "unverified"
+  },
+  "references": [
+    {
+      "id": "S103",
+      "author": "Centers for Disease Control and Prevention",
+      "year": 2024,
+      "title": "CDC Program Evaluation Framework, 2024",
+      "url": "https://www.cdc.gov/mmwr/volumes/73/rr/rr7306a1.htm",
+      "kind": "practice_guidance",
+      "use": "Use its evaluation steps and standards to plan credible and useful service evaluations.",
+      "appraisal": "Official United States framework. Adapt to the decision, local governance and community priorities.",
+      "licence": "Linked to the original publisher or issuing body. Original teaching examples and commentary.",
+      "checked_on": "2026-11-28",
+      "slide_title": "Program evaluation framework",
+      "slide_limit": "Adapt equity, methods and use to the local context.",
+      "link_label": "www.cdc.gov"
+    },
+    {
+      "id": "S104",
+      "author": "International Federation of Social Workers",
+      "year": 2018,
+      "title": "Global Social Work Statement of Ethical Principles",
+      "url": "https://www.ifsw.org/global-social-work-statement-of-ethical-principles/",
+      "kind": "professional_standard",
+      "use": "Apply participation, self-determination and confidentiality to service research.",
+      "appraisal": "Global professional principles apply to research and practice. Check applicable ethics and local institutional requirements.",
+      "licence": "Linked to the original publisher or issuing body. Original teaching examples and commentary.",
+      "checked_on": "2026-11-28",
+      "slide_title": "Ethical principles for social work",
+      "slide_limit": "Apply with local ethics and organisational requirements.",
+      "link_label": "www.ifsw.org"
+    },
+    {
+      "id": "S105",
+      "author": "Federal Republic of Nigeria",
+      "year": 2023,
+      "title": "Nigeria Data Protection Act, 2023",
+      "url": "https://cert.gov.ng/ngcert/resources/Nigeria_Data_Protection_Act_2023.pdf",
+      "kind": "legislation",
+      "use": "Identify governance duties and separate the ethics of participation from the grounds for processing data.",
+      "appraisal": "Official statutory text. The lawful basis, roles, safeguards and reporting duties depend on the processing and context.",
+      "licence": "Linked to the original publisher or issuing body. Original teaching examples and commentary.",
+      "checked_on": "2026-11-28",
+      "slide_title": "Nigeria Data Protection Act",
+      "slide_limit": "Confirm the applicable basis and duties with the controller.",
+      "link_label": "cert.gov.ng"
+    },
+    {
+      "id": "S106",
+      "author": "Nigeria Data Protection Commission",
+      "year": 2025,
+      "title": "Nigeria Data Protection Act 2023 General Application and Implementation Directive 2025",
+      "url": "https://ndpc.gov.ng/wp-content/uploads/2025/07/NDP-ACT-GAID-2025-MARCH-20TH.pdf",
+      "kind": "regulatory_guidance",
+      "use": "Check data-protection governance arrangements, risk assessment and documentation for the planned activity.",
+      "appraisal": "Official implementation directive. Apply relevant provisions with the data controller or designated adviser.",
+      "licence": "Linked to the original publisher or issuing body. Original teaching examples and commentary.",
+      "checked_on": "2026-11-28",
+      "slide_title": "Implementation directive",
+      "slide_limit": "Apply relevant provisions to the data flow.",
+      "link_label": "ndpc.gov.ng"
+    },
+    {
+      "id": "S107",
+      "author": "OECD",
+      "year": 2021,
+      "title": "Applying Evaluation Criteria Thoughtfully",
+      "url": "https://www.oecd.org/en/publications/applying-evaluation-criteria-thoughtfully_543e84ed-en.html",
+      "kind": "practice_guidance",
+      "use": "Select and contextualise criteria for a development or social-service evaluation.",
+      "appraisal": "Official practice guidance. An impact criterion can frame questions. Attribution depends on design and assumptions.",
+      "licence": "Linked to the original publisher or issuing body. Original teaching examples and commentary.",
+      "checked_on": "2026-11-28",
+      "slide_title": "Using evaluation criteria",
+      "slide_limit": "Define relevant criteria with affected groups.",
+      "link_label": "www.oecd.org"
+    },
+    {
+      "id": "S108",
+      "author": "Center for Open Science",
+      "year": 2026,
+      "title": "Welcome to Registrations & Preregistrations!",
+      "url": "https://help.osf.io/article/330-welcome-to-registrations",
+      "kind": "practice_guidance",
+      "use": "Plan and date intended analyses, and distinguish preplanned tests from exploratory changes.",
+      "appraisal": "Living help page accessed in 2026. Register a disclosure-safe plan and protect identifiable research records.",
+      "licence": "Linked to the original publisher or issuing body. Original teaching examples and commentary.",
+      "checked_on": "2026-11-28",
+      "slide_title": "Registration and preregistration",
+      "slide_limit": "Keep plans and deviations clear and disclosure-safe.",
+      "link_label": "help.osf.io"
+    },
+    {
+      "id": "R103",
+      "author": "Aidan G. Cashin, Hugo J. Hansford and colleagues",
+      "year": 2025,
+      "title": "Transparent reporting of observational studies emulating a target trial: the TARGET Statement",
+      "url": "https://www.bmj.com/content/390/bmj-2025-087179",
+      "kind": "peer_reviewed_research",
+      "use": "Review whether an observational causal report specifies the comparison, timeline, assumptions, analysis and precision.",
+      "appraisal": "Developed from a reporting review, surveys, expert consensus and piloting. The guideline targets specific emulations. It does not establish causality in service records.",
+      "licence": "Linked to the original publisher or issuing body. Original teaching examples and commentary.",
+      "checked_on": "2026-11-28",
+      "slide_title": "Reporting target trial emulations",
+      "slide_limit": "Specify the comparison and identifying assumptions.",
+      "link_label": "www.bmj.com",
+      "quartile": "SJR 2025 Q1 Medicine (miscellaneous), https://www.scimagojr.com/journalsearch.php?q=51748&tip=sid"
+    },
+    {
+      "id": "R104",
+      "author": "Virginia Braun and Victoria Clarke",
+      "year": 2024,
+      "title": "A critical review of the reporting of reflexive thematic analysis in Health Promotion International",
+      "url": "https://doi.org/10.1093/heapro/daae049",
+      "kind": "peer_reviewed_research",
+      "use": "Use the authors’ review to examine reflexive thematic analysis coherence and reporting.",
+      "appraisal": "Open access critical review of 31 papers in one journal. Applies to the reflexive approach. Other thematic methods can have different quality criteria.",
+      "licence": "Linked to the original publisher or issuing body. Original teaching examples and commentary.",
+      "checked_on": "2026-11-28",
+      "slide_title": "Methodological coherence in thematic analysis",
+      "slide_limit": "Match quality criteria to the analytic approach.",
+      "link_label": "doi.org/10.1093/heapro/daae049",
+      "quartile": "SJR 2025 Q1 Health (social science), https://www.scimagojr.com/journalsearch.php?q=21312&tip=sid"
+    },
+    {
+      "id": "R105",
+      "author": "Sander Greenland and colleagues",
+      "year": 2016,
+      "title": "Statistical tests, P values, confidence intervals, and power: a guide to misinterpretations",
+      "url": "https://doi.org/10.1007/s10654-016-0149-3",
+      "kind": "peer_reviewed_research",
+      "use": "Interpret estimates and intervals with model assumptions, meaningful magnitudes and selection limits.",
+      "appraisal": "Open access methodological article. It explains interpretation and does not validate an individual dataset or fitted model.",
+      "licence": "Linked to the original publisher or issuing body. Original teaching examples and commentary.",
+      "checked_on": "2026-11-28",
+      "slide_title": "Interpreting estimates and uncertainty",
+      "slide_limit": "Interpret intervals in light of design assumptions.",
+      "link_label": "doi.org/10.1007/s10654-016-0149-3",
+      "quartile": "SJR 2025 Q1 Epidemiology, https://www.scimagojr.com/journalsearch.php?q=13213&tip=sid"
+    },
+    {
+      "id": "R106",
+      "author": "Michael D. Fetters, Leslie A. Curry and John W. Creswell",
+      "year": 2013,
+      "title": "Achieving Integration in Mixed Methods Designs: Principles and Practices",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4097839/",
+      "kind": "peer_reviewed_research",
+      "use": "Use integration principles and joint displays to connect methods, analysis and interpretation.",
+      "appraisal": "Open full text. Health services examples demonstrate design choices. Inferences still depend on the quality and fit of each strand.",
+      "licence": "Linked to the original publisher or issuing body. Original teaching examples and commentary.",
+      "checked_on": "2026-11-28",
+      "slide_title": "Integration in mixed methods",
+      "slide_limit": "Check both strands and preserve divergence.",
+      "link_label": "pmc.ncbi.nlm.nih.gov"
+    },
+    {
+      "id": "R107",
+      "author": "Raymond Iheanyichukwu Mbata",
+      "year": 2026,
+      "title": "Compounding Vulnerabilities: An Architectural Study of the Socio-Spatial, Economic, and Environmental Characteristics of Marginalized Waterfront Communities in Port Harcourt, Nigeria, and Its Implications for Social Work and Development Practice",
+      "url": "https://www.ijsds.org/article/compounding-vulnerabilities-an-architectural-study-of-the-socio-spatial-economic-and-environmental-characteristics-of-marginalized-waterfront-communities-in-port-harcourt-nigeria-and-its-implications-for-social-work-and-development-practice",
+      "kind": "contextual_scholarship",
+      "use": "Use the IJSDS case to ask whose perspectives and environmental barriers service data miss.",
+      "appraisal": "Contextual case evidence from three waterfront communities. Use its setting and method to evaluate transfer. No quartile claimed.",
+      "licence": "Linked to the original publisher or issuing body. Original teaching examples and commentary.",
+      "checked_on": "2026-11-28",
+      "slide_title": "Service access in waterfront settings",
+      "slide_limit": "Use local case evidence to generate questions.",
+      "link_label": "www.ijsds.org"
+    }
+  ],
+  "courses": [
+    {
+      "code": "SWP-110",
+      "title": "Research Questions, Designs and Evidence Appraisal",
+      "slug": "research-questions-designs-and-evidence-appraisal",
+      "cover_title": "Research Questions,\nDesigns and\nEvidence Appraisal",
+      "school_code": "RDS",
+      "school_name": "School of Research Methods and Data for Social Impact",
+      "school_display": "Research Methods\nand Data for Social Impact",
+      "estimated_minutes": 180,
+      "audience": "Social work learners and practitioners developing research, evaluation and evidence-use skills.",
+      "study_guidance": "Use only the fictional classroom records. In practice secure the applicable ethics and governance approvals before collecting, linking or disclosing identifiable records. Complete the activity before comparing your reasoning with the feedback.",
+      "practice_safety_note": "Use only the fictional classroom records. In practice secure the applicable ethics and governance approvals before collecting, linking or disclosing identifiable records.",
+      "outcome": "Frame a decision-ready question, choose a defensible study design and appraise the resulting claim.",
+      "modules": [
+        {
+          "order": 1,
+          "title": "Frame questions around decisions",
+          "outcome": "Translate a service decision into descriptive, explanatory or comparative questions with documented scope.",
+          "paragraphs": [
+            "A research question gives an inquiry a boundary. Begin with the decision and the people who should help define it. At the fictional Naro Access Network, programme staff want to extend advice hours. Service users may care about travel costs or whether they can attend privately. Ask what decision would change if the answers were different. [S104] [S103]",
+            "A descriptive question asks how often, among whom or when something occurs. A qualitative question asks how people experience or explain a process. A causal question asks what outcome would have occurred under an alternative action. A service register can describe recorded attendance. It cannot represent neighbours who could not register unless they enter the study through a suitable frame. [S103] [R103]",
+            "Define the population, unit, place and time window. A visit is a service contact. A person may have multiple visits. A household may have several members and may need a distinct identifier in a longitudinal study. A question about first-time attendance should define eligibility and the observation window before the first record is counted.",
+            "Frame a comparative question using eligibility, the intervention and alternative, the outcome and the time horizon. For the evening pilot, define a meaningful outcome such as attending at least one appointment within 30 days of referral. Specify whether you are studying the offer or actual use of evening appointments. These describe different contrasts and may involve different selection processes. [R103]",
+            "Record one question that can be answered with current records and one that requires additional access or feedback data. The IJSDS waterfront case illustrates how context and compound barriers can motivate questions. It cannot estimate attendance at the fictional programme. Co-design the next enquiry with an accessible route for people who cannot attend the service itself. [R107] [S104]"
+          ],
+          "example": "Fictional case: Managers have 180 visit records and want to know whether late hours will help unregistered residents.",
+          "activity": "Write a descriptive question, a qualitative question and one comparative question. Name the unit and a gap in coverage.",
+          "feedback": "Use visits for a current workload question. Recruit outside the register for the access enquiry. Specify eligible people, comparison and time horizon for the outcome question.",
+          "sources": [
+            "R103",
+            "R107",
+            "S103",
+            "S104"
+          ]
+        },
+        {
+          "order": 2,
+          "title": "Choose designs and bound causal claims",
+          "outcome": "Match a feasible design to a question and identify threats to inference.",
+          "paragraphs": [
+            "A cross-sectional design measures conditions within an observation period and can describe patterns among sampled units. A cohort tracks units across time and can establish temporal order when measurement is adequate. A qualitative case study investigates a bounded setting or process. A method should answer the chosen question and respect the rights, resources and burden of the people involved. [S103] [S104]",
+            "Random allocation, when ethical and feasible, helps make groups comparable in expectation. A random sample concerns who enters the study and can help describe a target population under the sampling assumptions. These are different operations. Randomly offering appointments to people already registered cannot by itself make those people representative of all residents.",
+            "An observational comparison can be useful when assignment is outside the study’s control. Consider confounding when the reason someone receives the intervention also predicts the outcome. Specify what a fair comparison would require. In the TARGET reporting framework, eligibility, assignment strategy and start of follow-up should be clear. Record data gaps and the assumptions that remain after adjustment. [R103]",
+            "If the centre expands opening hours while a bus route changes, a simple before-after comparison cannot distinguish the two influences. A comparison centre with similar earlier trends may help, provided definitions, timing and concurrent changes are examined. A longer series can reveal trends or abrupt breaks, but missing periods, seasonality and recording changes can distort the pattern.",
+            "Sketch the data timeline before analysis. Mark entry, exposure or offer, outcomes, possible losses and external changes. Document why a more demanding design is feasible or out of reach. If the best available data support description, report observed change and the plausible explanations. A useful descriptive finding can guide a pilot and a stronger later comparison. [S103] [R103]"
+          ],
+          "example": "Fictional case: An advice centre opens later in July. A new bus route starts that month and referrals rise.",
+          "activity": "Draw a timeline and propose a design able to study the change. Mark one assumption and one fallback descriptive claim.",
+          "feedback": "Use comparable pre-periods, outcomes and a credible comparison if available. Without such a comparison, describe the timing and size of change with the competing explanations.",
+          "sources": [
+            "R103",
+            "S103",
+            "S104"
+          ]
+        },
+        {
+          "order": 3,
+          "title": "Appraise and communicate evidence",
+          "outcome": "Appraise a claim for fit, bias, precision and transfer, then write a calibrated brief.",
+          "paragraphs": [
+            "Start an appraisal with the exact claim and intended decision. Copy the study question into your own notes, identify its unit, design and period, and locate the primary results. Separate direct observations, interpretations and recommendations. A persuasive narrative or an impressive journal ranking does not tell you whether the result answers the question relevant to your service.",
+            "Check inclusion and follow-up. A survey of attendees can describe respondents and may describe a wider group if the sample and response support that inference. Readers need enough detail to judge differential coverage, exclusions, loss and outcome measurement. Observational causal studies also need clear comparisons and assumptions. Record the most important uncertainty in one sentence. [R103] [S103]",
+            "Look at magnitude and precision together. A large-looking estimate with a wide interval may be compatible with small or meaningful beneficial effects under the model. A narrowly estimated association can remain biased if the comparison is unfair. Appraise practical importance in the service setting and describe the decision implication of an imprecise result. [R105]",
+            "Consider transfer separately from study quality. A local case study can explain a process or provide credible hypotheses without giving a population-wide effect estimate. Compare the institutional setting, participants and access conditions with yours. The waterfront study is helpful for generating questions about barriers. Verify which barriers are present with residents and service records for the new decision. [R107]",
+            "Write a brief with the finding, data source, scope, major limitation and next action. Invite a colleague and a community representative to review the meaning and wording. Check whether the evidence owner can substantiate each number, where missing people or data may matter, and when the recommendation will be reviewed. Preserve a version and date so later readers can understand the decision. [S103] [S104]"
+          ],
+          "example": "Fictional case: A report presents a large improvement among respondents but says little about nonresponse or who could enroll.",
+          "activity": "Write a five-line evidence brief covering result, scope, uncertainty, transfer and next decision.",
+          "feedback": "Keep the claim within observed respondents, identify coverage and nonresponse, and record what would justify transfer or a further decision.",
+          "sources": [
+            "R103",
+            "R105",
+            "R107",
+            "S103",
+            "S104"
+          ]
+        }
+      ],
+      "assessment": {
+        "status": "draft_for_review",
+        "assessment_id": null,
+        "version": "0.1.0",
+        "course_code": "SWP-110",
+        "course_slug": "research-questions-designs-and-evidence-appraisal",
+        "title": "Research Questions, Designs and Evidence Appraisal",
+        "proposed_pass_percent": 70,
+        "minimum_correct": 11,
+        "source_hash_encoding": "canonical-json-sorted-keys-utf8",
+        "authoring_source_sha256": "d22e8ed957df3ff272b7b5844b85b849794f430c5be618e66d6a43a5a7bea465",
+        "catalogue_sha256": "146d289fe89af0d0df8d66b4ea955b1b52fe4454d31c4eb0c9af65fc1d5a0979",
+        "modules": [
+          {
+            "order": 1,
+            "title": "Frame questions around decisions",
+            "outcome": "Translate a service decision into descriptive, explanatory or comparative questions with documented scope.",
+            "teaching_points": [
+              {
+                "id": "SWP-110-M1-T1",
+                "text": "Define the decision first."
+              },
+              {
+                "id": "SWP-110-M1-T2",
+                "text": "Distinguish question types."
+              },
+              {
+                "id": "SWP-110-M1-T3",
+                "text": "Name the unit of analysis."
+              },
+              {
+                "id": "SWP-110-M1-T4",
+                "text": "State the comparison."
+              },
+              {
+                "id": "SWP-110-M1-T5",
+                "text": "Check who is missing."
+              }
+            ]
+          },
+          {
+            "order": 2,
+            "title": "Choose designs and bound causal claims",
+            "outcome": "Match a feasible design to a question and identify threats to inference.",
+            "teaching_points": [
+              {
+                "id": "SWP-110-M2-T1",
+                "text": "Match design to question."
+              },
+              {
+                "id": "SWP-110-M2-T2",
+                "text": "Separate sampling and assignment."
+              },
+              {
+                "id": "SWP-110-M2-T3",
+                "text": "Identify confounding."
+              },
+              {
+                "id": "SWP-110-M2-T4",
+                "text": "Align the timeline."
+              },
+              {
+                "id": "SWP-110-M2-T5",
+                "text": "Calibrate the claim."
+              }
+            ]
+          },
+          {
+            "order": 3,
+            "title": "Appraise and communicate evidence",
+            "outcome": "Appraise a claim for fit, bias, precision and transfer, then write a calibrated brief.",
+            "teaching_points": [
+              {
+                "id": "SWP-110-M3-T1",
+                "text": "Separate result and recommendation."
+              },
+              {
+                "id": "SWP-110-M3-T2",
+                "text": "Inspect selection."
+              },
+              {
+                "id": "SWP-110-M3-T3",
+                "text": "Interpret precision."
+              },
+              {
+                "id": "SWP-110-M3-T4",
+                "text": "Test transfer."
+              },
+              {
+                "id": "SWP-110-M3-T5",
+                "text": "Set a review action."
+              }
+            ]
+          }
+        ],
+        "questions": [
+          {
+            "id": "SWP-110-Q01",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 1,
+            "teaching_point_id": "SWP-110-M1-T1",
+            "question": "What should a team establish before choosing a method to study whether advice hours should change?",
+            "options": [
+              {
+                "text": "Which chart is quickest to produce",
+                "correct": false
+              },
+              {
+                "text": "Which study has the largest appendix",
+                "correct": false
+              },
+              {
+                "text": "Which decision the evidence needs to inform",
+                "correct": true
+              },
+              {
+                "text": "Which staff member prefers interviews",
+                "correct": false
+              }
+            ],
+            "rationale": "The decision determines the population, question and level of evidence needed."
+          },
+          {
+            "id": "SWP-110-Q02",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 1,
+            "teaching_point_id": "SWP-110-M1-T2",
+            "question": "Which question is best suited to exploring residents’ experience of booking evening sessions?",
+            "options": [
+              {
+                "text": "What share of appointments are in the evening?",
+                "correct": false
+              },
+              {
+                "text": "What is the mean duration of each appointment?",
+                "correct": false
+              },
+              {
+                "text": "How many reminders are delivered weekly?",
+                "correct": false
+              },
+              {
+                "text": "How do residents describe the booking process?",
+                "correct": true
+              }
+            ],
+            "rationale": "The wording asks about experience and process."
+          },
+          {
+            "id": "SWP-110-Q03",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 1,
+            "teaching_point_id": "SWP-110-M1-T3",
+            "question": "A resident appears in four visit records. Which unit answers a question about the number of people served?",
+            "options": [
+              {
+                "text": "A unique resident within the period",
+                "correct": true
+              },
+              {
+                "text": "Every recorded appointment",
+                "correct": false
+              },
+              {
+                "text": "Every reason for the visit",
+                "correct": false
+              },
+              {
+                "text": "A monthly staff shift",
+                "correct": false
+              }
+            ],
+            "rationale": "People and contacts count different units."
+          },
+          {
+            "id": "SWP-110-Q04",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 1,
+            "teaching_point_id": "SWP-110-M1-T4",
+            "question": "To estimate the effect of offering evening slots, which comparison best matches the question?",
+            "options": [
+              {
+                "text": "Comparing different months without defining the offer",
+                "correct": false
+              },
+              {
+                "text": "Offering evening slots versus the usual offer",
+                "correct": true
+              },
+              {
+                "text": "Comparing forms with different fonts",
+                "correct": false
+              },
+              {
+                "text": "Counting the number of available rooms",
+                "correct": false
+              }
+            ],
+            "rationale": "The two strategies must match the decision."
+          },
+          {
+            "id": "SWP-110-Q05",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 1,
+            "teaching_point_id": "SWP-110-M1-T5",
+            "question": "What is the key reach limit of a register that begins after an applicant completes online booking?",
+            "options": [
+              {
+                "text": "It necessarily excludes all returning clients",
+                "correct": false
+              },
+              {
+                "text": "It contains four observations per household",
+                "correct": false
+              },
+              {
+                "text": "It excludes eligible people unable to complete online booking",
+                "correct": true
+              },
+              {
+                "text": "It measures perceived service quality directly",
+                "correct": false
+              }
+            ],
+            "rationale": "The recruitment or collection frame excludes people before registration."
+          },
+          {
+            "id": "SWP-110-Q06",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 2,
+            "teaching_point_id": "SWP-110-M2-T1",
+            "question": "Which design can describe the proportion of sampled clients reporting a barrier during a single observation period?",
+            "options": [
+              {
+                "text": "A follow-up cohort across three years",
+                "correct": false
+              },
+              {
+                "text": "A sequential trial emulation with repeated entries",
+                "correct": false
+              },
+              {
+                "text": "A purely retrospective process interview",
+                "correct": false
+              },
+              {
+                "text": "A cross-sectional survey",
+                "correct": true
+              }
+            ],
+            "rationale": "A cross-sectional survey measures status in a defined period."
+          },
+          {
+            "id": "SWP-110-Q07",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 2,
+            "teaching_point_id": "SWP-110-M2-T2",
+            "question": "Clinic registrants are randomly offered one of two booking routes. What does the lottery directly change?",
+            "options": [
+              {
+                "text": "The assignment mechanism among registrants",
+                "correct": true
+              },
+              {
+                "text": "The service catchment boundary",
+                "correct": false
+              },
+              {
+                "text": "The sampling frame for unregistered neighbours",
+                "correct": false
+              },
+              {
+                "text": "The number of people in the population",
+                "correct": false
+              }
+            ],
+            "rationale": "The lottery concerns assignment within the recruited group."
+          },
+          {
+            "id": "SWP-110-Q08",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 2,
+            "teaching_point_id": "SWP-110-M2-T3",
+            "question": "Night-shift workers preferentially choose evening slots and their schedules also affect attendance. What is the main threat to a simple comparison?",
+            "options": [
+              {
+                "text": "Booking time guarantees equal groups",
+                "correct": false
+              },
+              {
+                "text": "Work schedule can confound the comparison",
+                "correct": true
+              },
+              {
+                "text": "The attendance measure has no denominator",
+                "correct": false
+              },
+              {
+                "text": "All data must have been fabricated",
+                "correct": false
+              }
+            ],
+            "rationale": "A factor related to exposure and outcome can generate a misleading association."
+          },
+          {
+            "id": "SWP-110-Q09",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 2,
+            "teaching_point_id": "SWP-110-M2-T4",
+            "question": "Which element should an observational comparison define before follow-up starts?",
+            "options": [
+              {
+                "text": "The colour of the final report cover",
+                "correct": false
+              },
+              {
+                "text": "The outcome values missing at publication",
+                "correct": false
+              },
+              {
+                "text": "Eligibility and the point at which strategies are compared",
+                "correct": true
+              },
+              {
+                "text": "The author order for every possible paper",
+                "correct": false
+              }
+            ],
+            "rationale": "Consistent time zero helps avoid unequal opportunities for outcomes."
+          },
+          {
+            "id": "SWP-110-Q10",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 2,
+            "teaching_point_id": "SWP-110-M2-T5",
+            "question": "What can a one-site pre-post record support when a concurrent transport change is unmeasured?",
+            "options": [
+              {
+                "text": "A transport-adjusted causal estimate",
+                "correct": false
+              },
+              {
+                "text": "A verified causal effect of hours alone",
+                "correct": false
+              },
+              {
+                "text": "A representative national effect",
+                "correct": false
+              },
+              {
+                "text": "An observed change with competing explanations",
+                "correct": true
+              }
+            ],
+            "rationale": "The record can describe change while attribution remains uncertain."
+          },
+          {
+            "id": "SWP-110-Q11",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 3,
+            "teaching_point_id": "SWP-110-M3-T1",
+            "question": "Which statement is a recommendation in a report on missed appointments?",
+            "options": [
+              {
+                "text": "Pilot an accessible reminder route next quarter",
+                "correct": true
+              },
+              {
+                "text": "Thirty of 90 booked clients missed a visit",
+                "correct": false
+              },
+              {
+                "text": "The reporting period ended in June",
+                "correct": false
+              },
+              {
+                "text": "The survey included two service sites",
+                "correct": false
+              }
+            ],
+            "rationale": "A recommendation proposes an action from the evidence."
+          },
+          {
+            "id": "SWP-110-Q12",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 3,
+            "teaching_point_id": "SWP-110-M3-T2",
+            "question": "What detail best helps appraise an attendance survey’s coverage?",
+            "options": [
+              {
+                "text": "The size of the report’s header",
+                "correct": false
+              },
+              {
+                "text": "Who was eligible, approached and ultimately responded",
+                "correct": true
+              },
+              {
+                "text": "Which office printed the surveys",
+                "correct": false
+              },
+              {
+                "text": "Whether the team used a blue spreadsheet",
+                "correct": false
+              }
+            ],
+            "rationale": "These stages reveal which people are represented."
+          },
+          {
+            "id": "SWP-110-Q13",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 3,
+            "teaching_point_id": "SWP-110-M3-T3",
+            "question": "A precise estimate comes from a biased comparison. Which judgment is defensible?",
+            "options": [
+              {
+                "text": "A narrow interval rules out confounding",
+                "correct": false
+              },
+              {
+                "text": "Precision confirms successful randomisation",
+                "correct": false
+              },
+              {
+                "text": "High precision can coexist with substantial bias",
+                "correct": true
+              },
+              {
+                "text": "The point estimate proves inclusion",
+                "correct": false
+              }
+            ],
+            "rationale": "An interval reflects uncertainty under assumptions and does not remove design bias."
+          },
+          {
+            "id": "SWP-110-Q14",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 3,
+            "teaching_point_id": "SWP-110-M3-T4",
+            "question": "What should a practitioner compare before applying an access finding from a waterfront case to an inland town?",
+            "options": [
+              {
+                "text": "The first author’s citation count alone",
+                "correct": false
+              },
+              {
+                "text": "The total number of publication pages",
+                "correct": false
+              },
+              {
+                "text": "The visual similarity of the reports",
+                "correct": false
+              },
+              {
+                "text": "Participants, service context and barriers in both settings",
+                "correct": true
+              }
+            ],
+            "rationale": "A transfer judgment depends on relevant setting and population differences."
+          },
+          {
+            "id": "SWP-110-Q15",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 3,
+            "teaching_point_id": "SWP-110-M3-T5",
+            "question": "What makes an evidence brief actionable when data are incomplete?",
+            "options": [
+              {
+                "text": "A bounded claim, a named follow-up and a decision date",
+                "correct": true
+              },
+              {
+                "text": "A promise that uncertainty will disappear",
+                "correct": false
+              },
+              {
+                "text": "A general request for more research",
+                "correct": false
+              },
+              {
+                "text": "A single percentage without its population",
+                "correct": false
+              }
+            ],
+            "rationale": "A specific follow-up connects the evidence gap to the decision."
+          }
+        ]
+      }
+    },
+    {
+      "code": "SWP-111",
+      "title": "Qualitative Inquiry and Thematic Analysis",
+      "slug": "qualitative-inquiry-and-thematic-analysis",
+      "cover_title": "Qualitative Inquiry\nand Thematic\nAnalysis",
+      "school_code": "RDS",
+      "school_name": "School of Research Methods and Data for Social Impact",
+      "school_display": "Research Methods\nand Data for Social Impact",
+      "estimated_minutes": 180,
+      "audience": "Social work learners and practitioners developing research, evaluation and evidence-use skills.",
+      "study_guidance": "Use only the fictional classroom records. In practice secure the applicable ethics and governance approvals before collecting, linking or disclosing identifiable records. Complete the activity before comparing your reasoning with the feedback.",
+      "practice_safety_note": "Use only the fictional classroom records. In practice secure the applicable ethics and governance approvals before collecting, linking or disclosing identifiable records.",
+      "outcome": "Design a qualitative service inquiry, develop interpretive themes and report how the analysis was produced.",
+      "modules": [
+        {
+          "order": 1,
+          "title": "Plan a reflexive qualitative inquiry",
+          "outcome": "Choose accessible recruitment and interviewing methods that fit an interpretive research question.",
+          "paragraphs": [
+            "At the fictional Naro Access Network, residents and staff want to understand what people experience between referral and their first legal-advice appointment. An interpretive question asks how people understand processes and what shapes their accounts. An interview is a situated encounter. Answers depend partly on the question, researcher role, setting and expected consequences of disclosure. [R104] [S104]",
+            "Purposive sampling invites information-rich perspectives related to the question. Deliberately include both people who used advice and people who withdrew, as well as variation in travel, language and appointment access. Recruit through partners where staff relationships may inhibit candour. A larger sample may broaden accounts, but variety, depth and analytic purpose determine what the inquiry can reasonably support.",
+            "Build an interview guide around open invitations. Ask someone to walk through their referral and describe a point when their options changed. Use a neutral prompt to clarify sequence or meaning. Avoid presuming that an outcome was positive. Offer an appropriate language choice, accessible formats and a private interview channel. Explain how a translator or support person may affect confidentiality. [S104]",
+            "Write a reflexive memo before and after interviews. Record the role you occupy, how it may shape what people say, what challenged your assumptions and which questions require change. Explain when service staff are also researchers and arrange independent participation decisions where possible. Ask separately about permission to record and the plan for use of quotations. [R104] [S104]",
+            "Use the IJSDS waterfront study to prompt questions about crossings, tenure and public services. Its setting is a basis for careful contextual comparison, not a recruitment list or a claim about everyone who lives nearby. Specify how learners will practise with synthetic transcripts, then describe what ethical review and community input would be needed for real work. [R107]"
+          ],
+          "example": "Fictional case: A programme manager proposes interviewing five regular attendees in the public waiting room about withdrawal barriers.",
+          "activity": "Propose a recruitment route for people who withdrew and draft one open question and one privacy safeguard.",
+          "feedback": "Recruit through a route separate from service eligibility, invite additional perspectives and ask what happened between referral and appointment in a private setting.",
+          "sources": [
+            "R104",
+            "R107",
+            "S104"
+          ]
+        },
+        {
+          "order": 2,
+          "title": "Move from codes to interpretive themes",
+          "outcome": "Construct a coherent theme from excerpts and explain how it differs from a topic or code.",
+          "paragraphs": [
+            "Begin analysis by reading each fictional transcript in full. Write context notes and mark what surprises you. A short excerpt from someone who declined a private appointment will mean something different if they had already been told that missing an appointment might affect a benefit application. Context travels with the plain text during interpretation. [R104]",
+            "A code labels an observation or relevant meaning in a data segment. One segment may support several codes. Code the segment about answering a call outdoors as managing privacy, scheduling around work, or both if each idea matters to the question. Develop and revisit codes across accounts. In reflexive thematic analysis the researcher actively produces interpretations through engagement with the data. [R104]",
+            "A theme is a pattern of shared meaning organised around an interpretive idea. A heading such as booking describes a discussion topic. A theme such as fitting a private conversation into public time makes an arguable claim. Gather related codes and set aside each candidate theme if you cannot explain what unifies the evidence. [R104]",
+            "Review candidate themes against the coded material and the full record. An account that differs from an emerging theme may limit its scope or reveal a condition. Log the effect of an alternative reading on your interpretation. If two analysts read a segment differently, discuss what their readings reveal. Inter-coder reliability serves different analytic purposes and should match the methodological approach. [R104]",
+            "For each reported theme, write a one-sentence organising idea, give a disclosure-safe example and explain why the example supports that interpretation. A striking extract needs grounding in the wider material. Avoid treating the number of excerpts assigned a code as population prevalence. Use a memo trail to show how the theme was refined and why alternative labels were set aside. [R104] [S104]"
+          ],
+          "example": "Fictional case: Three interviewees describe taking a booking call in public. One uses the library’s private room and reports few barriers.",
+          "activity": "Code two excerpts, propose one theme and use the library account to refine its scope.",
+          "feedback": "A theme about fitting a private call into public time can include the availability of a private room as a condition that changes the experience.",
+          "sources": [
+            "R104",
+            "S104"
+          ]
+        },
+        {
+          "order": 3,
+          "title": "Report themes with an audit trail",
+          "outcome": "Explain analytic decisions and report themes with privacy safeguards and appropriate limits.",
+          "paragraphs": [
+            "A qualitative report makes it possible to examine how the claims were produced. Include the research question, recruitment routes, approximate composition of the sample, interview modes, analytical approach and researchers’ roles. Identify changes from the original plan and what they mean for the interpretation. Name the thematic approach clearly so readers can assess coherence. [R104]",
+            "Show the relationship between a claim and the data. Describe what the theme means, where it appeared and which accounts differed. Explain why an extract represents a particular interpretation. A theme can be important without being frequent. If you report how many interviews mentioned a topic, explain how you counted and keep the result within those interviews. [R104]",
+            "Leave enough contextual information for readers to judge transfer. For example, a clinic with shared handsets may have conditions similar to the fictional referral service. A context with different visit costs, employment or privacy options may require different interpretations. Where useful ask advisory participants whether your report has missed perspectives or consequences. Record what they challenged. [S104]",
+            "Review every quotation for disclosure. A name removed from the sentence may appear elsewhere in the surrounding case. A distinctive journey, job and office can identify a person in combination. Shorten, paraphrase or withhold where needed under the approved plan. Clearly label paraphrases and illustrative composites so readers understand what type of evidence they are reading. [S105] [S106]",
+            "Create a safe audit trail containing recruitment decisions, interview guide versions, reflexive memos, theme development and disclosure approvals. Store source transcripts separately with restricted access. A public reader can see how findings were developed without receiving identifying records. Offer participants a plain-language summary and explain where their feedback affected decisions. [R104] [S104]"
+          ],
+          "example": "Fictional case: A draft illustrates a theme with a quote combining a unique work assignment, street and episode of denied advice.",
+          "activity": "Revise the report example and specify one analytic detail and one disclosure decision to record.",
+          "feedback": "Use an approved paraphrase or withhold the extract after assessing combinations of clues. Retain the analytic explanation in the report and the disclosure decision in protected records.",
+          "sources": [
+            "R104",
+            "S104",
+            "S105",
+            "S106"
+          ]
+        }
+      ],
+      "assessment": {
+        "status": "draft_for_review",
+        "assessment_id": null,
+        "version": "0.1.0",
+        "course_code": "SWP-111",
+        "course_slug": "qualitative-inquiry-and-thematic-analysis",
+        "title": "Qualitative Inquiry and Thematic Analysis",
+        "proposed_pass_percent": 70,
+        "minimum_correct": 11,
+        "source_hash_encoding": "canonical-json-sorted-keys-utf8",
+        "authoring_source_sha256": "7959f8a95fcd305f8e67fe9e351c9f6fc65fc8a0152cf62bdb6a9f8d96c3bb25",
+        "catalogue_sha256": "2f2402cd16ff7b8d6996a94a0ffe4b164942db4977f304c97da9dab1d3b0b5af",
+        "modules": [
+          {
+            "order": 1,
+            "title": "Plan a reflexive qualitative inquiry",
+            "outcome": "Choose accessible recruitment and interviewing methods that fit an interpretive research question.",
+            "teaching_points": [
+              {
+                "id": "SWP-111-M1-T1",
+                "text": "Align question and method."
+              },
+              {
+                "id": "SWP-111-M1-T2",
+                "text": "Seek relevant variation."
+              },
+              {
+                "id": "SWP-111-M1-T3",
+                "text": "Reduce role pressure."
+              },
+              {
+                "id": "SWP-111-M1-T4",
+                "text": "Use neutral follow-up."
+              },
+              {
+                "id": "SWP-111-M1-T5",
+                "text": "Keep a reflexive memo."
+              }
+            ]
+          },
+          {
+            "order": 2,
+            "title": "Move from codes to interpretive themes",
+            "outcome": "Construct a coherent theme from excerpts and explain how it differs from a topic or code.",
+            "teaching_points": [
+              {
+                "id": "SWP-111-M2-T1",
+                "text": "Retain context."
+              },
+              {
+                "id": "SWP-111-M2-T2",
+                "text": "Code meaning."
+              },
+              {
+                "id": "SWP-111-M2-T3",
+                "text": "Construct a theme."
+              },
+              {
+                "id": "SWP-111-M2-T4",
+                "text": "Use complicating data."
+              },
+              {
+                "id": "SWP-111-M2-T5",
+                "text": "Match the analytic method."
+              }
+            ]
+          },
+          {
+            "order": 3,
+            "title": "Report themes with an audit trail",
+            "outcome": "Explain analytic decisions and report themes with privacy safeguards and appropriate limits.",
+            "teaching_points": [
+              {
+                "id": "SWP-111-M3-T1",
+                "text": "Describe the approach."
+              },
+              {
+                "id": "SWP-111-M3-T2",
+                "text": "Bound counts."
+              },
+              {
+                "id": "SWP-111-M3-T3",
+                "text": "Describe transfer conditions."
+              },
+              {
+                "id": "SWP-111-M3-T4",
+                "text": "Assess quote disclosure."
+              },
+              {
+                "id": "SWP-111-M3-T5",
+                "text": "Document revisions safely."
+              }
+            ]
+          }
+        ],
+        "questions": [
+          {
+            "id": "SWP-111-Q01",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 1,
+            "teaching_point_id": "SWP-111-M1-T1",
+            "question": "Which prompt fits an interpretive study of navigating a referral?",
+            "options": [
+              {
+                "text": "Did our excellent service help you?",
+                "correct": false
+              },
+              {
+                "text": "Which p value measures your journey?",
+                "correct": false
+              },
+              {
+                "text": "How did your options change after the referral?",
+                "correct": true
+              },
+              {
+                "text": "Do you agree that the booking system is effective?",
+                "correct": false
+              }
+            ],
+            "rationale": "An open prompt invites situated accounts without imposing a judgment."
+          },
+          {
+            "id": "SWP-111-Q02",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 1,
+            "teaching_point_id": "SWP-111-M1-T2",
+            "question": "Who adds a missing perspective to a study recruited only from regular attendees?",
+            "options": [
+              {
+                "text": "More copies of each attendee’s record",
+                "correct": false
+              },
+              {
+                "text": "Only staff who wrote the attendance report",
+                "correct": false
+              },
+              {
+                "text": "Only people selected for perfect attendance",
+                "correct": false
+              },
+              {
+                "text": "People referred who never began attending",
+                "correct": true
+              }
+            ],
+            "rationale": "Non-attendees can explain processes the active-user frame overlooks."
+          },
+          {
+            "id": "SWP-111-Q03",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 1,
+            "teaching_point_id": "SWP-111-M1-T3",
+            "question": "How can a service manager reduce pressure when recruiting current clients for interviews?",
+            "options": [
+              {
+                "text": "Use a separate recruiter and explain that services are independent of participation",
+                "correct": true
+              },
+              {
+                "text": "Make participation a condition of booking",
+                "correct": false
+              },
+              {
+                "text": "Recruit in front of the duty worker",
+                "correct": false
+              },
+              {
+                "text": "Offer a faster referral to people who agree",
+                "correct": false
+              }
+            ],
+            "rationale": "Separation protects voluntary participation."
+          },
+          {
+            "id": "SWP-111-Q04",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 1,
+            "teaching_point_id": "SWP-111-M1-T4",
+            "question": "After a participant mentions a confusing form, which follow-up is least leading?",
+            "options": [
+              {
+                "text": "You agree the form was poorly designed, right?",
+                "correct": false
+              },
+              {
+                "text": "What was confusing at that point?",
+                "correct": true
+              },
+              {
+                "text": "Did the form cause every problem?",
+                "correct": false
+              },
+              {
+                "text": "Were you simply unwilling to read it?",
+                "correct": false
+              }
+            ],
+            "rationale": "The prompt invites clarification without supplying the interpretation."
+          },
+          {
+            "id": "SWP-111-Q05",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 1,
+            "teaching_point_id": "SWP-111-M1-T5",
+            "question": "Which entry is useful in an interviewer’s reflexive notes?",
+            "options": [
+              {
+                "text": "All quotations must be counted as votes",
+                "correct": false
+              },
+              {
+                "text": "My role has no influence on this interview",
+                "correct": false
+              },
+              {
+                "text": "The participant may have avoided criticism because I introduced myself as a supervisor",
+                "correct": true
+              },
+              {
+                "text": "A polished recording confirms an unbiased account",
+                "correct": false
+              }
+            ],
+            "rationale": "Reflexive notes make the researcher’s influence open to examination."
+          },
+          {
+            "id": "SWP-111-Q06",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 2,
+            "teaching_point_id": "SWP-111-M2-T1",
+            "question": "Why should an analyst keep the preceding exchange with a quote about missing a call?",
+            "options": [
+              {
+                "text": "It automatically makes the quote representative",
+                "correct": false
+              },
+              {
+                "text": "It converts the text into a scale score",
+                "correct": false
+              },
+              {
+                "text": "It fixes all researcher influence",
+                "correct": false
+              },
+              {
+                "text": "It can change how the remark is interpreted",
+                "correct": true
+              }
+            ],
+            "rationale": "Context can alter what an excerpt means."
+          },
+          {
+            "id": "SWP-111-Q07",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 2,
+            "teaching_point_id": "SWP-111-M2-T2",
+            "question": "What is a defensible code for an excerpt describing answering a referral call on a shared bus?",
+            "options": [
+              {
+                "text": "Negotiating privacy in public",
+                "correct": true
+              },
+              {
+                "text": "All buses are unsafe",
+                "correct": false
+              },
+              {
+                "text": "The national rate of missed calls",
+                "correct": false
+              },
+              {
+                "text": "The effect of transport on government budgets",
+                "correct": false
+              }
+            ],
+            "rationale": "A code names a relevant meaning supported by the excerpt."
+          },
+          {
+            "id": "SWP-111-Q08",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 2,
+            "teaching_point_id": "SWP-111-M2-T3",
+            "question": "Which label best expresses a proposed theme rather than a generic topic?",
+            "options": [
+              {
+                "text": "Booking processes",
+                "correct": false
+              },
+              {
+                "text": "Fitting a private conversation into public time",
+                "correct": true
+              },
+              {
+                "text": "Transcript number",
+                "correct": false
+              },
+              {
+                "text": "Interview question three",
+                "correct": false
+              }
+            ],
+            "rationale": "A theme advances an interpretation organised by an idea."
+          },
+          {
+            "id": "SWP-111-Q09",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 2,
+            "teaching_point_id": "SWP-111-M2-T4",
+            "question": "What should an analyst do when one account challenges a proposed theme?",
+            "options": [
+              {
+                "text": "Delete the account before comparing it",
+                "correct": false
+              },
+              {
+                "text": "Convert the difference into proof of error",
+                "correct": false
+              },
+              {
+                "text": "Examine whether it limits or refines the interpretation",
+                "correct": true
+              },
+              {
+                "text": "Claim the theme is universal",
+                "correct": false
+              }
+            ],
+            "rationale": "Complicating cases help explain conditions and limits."
+          },
+          {
+            "id": "SWP-111-Q10",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 2,
+            "teaching_point_id": "SWP-111-M2-T5",
+            "question": "In reflexive thematic analysis, what can a difference between analysts usefully contribute?",
+            "options": [
+              {
+                "text": "Proof that all codes must become objective counts",
+                "correct": false
+              },
+              {
+                "text": "A reason to discard reflexive notes",
+                "correct": false
+              },
+              {
+                "text": "A guarantee of measurement reliability",
+                "correct": false
+              },
+              {
+                "text": "A discussion of how interpretations were formed",
+                "correct": true
+              }
+            ],
+            "rationale": "The method values engagement and reflexivity about interpretation."
+          },
+          {
+            "id": "SWP-111-Q11",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 3,
+            "teaching_point_id": "SWP-111-M3-T1",
+            "question": "What lets a reader judge whether a study’s thematic analysis fits its aims?",
+            "options": [
+              {
+                "text": "A clear account of the analytic approach and researchers’ role",
+                "correct": true
+              },
+              {
+                "text": "A polished theme chart without methods",
+                "correct": false
+              },
+              {
+                "text": "A single quotation presented without context",
+                "correct": false
+              },
+              {
+                "text": "An assertion that all interviews were identical",
+                "correct": false
+              }
+            ],
+            "rationale": "Detailed methodological reporting allows appraisal."
+          },
+          {
+            "id": "SWP-111-Q12",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 3,
+            "teaching_point_id": "SWP-111-M3-T2",
+            "question": "Ten of twelve interviewees mention delays. Which statement stays within the evidence?",
+            "options": [
+              {
+                "text": "Most residents in the state face the same delay",
+                "correct": false
+              },
+              {
+                "text": "Ten of the twelve interviewees mentioned delays",
+                "correct": true
+              },
+              {
+                "text": "The sample proves the delay’s cause",
+                "correct": false
+              },
+              {
+                "text": "Eighty-three percent of all service users were delayed",
+                "correct": false
+              }
+            ],
+            "rationale": "The denominator is the interview sample."
+          },
+          {
+            "id": "SWP-111-Q13",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 3,
+            "teaching_point_id": "SWP-111-M3-T3",
+            "question": "Which detail helps another agency judge whether a booking theme may apply locally?",
+            "options": [
+              {
+                "text": "The report’s word count",
+                "correct": false
+              },
+              {
+                "text": "Whether the logo uses the same typeface",
+                "correct": false
+              },
+              {
+                "text": "Whether people have private access to phones and appointments",
+                "correct": true
+              },
+              {
+                "text": "The number of draft file exports",
+                "correct": false
+              }
+            ],
+            "rationale": "Relevant service and access conditions matter for transfer."
+          },
+          {
+            "id": "SWP-111-Q14",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 3,
+            "teaching_point_id": "SWP-111-M3-T4",
+            "question": "A quote omits names but includes a unique profession and location. What is the next step?",
+            "options": [
+              {
+                "text": "Publish because names are absent",
+                "correct": false
+              },
+              {
+                "text": "Publish the contact list alongside it",
+                "correct": false
+              },
+              {
+                "text": "Assume all readers lack local knowledge",
+                "correct": false
+              },
+              {
+                "text": "Assess whether combined details could identify the person and adapt or withhold the quote",
+                "correct": true
+              }
+            ],
+            "rationale": "Contextual combinations can disclose an identity."
+          },
+          {
+            "id": "SWP-111-Q15",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 3,
+            "teaching_point_id": "SWP-111-M3-T5",
+            "question": "What belongs in the restricted qualitative audit trail?",
+            "options": [
+              {
+                "text": "Theme revisions, rationale and the disclosure decision",
+                "correct": true
+              },
+              {
+                "text": "An unprotected public identity key",
+                "correct": false
+              },
+              {
+                "text": "Only the final slide titles",
+                "correct": false
+              },
+              {
+                "text": "An overwritten file with no versions",
+                "correct": false
+              }
+            ],
+            "rationale": "A protected trail preserves analytic and disclosure reasoning."
+          }
+        ]
+      }
+    },
+    {
+      "code": "SWP-112",
+      "title": "Quantitative Methods, Statistics and Interpretation",
+      "slug": "quantitative-methods-statistics-and-interpretation",
+      "cover_title": "Quantitative Methods,\nStatistics and\nInterpretation",
+      "school_code": "RDS",
+      "school_name": "School of Research Methods and Data for Social Impact",
+      "school_display": "Research Methods\nand Data for Social Impact",
+      "estimated_minutes": 180,
+      "audience": "Social work learners and practitioners developing research, evaluation and evidence-use skills.",
+      "study_guidance": "Use only the fictional classroom records. In practice secure the applicable ethics and governance approvals before collecting, linking or disclosing identifiable records. Complete the activity before comparing your reasoning with the feedback.",
+      "practice_safety_note": "Use only the fictional classroom records. In practice secure the applicable ethics and governance approvals before collecting, linking or disclosing identifiable records.",
+      "outcome": "Calculate and interpret descriptive measures and effect estimates from synthetic service data.",
+      "modules": [
+        {
+          "order": 1,
+          "title": "Define variables and inspect data quality",
+          "outcome": "Specify administrative variables, identify coverage problems and compute valid proportions.",
+          "paragraphs": [
+            "Build a data dictionary before calculating results for the fictional Naro Access Network. For each field define its unit, source, time window, accepted values and meaning when blank. An appointment date can help compute waiting time. A missed referral may mean the system recorded a no-show, the service never had capacity or a record could not be joined. Those situations require different action. [S103]",
+            "For a proportion, count qualifying units in the numerator and eligible observed units in the denominator. Report the counts as well as the percentage. If 18 of 30 people with known follow-up completed a referral, 18 divided by 30 is 60 percent among known cases. If 10 additional referred people lack follow-up, the overall rate remains uncertain. Label the denominator and missing count.",
+            "Distinguish duplicates from valid repeated events. A repeated programme identifier can mean the same person attended two sessions. Count distinct people for reach and retain session records for workload. Track the linkage rule, repeated observations and unresolved identifiers. A change in the case-management software may change what counts as a completed referral without changing the underlying service. [S103]",
+            "Design missingness checks around plausible causes. If people with unreliable phones are less likely to be reached, a complete-case summary may misrepresent access. Compare known characteristics of observed and unobserved cases without exposing small cells. Do not recode missing as failure unless the measure and collection process support that rule. Show alternative assumptions where readers need a range. [R105] [S105]",
+            "Consider how cases enter the dataset. Probability sampling with adequate coverage supports a different inference than a link circulated to service users. A large convenience sample can be analysed descriptively, with clear sampling limits. Keep a record of data checks and invite an independent reviewer to reproduce one calculation from the dictionary and synthetic file. [S103]"
+          ],
+          "example": "Fictional case: Of 40 referred people, 18 completed a referral, 12 did not complete and 10 have unknown follow-up.",
+          "activity": "Calculate the observed-case completion rate. Report all counts and state the effect of unresolved follow-up.",
+          "feedback": "The observed rate is 18 of 30, or 60 percent. Overall completion could range from 45 to 70 percent under the two extreme scenarios for missing outcomes.",
+          "sources": [
+            "R105",
+            "S103",
+            "S105"
+          ]
+        },
+        {
+          "order": 2,
+          "title": "Summarise distributions and compare groups",
+          "outcome": "Choose suitable summaries and distinguish percentage points from relative differences.",
+          "paragraphs": [
+            "Start by understanding the distribution of a quantity, not just its average. If synthetic waiting times are 2, 3, 4, 4 and 22 days, the median is 4 and the mean is 7. The longest wait affects the mean more strongly. Report a useful spread measure, show the distribution where possible and explain which aspect matters to users. The long wait may warrant service follow-up even when typical waits are short. [S103]",
+            "For binary outcomes, compare risks using counts and denominators. If 24 of 40 users complete a referral at Site A and 18 of 40 at Site B, the observed risks are 60 and 45 percent. The absolute difference is 15 percentage points. The risk ratio is 0.60 divided by 0.45, about 1.33. The relative difference is about 33 percent compared with B. These expressions serve different communication purposes. [R105]",
+            "Check who is compared. One site may take more complex cases or have different transport options. An unadjusted difference can reflect who enters as well as what staff do. Examine meaningful strata and their counts, pre-existing risks and measuring practice before interpreting group differences. A pooled rate can mask subgroup patterns if the groups have different mixes.",
+            "Use accessible graphics. A bar chart for proportions should generally start at zero. Use direct labels where space permits, provide units and annotate large or sparse differences, and give a short text alternative. Avoid using colour alone to communicate which series a reader should follow. Show percentages alongside counts where small denominators could exaggerate apparent trends. [S103]",
+            "Create a reproducible worksheet with frozen input, cell formulas and notes. Test a boundary case, such as no eligible records. Mark that rate as undefined. Protect cells that would expose individuals when shared. Report the version of the data used and the question each number answers. [S105] [S103]"
+          ],
+          "example": "Fictional case: Site A reports 24 of 40 completions. Site B reports 18 of 40. Sites serve different client mixes.",
+          "activity": "Calculate the two risks, percentage-point difference and risk ratio. Draft a descriptive chart caption.",
+          "feedback": "Report 60 versus 45 percent, a 15-point gap and a risk ratio near 1.33. Name the observed samples and avoid interpreting the difference as site effectiveness.",
+          "sources": [
+            "R105",
+            "S103",
+            "S105"
+          ]
+        },
+        {
+          "order": 3,
+          "title": "Interpret estimates and uncertainty",
+          "outcome": "Explain confidence intervals, practical importance and the limits of adjusted associations.",
+          "paragraphs": [
+            "An estimate summarises what a dataset suggests under a design and analysis. A confidence interval describes the precision of an estimation procedure. Across repeated samples under the model, a correctly constructed 95 percent interval procedure would include the fixed value about 95 percent of the time. A single realised interval is best discussed as a range of values relatively compatible with the data and assumptions. [R105]",
+            "Suppose a synthetic pilot estimates a 10 percentage-point increase in completion, with a 95 percent interval from negative 2 to positive 22 points. The interval includes no difference and increases a manager might consider meaningful. The honest decision statement recognises both possibilities, the studied population and the assumptions. A binary threshold cannot reveal which practical improvements remain plausible. [R105]",
+            "A p value is the probability, under the specified hypothesis and model assumptions, of a test statistic at least as extreme as the one observed, using the chosen test. It is not the probability that the hypothesis is true. A small p value need not mean an important effect. A large value does not establish equivalence. A planned meaningful difference and an interval are useful for interpreting decisions. [R105]",
+            "In regression, name the outcome, model, comparison, adjustment variables and missing-data handling. An adjusted estimate addresses measured covariates as represented in the analysis. It may still reflect unmeasured confounding, poor measurement or unsuitable model assumptions. For clustered participants, standard errors need to reflect relevant dependence. Consider alternative specifications and report how the result changes. [R103] [R105]",
+            "Write a result with estimate, uncertainty, population, period and an appropriate claim verb. Separate planned analyses from exploratory subsets. Record analysis changes and explain what evidence would resolve the material uncertainty. Communicate with the people affected before setting a threshold for action, especially when the average effect could conceal uneven access. [S108] [S104]"
+          ],
+          "example": "Fictional case: A pilot estimates a 10-point increase in completion, with a 95 percent interval from negative 2 to positive 22 points.",
+          "activity": "Write two sentences for a service manager. Explain the estimate, uncertainty and a reasonable next evidence step.",
+          "feedback": "Report the estimate and range in points, flag that the data remain compatible with no effect and a meaningful gain, and name the follow-up or design needed.",
+          "sources": [
+            "R103",
+            "R105",
+            "S104",
+            "S108"
+          ]
+        }
+      ],
+      "assessment": {
+        "status": "draft_for_review",
+        "assessment_id": null,
+        "version": "0.1.0",
+        "course_code": "SWP-112",
+        "course_slug": "quantitative-methods-statistics-and-interpretation",
+        "title": "Quantitative Methods, Statistics and Interpretation",
+        "proposed_pass_percent": 70,
+        "minimum_correct": 11,
+        "source_hash_encoding": "canonical-json-sorted-keys-utf8",
+        "authoring_source_sha256": "39c169314251b985911b4fcc9fcb935a319f3e2c2a220be4336273778cd0831d",
+        "catalogue_sha256": "16d73125487383cb8c5b144f38b6dd44211e600bc514d1d4a65324cf570afd7c",
+        "modules": [
+          {
+            "order": 1,
+            "title": "Define variables and inspect data quality",
+            "outcome": "Specify administrative variables, identify coverage problems and compute valid proportions.",
+            "teaching_points": [
+              {
+                "id": "SWP-112-M1-T1",
+                "text": "Set a data dictionary."
+              },
+              {
+                "id": "SWP-112-M1-T2",
+                "text": "Choose a denominator."
+              },
+              {
+                "id": "SWP-112-M1-T3",
+                "text": "Keep people and visits distinct."
+              },
+              {
+                "id": "SWP-112-M1-T4",
+                "text": "Interrogate missingness."
+              },
+              {
+                "id": "SWP-112-M1-T5",
+                "text": "Name sampling limitations."
+              }
+            ]
+          },
+          {
+            "order": 2,
+            "title": "Summarise distributions and compare groups",
+            "outcome": "Choose suitable summaries and distinguish percentage points from relative differences.",
+            "teaching_points": [
+              {
+                "id": "SWP-112-M2-T1",
+                "text": "Match centre to distribution."
+              },
+              {
+                "id": "SWP-112-M2-T2",
+                "text": "Calculate absolute difference."
+              },
+              {
+                "id": "SWP-112-M2-T3",
+                "text": "Calculate relative comparison."
+              },
+              {
+                "id": "SWP-112-M2-T4",
+                "text": "Check group comparability."
+              },
+              {
+                "id": "SWP-112-M2-T5",
+                "text": "Handle zero denominators."
+              }
+            ]
+          },
+          {
+            "order": 3,
+            "title": "Interpret estimates and uncertainty",
+            "outcome": "Explain confidence intervals, practical importance and the limits of adjusted associations.",
+            "teaching_points": [
+              {
+                "id": "SWP-112-M3-T1",
+                "text": "Describe interval coverage."
+              },
+              {
+                "id": "SWP-112-M3-T2",
+                "text": "Read estimate and interval."
+              },
+              {
+                "id": "SWP-112-M3-T3",
+                "text": "Interpret a p value carefully."
+              },
+              {
+                "id": "SWP-112-M3-T4",
+                "text": "Bound adjusted associations."
+              },
+              {
+                "id": "SWP-112-M3-T5",
+                "text": "Label exploratory findings."
+              }
+            ]
+          }
+        ],
+        "questions": [
+          {
+            "id": "SWP-112-Q01",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 1,
+            "teaching_point_id": "SWP-112-M1-T1",
+            "question": "What should accompany a variable named completed_referral in a data dictionary?",
+            "options": [
+              {
+                "text": "Only the name of its author",
+                "correct": false
+              },
+              {
+                "text": "Its location in a coloured workbook",
+                "correct": false
+              },
+              {
+                "text": "A qualifying event, unit, time window and missing-value rule",
+                "correct": true
+              },
+              {
+                "text": "A presumed value for every blank entry",
+                "correct": false
+              }
+            ],
+            "rationale": "A definition gives the variable a reproducible meaning."
+          },
+          {
+            "id": "SWP-112-Q02",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 1,
+            "teaching_point_id": "SWP-112-M1-T2",
+            "question": "Eighteen of 30 referrals with known results were completed and ten results were unavailable. What is the observed-case rate?",
+            "options": [
+              {
+                "text": "45 percent",
+                "correct": false
+              },
+              {
+                "text": "70 percent",
+                "correct": false
+              },
+              {
+                "text": "75 percent",
+                "correct": false
+              },
+              {
+                "text": "60 percent",
+                "correct": true
+              }
+            ],
+            "rationale": "Divide 18 by 30 for observed cases."
+          },
+          {
+            "id": "SWP-112-Q03",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 1,
+            "teaching_point_id": "SWP-112-M1-T3",
+            "question": "Three visits share an identifier that is verified to belong to one person. How should a reach count record them?",
+            "options": [
+              {
+                "text": "One unique person",
+                "correct": true
+              },
+              {
+                "text": "Three people",
+                "correct": false
+              },
+              {
+                "text": "No people because the ID repeated",
+                "correct": false
+              },
+              {
+                "text": "Two unique people",
+                "correct": false
+              }
+            ],
+            "rationale": "Reach counts unique people while workload can count visits."
+          },
+          {
+            "id": "SWP-112-Q04",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 1,
+            "teaching_point_id": "SWP-112-M1-T4",
+            "question": "Which observation raises concern that complete cases overstate referral access?",
+            "options": [
+              {
+                "text": "Records are sorted in date order",
+                "correct": false
+              },
+              {
+                "text": "Follow-up is missing more often for clients with unreliable phones",
+                "correct": true
+              },
+              {
+                "text": "Every row has an internal key",
+                "correct": false
+              },
+              {
+                "text": "The spreadsheet displays dates in ISO format",
+                "correct": false
+              }
+            ],
+            "rationale": "A cause of non-observation related to access can bias the observed rate."
+          },
+          {
+            "id": "SWP-112-Q05",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 1,
+            "teaching_point_id": "SWP-112-M1-T5",
+            "question": "What can a large opt-in web form safely summarise on its own?",
+            "options": [
+              {
+                "text": "A guaranteed unbiased town-wide rate",
+                "correct": false
+              },
+              {
+                "text": "The result of random assignment",
+                "correct": false
+              },
+              {
+                "text": "Responses among the people who completed it",
+                "correct": true
+              },
+              {
+                "text": "Coverage of households without internet",
+                "correct": false
+              }
+            ],
+            "rationale": "Sample size cannot supply a probability design or fix coverage."
+          },
+          {
+            "id": "SWP-112-Q06",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 2,
+            "teaching_point_id": "SWP-112-M2-T1",
+            "question": "For the ordered waiting times 2, 3, 4, 4 and 22 days, what is the median?",
+            "options": [
+              {
+                "text": "7 days",
+                "correct": false
+              },
+              {
+                "text": "22 days",
+                "correct": false
+              },
+              {
+                "text": "5 days",
+                "correct": false
+              },
+              {
+                "text": "4 days",
+                "correct": true
+              }
+            ],
+            "rationale": "The third value is the midpoint of five observations."
+          },
+          {
+            "id": "SWP-112-Q07",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 2,
+            "teaching_point_id": "SWP-112-M2-T2",
+            "question": "How should a change from 45 percent to 60 percent be stated in absolute terms?",
+            "options": [
+              {
+                "text": "15 percentage points",
+                "correct": true
+              },
+              {
+                "text": "15 percent relative",
+                "correct": false
+              },
+              {
+                "text": "33 percentage points",
+                "correct": false
+              },
+              {
+                "text": "1.33 percentage points",
+                "correct": false
+              }
+            ],
+            "rationale": "Subtract the two proportions and express the gap in points."
+          },
+          {
+            "id": "SWP-112-Q08",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 2,
+            "teaching_point_id": "SWP-112-M2-T3",
+            "question": "What is Site A’s risk ratio relative to Site B if their risks are 0.60 and 0.45?",
+            "options": [
+              {
+                "text": "0.15",
+                "correct": false
+              },
+              {
+                "text": "About 1.33",
+                "correct": true
+              },
+              {
+                "text": "About 0.33",
+                "correct": false
+              },
+              {
+                "text": "1.60",
+                "correct": false
+              }
+            ],
+            "rationale": "Divide A’s risk by B’s risk."
+          },
+          {
+            "id": "SWP-112-Q09",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 2,
+            "teaching_point_id": "SWP-112-M2-T4",
+            "question": "What does comparing sites with different case mixes require before judging performance?",
+            "options": [
+              {
+                "text": "Assume both sites receive interchangeable cases",
+                "correct": false
+              },
+              {
+                "text": "Strip case descriptions from the statistical plan",
+                "correct": false
+              },
+              {
+                "text": "Check relevant baseline differences and outcomes within defensible strata",
+                "correct": true
+              },
+              {
+                "text": "Conclude that every subgroup shares the overall gap",
+                "correct": false
+              }
+            ],
+            "rationale": "Different baseline mixes can affect pooled rates."
+          },
+          {
+            "id": "SWP-112-Q10",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 2,
+            "teaching_point_id": "SWP-112-M2-T5",
+            "question": "An outreach team has zero eligible referrals this week. How should its completion proportion be recorded?",
+            "options": [
+              {
+                "text": "Zero percent with proven poor service",
+                "correct": false
+              },
+              {
+                "text": "One hundred percent by convention",
+                "correct": false
+              },
+              {
+                "text": "The average rate of other teams",
+                "correct": false
+              },
+              {
+                "text": "Undefined for that week",
+                "correct": true
+              }
+            ],
+            "rationale": "A proportion has no defined value when its denominator is zero."
+          },
+          {
+            "id": "SWP-112-Q11",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 3,
+            "teaching_point_id": "SWP-112-M3-T1",
+            "question": "What does 95 percent refer to in the repeated-sampling definition of a confidence interval?",
+            "options": [
+              {
+                "text": "Long-run coverage of the interval procedure under its assumptions",
+                "correct": true
+              },
+              {
+                "text": "The proportion of people helped by the programme",
+                "correct": false
+              },
+              {
+                "text": "The probability the model is factually correct",
+                "correct": false
+              },
+              {
+                "text": "The fraction of this sample in the interval",
+                "correct": false
+              }
+            ],
+            "rationale": "Coverage describes the procedure under repeated sampling."
+          },
+          {
+            "id": "SWP-112-Q12",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 3,
+            "teaching_point_id": "SWP-112-M3-T2",
+            "question": "What is supported by an estimated 10-point gain with an interval from negative 2 to positive 22 points?",
+            "options": [
+              {
+                "text": "A precise gain of exactly ten points is established",
+                "correct": false
+              },
+              {
+                "text": "No gain and meaningful gains remain compatible with the analysis",
+                "correct": true
+              },
+              {
+                "text": "The study proves no gain is possible",
+                "correct": false
+              },
+              {
+                "text": "Exactly 95 percent of participants improved",
+                "correct": false
+              }
+            ],
+            "rationale": "The interval expresses uncertainty around a point estimate."
+          },
+          {
+            "id": "SWP-112-Q13",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 3,
+            "teaching_point_id": "SWP-112-M3-T3",
+            "question": "What does a small p value alone fail to establish?",
+            "options": [
+              {
+                "text": "That a specified testing method was used",
+                "correct": false
+              },
+              {
+                "text": "That a test statistic can be computed",
+                "correct": false
+              },
+              {
+                "text": "The practical importance of the estimated effect",
+                "correct": true
+              },
+              {
+                "text": "That a model supplied a reference distribution",
+                "correct": false
+              }
+            ],
+            "rationale": "The practical magnitude must be assessed directly."
+          },
+          {
+            "id": "SWP-112-Q14",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 3,
+            "teaching_point_id": "SWP-112-M3-T4",
+            "question": "Why can a regression adjusted for measured age and travel distance remain biased?",
+            "options": [
+              {
+                "text": "Adjustment guarantees random allocation",
+                "correct": false
+              },
+              {
+                "text": "More covariates always eliminate selection bias",
+                "correct": false
+              },
+              {
+                "text": "Regression automatically represents all nonrespondents",
+                "correct": false
+              },
+              {
+                "text": "Unmeasured conditions can still affect both offer and outcome",
+                "correct": true
+              }
+            ],
+            "rationale": "Model adjustment is limited by measurement and design assumptions."
+          },
+          {
+            "id": "SWP-112-Q15",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 3,
+            "teaching_point_id": "SWP-112-M3-T5",
+            "question": "A subgroup was chosen after examining results. How should its estimate be presented?",
+            "options": [
+              {
+                "text": "As exploratory with the selection clearly disclosed",
+                "correct": true
+              },
+              {
+                "text": "As the original primary result",
+                "correct": false
+              },
+              {
+                "text": "As independently confirmed evidence",
+                "correct": false
+              },
+              {
+                "text": "As the only result worth reporting",
+                "correct": false
+              }
+            ],
+            "rationale": "Post hoc choice alters interpretation and needs transparency."
+          }
+        ]
+      }
+    },
+    {
+      "code": "SWP-113",
+      "title": "Mixed Methods and Ethical Data Collection",
+      "slug": "mixed-methods-and-ethical-data-collection",
+      "cover_title": "Mixed Methods and\nEthical Data\nCollection",
+      "school_code": "RDS",
+      "school_name": "School of Research Methods and Data for Social Impact",
+      "school_display": "Research Methods\nand Data for Social Impact",
+      "estimated_minutes": 180,
+      "audience": "Social work learners and practitioners developing research, evaluation and evidence-use skills.",
+      "study_guidance": "Use only the fictional classroom records. In practice secure the applicable ethics and governance approvals before collecting, linking or disclosing identifiable records. Complete the activity before comparing your reasoning with the feedback.",
+      "practice_safety_note": "Use only the fictional classroom records. In practice secure the applicable ethics and governance approvals before collecting, linking or disclosing identifiable records.",
+      "outcome": "Select an integrated design, pilot accessible collection tools and interpret convergent and divergent findings.",
+      "modules": [
+        {
+          "order": 1,
+          "title": "Design how the methods will connect",
+          "outcome": "Choose and justify a mixed-methods design with a defined integration point.",
+          "paragraphs": [
+            "A mixed-methods design combines quantitative and qualitative evidence in response to a question that benefits from both. At the fictional Naro Access Network, a record review finds fewer completed referrals at one site. The counts show a pattern among recorded cases. Interviews may explain what happens during attempted contacts and whether the way the sites log completions differs. [R106]",
+            "In an explanatory sequential design, quantitative findings help select the qualitative enquiry. Choose interview invitations or prompts that illuminate a pattern, such as unexpectedly low completion at a location. In an exploratory sequential design, initial qualitative findings inform later measures, implementation or sampling. An interview about phone sharing might lead the team to develop and test a survey item about safe access. [R106]",
+            "A convergent design brings separately generated strands together for comparison within the same study period, when that timing fits the question. State what will be compared and which unit or period makes the comparison valid. If interview participants are not the same people as those in a register, integration may be at site level. Avoid attributing a person’s outcome to another person’s account.",
+            "Describe how the strands connect. Connecting can use one strand to inform which units enter another. Building can develop a collection tool from early findings. Merging can compare results in a joint display. Embedding can situate a qualitative enquiry within a wider trial or evaluation to study implementation. Plan how the integration advances a decision. [R106] [S103]",
+            "Write the purpose of each strand, timing, participants, contact choices, integration point and expected output. Simpler single-method designs are adequate for questions that only need one form of evidence. A new programme should check the time, privacy implications and staff skills of a proposed mixed design with its community advisers before beginning. [S104] [R106]"
+          ],
+          "example": "Fictional case: Monthly records reveal a completion gap. The team can recruit people who encountered different booking outcomes.",
+          "activity": "Select a sequential design and name what the first strand will guide in the second.",
+          "feedback": "Use an explanatory sequence if the counts lead to purposeful follow-up. Define the subgroup and interview questions that can help explain the gap.",
+          "sources": [
+            "R106",
+            "S103",
+            "S104"
+          ]
+        },
+        {
+          "order": 2,
+          "title": "Pilot accessible and ethical tools",
+          "outcome": "Pilot interview and survey tools for comprehension, access, consent and data quality.",
+          "paragraphs": [
+            "Plan collection fields around a specific research purpose. Ask only questions the decision needs. Define who is eligible, which form applies and how voluntary participation will work. For each field identify why it is useful, who may see it and when it will be deleted or further protected. This protects privacy and makes the tool easier to complete. [S104] [S105]",
+            "Survey piloting tests wording, sequence, accessible formats and recording. A cognitive interview can ask participants to explain a question in their own words or describe how they selected an answer. Test whether the translated and original versions convey the intended meaning. Record when a category does not fit someone’s experience, when a question refers to an unclear period or when a skip pattern sends a user to the wrong item.",
+            "Offer alternative modes with attention to comparability. A self-completed survey can reduce interviewer influence for some questions. An assisted interview may be more accessible, and a private setting still matters. Record the mode and test whether different modes seem to produce systematic differences. Provide a safe decline option, and separate service access from decisions about taking part. [S104]",
+            "Check the participant information and consent process in the pilot. Explain research purpose, risks, voluntary choices, safe withdrawal arrangements, how findings will be shared and limits to confidentiality. Use accessible communication and check understanding without pressuring agreement. The data controller should confirm the applicable lawful basis and safeguards for collection and linkage. [S105] [S106]",
+            "Use synthetic data to test offline collection, validation, duplicate handling and exports before accepting participant data. Assign roles and document changes. If pilot feedback changes a scale or eligibility, date the revision and decide whether early responses are comparable. A collection log should record instrument version, supported modes, quality problems and how the team acted on them. [S103] [S108]"
+          ],
+          "example": "Fictional case: An online item asks about accessible appointments, but respondents interpret the term as wheelchair access, price or travel time.",
+          "activity": "Draft a pilot that separates these meanings and tests comprehension, privacy and an accessible alternative.",
+          "feedback": "Specify each dimension, use participant paraphrasing, offer an appropriate private alternative and document version changes and unresolved differences.",
+          "sources": [
+            "S103",
+            "S104",
+            "S105",
+            "S106",
+            "S108"
+          ]
+        },
+        {
+          "order": 3,
+          "title": "Integrate findings without forcing agreement",
+          "outcome": "Create a joint display and write a finding that addresses divergence and data boundaries.",
+          "paragraphs": [
+            "Integration links what the strands show. A joint display can place the same question, site or period in rows and the quantitative finding, qualitative finding, interpretation and action in columns. Prepare each strand’s result and limitation before merging. Name the integration level and the period. A good display lets readers see how an inference depends on both strands. [R106]",
+            "Agreement occurs when strands support a similar interpretation. Complementarity adds detail to a pattern. Divergence occurs when results create tension or point towards different explanations. A conflict may follow differences in participants, dates, definitions or the setting itself. Check these before choosing a narrative and preserve unresolved disagreement in the report. [R106]",
+            "Imagine 78 percent of referred people have an administrative appointment marked complete, yet several interviewees report that they received only an automated acknowledgement. The records may measure a system event and the interviews may describe the experience after it. Review a disclosure-safe sample of the workflow and clarify the variable. Treat this as a discrepancy to investigate. [S103] [R106]",
+            "Assess the quality of each strand on its own terms. An incomplete register with unclear coverage cannot become representative because interviews offer a plausible explanation. A small purposive sample supplies situated accounts rather than an estimate of prevalence. The IJSDS waterfront study helps surface local questions about barriers without supplying the distribution of outcomes for Naro. [R107]",
+            "Create a brief with a documented integrated claim, credible alternative explanation and next verification step. Involve people affected in interpreting potential consequences. Where quoting or linking poses disclosure risk, use protected access or appropriate summaries and explain what the restriction means. Leave the reader enough about the methods to assess the strength of the practical recommendation. [S104] [S105]"
+          ],
+          "example": "Fictional case: Records show 78 percent complete. Interviewees describe automated acknowledgements and unresolved referrals.",
+          "activity": "Draft one joint-display row with both findings, a candidate explanation, uncertainty and a verification action.",
+          "feedback": "Check how the system defines complete, verify the next service stage and keep the two findings visible while confirming the discrepancy.",
+          "sources": [
+            "R106",
+            "R107",
+            "S103",
+            "S104",
+            "S105"
+          ]
+        }
+      ],
+      "assessment": {
+        "status": "draft_for_review",
+        "assessment_id": null,
+        "version": "0.1.0",
+        "course_code": "SWP-113",
+        "course_slug": "mixed-methods-and-ethical-data-collection",
+        "title": "Mixed Methods and Ethical Data Collection",
+        "proposed_pass_percent": 70,
+        "minimum_correct": 11,
+        "source_hash_encoding": "canonical-json-sorted-keys-utf8",
+        "authoring_source_sha256": "bc128688c1492c32096aa3b649f08bea12f3cb553ec03b6eddeaa441e86f575a",
+        "catalogue_sha256": "cb9d601ba8cb486ac683e669472e73bde4326f066b2e06054636d8b46f15d030",
+        "modules": [
+          {
+            "order": 1,
+            "title": "Design how the methods will connect",
+            "outcome": "Choose and justify a mixed-methods design with a defined integration point.",
+            "teaching_points": [
+              {
+                "id": "SWP-113-M1-T1",
+                "text": "Justify integration."
+              },
+              {
+                "id": "SWP-113-M1-T2",
+                "text": "Choose explanatory sequence."
+              },
+              {
+                "id": "SWP-113-M1-T3",
+                "text": "Choose exploratory sequence."
+              },
+              {
+                "id": "SWP-113-M1-T4",
+                "text": "Align the unit."
+              },
+              {
+                "id": "SWP-113-M1-T5",
+                "text": "Name the point of integration."
+              }
+            ]
+          },
+          {
+            "order": 2,
+            "title": "Pilot accessible and ethical tools",
+            "outcome": "Pilot interview and survey tools for comprehension, access, consent and data quality.",
+            "teaching_points": [
+              {
+                "id": "SWP-113-M2-T1",
+                "text": "Collect purposefully."
+              },
+              {
+                "id": "SWP-113-M2-T2",
+                "text": "Test comprehension."
+              },
+              {
+                "id": "SWP-113-M2-T3",
+                "text": "Check mode effects."
+              },
+              {
+                "id": "SWP-113-M2-T4",
+                "text": "Support informed participation."
+              },
+              {
+                "id": "SWP-113-M2-T5",
+                "text": "Version meaningful changes."
+              }
+            ]
+          },
+          {
+            "order": 3,
+            "title": "Integrate findings without forcing agreement",
+            "outcome": "Create a joint display and write a finding that addresses divergence and data boundaries.",
+            "teaching_points": [
+              {
+                "id": "SWP-113-M3-T1",
+                "text": "Use a joint display."
+              },
+              {
+                "id": "SWP-113-M3-T2",
+                "text": "Name divergence."
+              },
+              {
+                "id": "SWP-113-M3-T3",
+                "text": "Compare the definitions."
+              },
+              {
+                "id": "SWP-113-M3-T4",
+                "text": "Keep inference boundaries."
+              },
+              {
+                "id": "SWP-113-M3-T5",
+                "text": "Set a verification action."
+              }
+            ]
+          }
+        ],
+        "questions": [
+          {
+            "id": "SWP-113-Q01",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 1,
+            "teaching_point_id": "SWP-113-M1-T1",
+            "question": "When is a mixed-methods design warranted for studying a referral gap?",
+            "options": [
+              {
+                "text": "Whenever there is space for a larger budget",
+                "correct": false
+              },
+              {
+                "text": "Whenever charts and quotations can fill more pages",
+                "correct": false
+              },
+              {
+                "text": "When the size of the gap and the process behind it both matter to the decision",
+                "correct": true
+              },
+              {
+                "text": "Whenever interviews and records can stay in separate reports",
+                "correct": false
+              }
+            ],
+            "rationale": "The decision benefits from evidence on patterns and processes considered together."
+          },
+          {
+            "id": "SWP-113-Q02",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 1,
+            "teaching_point_id": "SWP-113-M1-T2",
+            "question": "Booking records identify an unexpected gap before interviews are sampled. What design does this resemble?",
+            "options": [
+              {
+                "text": "Exploratory sequential",
+                "correct": false
+              },
+              {
+                "text": "A one-time descriptive tally",
+                "correct": false
+              },
+              {
+                "text": "An interview-only case report",
+                "correct": false
+              },
+              {
+                "text": "Explanatory sequential",
+                "correct": true
+              }
+            ],
+            "rationale": "The numeric pattern leads to qualitative enquiry."
+          },
+          {
+            "id": "SWP-113-Q03",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 1,
+            "teaching_point_id": "SWP-113-M1-T3",
+            "question": "Interviews develop concepts that become tested survey items. Which sequence is this?",
+            "options": [
+              {
+                "text": "Exploratory sequential",
+                "correct": true
+              },
+              {
+                "text": "Explanatory sequential",
+                "correct": false
+              },
+              {
+                "text": "A cross-sectional register census",
+                "correct": false
+              },
+              {
+                "text": "An isolated quality dashboard",
+                "correct": false
+              }
+            ],
+            "rationale": "The qualitative strand informs development of the later quantitative tool."
+          },
+          {
+            "id": "SWP-113-Q04",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 1,
+            "teaching_point_id": "SWP-113-M1-T4",
+            "question": "What should a team compare when register and interview samples cannot be linked at person level?",
+            "options": [
+              {
+                "text": "Each interviewee with an arbitrary clinical record",
+                "correct": false
+              },
+              {
+                "text": "Results at a defensibly shared level such as site and period",
+                "correct": true
+              },
+              {
+                "text": "Dates from different years as if simultaneous",
+                "correct": false
+              },
+              {
+                "text": "Identities guessed from account details",
+                "correct": false
+              }
+            ],
+            "rationale": "A shared level avoids unsupported person-level conclusions."
+          },
+          {
+            "id": "SWP-113-Q05",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 1,
+            "teaching_point_id": "SWP-113-M1-T5",
+            "question": "Preliminary response patterns are used to recruit interview participants. What is this integration move?",
+            "options": [
+              {
+                "text": "Calculating an average of both strands",
+                "correct": false
+              },
+              {
+                "text": "Comparing two unlinked publications",
+                "correct": false
+              },
+              {
+                "text": "Connecting one strand to the sampling of the other",
+                "correct": true
+              },
+              {
+                "text": "Changing the outcome definition after publication",
+                "correct": false
+              }
+            ],
+            "rationale": "The first strand informs who is invited into the next one."
+          },
+          {
+            "id": "SWP-113-Q06",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 2,
+            "teaching_point_id": "SWP-113-M2-T1",
+            "question": "What should a team do with an identifier that is unnecessary for the approved study purpose?",
+            "options": [
+              {
+                "text": "Collect it for possible future use",
+                "correct": false
+              },
+              {
+                "text": "Publish it in the survey example",
+                "correct": false
+              },
+              {
+                "text": "Copy it into all extracts by default",
+                "correct": false
+              },
+              {
+                "text": "Omit it from the research tool",
+                "correct": true
+              }
+            ],
+            "rationale": "Minimising collection reduces burden and disclosure risk."
+          },
+          {
+            "id": "SWP-113-Q07",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 2,
+            "teaching_point_id": "SWP-113-M2-T2",
+            "question": "Which prompt best tests how a participant understood a draft survey question?",
+            "options": [
+              {
+                "text": "Can you say what the question is asking in your own words?",
+                "correct": true
+              },
+              {
+                "text": "Would you say our question is excellent?",
+                "correct": false
+              },
+              {
+                "text": "Can you select the answer I expect?",
+                "correct": false
+              },
+              {
+                "text": "Can you skip this question without reading it?",
+                "correct": false
+              }
+            ],
+            "rationale": "A paraphrase gives evidence about interpretation."
+          },
+          {
+            "id": "SWP-113-Q08",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 2,
+            "teaching_point_id": "SWP-113-M2-T3",
+            "question": "What is useful when introducing assisted and self-completed versions of the same survey?",
+            "options": [
+              {
+                "text": "Treat both modes as automatically equivalent",
+                "correct": false
+              },
+              {
+                "text": "Track mode and check whether response patterns differ",
+                "correct": true
+              },
+              {
+                "text": "Exclude anyone who needs assistance",
+                "correct": false
+              },
+              {
+                "text": "Ask staff to conceal the mode of completion",
+                "correct": false
+              }
+            ],
+            "rationale": "Mode and interviewer effects can affect comparability."
+          },
+          {
+            "id": "SWP-113-Q09",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 2,
+            "teaching_point_id": "SWP-113-M2-T4",
+            "question": "How can a team verify that participants understand a voluntary research invitation?",
+            "options": [
+              {
+                "text": "Ask only for an immediate signature",
+                "correct": false
+              },
+              {
+                "text": "Silence questions to preserve survey standardisation",
+                "correct": false
+              },
+              {
+                "text": "Ask them to describe their choices and what happens if they decline",
+                "correct": true
+              },
+              {
+                "text": "Let the service worker decide for everyone",
+                "correct": false
+              }
+            ],
+            "rationale": "A respectful understanding check supports a genuine decision."
+          },
+          {
+            "id": "SWP-113-Q10",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 2,
+            "teaching_point_id": "SWP-113-M2-T5",
+            "question": "A pilot shows that an eligibility item was interpreted in two ways and the team revises it. What is needed?",
+            "options": [
+              {
+                "text": "Rewrite responses to fit the final wording",
+                "correct": false
+              },
+              {
+                "text": "Delete the development history",
+                "correct": false
+              },
+              {
+                "text": "Treat old and new fields as necessarily identical",
+                "correct": false
+              },
+              {
+                "text": "Document the version change and assess whether earlier responses are comparable",
+                "correct": true
+              }
+            ],
+            "rationale": "A revision can change what is measured."
+          },
+          {
+            "id": "SWP-113-Q11",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 3,
+            "teaching_point_id": "SWP-113-M3-T1",
+            "question": "Which row structure helps interpret an administrative rate beside relevant participant accounts?",
+            "options": [
+              {
+                "text": "Comparable unit, numeric finding, qualitative finding, inference and check",
+                "correct": true
+              },
+              {
+                "text": "Staff name, password, private account and unrestricted download link",
+                "correct": false
+              },
+              {
+                "text": "Reference count, page count, print date and invoice",
+                "correct": false
+              },
+              {
+                "text": "Number, headline, award and author biography",
+                "correct": false
+              }
+            ],
+            "rationale": "A joint display makes the relationship between evidence strands inspectable."
+          },
+          {
+            "id": "SWP-113-Q12",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 3,
+            "teaching_point_id": "SWP-113-M3-T2",
+            "question": "What does it mean when an administrative completion measure and participants’ reported service use disagree?",
+            "options": [
+              {
+                "text": "Both findings automatically cancel out",
+                "correct": false
+              },
+              {
+                "text": "The strands diverge and the source of the discrepancy requires enquiry",
+                "correct": true
+              },
+              {
+                "text": "The larger dataset must be correct",
+                "correct": false
+              },
+              {
+                "text": "The experiences are necessarily unrelated to the service",
+                "correct": false
+              }
+            ],
+            "rationale": "A discrepancy is informative and should be examined."
+          },
+          {
+            "id": "SWP-113-Q13",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 3,
+            "teaching_point_id": "SWP-113-M3-T3",
+            "question": "What is a sensible first check when counts say completed but clients say they only got a message?",
+            "options": [
+              {
+                "text": "Average client accounts and percentages",
+                "correct": false
+              },
+              {
+                "text": "Discard the accounts as soon as they conflict",
+                "correct": false
+              },
+              {
+                "text": "Determine whether the two strands refer to different service stages",
+                "correct": true
+              },
+              {
+                "text": "Set a higher completion target without checking definitions",
+                "correct": false
+              }
+            ],
+            "rationale": "The sources may describe different events."
+          },
+          {
+            "id": "SWP-113-Q14",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 3,
+            "teaching_point_id": "SWP-113-M3-T4",
+            "question": "Can a purposive interview sample make an incomplete register representative by agreeing with it?",
+            "options": [
+              {
+                "text": "Yes. Agreement replaces a sampling frame",
+                "correct": false
+              },
+              {
+                "text": "Yes. Interview depth always corrects undercoverage",
+                "correct": false
+              },
+              {
+                "text": "No. Interviews cannot inform any service decision",
+                "correct": false
+              },
+              {
+                "text": "No. Each strand retains its coverage and design limits",
+                "correct": true
+              }
+            ],
+            "rationale": "Integration adds insight while preserving design limitations."
+          },
+          {
+            "id": "SWP-113-Q15",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 3,
+            "teaching_point_id": "SWP-113-M3-T5",
+            "question": "What step can resolve a joint-display discrepancy about completed referrals?",
+            "options": [
+              {
+                "text": "Audit the event definition and confirm the subsequent service stage",
+                "correct": true
+              },
+              {
+                "text": "Remove the row from the display",
+                "correct": false
+              },
+              {
+                "text": "Keep only the result preferred by the funder",
+                "correct": false
+              },
+              {
+                "text": "Assume all administrative records measure outcomes",
+                "correct": false
+              }
+            ],
+            "rationale": "A targeted check tests the competing explanations."
+          }
+        ]
+      }
+    },
+    {
+      "code": "SWP-114",
+      "title": "Monitoring, Evaluation and Learning Systems",
+      "slug": "monitoring-evaluation-and-learning-systems",
+      "cover_title": "Monitoring,\nEvaluation and\nLearning Systems",
+      "school_code": "RDS",
+      "school_name": "School of Research Methods and Data for Social Impact",
+      "school_display": "Research Methods\nand Data for Social Impact",
+      "estimated_minutes": 180,
+      "audience": "Social work learners and practitioners developing research, evaluation and evidence-use skills.",
+      "study_guidance": "Use only the fictional classroom records. In practice secure the applicable ethics and governance approvals before collecting, linking or disclosing identifiable records. Complete the activity before comparing your reasoning with the feedback.",
+      "practice_safety_note": "Use only the fictional classroom records. In practice secure the applicable ethics and governance approvals before collecting, linking or disclosing identifiable records.",
+      "outcome": "Build an evaluation and learning plan with a theory of change, defined indicators and review decisions.",
+      "modules": [
+        {
+          "order": 1,
+          "title": "Build a testable theory of change",
+          "outcome": "Map how service activities could contribute to valued outcomes and state the assumptions to test.",
+          "paragraphs": [
+            "A theory of change makes the reasoning behind a programme visible. Begin with the problem and desired change as defined with people affected. The fictional Naro Access Network wants more referrals to lead to a useful advice session. Residents may value help before a deadline above the total number of booking messages. Ask who might face different barriers and how the programme could change them. [S103] [S104]",
+            "A programme logic model connects resources, activities, immediate products and expected outcomes. A coordinator and translation budget are inputs. Calling clients and arranging a private appointment are activities. The number of calls made is an output. Receiving advice in time to act is an outcome. State how the changes would happen and over what period. [S103]",
+            "For each link write an assumption. Reminders can help only if they reach the intended person through a safe channel. An appointment offer may improve access if seats, language support and transport are available. A causal chain can also have unwanted consequences. A reminder on a shared handset may reveal service use. Document this risk and test alternatives. [S104]",
+            "An evaluability check asks whether the programme's aims and mechanisms are coherent, the activities are stable enough, meaningful data can be collected safely and a decision maker will use the answer. Use OECD criteria selectively. An evaluation of whether the service meets emerging needs concerns relevance. Continuity of benefits can be examined as sustainability. Other criteria can be added when the decision warrants them. [S107]",
+            "Invite programme staff and affected groups to assess the proposed logic. Ask whom the current framing overlooks, when a link may fail and what would change the response. Record disagreement and changes as the programme develops. A theory of change is a documented starting point for inquiry. Evidence tests its assumptions over time. [S103] [S107]"
+          ],
+          "example": "Fictional case: A funder wants to report total reminders sent as the effect of a referral support programme.",
+          "activity": "Map one input, activity, output and outcome. Identify one mechanism, risk and test.",
+          "feedback": "Separate reminders delivered from timely advice received. Test whether recipients can safely respond and viable appointments are available.",
+          "sources": [
+            "S103",
+            "S104",
+            "S107"
+          ]
+        },
+        {
+          "order": 2,
+          "title": "Specify and quality-check indicators",
+          "outcome": "Define an indicator with transparent numerator, denominator, source, reporting cadence and checks.",
+          "paragraphs": [
+            "An indicator translates a service concept into an observable measure. Write a reference sheet with purpose, population, numerator, denominator, qualifying event, time window, data source, disaggregation, collection cadence and named owner. For timely completion, count unique eligible referrals completed within 30 days and divide by the eligible cohort with the observation opportunity defined in advance. [S103]",
+            "Use measures at each stage. Outputs might track contacts delivered and interpreters arranged. Outcomes might track timely advice and the usefulness of next steps. Add measures of missing follow-up and accessibility where they could affect interpretation. If the outcome is unknown, record that status and explain how it affects any reported proportion. [S103] [R105]",
+            "Record a baseline and target before reviewing change. The baseline should use comparable definitions and periods. A change from 12 completions out of 24 to 18 out of 36 is a higher count with the same rate. If the definition changes, compare only periods that can be recomputed consistently or show a clear break. A target informs a decision and is distinct from an observed result.",
+            "Test quality for completeness, accuracy, consistency and timeliness. Take a protected sample of source records and reproduce the qualifying event from the reference definition. Check whether sites record the same event and report any unresolved differences. Use an accessible feedback process for staff and clients to flag omissions. Document the correction and its date. [S103]",
+            "Disaggregate when it helps understand unequal access and disclosure risk can be controlled. Small cross-tabulations can identify people or lead to unstable estimates. Apply a context-specific disclosure review before release. Give decision makers useful summaries that preserve privacy. Avoid allowing a single target to create incentives to drop complicated referrals or redefine incomplete episodes. [S105] [S106]"
+          ],
+          "example": "Fictional case: Completions rise from 12 of 24 to 18 of 36. One site counts scheduled appointments and another counts advice delivered.",
+          "activity": "Write an indicator definition and decide whether the two rates justify a comparative claim.",
+          "feedback": "Both reported rates are 50 percent. Reconcile their event definitions and observation windows before comparison, then report the rate and its counts.",
+          "sources": [
+            "R105",
+            "S103",
+            "S105",
+            "S106"
+          ]
+        },
+        {
+          "order": 3,
+          "title": "Use evaluation findings in decisions",
+          "outcome": "Choose an evaluation design, examine alternative explanations and close a learning loop.",
+          "paragraphs": [
+            "Routine monitoring describes what is happening over time. A process evaluation asks how delivery worked or why it differed. An outcome evaluation examines whether valued changes occurred. When the decision requires attribution, choose a design that credibly addresses what would have happened otherwise. Other evaluation questions can be answered adequately with implementation records, purposeful accounts and interpretive comparisons. [S103] [R103]",
+            "Use a learning question and decision date. For instance, after three months of a pilot, managers want to decide whether to retain private callbacks. Define measures of safety, reach and completed advice beforehand. Identify people who may experience effects differently and specify how they will help interpret results. A late, inaccessible reporting process may fail even when data are substantial. [S103] [S104]",
+            "Check rival explanations. Suppose completion improves following callbacks while the programme also hires an interpreter and changes referral eligibility. Document both changes. A timing chart, a suitable comparison site and participant accounts can help test different mechanisms. A causal judgment needs a credible comparison and assumptions, whereas a contribution statement can be bounded to observed mechanisms and corroborating evidence. [R103] [R106]",
+            "Discuss evidence with affected groups, local partners and programme owners. Agree which changes can start with available evidence, which require verification and who can approve them. Pair every action with an owner, due date and observable check. If a recommendation is overruled, document the rationale and inform those who contributed where feasible. [S103] [S107]",
+            "Close the learning loop by checking whether the change was made and who benefited. Keep the record of methods, findings, decision, follow-up and accessible feedback. Review any harms, unintended effects or uneven reach. A dashboard can support this cycle, but learning requires deliberate follow-through and reuse of evidence when the programme changes again. [S103] [S107]"
+          ],
+          "example": "Fictional case: Callbacks start in the same month as expanded translation and a change in eligibility. Advice completions improve.",
+          "activity": "Choose a process question, one rival explanation and a review action with an owner and evidence check.",
+          "feedback": "Test how callbacks were used and whether translation and eligibility explain some changes. Record an owner to compare timeline and source records before attribution.",
+          "sources": [
+            "R103",
+            "R106",
+            "S103",
+            "S104",
+            "S107"
+          ]
+        }
+      ],
+      "assessment": {
+        "status": "draft_for_review",
+        "assessment_id": null,
+        "version": "0.1.0",
+        "course_code": "SWP-114",
+        "course_slug": "monitoring-evaluation-and-learning-systems",
+        "title": "Monitoring, Evaluation and Learning Systems",
+        "proposed_pass_percent": 70,
+        "minimum_correct": 11,
+        "source_hash_encoding": "canonical-json-sorted-keys-utf8",
+        "authoring_source_sha256": "f2adabf6837ce87f1de745c3dce16f3b2262bc020c09a9ffedd55a8ec8c4c463",
+        "catalogue_sha256": "3c66f5de9f9e82b888be46de392a41603a8e212a1b096198a8d7815b5ca7b3dc",
+        "modules": [
+          {
+            "order": 1,
+            "title": "Build a testable theory of change",
+            "outcome": "Map how service activities could contribute to valued outcomes and state the assumptions to test.",
+            "teaching_points": [
+              {
+                "id": "SWP-114-M1-T1",
+                "text": "Start with a valued outcome."
+              },
+              {
+                "id": "SWP-114-M1-T2",
+                "text": "Recognise an output."
+              },
+              {
+                "id": "SWP-114-M1-T3",
+                "text": "Test a mechanism."
+              },
+              {
+                "id": "SWP-114-M1-T4",
+                "text": "Check evaluability."
+              },
+              {
+                "id": "SWP-114-M1-T5",
+                "text": "Choose relevant criteria."
+              }
+            ]
+          },
+          {
+            "order": 2,
+            "title": "Specify and quality-check indicators",
+            "outcome": "Define an indicator with transparent numerator, denominator, source, reporting cadence and checks.",
+            "teaching_points": [
+              {
+                "id": "SWP-114-M2-T1",
+                "text": "Define the event."
+              },
+              {
+                "id": "SWP-114-M2-T2",
+                "text": "Preserve counts and rates."
+              },
+              {
+                "id": "SWP-114-M2-T3",
+                "text": "Audit comparability."
+              },
+              {
+                "id": "SWP-114-M2-T4",
+                "text": "Record missing outcomes."
+              },
+              {
+                "id": "SWP-114-M2-T5",
+                "text": "Check disclosure risk."
+              }
+            ]
+          },
+          {
+            "order": 3,
+            "title": "Use evaluation findings in decisions",
+            "outcome": "Choose an evaluation design, examine alternative explanations and close a learning loop.",
+            "teaching_points": [
+              {
+                "id": "SWP-114-M3-T1",
+                "text": "Distinguish process from outcome."
+              },
+              {
+                "id": "SWP-114-M3-T2",
+                "text": "Choose a causal comparison."
+              },
+              {
+                "id": "SWP-114-M3-T3",
+                "text": "Check concurrent changes."
+              },
+              {
+                "id": "SWP-114-M3-T4",
+                "text": "Assign the review action."
+              },
+              {
+                "id": "SWP-114-M3-T5",
+                "text": "Close the learning loop."
+              }
+            ]
+          }
+        ],
+        "questions": [
+          {
+            "id": "SWP-114-Q01",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 1,
+            "teaching_point_id": "SWP-114-M1-T1",
+            "question": "What is a meaningful outcome for an advice referral programme?",
+            "options": [
+              {
+                "text": "The team sent sixty text messages",
+                "correct": false
+              },
+              {
+                "text": "The project hired one coordinator",
+                "correct": false
+              },
+              {
+                "text": "Eligible people receive useful advice before their deadline",
+                "correct": true
+              },
+              {
+                "text": "A meeting agenda was printed",
+                "correct": false
+              }
+            ],
+            "rationale": "An outcome is a change valued by the people the programme serves."
+          },
+          {
+            "id": "SWP-114-Q02",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 1,
+            "teaching_point_id": "SWP-114-M1-T2",
+            "question": "Which item is an output in a call-and-referral logic model?",
+            "options": [
+              {
+                "text": "Long-term stability of clients’ housing",
+                "correct": false
+              },
+              {
+                "text": "A budget for phone service",
+                "correct": false
+              },
+              {
+                "text": "Confidence in a causal effect",
+                "correct": false
+              },
+              {
+                "text": "Calls successfully made during the month",
+                "correct": true
+              }
+            ],
+            "rationale": "An output is an immediate product of an activity."
+          },
+          {
+            "id": "SWP-114-Q03",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 1,
+            "teaching_point_id": "SWP-114-M1-T3",
+            "question": "What assumption links a reminder to an increased chance of attending?",
+            "options": [
+              {
+                "text": "The reminder reaches the client through a usable and private channel",
+                "correct": true
+              },
+              {
+                "text": "All messages have the same tone",
+                "correct": false
+              },
+              {
+                "text": "The funder's annual report has an illustration",
+                "correct": false
+              },
+              {
+                "text": "Every client reads the same publication",
+                "correct": false
+              }
+            ],
+            "rationale": "A reminder can influence attendance only if relevant recipients can use it."
+          },
+          {
+            "id": "SWP-114-Q04",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 1,
+            "teaching_point_id": "SWP-114-M1-T4",
+            "question": "What should be checked before commissioning a full outcome evaluation?",
+            "options": [
+              {
+                "text": "Whether results can be written before data collection",
+                "correct": false
+              },
+              {
+                "text": "Whether the aims, data and decision use are clear and viable",
+                "correct": true
+              },
+              {
+                "text": "Whether every result will support expansion",
+                "correct": false
+              },
+              {
+                "text": "Whether an unrelated project was similarly branded",
+                "correct": false
+              }
+            ],
+            "rationale": "Evaluability depends on a coherent programme and usable evidence."
+          },
+          {
+            "id": "SWP-114-Q05",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 1,
+            "teaching_point_id": "SWP-114-M1-T5",
+            "question": "A team wants to assess whether support responds to urgent client priorities. Which OECD criterion is most directly engaged?",
+            "options": [
+              {
+                "text": "Sustainability",
+                "correct": false
+              },
+              {
+                "text": "Efficiency alone",
+                "correct": false
+              },
+              {
+                "text": "Relevance",
+                "correct": true
+              },
+              {
+                "text": "A confidence level",
+                "correct": false
+              }
+            ],
+            "rationale": "Relevance addresses fit with needs and priorities."
+          },
+          {
+            "id": "SWP-114-Q06",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 2,
+            "teaching_point_id": "SWP-114-M2-T1",
+            "question": "What is required when counting timely advice referrals?",
+            "options": [
+              {
+                "text": "A single annual target and no outcome definition",
+                "correct": false
+              },
+              {
+                "text": "An estimated number of visits from memory",
+                "correct": false
+              },
+              {
+                "text": "The highest monthly count regardless of eligibility",
+                "correct": false
+              },
+              {
+                "text": "A qualifying advice event, eligible cohort and observation window",
+                "correct": true
+              }
+            ],
+            "rationale": "An indicator needs an operational definition and a denominator."
+          },
+          {
+            "id": "SWP-114-Q07",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 2,
+            "teaching_point_id": "SWP-114-M2-T2",
+            "question": "Completion rises from 12 of 24 to 18 of 36. What changed?",
+            "options": [
+              {
+                "text": "The count rose and the observed rate stayed at 50 percent",
+                "correct": true
+              },
+              {
+                "text": "The rate rose by six points",
+                "correct": false
+              },
+              {
+                "text": "The rate doubled",
+                "correct": false
+              },
+              {
+                "text": "The rate fell to one-third",
+                "correct": false
+              }
+            ],
+            "rationale": "Both fractions are one-half even though the numerator grew."
+          },
+          {
+            "id": "SWP-114-Q08",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 2,
+            "teaching_point_id": "SWP-114-M2-T3",
+            "question": "How should an indicator owner handle two sites recording different events as completion?",
+            "options": [
+              {
+                "text": "Combine both rates without qualification",
+                "correct": false
+              },
+              {
+                "text": "Reconcile and test a common qualifying event before comparing the sites",
+                "correct": true
+              },
+              {
+                "text": "Use the higher rate as a universal target",
+                "correct": false
+              },
+              {
+                "text": "Ignore event meaning after export",
+                "correct": false
+              }
+            ],
+            "rationale": "Comparable outcomes require consistent definitions and checks."
+          },
+          {
+            "id": "SWP-114-Q09",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 2,
+            "teaching_point_id": "SWP-114-M2-T4",
+            "question": "What should accompany a reported completion proportion when follow-up is incomplete?",
+            "options": [
+              {
+                "text": "An assurance that all unobserved clients failed",
+                "correct": false
+              },
+              {
+                "text": "An unlabelled replacement with zero",
+                "correct": false
+              },
+              {
+                "text": "The number with unknown status and how it was handled",
+                "correct": true
+              },
+              {
+                "text": "Only the desired final percentage",
+                "correct": false
+              }
+            ],
+            "rationale": "The audience needs to understand missingness and the denominator."
+          },
+          {
+            "id": "SWP-114-Q10",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 2,
+            "teaching_point_id": "SWP-114-M2-T5",
+            "question": "What is an appropriate step before publishing a small cell linked to a rare service need?",
+            "options": [
+              {
+                "text": "Publish all cells because rows lack names",
+                "correct": false
+              },
+              {
+                "text": "Release full source records for transparency",
+                "correct": false
+              },
+              {
+                "text": "Round a percentage while keeping exact identifiable counts",
+                "correct": false
+              },
+              {
+                "text": "Review whether combination or suppression is needed to protect people",
+                "correct": true
+              }
+            ],
+            "rationale": "Rare cells and local knowledge can disclose identities."
+          },
+          {
+            "id": "SWP-114-Q11",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 3,
+            "teaching_point_id": "SWP-114-M3-T1",
+            "question": "Which question is best suited to process evaluation of private callbacks?",
+            "options": [
+              {
+                "text": "How did staff offer and deliver callbacks across sites?",
+                "correct": true
+              },
+              {
+                "text": "What proportion of all eligible people received useful advice?",
+                "correct": false
+              },
+              {
+                "text": "What is the effect of the pilot relative to usual care?",
+                "correct": false
+              },
+              {
+                "text": "Did the population’s average income rise over five years?",
+                "correct": false
+              }
+            ],
+            "rationale": "Process evaluation examines implementation."
+          },
+          {
+            "id": "SWP-114-Q12",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 3,
+            "teaching_point_id": "SWP-114-M3-T2",
+            "question": "What does an evaluation need to justify attributing a change to a service?",
+            "options": [
+              {
+                "text": "A higher count after the service started",
+                "correct": false
+              },
+              {
+                "text": "A credible account of what would have happened without the service change",
+                "correct": true
+              },
+              {
+                "text": "A favourable slide from programme leaders",
+                "correct": false
+              },
+              {
+                "text": "Agreement among all authors regardless of design",
+                "correct": false
+              }
+            ],
+            "rationale": "Attribution requires a defensible counterfactual or comparison under assumptions."
+          },
+          {
+            "id": "SWP-114-Q13",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 3,
+            "teaching_point_id": "SWP-114-M3-T3",
+            "question": "What should evaluators do when callbacks and expanded translation begin together?",
+            "options": [
+              {
+                "text": "Attribute all improvement to the newest activity",
+                "correct": false
+              },
+              {
+                "text": "Treat change dates as unimportant",
+                "correct": false
+              },
+              {
+                "text": "Consider both as plausible contributors and examine evidence on each",
+                "correct": true
+              },
+              {
+                "text": "Remove the interpreter from programme history",
+                "correct": false
+              }
+            ],
+            "rationale": "Concurrent changes can explain all or part of the observed difference."
+          },
+          {
+            "id": "SWP-114-Q14",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 3,
+            "teaching_point_id": "SWP-114-M3-T4",
+            "question": "What makes an evaluation recommendation traceable to a service decision?",
+            "options": [
+              {
+                "text": "Publication in a long report alone",
+                "correct": false
+              },
+              {
+                "text": "A suggestion without any time limit",
+                "correct": false
+              },
+              {
+                "text": "A claim that all readers agree",
+                "correct": false
+              },
+              {
+                "text": "A named owner, action, date and verifiable outcome",
+                "correct": true
+              }
+            ],
+            "rationale": "Owners and checks let people verify follow-through."
+          },
+          {
+            "id": "SWP-114-Q15",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 3,
+            "teaching_point_id": "SWP-114-M3-T5",
+            "question": "After managers adopt a recommendation, what is the next learning step?",
+            "options": [
+              {
+                "text": "Check whether it was implemented, who benefited and what changed",
+                "correct": true
+              },
+              {
+                "text": "Archive the report without further enquiry",
+                "correct": false
+              },
+              {
+                "text": "Repeat the original recommendation forever",
+                "correct": false
+              },
+              {
+                "text": "Replace the evidence with a success story",
+                "correct": false
+              }
+            ],
+            "rationale": "Follow-up establishes what implementation achieved and what remains."
+          }
+        ]
+      }
+    },
+    {
+      "code": "SWP-115",
+      "title": "Research Ethics, Data Stewardship and Reporting",
+      "slug": "research-ethics-data-stewardship-and-reporting",
+      "cover_title": "Research Ethics,\nData Stewardship\nand Reporting",
+      "school_code": "RDS",
+      "school_name": "School of Research Methods and Data for Social Impact",
+      "school_display": "Research Methods\nand Data for Social Impact",
+      "estimated_minutes": 180,
+      "audience": "Social work learners and practitioners developing research, evaluation and evidence-use skills.",
+      "study_guidance": "Use only the fictional classroom records. In practice secure the applicable ethics and governance approvals before collecting, linking or disclosing identifiable records. Complete the activity before comparing your reasoning with the feedback.",
+      "practice_safety_note": "Use only the fictional classroom records. In practice secure the applicable ethics and governance approvals before collecting, linking or disclosing identifiable records.",
+      "outcome": "Plan ethics and data governance, assess disclosure risks and produce an accountable research brief.",
+      "modules": [
+        {
+          "order": 1,
+          "title": "Plan ethics before recruiting",
+          "outcome": "Identify consent, role conflict, oversight and participant-safety decisions before collection.",
+          "paragraphs": [
+            "Research oversight begins during design. Define who is being asked to participate, what is collected, how it is used, who makes decisions and what burden or risk may arise. For real work, seek an applicable institutional determination and document it before recruitment. Calling an activity evaluation does not settle the ethics and governance requirements. [S103] [S104]",
+            "Respect self-determination through an understandable and voluntary process. Explain the purpose, tasks, risks, expected benefits, confidentiality limits, recording choices, what happens when someone declines and feasible withdrawal arrangements. Provide time and a safe channel for questions. Make participation separate from service eligibility, particularly when caseworkers hold power over access. [S104]",
+            "Ethical agreement to participate and the lawful basis for processing personal data address different issues. A signature does not by itself resolve reuse, linkage or disclosure. In Nigerian settings the controller should identify the applicable basis under the Act and relevant implementation directive and document requirements for sensitive or higher-risk processing. Formal guidance depends on the actual project. [S105] [S106]",
+            "Anticipate distress, unsafe communication and mandatory or organisational reporting limits. Define which staff are competent to respond, what escalation is available and how to offer support without inappropriate promises. Include safeguards and accessible options for people whose usual channels are shared or controlled by others. Explain limits to privacy before asking about potentially sensitive experiences. [S104]",
+            "Identify role conflicts and differing interests. At the fictional Naro Access Network, a funder wants a named testimonial while clients depend on the service for advice. Provide an independent invitation, minimise disclosure and document the funder's involvement. Seek renewed approval for material scope changes before they occur. Keep separate records of the ethical determination and stewardship responsibilities. [S104] [S106]"
+          ],
+          "example": "Fictional case: A funder asks a caseworker to collect named stories and signatures from current clients at mandatory appointments.",
+          "activity": "Identify three design changes, one disclosure risk and the two authorisations or determinations to check.",
+          "feedback": "Separate recruitment from service access, obtain voluntary participation, avoid unnecessary identifiers and confirm applicable ethics oversight and lawful processing with authorised staff.",
+          "sources": [
+            "S103",
+            "S104",
+            "S105",
+            "S106"
+          ]
+        },
+        {
+          "order": 2,
+          "title": "Steward data across the lifecycle",
+          "outcome": "Describe a data flow and specify safeguards, access, retention and disclosure review.",
+          "paragraphs": [
+            "Draw a research data flow showing collection, secure transfer, storage, analysis, reporting, sharing and disposal. At each point identify the responsible role, the fields needed, who may access them and the authorised destination. Use synthetic records for classroom practice. Real projects must follow the approved controls and confirm applicable obligations before processing any personal data. [S105] [S106]",
+            "Minimise collection and separate identifiers when possible. A coded dataset may replace names with study identifiers while a separate linkage key permits re-identification. It remains sensitive and may still be personal data. A claim that data are anonymous needs a defensible assessment of identification risk, including information another person could reasonably combine with the dataset. [S105]",
+            "Apply access by role and purpose. Recruitment staff may need contact details while most analysts need a limited coded extract. Keep the key protected and restrict access. Record approvals, version information and transfers. Plan how access will be withdrawn when roles change. Confirm retention periods and disposal methods against the purpose and applicable obligations. [S105] [S106]",
+            "Evaluate disclosure in tables, quotations and combined releases. A cell of one can identify a participant in a small service catchment. A suppressed cell may be recovered from totals and other visible cells unless related disclosures are considered. Protection choices can include grouping, complementary suppression, limited access or withholding. Choose controls based on actual disclosure risks and the decision’s evidence needs. [S105] [S106]",
+            "Write an incident and correction procedure. Define how staff report a suspected disclosure internally, who assesses the event and who determines applicable notifications. Maintain a dated record without spreading the sensitive material. Keep disclosure-safe metadata, analysis code or synthetic examples for reproducibility where real records cannot be shared. Review stewardship throughout the project. [S106] [S108]"
+          ],
+          "example": "Fictional case: A public table hides the only small cell, but the remaining counts and total reveal its value.",
+          "activity": "Explain the disclosure route, choose a safer release and name who should review a data-handling incident.",
+          "feedback": "Recoverability from totals defeats single-cell suppression. Review complementary suppression, coarser groups or controlled access. Follow the approved escalation route.",
+          "sources": [
+            "S105",
+            "S106",
+            "S108"
+          ]
+        },
+        {
+          "order": 3,
+          "title": "Report findings and limitations transparently",
+          "outcome": "Prepare a reproducible, accessible brief with deviations, limits and a correction route.",
+          "paragraphs": [
+            "Start with the question, decision audience, approved purpose and evidentiary strength. A reader should see what was observed, how the people and data were selected, which analyses were planned and how the conclusions were reached. Name whose experience is missing and any conflict of interest. State the finding in terms the design supports. [S103] [R103]",
+            "Date an analysis plan before examining relevant results where feasible. Include the population, outcome, main comparison, handling of missingness and intended sensitivity checks. Log amendments and explain why they occurred. Exploratory analysis can generate useful hypotheses when it is labelled and not presented as prespecified confirmation. A public registration should contain disclosure-safe information and follow the study approval. [S108]",
+            "Issue a compact evidence statement with the magnitude, denominators, period, uncertainty and practical significance. Add a plain-language text description to charts. Maintain terms and denominators across reports or clearly mark a change. Explain the limits on causal claims and transfer. For qualitative or mixed reporting include role and context, the relationship between data and themes, and disagreements across strands. [R104] [R105] [R106]",
+            "Prepare review copies for both technical and community audiences. An appropriate community feedback process can reveal harmful framing, misinterpretation or excluded perspectives. A reviewer should be able to reproduce key calculations using approved inputs or synthetic demonstrations. Keep a version log so a reader can see later amendments without obtaining confidential material. [S104] [S108]",
+            "Agree a correction procedure and named owner before release. If a published denominator is wrong, record the corrected figure, what changed and the consequences for conclusions. Notify relevant groups through the agreed accessible route. Store and share code, dictionaries and annotations only as authorised. Transparency includes explaining the reason for limits on disclosure. [S103] [S105]"
+          ],
+          "example": "Fictional case: An outcome brief drops incomplete records, reports a post hoc subgroup as planned and promises a public download of client-level rows.",
+          "activity": "Rewrite the reporting plan to address selection, exploratory results, safe reproducibility and corrections.",
+          "feedback": "Add the missingness count and scope, label the subgroup exploratory, publish disclosure-safe methods or synthetic examples and assign a documented correction owner.",
+          "sources": [
+            "R103",
+            "R104",
+            "R105",
+            "R106",
+            "S103",
+            "S104",
+            "S105",
+            "S108"
+          ]
+        }
+      ],
+      "assessment": {
+        "status": "draft_for_review",
+        "assessment_id": null,
+        "version": "0.1.0",
+        "course_code": "SWP-115",
+        "course_slug": "research-ethics-data-stewardship-and-reporting",
+        "title": "Research Ethics, Data Stewardship and Reporting",
+        "proposed_pass_percent": 70,
+        "minimum_correct": 11,
+        "source_hash_encoding": "canonical-json-sorted-keys-utf8",
+        "authoring_source_sha256": "01dcbd9b1479280464ef90e9a901e0001f486f78ca61d35aadbbb7f27f0fbde3",
+        "catalogue_sha256": "38edbdedce50c06cf34f553cbef1da7a3134800586ef9ae3d4601e8d61719975",
+        "modules": [
+          {
+            "order": 1,
+            "title": "Plan ethics before recruiting",
+            "outcome": "Identify consent, role conflict, oversight and participant-safety decisions before collection.",
+            "teaching_points": [
+              {
+                "id": "SWP-115-M1-T1",
+                "text": "Seek a governance determination."
+              },
+              {
+                "id": "SWP-115-M1-T2",
+                "text": "Protect voluntariness."
+              },
+              {
+                "id": "SWP-115-M1-T3",
+                "text": "Separate consent and processing basis."
+              },
+              {
+                "id": "SWP-115-M1-T4",
+                "text": "Explain confidentiality limits."
+              },
+              {
+                "id": "SWP-115-M1-T5",
+                "text": "Handle scope changes."
+              }
+            ]
+          },
+          {
+            "order": 2,
+            "title": "Steward data across the lifecycle",
+            "outcome": "Describe a data flow and specify safeguards, access, retention and disclosure review.",
+            "teaching_points": [
+              {
+                "id": "SWP-115-M2-T1",
+                "text": "Map data flows."
+              },
+              {
+                "id": "SWP-115-M2-T2",
+                "text": "Distinguish coded and anonymous data."
+              },
+              {
+                "id": "SWP-115-M2-T3",
+                "text": "Limit access by role."
+              },
+              {
+                "id": "SWP-115-M2-T4",
+                "text": "Check complementary disclosure."
+              },
+              {
+                "id": "SWP-115-M2-T5",
+                "text": "Respond to incidents."
+              }
+            ]
+          },
+          {
+            "order": 3,
+            "title": "Report findings and limitations transparently",
+            "outcome": "Prepare a reproducible, accessible brief with deviations, limits and a correction route.",
+            "teaching_points": [
+              {
+                "id": "SWP-115-M3-T1",
+                "text": "Make the question inspectable."
+              },
+              {
+                "id": "SWP-115-M3-T2",
+                "text": "Preserve analysis provenance."
+              },
+              {
+                "id": "SWP-115-M3-T3",
+                "text": "Communicate accessibly."
+              },
+              {
+                "id": "SWP-115-M3-T4",
+                "text": "Share safely for reproducibility."
+              },
+              {
+                "id": "SWP-115-M3-T5",
+                "text": "Correct a material error."
+              }
+            ]
+          }
+        ],
+        "questions": [
+          {
+            "id": "SWP-115-Q01",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 1,
+            "teaching_point_id": "SWP-115-M1-T1",
+            "question": "What should a team do before enrolling service users into an evaluative study with sensitive data?",
+            "options": [
+              {
+                "text": "Assume any activity called evaluation is exempt",
+                "correct": false
+              },
+              {
+                "text": "Ask participants to retroactively approve the entire study",
+                "correct": false
+              },
+              {
+                "text": "Obtain the applicable ethics and governance determination",
+                "correct": true
+              },
+              {
+                "text": "Publish participant records before deciding",
+                "correct": false
+              }
+            ],
+            "rationale": "The nature and context of the project determine oversight needs."
+          },
+          {
+            "id": "SWP-115-Q02",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 1,
+            "teaching_point_id": "SWP-115-M1-T2",
+            "question": "Which choice best reduces pressure on clients who depend on the recruiter for services?",
+            "options": [
+              {
+                "text": "Move the survey inside a mandatory benefit decision",
+                "correct": false
+              },
+              {
+                "text": "Tell clients their place depends on agreeing",
+                "correct": false
+              },
+              {
+                "text": "Require staff to observe every refusal",
+                "correct": false
+              },
+              {
+                "text": "Use an independent participation route with clear service impartiality",
+                "correct": true
+              }
+            ],
+            "rationale": "Separate decisions protect participants’ choice."
+          },
+          {
+            "id": "SWP-115-Q03",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 1,
+            "teaching_point_id": "SWP-115-M1-T3",
+            "question": "What remains necessary after an interview participant gives voluntary ethical agreement?",
+            "options": [
+              {
+                "text": "Confirm applicable lawful processing and safeguards for the planned use",
+                "correct": true
+              },
+              {
+                "text": "Treat all future reuse as authorised automatically",
+                "correct": false
+              },
+              {
+                "text": "Waive every disclosure review",
+                "correct": false
+              },
+              {
+                "text": "Transfer participant identifiers to anyone requesting them",
+                "correct": false
+              }
+            ],
+            "rationale": "Ethical agreement does not settle all processing duties."
+          },
+          {
+            "id": "SWP-115-Q04",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 1,
+            "teaching_point_id": "SWP-115-M1-T4",
+            "question": "When should foreseeable limits to confidentiality be explained?",
+            "options": [
+              {
+                "text": "Only after a confidential disclosure is made",
+                "correct": false
+              },
+              {
+                "text": "Before a person decides what to disclose",
+                "correct": true
+              },
+              {
+                "text": "After the report enters the public archive",
+                "correct": false
+              },
+              {
+                "text": "Only to the person entering the data",
+                "correct": false
+              }
+            ],
+            "rationale": "Informed choice requires advance understanding of relevant limits."
+          },
+          {
+            "id": "SWP-115-Q05",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 1,
+            "teaching_point_id": "SWP-115-M1-T5",
+            "question": "A funder requests a new public use that was outside the approved plan. What comes first?",
+            "options": [
+              {
+                "text": "Publish first because the project already exists",
+                "correct": false
+              },
+              {
+                "text": "Alter consent records to imply agreement",
+                "correct": false
+              },
+              {
+                "text": "Pause the new use and obtain the relevant review or authorisation",
+                "correct": true
+              },
+              {
+                "text": "Transfer source records without review",
+                "correct": false
+              }
+            ],
+            "rationale": "A material change needs a fresh determination under the relevant rules."
+          },
+          {
+            "id": "SWP-115-Q06",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 2,
+            "teaching_point_id": "SWP-115-M2-T1",
+            "question": "What should be recorded for each transfer of a research extract?",
+            "options": [
+              {
+                "text": "Only the file extension",
+                "correct": false
+              },
+              {
+                "text": "The preferred report colour",
+                "correct": false
+              },
+              {
+                "text": "A generic project title with no receiver",
+                "correct": false
+              },
+              {
+                "text": "The responsible role, purpose, authorised destination and permitted content",
+                "correct": true
+              }
+            ],
+            "rationale": "A data flow documents who transfers what, why and where."
+          },
+          {
+            "id": "SWP-115-Q07",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 2,
+            "teaching_point_id": "SWP-115-M2-T2",
+            "question": "An analyst obtains coded data while a protected key can relink names. What is the sound conclusion?",
+            "options": [
+              {
+                "text": "The data are pseudonymised and still require protection",
+                "correct": true
+              },
+              {
+                "text": "The data are necessarily anonymous",
+                "correct": false
+              },
+              {
+                "text": "The dataset is safe to release without review",
+                "correct": false
+              },
+              {
+                "text": "Coding automatically erases all indirect identifiers",
+                "correct": false
+              }
+            ],
+            "rationale": "Relinking and indirect clues mean identifiers can be recovered."
+          },
+          {
+            "id": "SWP-115-Q08",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 2,
+            "teaching_point_id": "SWP-115-M2-T3",
+            "question": "Who should ordinarily receive the identity linkage key?",
+            "options": [
+              {
+                "text": "All readers of the public report",
+                "correct": false
+              },
+              {
+                "text": "Authorised roles with a documented need for relinking",
+                "correct": true
+              },
+              {
+                "text": "All analysts regardless of their task",
+                "correct": false
+              },
+              {
+                "text": "Anyone who can view an aggregate chart",
+                "correct": false
+              }
+            ],
+            "rationale": "Least privilege limits the key to those needing it."
+          },
+          {
+            "id": "SWP-115-Q09",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 2,
+            "teaching_point_id": "SWP-115-M2-T4",
+            "question": "How could a reader recover a hidden cell value in a published count table?",
+            "options": [
+              {
+                "text": "Read the legend’s theme colour",
+                "correct": false
+              },
+              {
+                "text": "Count the references at the end",
+                "correct": false
+              },
+              {
+                "text": "Subtract the other visible cells from the displayed total",
+                "correct": true
+              },
+              {
+                "text": "Convert the title into an index",
+                "correct": false
+              }
+            ],
+            "rationale": "Other reported data can reveal a value suppressed in isolation."
+          },
+          {
+            "id": "SWP-115-Q10",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 2,
+            "teaching_point_id": "SWP-115-M2-T5",
+            "question": "What should staff do after noticing a potentially identifying extract was disclosed?",
+            "options": [
+              {
+                "text": "Forward the extract to everyone for advice",
+                "correct": false
+              },
+              {
+                "text": "Delete all records without documenting the event",
+                "correct": false
+              },
+              {
+                "text": "Wait for a public complaint before escalating",
+                "correct": false
+              },
+              {
+                "text": "Use the designated reporting route and preserve a restricted incident record",
+                "correct": true
+              }
+            ],
+            "rationale": "The authorised route supports a proportionate assessment and response."
+          },
+          {
+            "id": "SWP-115-Q11",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 3,
+            "teaching_point_id": "SWP-115-M3-T1",
+            "question": "Which report detail helps readers judge what a completion result means?",
+            "options": [
+              {
+                "text": "The eligible population, observation window and completion definition",
+                "correct": true
+              },
+              {
+                "text": "The designer of the cover graphic",
+                "correct": false
+              },
+              {
+                "text": "The number of slide transitions",
+                "correct": false
+              },
+              {
+                "text": "The file’s storage capacity",
+                "correct": false
+              }
+            ],
+            "rationale": "A result depends on who and what were measured and when."
+          },
+          {
+            "id": "SWP-115-Q12",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 3,
+            "teaching_point_id": "SWP-115-M3-T2",
+            "question": "A team adds a new outcome after seeing results. How should it record that outcome?",
+            "options": [
+              {
+                "text": "As the sole prespecified outcome",
+                "correct": false
+              },
+              {
+                "text": "As exploratory with timing and rationale documented",
+                "correct": true
+              },
+              {
+                "text": "As an independent replication",
+                "correct": false
+              },
+              {
+                "text": "As evidence whose selection requires no discussion",
+                "correct": false
+              }
+            ],
+            "rationale": "Clear provenance helps readers judge the strength of the finding."
+          },
+          {
+            "id": "SWP-115-Q13",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 3,
+            "teaching_point_id": "SWP-115-M3-T3",
+            "question": "What should accompany a chart that shows two rates with small counts?",
+            "options": [
+              {
+                "text": "Only colour distinctions between groups",
+                "correct": false
+              },
+              {
+                "text": "An inaccessible image without text",
+                "correct": false
+              },
+              {
+                "text": "Clear labels, denominators and a plain-language summary",
+                "correct": true
+              },
+              {
+                "text": "A headline that omits the sample",
+                "correct": false
+              }
+            ],
+            "rationale": "Readable labelling and counts support interpretation."
+          },
+          {
+            "id": "SWP-115-Q14",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 3,
+            "teaching_point_id": "SWP-115-M3-T4",
+            "question": "If client-level data cannot be disclosed, what may still help someone assess the analysis?",
+            "options": [
+              {
+                "text": "The unredacted client register",
+                "correct": false
+              },
+              {
+                "text": "The protected identity key",
+                "correct": false
+              },
+              {
+                "text": "A promise with no methods",
+                "correct": false
+              },
+              {
+                "text": "Approved code, a data dictionary and synthetic or aggregate examples",
+                "correct": true
+              }
+            ],
+            "rationale": "Disclosure-safe materials can demonstrate analytic steps."
+          },
+          {
+            "id": "SWP-115-Q15",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 3,
+            "teaching_point_id": "SWP-115-M3-T5",
+            "question": "After finding a published denominator is wrong, what should the report owner do?",
+            "options": [
+              {
+                "text": "Publish a dated correction and explain its effect on the conclusion",
+                "correct": true
+              },
+              {
+                "text": "Silently change the number and deny any revision",
+                "correct": false
+              },
+              {
+                "text": "Delete the denominator from every version",
+                "correct": false
+              },
+              {
+                "text": "Retain the error to preserve the original story",
+                "correct": false
+              }
+            ],
+            "rationale": "A transparent correction supports accountable use."
+          }
+        ]
+      }
+    }
+  ],
+  "evidence_note": "Evidence checked 28 November 2026. Cases and figures are fictional. Source notes explain how to use open methodological research, professional guidance and contextual Nigerian scholarship. Graded ParaLearn delivery needs verified configuration and unpublished assessment items."
+}

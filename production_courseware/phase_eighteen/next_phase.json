@@ -1,0 +1,19 @@
+{
+  "phase": 19,
+  "school_code": "LMI",
+  "school_name": "School of Leadership, Management and Institutional Development",
+  "target_courses": 8,
+  "planned_retained_codes": [
+    "SWP-033"
+  ],
+  "proposed_additions": [
+    "Strategy and Organizational Development",
+    "Human Resources Team Development and Wellbeing",
+    "Financial Management and Internal Controls",
+    "Governance Boards and Institutional Accountability",
+    "Change Management and Quality Improvement",
+    "Partnership and Programme Portfolio Management",
+    "Institutional Development Practicum"
+  ],
+  "first_step": "Verify the live inventory, retained modules and CBT binding before authoring the additions."
+}
