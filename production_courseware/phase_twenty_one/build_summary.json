@@ -1,0 +1,52 @@
+{
+  "phase": 21,
+  "school_code": "AHR",
+  "live_verified": true,
+  "production_ready": true,
+  "school_courses_before": 4,
+  "school_courses": 8,
+  "retained_courses": [
+    "SWP-022",
+    "SWP-023",
+    "SWP-024",
+    "SWP-029"
+  ],
+  "provider_workspace_check": false,
+  "preserved_prior_records_verified": true,
+  "new_courses": 4,
+  "new_modules": 12,
+  "review_mcqs": 60,
+  "prior_question_stems_checked": 1410,
+  "active_courses": 132,
+  "published_resources": 664,
+  "closed_school_enrolments": 25,
+  "published_new_resources": 16,
+  "private_hashes_verified": 16,
+  "public_pages_verified": 133,
+  "guest_download_guards_verified": 16,
+  "published_ahr_pages_verified": 8,
+  "isolated_tests": 235,
+  "test_seconds": 341.101,
+  "protected_courseware_files": 1144,
+  "pdf_pages_reviewed": 106,
+  "slide_pages_reviewed": 70,
+  "native_powerpoint_checked": false,
+  "source_package_sha256": "f093029b92641a006acab743702b523ac03768548deeabe814284bf1d8c653f6",
+  "pushed_source_commit": "ccea395544f30e6563d17aa945a5062c1ea9fc27",
+  "production_domains": [
+    "sweepacademy.org",
+    "www.sweepacademy.org"
+  ],
+  "delivery": "Production LMS publication.",
+  "github_ci_status": "not_started_account_billing",
+  "github_ci_url": "https://github.com/remikeks/project-sweep/actions/runs/46230143609",
+  "github_ci_annotation": "The job was not started because your account is locked due to a billing issue.",
+  "authoring_progress": {
+    "completed": 98,
+    "planned": 150,
+    "remaining": 52
+  },
+  "school_exam_status": "Draft mixed exam. Private graded items, ParaLearn bindings, written moderation and authorised signatures are pending.",
+  "verified_on": "2026-11-29T05:40:13.625766+00:00",
+  "report_date": "29 November 2026"
+}
