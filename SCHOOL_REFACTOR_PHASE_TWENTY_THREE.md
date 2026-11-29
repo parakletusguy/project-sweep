@@ -23,3 +23,15 @@ Course badges follow verified completion. The YDE certificate requires all eight
 ## Build
 
 Run `scripts/build_yde_source.py`, `scripts/build_yde_eight_course_exam.py` with its local private written-items input, and `scripts/build_yde_media.py`. Use isolated SQLite for the Django test suite. The established LMS workflow uses the `yde-2026-11-29` material release. Phase 24 covers Aging, Disability and Inclusive Services. [Continuation checkpoint](production_courseware/phase_twenty_three/next_phase.json)
+
+## Verified release
+
+Phase 23 was approved and published through the production LMS on 29 November 2026. Both academy domains served the 143-course catalogue and all eight YDE pages. Production reported 708 published resources. The 20 new file hashes and guest download guards passed. The three retained courses, including their CBT bindings, and prior LMS records matched the baseline. All 25 school-level enrolment settings remain closed.
+
+The local build passed 235 isolated Django tests and a YDE release smoke test. Visual review covered 131 PDF pages, including 84 slides. Editable PowerPoint files passed structural checks and were rendered through LibreOffice.
+
+The five additions are asset-only. Live verification covered the LMS, private storage and guest access. A signed-in learner download and a fresh ParaLearn workspace check remain outstanding. The comprehensive exam stays private and unbound for academic review.
+
+The verified source build was pushed to main as `28fe5e55326529323f35fd0a2a4e4149818acacc`. GitHub Actions could not start because of the account billing lock. [GitHub Actions run](https://github.com/remikeks/project-sweep/actions/runs/46277779120)
+
+[One-page report for Prof. Mina](production_courseware/phase_twenty_three/SWEEP_Phase_23_Report_Prof_Mina.pdf) · [Release record](production_courseware/phase_twenty_three/build_summary.json)
