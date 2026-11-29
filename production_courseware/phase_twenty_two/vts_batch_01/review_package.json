@@ -1,0 +1,3712 @@
+{
+  "version": "0.1.0",
+  "status": "draft_for_review",
+  "evidence_checked_on": "2026-11-29",
+  "review": {
+    "subject_matter": "pending",
+    "Nigerian_practice_and_legal": "pending",
+    "accessibility_and_pilot": "pending",
+    "publication": "not_approved",
+    "paralearn_mixed_exam": "unverified"
+  },
+  "references": [
+    {
+      "id": "S134",
+      "author": "National Board for Technical Education",
+      "year": 2023,
+      "title": "Nigerian Skills Qualifications Framework Operational Manual",
+      "url": "https://education.gov.ng/wp-content/uploads/2026/07/NIGERIAN-SKILLS-QUALIFICATIONS-FRAMEWORK-NSQF-OPERATIONAL-MANUAL-2023.pdf",
+      "use": "Map National Occupational Standards, workplace evidence, qualified assessment and verification.",
+      "appraisal": "An introductory Academy exercise does not confer a National Skills Qualification. Confirm the current occupational standard and recognised awarding body.",
+      "kind": "official_or_contextual_source",
+      "licence": "Open to read at the linked source. Cases and classroom activities are original.",
+      "checked_on": "2026-11-29",
+      "slide_title": "Nigerian Skills Qualifications Framework",
+      "link_label": "education.gov.ng",
+      "slide_limit": "Read the source and its scope in the learner guide."
+    },
+    {
+      "id": "S135",
+      "author": "National Board for Technical Education",
+      "year": 2026,
+      "title": "Technical and Vocational Intelligent Dashboard",
+      "url": "https://dms.nbte.gov.ng/nsqf/components",
+      "use": "Identify occupation standards, approved routes and recognition of prior learning.",
+      "appraisal": "Check the status of the particular centre or route directly. Planned rollout figures do not establish current approval.",
+      "kind": "official_or_contextual_source",
+      "licence": "Open to read at the linked source. Cases and classroom activities are original.",
+      "checked_on": "2026-11-29",
+      "slide_title": "NBTE skills and qualifications dashboard",
+      "link_label": "dms.nbte.gov.ng",
+      "slide_limit": "Read the source and its scope in the learner guide."
+    },
+    {
+      "id": "S136",
+      "author": "UNESCO",
+      "year": 2015,
+      "title": "Recommendation concerning Technical and Vocational Education and Training",
+      "url": "https://www.unesco.org/en/legal-affairs/recommendation-concerning-technical-and-vocational-education-and-training-tvet",
+      "use": "Ground transversal skills, accessible training, sustainable development and work-based learning.",
+      "appraisal": "The recommendation guides policy and curriculum design. Verify workplace rules and national requirements independently.",
+      "kind": "official_or_contextual_source",
+      "licence": "Open to read at the linked source. Cases and classroom activities are original.",
+      "checked_on": "2026-11-29",
+      "slide_title": "UNESCO TVET Recommendation",
+      "link_label": "www.unesco.org",
+      "slide_limit": "Read the source and its scope in the learner guide."
+    },
+    {
+      "id": "S137",
+      "author": "National Bureau of Statistics",
+      "year": 2025,
+      "title": "Nigeria Labour Force Survey Q2 2024 to Q2 2025",
+      "url": "https://microdata.nigerianstat.gov.ng/index.php/catalog/152/related-materials",
+      "use": "Interpret informal employment and compare labour market evidence with local observations.",
+      "appraisal": "Survey estimates describe populations and periods. They cannot establish vacancies, contract terms or individual earnings.",
+      "kind": "official_or_contextual_source",
+      "licence": "Open to read at the linked source. Cases and classroom activities are original.",
+      "checked_on": "2026-11-29",
+      "slide_title": "Nigeria Labour Force Survey",
+      "link_label": "microdata.nigerianstat.gov.ng",
+      "slide_limit": "Read the source and its scope in the learner guide."
+    },
+    {
+      "id": "S138",
+      "author": "Cosgrove and Cachia",
+      "year": 2025,
+      "title": "DigComp 3.0 European Digital Competence Framework",
+      "url": "https://data.europa.eu/doi/10.2760/0001149",
+      "use": "Map information handling, collaboration, digital creation, safety and problem solving to everyday tasks.",
+      "appraisal": "A European reference for contextual adaptation. Locally validate language, device access and workplace tools.",
+      "kind": "official_or_contextual_source",
+      "licence": "Open to read at the linked source. Cases and classroom activities are original.",
+      "checked_on": "2026-11-29",
+      "slide_title": "DigComp 3.0 Fifth edition",
+      "link_label": "data.europa.eu",
+      "slide_limit": "Read the source and its scope in the learner guide."
+    },
+    {
+      "id": "S139",
+      "author": "Nigeria Data Protection Commission",
+      "year": 2023,
+      "title": "Nigeria Data Protection Act 2023",
+      "url": "https://ndpc.gov.ng/wp-content/uploads/2024/03/Nigeria_Data_Protection_Act_2023.pdf",
+      "use": "Connect purpose, data minimisation and security to records, messages and portfolios.",
+      "appraisal": "The applicable lawful basis and other duties depend on the real processing context. Classroom tasks use synthetic data.",
+      "kind": "official_or_contextual_source",
+      "licence": "Open to read at the linked source. Cases and classroom activities are original.",
+      "checked_on": "2026-11-29",
+      "slide_title": "Nigeria Data Protection Act 2023",
+      "link_label": "ndpc.gov.ng",
+      "slide_limit": "Read the source and its scope in the learner guide."
+    },
+    {
+      "id": "S140",
+      "author": "UNESCO-UNEVOC and Cedefop",
+      "year": 2025,
+      "title": "Meeting skill needs for the green transition",
+      "url": "https://connect.unevoc.unesco.org/home/Meeting%2Bskill%2Bneeds%2Bfor%2Bthe%2Bgreen%2Btransition",
+      "use": "Translate green skills into supervised practice and monitor changes in work and training.",
+      "appraisal": "Adapt the examples to local infrastructure, employers and environmental rules. Check the scale and limits of measured changes.",
+      "kind": "official_or_contextual_source",
+      "licence": "Open to read at the linked source. Cases and classroom activities are original.",
+      "checked_on": "2026-11-29",
+      "slide_title": "Practical guidance on green skills",
+      "link_label": "connect.unevoc.unesco.org",
+      "slide_limit": "Read the source and its scope in the learner guide."
+    },
+    {
+      "id": "S141",
+      "author": "International Labour Organization",
+      "year": 2023,
+      "title": "Quality Apprenticeships Recommendation No. 208",
+      "url": "https://www.ilo.org/resource/other/r208-quality-apprenticeships-recommendation-2023",
+      "use": "Use agreement, compensation, structured learning, protection and qualification as quality checks.",
+      "appraisal": "The recommendation is an international benchmark. Verify the applicable Nigerian law, contract and awarding arrangements.",
+      "kind": "official_or_contextual_source",
+      "licence": "Open to read at the linked source. Cases and classroom activities are original.",
+      "checked_on": "2026-11-29",
+      "slide_title": "ILO Quality Apprenticeships Recommendation",
+      "link_label": "www.ilo.org",
+      "slide_limit": "Read the source and its scope in the learner guide."
+    },
+    {
+      "id": "S142",
+      "author": "Federal Ministry of Labour and Employment",
+      "year": 2026,
+      "title": "Occupational Safety and Health Department",
+      "url": "https://labour.gov.ng/professional-operations-departments/occupational-safety-and-health/",
+      "use": "Identify the Nigerian inspectorate and how national OSH instruments inform escalation.",
+      "appraisal": "Confirm sector coverage, local procedure and time limits with a competent Nigerian source. Date denotes website review.",
+      "kind": "official_or_contextual_source",
+      "licence": "Open to read at the linked source. Cases and classroom activities are original.",
+      "checked_on": "2026-11-29",
+      "slide_title": "Nigeria occupational safety and health",
+      "link_label": "labour.gov.ng",
+      "slide_limit": "Read the source and its scope in the learner guide."
+    },
+    {
+      "id": "S143",
+      "author": "CDC NIOSH",
+      "year": 2024,
+      "title": "Hierarchy of Controls",
+      "url": "https://www.cdc.gov/niosh/hierarchy-of-controls/about/index.html",
+      "use": "Compare elimination, substitution, engineering, administrative and personal protection measures.",
+      "appraisal": "Use as a prevention framework. Qualified site staff select and verify actual controls.",
+      "kind": "official_or_contextual_source",
+      "licence": "Open to read at the linked source. Cases and classroom activities are original.",
+      "checked_on": "2026-11-29",
+      "slide_title": "Hierarchy of Controls",
+      "link_label": "www.cdc.gov",
+      "slide_limit": "Read the source and its scope in the learner guide."
+    },
+    {
+      "id": "S144",
+      "author": "National Commission for Persons with Disabilities",
+      "year": 2023,
+      "title": "Persons with Disabilities Accessibility Regulations",
+      "url": "https://ncpwd.gov.ng/pdfs/44document.pdf",
+      "use": "Prompt review of accessible spaces and procedures in Nigerian settings.",
+      "appraisal": "Verify applicability with the competent authority. Ask the learner about individual access requirements.",
+      "kind": "official_or_contextual_source",
+      "licence": "Open to read at the linked source. Cases and classroom activities are original.",
+      "checked_on": "2026-11-29",
+      "slide_title": "Nigeria accessibility regulations",
+      "link_label": "ncpwd.gov.ng",
+      "slide_limit": "Read the source and its scope in the learner guide."
+    },
+    {
+      "id": "R140",
+      "author": "Alfonsi et al.",
+      "year": 2020,
+      "title": "Tackling Youth Unemployment Evidence From a Labor Market Experiment in Uganda",
+      "url": "https://onlinelibrary.wiley.com/doi/full/10.3982/ECTA15959",
+      "use": "Compare vocational training and subsidised firm training, with attention to skills evidence and employment outcomes.",
+      "appraisal": "Randomised experiment in Uganda. Its intervention designs, participants and labour markets differ from a local Nigerian offer.",
+      "kind": "peer_reviewed_research",
+      "licence": "Open to read at the linked source. Cases and classroom activities are original.",
+      "checked_on": "2026-11-29",
+      "slide_title": "Uganda youth employment experiment",
+      "link_label": "onlinelibrary.wiley.com",
+      "slide_limit": "Read the source and its scope in the learner guide.",
+      "quartile": "Econometrica, SCImago 2025 Q1 in Economics and Econometrics. https://www.scimagojr.com/journalsearch.php?clean=0&q=19482&tip=sid"
+    },
+    {
+      "id": "R141",
+      "author": "Hardy, Mbiti, McCasland and Salcher",
+      "year": 2019,
+      "title": "The Apprenticeship-to-Work Transition Experimental Evidence from Ghana",
+      "url": "https://documents.worldbank.org/en/publication/documents-reports/documentdetail/835751557408824890",
+      "use": "Distinguish wage employment, self-employment and earnings when monitoring placements.",
+      "appraisal": "Working paper on randomised access in Ghana. Short-run results and host quality variation cannot predict outcomes in Nigeria.",
+      "kind": "open_contextual_research",
+      "licence": "Open to read at the linked source. Cases and classroom activities are original.",
+      "checked_on": "2026-11-29",
+      "slide_title": "Ghana apprenticeship experiment",
+      "link_label": "documents.worldbank.org",
+      "slide_limit": "Read the source and its scope in the learner guide."
+    },
+    {
+      "id": "R142",
+      "author": "Ogbanga",
+      "year": 2026,
+      "title": "Cultivating Ecological Citizens",
+      "url": "https://www.ijsds.org/article/cultivating-ecological-citizens-an-integrative-framework-for-inclusive-experiential-environmental-education-in-nigerian-universities%2B10.67007-ijsds-2026-ade78205",
+      "use": "Design participatory and inclusive environmental practice in a Nigerian education setting.",
+      "appraisal": "IJSDS conceptual framework for universities. It informs activity design and supplies no vocational employment impact estimate.",
+      "kind": "open_contextual_research",
+      "licence": "Open to read at the linked source. Cases and classroom activities are original.",
+      "checked_on": "2026-11-29",
+      "slide_title": "Inclusive environmental education in Nigeria",
+      "link_label": "www.ijsds.org",
+      "slide_limit": "Read the source and its scope in the learner guide."
+    }
+  ],
+  "courses": [
+    {
+      "code": "SWP-133",
+      "title": "Livelihood Assessment and Vocational Pathway Planning",
+      "slug": "livelihood-assessment-and-vocational-pathway-planning",
+      "cover_title": "Livelihood Assessment\nand Vocational\nPathway Planning",
+      "school_code": "VTS",
+      "school_name": "School of Vocational and Technical Skills for Livelihoods",
+      "school_display": "Vocational and Technical\nSkills for Livelihoods",
+      "estimated_minutes": 180,
+      "audience": "Adult learners preparing for vocational training, supported work placements or livelihood transitions in Nigeria.",
+      "study_guidance": "Use only fictional records and low-risk, supervised simulations. Actual work requires local safety checks, authorisation and competent supervision. Complete each practice task before reading the feedback.",
+      "practice_safety_note": "Use only fictional records and low-risk, supervised simulations. Actual work requires local safety checks, authorisation and competent supervision.",
+      "outcome": "Build and defend a feasible vocational pathway using learner goals, local labour evidence and an agreed review plan.",
+      "modules": [
+        {
+          "order": 1,
+          "title": "Build a learner-led livelihood profile",
+          "outcome": "Gather relevant strengths, constraints and preferences with the learner.",
+          "paragraphs": [
+            "Begin by asking what a better livelihood would look like to the person. Someone may prioritise predictable hours, mobility or income stability over the highest reported monthly pay. Ask what they already do well and which conditions would support participation. Record priorities as the learner describes them, and show them the summary so they can correct assumptions. [S136]",
+            "Organise the profile around human skills, practical assets, social supports and financial constraints. Evidence can include a non-identifying sample of completed work or a description of tools they can reliably access. Identify gaps between demonstrated performance and self-reported experience. An informal skill can be relevant evidence and may warrant exploring a formal recognition route. [S134] [S135]",
+            "Distinguish barriers from requirements. Carrying materials safely may be a genuine task requirement. A training centre imposing an unreachable start time may create an access barrier. Compare accommodations and alternative routes with the learner. Ask about transport, care, language and device access in relation to participation, using the smallest amount of detail needed for the decision. [S136] [S139]",
+            "Protect the record. Write down what it will be used for, who can see it and when to review it. A class exercise can use invented identifiers and approximate budgets. Avoid recording full identity numbers, contact lists or a health history for a planning task. A real provider should decide the appropriate authority and controls before keeping personal information. [S139]",
+            "In fictional Aro Creek, Nene repairs clothing and wants steadier work within a safe return journey. A relative recommends full-time machine servicing, and a training advert lists evening classes. List existing stitching evidence, available hours, travel constraints and one unanswered question about each route. Let Nene confirm which condition is a hard constraint before scoring options."
+          ],
+          "example": "Fictional case: Nene can share samples of clothing repairs and can travel only during daylight.",
+          "activity": "Draft a one-page profile with strengths, practical barriers, one access adjustment and two things to verify.",
+          "feedback": "Confirm priorities with Nene, link a strength to evidence and ask the provider about an accessible schedule.",
+          "sources": [
+            "S134",
+            "S135",
+            "S136",
+            "S139"
+          ]
+        },
+        {
+          "order": 2,
+          "title": "Compare opportunities with local evidence",
+          "outcome": "Evaluate real training routes using triangulated demand, access and cost information.",
+          "paragraphs": [
+            "Define the local labour question before collecting evidence. A national survey can distinguish employment categories and provide context for informal work. To compare routes in one area, check training availability, recent demand from several buyers or employers and tasks they expect a beginner to perform. Record source, location and date so somebody else can repeat the check. [S137]",
+            "Look for evidence from different sources. A host can describe how many trainee places it has. An independent local customer or association can describe demand and seasonality. A current occupational standard describes competence. Ask the recognised training or awarding body separately whether the specific programme has a verified route to a qualification. [S134] [S135]",
+            "Compute comparable costs over the same period. Fictional route A costs NGN 12,000 in fees and NGN 4,000 per week for four weeks of travel, for NGN 28,000 before lost work time. Route B costs NGN 24,000 including travel under its written offer. Enter estimates and unknowns separately. Count tools, data and care costs where relevant.",
+            "Screen out routes with unresolved serious safety concerns or conditions the learner cannot meet. Compare the feasible options on factors the learner values, such as supervised practice, cost, time and proximity. Use a simple score with reasons, then change one important assumption to see whether the choice is stable. Never convert an unconfirmed earning claim into expected income.",
+            "In an open randomised study in Uganda, vocational and firm-based training produced different skills and labour market results. The study supports comparing the type of practice and evidence available through each route. It provides no local earnings forecast for Aro Creek. Use its questions about transferability to guide the next interview. [R140]"
+          ],
+          "example": "Fictional case: Two providers claim their graduates find work, and only one gives a definition and a reporting period.",
+          "activity": "Compare both providers on cost, evidence of practice and an access condition. Identify the first claim you will verify.",
+          "feedback": "Use comparable costs, mark the weak claim as unverified and obtain an independent or documented check.",
+          "sources": [
+            "R140",
+            "S134",
+            "S135",
+            "S137"
+          ]
+        },
+        {
+          "order": 3,
+          "title": "Plan a supported transition",
+          "outcome": "Write a time-bound pathway and agree triggers for review or revision.",
+          "paragraphs": [
+            "Translate a chosen route into actions a learner and supporter can actually carry out. A useful milestone states who acts, by when and what counts as completion. Checking the provider’s daytime timetable by Friday is a clear action. Starting a career soon is too broad to identify evidence of progress. Attach a simple record to each milestone.",
+            "Plan a short trial before paying substantial fees or giving up current work. Ask a competent host to explain the supervised tasks and site rules. Observation can provide useful evidence about scheduling, safety and access. Keep actual practice within authorised arrangements. Check whether an approved prior-learning route could avoid repeating competence the learner already has. [S134] [S135] [S141]",
+            "Write down the fallback while things are going well. If transport fares rise beyond an agreed ceiling or supervision is unavailable, pause the proposed placement and revisit the daytime training route. If the route still fits after a review, identify the next achievable practice target. Let the learner decide how a supporter may contact them.",
+            "Track outputs and outcomes separately. Completing an intake meeting or submitting a sample is progress toward entry. Starts, sustained participation, skill evidence and work outcomes show different aspects of progress. Use a dated record, and keep cases with no follow-up result visible. Review what changed for the learner so the plan can adjust. [S136] [R140]",
+            "In Aro Creek, Nene selects a sewing route that provides daytime practice and a possible work sample within 30 days. The coach checks the centre and the cost by the first Friday. Nene requests a supervised observation the following week. At day 30 they review attendance, cost, feedback and whether a longer commitment remains appropriate."
+          ],
+          "example": "Fictional case: A provider repeatedly moves Nene’s practice to evening hours and transport costs have risen.",
+          "activity": "Write a 30-day plan with two dated milestones, a review owner and a fallback that meets Nene’s schedule.",
+          "feedback": "Use evidence of each action and reconsider the offer when the pre-agreed access or cost threshold is breached.",
+          "sources": [
+            "R140",
+            "S134",
+            "S135",
+            "S136",
+            "S141"
+          ]
+        }
+      ],
+      "assessment": {
+        "status": "draft_for_review",
+        "assessment_id": null,
+        "version": "0.1.0",
+        "course_code": "SWP-133",
+        "course_slug": "livelihood-assessment-and-vocational-pathway-planning",
+        "title": "Livelihood Assessment and Vocational Pathway Planning",
+        "proposed_pass_percent": 70,
+        "minimum_correct": 11,
+        "source_hash_encoding": "canonical-json-sorted-keys-utf8",
+        "authoring_source_sha256": "6c6ec1291e857c59f301fa0133c8f3bca42b2b3bbf8c2567eab6e20ead2caf52",
+        "catalogue_sha256": "61004670d9f8f0b1ca74ef45f5c374cd09521d9283f8bee89f73524933226549",
+        "modules": [
+          {
+            "order": 1,
+            "title": "Build a learner-led livelihood profile",
+            "outcome": "Gather relevant strengths, constraints and preferences with the learner.",
+            "teaching_points": [
+              {
+                "id": "SWP-133-M1-T1",
+                "text": "Use a learner-led definition of success."
+              },
+              {
+                "id": "SWP-133-M1-T2",
+                "text": "Distinguish reported and demonstrated skills."
+              },
+              {
+                "id": "SWP-133-M1-T3",
+                "text": "Identify removable barriers."
+              },
+              {
+                "id": "SWP-133-M1-T4",
+                "text": "Minimise personal data."
+              },
+              {
+                "id": "SWP-133-M1-T5",
+                "text": "Confirm the learner’s priorities."
+              }
+            ]
+          },
+          {
+            "order": 2,
+            "title": "Compare opportunities with local evidence",
+            "outcome": "Evaluate real training routes using triangulated demand, access and cost information.",
+            "teaching_points": [
+              {
+                "id": "SWP-133-M2-T1",
+                "text": "Identify the relevant scale of evidence."
+              },
+              {
+                "id": "SWP-133-M2-T2",
+                "text": "Compare consistent cost periods."
+              },
+              {
+                "id": "SWP-133-M2-T3",
+                "text": "Verify recognition separately."
+              },
+              {
+                "id": "SWP-133-M2-T4",
+                "text": "Document unknown demand."
+              },
+              {
+                "id": "SWP-133-M2-T5",
+                "text": "Check whether ranking is stable."
+              }
+            ]
+          },
+          {
+            "order": 3,
+            "title": "Plan a supported transition",
+            "outcome": "Write a time-bound pathway and agree triggers for review or revision.",
+            "teaching_points": [
+              {
+                "id": "SWP-133-M3-T1",
+                "text": "Specify action, owner and date."
+              },
+              {
+                "id": "SWP-133-M3-T2",
+                "text": "Use a bounded observation."
+              },
+              {
+                "id": "SWP-133-M3-T3",
+                "text": "Set a workable contingency."
+              },
+              {
+                "id": "SWP-133-M3-T4",
+                "text": "Track outcome status."
+              },
+              {
+                "id": "SWP-133-M3-T5",
+                "text": "Retain unknown outcomes."
+              }
+            ]
+          }
+        ],
+        "questions": [
+          {
+            "id": "SWP-133-Q01",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 1,
+            "teaching_point_id": "SWP-133-M1-T1",
+            "question": "Which question should open Nene’s livelihood interview?",
+            "options": [
+              {
+                "text": "How soon can you accept the highest-paying offer?",
+                "correct": false
+              },
+              {
+                "text": "Can your relative choose the placement?",
+                "correct": false
+              },
+              {
+                "text": "What change in your work would be most useful to you?",
+                "correct": true
+              },
+              {
+                "text": "Which course has the nicest brochure?",
+                "correct": false
+              }
+            ],
+            "rationale": "Priorities guide the evidence and options."
+          },
+          {
+            "id": "SWP-133-Q02",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 1,
+            "teaching_point_id": "SWP-133-M1-T2",
+            "question": "Which item provides the best evidence of basic garment repair?",
+            "options": [
+              {
+                "text": "A generic trade advertisement",
+                "correct": false
+              },
+              {
+                "text": "A list of friends who sew",
+                "correct": false
+              },
+              {
+                "text": "A receipt for new fabric alone",
+                "correct": false
+              },
+              {
+                "text": "A documented sample showing Nene’s own repair work",
+                "correct": true
+              }
+            ],
+            "rationale": "A traceable work sample supports a defined skill."
+          },
+          {
+            "id": "SWP-133-Q03",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 1,
+            "teaching_point_id": "SWP-133-M1-T3",
+            "question": "Which adjustment directly addresses an evening transport constraint?",
+            "options": [
+              {
+                "text": "Offer an equivalent daytime practice session",
+                "correct": true
+              },
+              {
+                "text": "Extend the evening session",
+                "correct": false
+              },
+              {
+                "text": "Require a longer commute",
+                "correct": false
+              },
+              {
+                "text": "Ask for a medical history",
+                "correct": false
+              }
+            ],
+            "rationale": "The adjustment addresses the participation condition."
+          },
+          {
+            "id": "SWP-133-Q04",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 1,
+            "teaching_point_id": "SWP-133-M1-T4",
+            "question": "Which detail belongs in a fictional training profile?",
+            "options": [
+              {
+                "text": "An authentic bank account number",
+                "correct": false
+              },
+              {
+                "text": "Available days for supervised practice",
+                "correct": true
+              },
+              {
+                "text": "A neighbour’s phone list",
+                "correct": false
+              },
+              {
+                "text": "A copied national identity card",
+                "correct": false
+              }
+            ],
+            "rationale": "Scheduling data is sufficient for this exercise."
+          },
+          {
+            "id": "SWP-133-Q05",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 1,
+            "teaching_point_id": "SWP-133-M1-T5",
+            "question": "How should a coach resolve a conflict between a relative’s suggestion and Nene’s goal?",
+            "options": [
+              {
+                "text": "Rank the relative’s choice first by default",
+                "correct": false
+              },
+              {
+                "text": "Remove the original goal from the record",
+                "correct": false
+              },
+              {
+                "text": "Review the options with Nene and document her decision",
+                "correct": true
+              },
+              {
+                "text": "Require a family vote",
+                "correct": false
+              }
+            ],
+            "rationale": "The learner controls the transition choice."
+          },
+          {
+            "id": "SWP-133-Q06",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 2,
+            "teaching_point_id": "SWP-133-M2-T1",
+            "question": "Which evidence can substantiate a currently available local place?",
+            "options": [
+              {
+                "text": "A national labour survey alone",
+                "correct": false
+              },
+              {
+                "text": "A list of old occupation codes",
+                "correct": false
+              },
+              {
+                "text": "An undated regional news item",
+                "correct": false
+              },
+              {
+                "text": "A dated offer from an authorised provider with capacity confirmed",
+                "correct": true
+              }
+            ],
+            "rationale": "A specific and current offer establishes availability."
+          },
+          {
+            "id": "SWP-133-Q07",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 2,
+            "teaching_point_id": "SWP-133-M2-T2",
+            "question": "What is the four-week cost of NGN 12,000 in fees plus NGN 4,000 weekly travel?",
+            "options": [
+              {
+                "text": "NGN 28,000",
+                "correct": true
+              },
+              {
+                "text": "NGN 16,000",
+                "correct": false
+              },
+              {
+                "text": "NGN 24,000",
+                "correct": false
+              },
+              {
+                "text": "NGN 48,000",
+                "correct": false
+              }
+            ],
+            "rationale": "Four travel payments total NGN 16,000."
+          },
+          {
+            "id": "SWP-133-Q08",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 2,
+            "teaching_point_id": "SWP-133-M2-T3",
+            "question": "Who can confirm the recognised status of a particular assessment route?",
+            "options": [
+              {
+                "text": "The colleague who shared the poster",
+                "correct": false
+              },
+              {
+                "text": "The authorised awarding body or regulator for that route",
+                "correct": true
+              },
+              {
+                "text": "The nearest retailer",
+                "correct": false
+              },
+              {
+                "text": "A transport operator",
+                "correct": false
+              }
+            ],
+            "rationale": "Recognition depends on the recognised route and authority."
+          },
+          {
+            "id": "SWP-133-Q09",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 2,
+            "teaching_point_id": "SWP-133-M2-T4",
+            "question": "What should Nene write when a provider quotes an earnings figure without evidence?",
+            "options": [
+              {
+                "text": "Guaranteed monthly wages",
+                "correct": false
+              },
+              {
+                "text": "Zero possible earnings",
+                "correct": false
+              },
+              {
+                "text": "Unverified claim with a dated follow-up question",
+                "correct": true
+              },
+              {
+                "text": "Official local wage average",
+                "correct": false
+              }
+            ],
+            "rationale": "Labelling uncertainty prevents misleading comparison."
+          },
+          {
+            "id": "SWP-133-Q10",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 2,
+            "teaching_point_id": "SWP-133-M2-T5",
+            "question": "Which step tests the effect of changing transport costs?",
+            "options": [
+              {
+                "text": "Delete transport from both options",
+                "correct": false
+              },
+              {
+                "text": "Double the placement score automatically",
+                "correct": false
+              },
+              {
+                "text": "Assume all routes charge the same fare",
+                "correct": false
+              },
+              {
+                "text": "Recalculate the options under a higher fare scenario",
+                "correct": true
+              }
+            ],
+            "rationale": "A sensitivity check makes an important assumption visible."
+          },
+          {
+            "id": "SWP-133-Q11",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 3,
+            "teaching_point_id": "SWP-133-M3-T1",
+            "question": "Which milestone can the learner verify next Friday?",
+            "options": [
+              {
+                "text": "Coach confirms the daytime timetable in writing by Friday",
+                "correct": true
+              },
+              {
+                "text": "Become fully employable soon",
+                "correct": false
+              },
+              {
+                "text": "Build a positive attitude",
+                "correct": false
+              },
+              {
+                "text": "Work harder on the route",
+                "correct": false
+              }
+            ],
+            "rationale": "The dated owner and evidence make progress observable."
+          },
+          {
+            "id": "SWP-133-Q12",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 3,
+            "teaching_point_id": "SWP-133-M3-T2",
+            "question": "What should happen before a learner observes a workplace trial?",
+            "options": [
+              {
+                "text": "Accept whatever tasks arise",
+                "correct": false
+              },
+              {
+                "text": "Agree a supervised role and check access and site rules",
+                "correct": true
+              },
+              {
+                "text": "Pay the entire training fee first",
+                "correct": false
+              },
+              {
+                "text": "Share real customer records for practice",
+                "correct": false
+              }
+            ],
+            "rationale": "The trial needs clear boundaries and consent."
+          },
+          {
+            "id": "SWP-133-Q13",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 3,
+            "teaching_point_id": "SWP-133-M3-T3",
+            "question": "Which condition reasonably triggers review of Nene’s chosen route?",
+            "options": [
+              {
+                "text": "The logo colour changes",
+                "correct": false
+              },
+              {
+                "text": "Another learner likes the route",
+                "correct": false
+              },
+              {
+                "text": "The host cancels the agreed daytime slots",
+                "correct": true
+              },
+              {
+                "text": "The brochure gains more photographs",
+                "correct": false
+              }
+            ],
+            "rationale": "The route no longer meets a confirmed participation condition."
+          },
+          {
+            "id": "SWP-133-Q14",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 3,
+            "teaching_point_id": "SWP-133-M3-T4",
+            "question": "Which variable best captures sustained training participation?",
+            "options": [
+              {
+                "text": "Number of brochures printed",
+                "correct": false
+              },
+              {
+                "text": "Number of offers emailed",
+                "correct": false
+              },
+              {
+                "text": "Quantity of blank forms",
+                "correct": false
+              },
+              {
+                "text": "Whether the learner is still attending on the agreed follow-up date",
+                "correct": true
+              }
+            ],
+            "rationale": "Active participation at follow-up measures continuity."
+          },
+          {
+            "id": "SWP-133-Q15",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 3,
+            "teaching_point_id": "SWP-133-M3-T5",
+            "question": "How should a missed day-30 check be recorded?",
+            "options": [
+              {
+                "text": "Unknown until a scheduled safe follow-up",
+                "correct": true
+              },
+              {
+                "text": "Automatic completion",
+                "correct": false
+              },
+              {
+                "text": "Failure with no review",
+                "correct": false
+              },
+              {
+                "text": "Remove the learner from the denominator",
+                "correct": false
+              }
+            ],
+            "rationale": "Unknown and confirmed outcomes are distinct."
+          }
+        ]
+      }
+    },
+    {
+      "code": "SWP-134",
+      "title": "Foundational Digital and Workplace Skills",
+      "slug": "foundational-digital-and-workplace-skills",
+      "cover_title": "Foundational Digital\nand Workplace Skills",
+      "school_code": "VTS",
+      "school_name": "School of Vocational and Technical Skills for Livelihoods",
+      "school_display": "Vocational and Technical\nSkills for Livelihoods",
+      "estimated_minutes": 180,
+      "audience": "Adult learners preparing for vocational training, supported work placements or livelihood transitions in Nigeria.",
+      "study_guidance": "Use only fictional records and low-risk, supervised simulations. Actual work requires local safety checks, authorisation and competent supervision. Complete each practice task before reading the feedback.",
+      "practice_safety_note": "Use only fictional records and low-risk, supervised simulations. Actual work requires local safety checks, authorisation and competent supervision.",
+      "outcome": "Complete and hand over basic digital work accurately using accessible, low-bandwidth and privacy-preserving practices.",
+      "modules": [
+        {
+          "order": 1,
+          "title": "Verify information and organise files",
+          "outcome": "Find a reliable work instruction and retain a traceable offline copy.",
+          "paragraphs": [
+            "Begin with the work decision. To check an instruction, identify the role or organisation authorised to issue it, the version, and the date it takes effect. A forwarded screenshot may omit the header or a changed deadline. Compare it with the official message or ask the designated supervisor to confirm the current version before acting. [S138]",
+            "Use a small consistent folder system. File names should reveal the task, date and version without exposing private details. For example, stock-count-2026-11-29-v02 identifies the record more clearly than final-final. Preserve the source and submit a clearly named copy. If two people edit offline, agree who merges the changes and how they label conflicts.",
+            "Search across a short list of purposeful terms and evaluate where the results came from. An official training provider can describe its admissions requirements. A social post can help discover a possible route, but confirm its contact and terms with the provider. Save the source date and a short note about what it actually verifies. [S138] [S136]",
+            "Design around a shared phone and intermittent data. Save the current instruction in a small readable format, if authorised, and agree when to sync. Use a device lock and close the account when handing the device back. Avoid saving real client lists to public folders. Request an accessible text copy when an image cannot be read reliably. [S138] [S139]",
+            "At fictional Aro Creek Works, the supervisor circulates a morning schedule twice. A later message from an unknown account also contains a revised time. Verify the authorised source, retain its version, and write a one-line explanation of why the third message needs checking. This trace will help the next shift avoid copying the error."
+          ],
+          "example": "Fictional case: Two versions of a shift list arrive by message, one from an unverified account.",
+          "activity": "Create a file naming rule and a verification note for a low-data handover.",
+          "feedback": "Check the issuer and date, preserve the version and use a small approved format with an offline fallback.",
+          "sources": [
+            "S136",
+            "S138",
+            "S139"
+          ]
+        },
+        {
+          "order": 2,
+          "title": "Record, calculate and check routine work",
+          "outcome": "Create a simple job record and reconcile stock or cash figures against evidence.",
+          "paragraphs": [
+            "A record begins with the decision it supports. A stock sheet needs an item identifier, date, starting count, receipts, issues and observed balance. Agree the unit before entering data. A pack and a single piece cannot be combined without conversion. Keep one observation per line so another person can follow the underlying event. [S138]",
+            "In the Aro Creek example, opening count is 32 packs, receipts are 18 packs and issues are 11 packs. Expected stock is 39 packs. A count of 37 shows a difference of minus two packs. Mark the observation and ask for a recount. Check the issue record and the unit before classifying what caused the discrepancy.",
+            "A spreadsheet can make repeated calculations easier. Write the plain-language rule beside the completed record and confirm that formulas cover the intended rows. Verify one result with mental arithmetic or a calculator. Use a separate field for a missing count. Missing, confirmed zero and unreadable measurements lead to different actions and should remain distinguishable. [S138]",
+            "Draft a handover with the actual count, the expected count, the scale of the difference and the person assigned to follow up. Include what you checked and which evidence is pending. Use headings and readable text, and make sure the information makes sense without colour. A recipient may be listening through assistive technology or using a monochrome printout.",
+            "When an update is authorised, preserve the original observed value and add a dated correction with its reason. Keep customer names or private details outside a shared learning sheet. Export the appropriate version and check the file opens on the target device. For routine practice, synthetic quantities are sufficient. [S139]"
+          ],
+          "example": "Fictional case: Expected stock is 39 packs and the physical count shows 37 packs.",
+          "activity": "Prepare a six-column stock sheet, calculate the variance, and write a one-sentence handover.",
+          "feedback": "Record minus two packs, request a recount and make responsibility for checking the issue record explicit.",
+          "sources": [
+            "S138",
+            "S139"
+          ]
+        },
+        {
+          "order": 3,
+          "title": "Communicate safely and confirm handovers",
+          "outcome": "Send a concise and accessible handover through an authorised channel.",
+          "paragraphs": [
+            "A handover explains what happened, what still needs doing and who owns the next step. Open with the work issue, then give the relevant evidence and timing in short sentences. End with a request the recipient can confirm. Choose the authorised channel and include only the details needed for the receiving person to act. [S138] [S139]",
+            "Inside Aro Creek Works, a person using a shared phone receives a message claiming the stock template has changed and requesting an account code. Avoid opening the link or sharing a code. Contact the designated supervisor through a previously verified route. Report the suspicious message according to local procedure and keep the work handover separate.",
+            "Protect access to work accounts. Use approved sign-in methods, keep the device locked and sign out when using shared equipment. Keep any approved backup in the managed location. Never use a training exercise to collect genuine account credentials. If information was sent to the wrong recipient, alert the responsible role promptly and follow its incident procedure. [S138] [S139]",
+            "Use plain and respectful language on site. Record requests for clarification without attributing blame. Offer a text equivalent if you send an audio note, and ask recipients how they can receive essential information. Where connectivity is limited, agree a phone or paper fallback through the same authorised roles. Check that the feedback loop works.",
+            "Finish by checking receipt and understanding. An acknowledgement should make clear who will act and when. When no confirmation arrives by the agreed time, follow the fallback or escalation route. Record that the message was sent, that receipt was confirmed, or that status is unknown. Each is a distinct piece of handover evidence. [S136] [S138]"
+          ],
+          "example": "Fictional case: A colleague needs a low-data stock handover before the next shift and a fake link is circulating.",
+          "activity": "Write an accessible handover and specify how to check the suspicious message safely.",
+          "feedback": "Use a confirmed channel, concise task details and a dated acknowledgement. Verify the suspicious request separately.",
+          "sources": [
+            "S136",
+            "S138",
+            "S139"
+          ]
+        }
+      ],
+      "assessment": {
+        "status": "draft_for_review",
+        "assessment_id": null,
+        "version": "0.1.0",
+        "course_code": "SWP-134",
+        "course_slug": "foundational-digital-and-workplace-skills",
+        "title": "Foundational Digital and Workplace Skills",
+        "proposed_pass_percent": 70,
+        "minimum_correct": 11,
+        "source_hash_encoding": "canonical-json-sorted-keys-utf8",
+        "authoring_source_sha256": "b973573f49968ea3fe0690ed2a0bedd976cae751370a1532f6162a503dfebcdb",
+        "catalogue_sha256": "2ebb411e316207ab9d571fb74e1ea76d70ea56d1ba6e19e7a65a517b13fb41b5",
+        "modules": [
+          {
+            "order": 1,
+            "title": "Verify information and organise files",
+            "outcome": "Find a reliable work instruction and retain a traceable offline copy.",
+            "teaching_points": [
+              {
+                "id": "SWP-134-M1-T1",
+                "text": "Verify the work instruction."
+              },
+              {
+                "id": "SWP-134-M1-T2",
+                "text": "Label records by date and version."
+              },
+              {
+                "id": "SWP-134-M1-T3",
+                "text": "Plan for disconnected editing."
+              },
+              {
+                "id": "SWP-134-M1-T4",
+                "text": "Check information provenance."
+              },
+              {
+                "id": "SWP-134-M1-T5",
+                "text": "Provide accessible offline access."
+              }
+            ]
+          },
+          {
+            "order": 2,
+            "title": "Record, calculate and check routine work",
+            "outcome": "Create a simple job record and reconcile stock or cash figures against evidence.",
+            "teaching_points": [
+              {
+                "id": "SWP-134-M2-T1",
+                "text": "Check unit consistency."
+              },
+              {
+                "id": "SWP-134-M2-T2",
+                "text": "Calculate expected stock."
+              },
+              {
+                "id": "SWP-134-M2-T3",
+                "text": "Record a signed variance."
+              },
+              {
+                "id": "SWP-134-M2-T4",
+                "text": "Preserve missing status."
+              },
+              {
+                "id": "SWP-134-M2-T5",
+                "text": "Make corrections traceable."
+              }
+            ]
+          },
+          {
+            "order": 3,
+            "title": "Communicate safely and confirm handovers",
+            "outcome": "Send a concise and accessible handover through an authorised channel.",
+            "teaching_points": [
+              {
+                "id": "SWP-134-M3-T1",
+                "text": "Name the next action."
+              },
+              {
+                "id": "SWP-134-M3-T2",
+                "text": "Verify a suspicious message safely."
+              },
+              {
+                "id": "SWP-134-M3-T3",
+                "text": "Use an approved shared device safely."
+              },
+              {
+                "id": "SWP-134-M3-T4",
+                "text": "Support different communication needs."
+              },
+              {
+                "id": "SWP-134-M3-T5",
+                "text": "Confirm ownership through acknowledgement."
+              }
+            ]
+          }
+        ],
+        "questions": [
+          {
+            "id": "SWP-134-Q01",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 1,
+            "teaching_point_id": "SWP-134-M1-T1",
+            "question": "Which record can resolve two conflicting shift lists?",
+            "options": [
+              {
+                "text": "The larger screenshot",
+                "correct": false
+              },
+              {
+                "text": "An anonymous repost with more reactions",
+                "correct": false
+              },
+              {
+                "text": "The current version confirmed by the designated supervisor",
+                "correct": true
+              },
+              {
+                "text": "The version whose file name says final",
+                "correct": false
+              }
+            ],
+            "rationale": "Authority and version matter together."
+          },
+          {
+            "id": "SWP-134-Q02",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 1,
+            "teaching_point_id": "SWP-134-M1-T2",
+            "question": "Which name supports safe handover of a fictional stock count?",
+            "options": [
+              {
+                "text": "finalfinal",
+                "correct": false
+              },
+              {
+                "text": "private-client-phone-list",
+                "correct": false
+              },
+              {
+                "text": "new doc copy",
+                "correct": false
+              },
+              {
+                "text": "stock-count-2026-11-29-v02",
+                "correct": true
+              }
+            ],
+            "rationale": "A consistent descriptive name makes the current file traceable."
+          },
+          {
+            "id": "SWP-134-Q03",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 1,
+            "teaching_point_id": "SWP-134-M1-T3",
+            "question": "How should two staff combine offline changes to a work record?",
+            "options": [
+              {
+                "text": "Assign a merge owner and review conflicting edits",
+                "correct": true
+              },
+              {
+                "text": "Upload both under the identical name silently",
+                "correct": false
+              },
+              {
+                "text": "Delete the source before merging",
+                "correct": false
+              },
+              {
+                "text": "Assume last upload is correct",
+                "correct": false
+              }
+            ],
+            "rationale": "A reviewed merge protects independent changes."
+          },
+          {
+            "id": "SWP-134-Q04",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 1,
+            "teaching_point_id": "SWP-134-M1-T4",
+            "question": "What should be recorded for a training requirement found online?",
+            "options": [
+              {
+                "text": "Only the colour of the page",
+                "correct": false
+              },
+              {
+                "text": "Issuing provider, version or date and relevant requirement",
+                "correct": true
+              },
+              {
+                "text": "Only the search position",
+                "correct": false
+              },
+              {
+                "text": "A copied social caption with no source",
+                "correct": false
+              }
+            ],
+            "rationale": "Provenance helps somebody verify the instruction."
+          },
+          {
+            "id": "SWP-134-Q05",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 1,
+            "teaching_point_id": "SWP-134-M1-T5",
+            "question": "Which alternative best supports a worker who cannot read the scanned instruction?",
+            "options": [
+              {
+                "text": "A second larger image of unknown origin",
+                "correct": false
+              },
+              {
+                "text": "A photo requiring login with someone else’s account",
+                "correct": false
+              },
+              {
+                "text": "An approved accessible text copy with the same version",
+                "correct": true
+              },
+              {
+                "text": "No instruction until connectivity improves",
+                "correct": false
+              }
+            ],
+            "rationale": "A verified text copy can improve readability and access."
+          },
+          {
+            "id": "SWP-134-Q06",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 2,
+            "teaching_point_id": "SWP-134-M2-T1",
+            "question": "What should a learner do when receipts are in packs and issues are in individual pieces?",
+            "options": [
+              {
+                "text": "Enter both values without a unit",
+                "correct": false
+              },
+              {
+                "text": "Treat each pack as one piece",
+                "correct": false
+              },
+              {
+                "text": "Delete issue records",
+                "correct": false
+              },
+              {
+                "text": "Convert using the verified number of pieces per pack before adding or subtracting",
+                "correct": true
+              }
+            ],
+            "rationale": "Common units make the calculation interpretable."
+          },
+          {
+            "id": "SWP-134-Q07",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 2,
+            "teaching_point_id": "SWP-134-M2-T2",
+            "question": "How many packs are expected from 32 opening, 18 received and 11 issued?",
+            "options": [
+              {
+                "text": "39 packs",
+                "correct": true
+              },
+              {
+                "text": "61 packs",
+                "correct": false
+              },
+              {
+                "text": "37 packs",
+                "correct": false
+              },
+              {
+                "text": "21 packs",
+                "correct": false
+              }
+            ],
+            "rationale": "Opening plus receipts minus issues gives 39."
+          },
+          {
+            "id": "SWP-134-Q08",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 2,
+            "teaching_point_id": "SWP-134-M2-T3",
+            "question": "What is observed minus expected when 37 packs are counted and 39 were expected?",
+            "options": [
+              {
+                "text": "Plus two packs",
+                "correct": false
+              },
+              {
+                "text": "Minus two packs",
+                "correct": true
+              },
+              {
+                "text": "Zero packs",
+                "correct": false
+              },
+              {
+                "text": "Seventy-six packs",
+                "correct": false
+              }
+            ],
+            "rationale": "The observation is two below expected stock."
+          },
+          {
+            "id": "SWP-134-Q09",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 2,
+            "teaching_point_id": "SWP-134-M2-T4",
+            "question": "How should an unavailable count be represented in a record?",
+            "options": [
+              {
+                "text": "Enter zero as if counted",
+                "correct": false
+              },
+              {
+                "text": "Estimate it and mark it verified",
+                "correct": false
+              },
+              {
+                "text": "Use a clear missing status and schedule a check",
+                "correct": true
+              },
+              {
+                "text": "Copy yesterday’s value without a note",
+                "correct": false
+              }
+            ],
+            "rationale": "Missing information does not establish a quantity."
+          },
+          {
+            "id": "SWP-134-Q10",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 2,
+            "teaching_point_id": "SWP-134-M2-T5",
+            "question": "What supports an auditable correction to a stock record?",
+            "options": [
+              {
+                "text": "Silently replace the original count",
+                "correct": false
+              },
+              {
+                "text": "Remove all older entries",
+                "correct": false
+              },
+              {
+                "text": "Send a screenshot with no date",
+                "correct": false
+              },
+              {
+                "text": "Keep the original and add a dated reason for the revision",
+                "correct": true
+              }
+            ],
+            "rationale": "A correction trace supports reconciliation."
+          },
+          {
+            "id": "SWP-134-Q11",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 3,
+            "teaching_point_id": "SWP-134-M3-T1",
+            "question": "Which handover ending is most actionable?",
+            "options": [
+              {
+                "text": "Amina will recount shelf B before 10 a.m. and reply with the count",
+                "correct": true
+              },
+              {
+                "text": "Everyone should sort this sometime",
+                "correct": false
+              },
+              {
+                "text": "See attached without further details",
+                "correct": false
+              },
+              {
+                "text": "Please ask around for an answer",
+                "correct": false
+              }
+            ],
+            "rationale": "The receiving role and deadline can be confirmed."
+          },
+          {
+            "id": "SWP-134-Q12",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 3,
+            "teaching_point_id": "SWP-134-M3-T2",
+            "question": "How should a worker check an unexpected message requesting an account code?",
+            "options": [
+              {
+                "text": "Reply with the code for faster verification",
+                "correct": false
+              },
+              {
+                "text": "Use an independent known contact route and avoid sharing the code",
+                "correct": true
+              },
+              {
+                "text": "Ask the sender to collect other workers’ codes",
+                "correct": false
+              },
+              {
+                "text": "Forward the link to all learners",
+                "correct": false
+              }
+            ],
+            "rationale": "Independent verification protects account access."
+          },
+          {
+            "id": "SWP-134-Q13",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 3,
+            "teaching_point_id": "SWP-134-M3-T3",
+            "question": "What should a learner do when handing back shared equipment?",
+            "options": [
+              {
+                "text": "Leave the work account open for convenience",
+                "correct": false
+              },
+              {
+                "text": "Save a reusable password in a public note",
+                "correct": false
+              },
+              {
+                "text": "Sign out and check that approved records remain in the managed location",
+                "correct": true
+              },
+              {
+                "text": "Transfer unfinished work to an unapproved public folder",
+                "correct": false
+              }
+            ],
+            "rationale": "Signing out reduces unauthorised access."
+          },
+          {
+            "id": "SWP-134-Q14",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 3,
+            "teaching_point_id": "SWP-134-M3-T4",
+            "question": "What helps a colleague who cannot access an audio-only handover?",
+            "options": [
+              {
+                "text": "Resend the same audio file repeatedly",
+                "correct": false
+              },
+              {
+                "text": "Ask another person to guess the content",
+                "correct": false
+              },
+              {
+                "text": "Delay the handover indefinitely",
+                "correct": false
+              },
+              {
+                "text": "Send the essential message as accessible text through the approved channel",
+                "correct": true
+              }
+            ],
+            "rationale": "An accessible equivalent conveys the same information."
+          },
+          {
+            "id": "SWP-134-Q15",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 3,
+            "teaching_point_id": "SWP-134-M3-T5",
+            "question": "What proves a receiving colleague understood the next step?",
+            "options": [
+              {
+                "text": "They reply with the action they will take and its timing",
+                "correct": true
+              },
+              {
+                "text": "The message remains in the sender’s outbox",
+                "correct": false
+              },
+              {
+                "text": "The sender saw a notification badge",
+                "correct": false
+              },
+              {
+                "text": "Another team member likes the message",
+                "correct": false
+              }
+            ],
+            "rationale": "Acknowledgement should close the responsibility loop."
+          }
+        ]
+      }
+    },
+    {
+      "code": "SWP-135",
+      "title": "Green Skills and Sustainable Livelihood Pathways",
+      "slug": "green-skills-and-sustainable-livelihood-pathways",
+      "cover_title": "Green Skills and\nSustainable Livelihood\nPathways",
+      "school_code": "VTS",
+      "school_name": "School of Vocational and Technical Skills for Livelihoods",
+      "school_display": "Vocational and Technical\nSkills for Livelihoods",
+      "estimated_minutes": 180,
+      "audience": "Adult learners preparing for vocational training, supported work placements or livelihood transitions in Nigeria.",
+      "study_guidance": "Use only fictional records and low-risk, supervised simulations. Actual work requires local safety checks, authorisation and competent supervision. Complete each practice task before reading the feedback.",
+      "practice_safety_note": "Use only fictional records and low-risk, supervised simulations. Actual work requires local safety checks, authorisation and competent supervision.",
+      "outcome": "Select and test a safe, feasible change that measures resource use and supports a viable livelihood.",
+      "modules": [
+        {
+          "order": 1,
+          "title": "Map resource use and work tasks",
+          "outcome": "Identify where a work activity consumes resources, generates waste and creates risk.",
+          "paragraphs": [
+            "Choose a task with a clear boundary. A tailoring table may receive new fabric and repaired garments, use electricity and return finished work and offcuts. List inputs and outputs, who handles each step and where scraps go. Keep hazardous materials outside a classroom sorting exercise. Ask the authorised site lead about local handling requirements. [S140] [S143]",
+            "Set a baseline with units and a time window. Compare kilograms of offcuts per ten completed orders or litres of water per cleaning cycle. State where the measurement begins and ends. Include rework and rejects if they are relevant to the decision. A lower total in a slow week could simply reflect fewer orders.",
+            "Invite learners and workers to identify where materials are lost. People who clean the site or collect discarded materials may see work steps that supervisors miss. Consult them about feasible changes and barriers without asking them to handle hazardous waste. Ogbanga’s conceptual work on inclusive environmental learning informs the use of joint observation and reflection. [R142]",
+            "Distinguish everyday environmental skills from specialised occupational authorisation. Estimating material requirements or recording energy use may apply across trades. Installation, battery work and hazardous materials handling need appropriate job-specific competence and current site authorisation. Refer participants to an approved route for specialised tasks. [S135] [S140]",
+            "In fictional Aro Creek, a cooperative completes ten similar garment jobs and records two kilograms of usable offcuts. The apprentice proposes counting only the bags leaving the workshop. Trace the other destinations, including reuse, items awaiting collection and disposal. Record the measured weight and any stream the group could not observe."
+          ],
+          "example": "Fictional case: An Aro Creek sewing cooperative has offcuts it reuses, stores or discards.",
+          "activity": "Draw a flow from raw fabric to completed orders and three offcut destinations. Choose one baseline indicator.",
+          "feedback": "Record weight per comparable order volume and name any missing stream instead of treating it as zero.",
+          "sources": [
+            "R142",
+            "S135",
+            "S140",
+            "S143"
+          ]
+        },
+        {
+          "order": 2,
+          "title": "Compare green livelihood options",
+          "outcome": "Compare work quality, viability and environmental effects before selecting a pathway.",
+          "paragraphs": [
+            "A livelihood option should meet a real need and be workable at the local scale. Compare repair, reuse and waste reduction opportunities with any new product or service being considered. A viable idea needs customers or an employer, access to tools and training, a safe work process and a way to cover recurring costs. [S140]",
+            "Ask what makes an environmental claim credible. A repair service can extend the life of a product, but its total effect depends on what is repaired, what is replaced and whether customers use the repaired item. Identify the part of the claim your team can observe and document important effects outside the current measurement boundary.",
+            "Estimate revenue and operating cost at the same scale. In fictional Aro Creek, eight repairs at NGN 2,000 each yield NGN 16,000 in receipts. If parts, consumables and transport are NGN 9,000 combined, the amount remaining is NGN 7,000 before labour, overhead and any taxes. Ask whether the learner can cover those costs and a slow week.",
+            "Include job quality in the comparison. Ask workers about hours, supervision, access and safety. A green label does not verify decent conditions. Select a learning route that includes safer practice and avoids shifting costs or risks to other workers. A formal partnership should verify the relevant standards and host responsibilities. [S140] [S141]",
+            "Record two options with a reasoned choice. One person might begin with low-risk garment repair and a small trial because buyers and tools are accessible. Another might seek supervised technical training before pursuing a higher-risk occupation. Compare actual evidence for each person and location. Include the next check, its owner and the condition for pausing."
+          ],
+          "example": "Fictional case: A shop advertises green repairs, but its quote excludes labour and the route requires specialist tools.",
+          "activity": "Calculate available revenue after listed costs and compare the offer with a lower-risk repair route.",
+          "feedback": "Show the excluded costs, verify demand and use competent supervision and job quality as selection conditions.",
+          "sources": [
+            "S140",
+            "S141"
+          ]
+        },
+        {
+          "order": 3,
+          "title": "Test and review an improvement",
+          "outcome": "Run a low-risk comparison, communicate its limits and decide what to do next.",
+          "paragraphs": [
+            "Choose a small change that can be supervised. For a fictional cutting task, make paper templates to compare two layouts with the same pattern and material dimensions. Count usable output, offcut weight and any rework. The team can run the classroom comparison with paper samples and refer actual process changes to the responsible site lead. [S140]",
+            "Record the indicator and comparison period before testing. If the baseline is two kilograms per ten orders and the new process produces 1.5 kilograms per ten comparable orders, the reduction is 0.5 kilograms or 25 percent of the baseline. Preserve quantities and denominators so another person can check the calculation.",
+            "Monitor side effects as well as the target metric. A layout that saves fabric may slow the work, affect fit or create extra handling. Ask workers and learners what changed and how participation was affected. Keep the design accessible and review which group or shift the pilot missed. Invite suggestions through a practical feedback route. [S140] [R142]",
+            "Decide whether to continue, adapt or pause using criteria agreed before seeing the result. A pilot needs comparability, safe supervision and acceptable quality as well as a resource improvement. If orders change substantially, collect a better comparison. If a safety issue emerges, follow the site procedure and ask the competent lead to assess it. [S143]",
+            "Communicate what was measured and what remains unknown. The statement that offcuts fell in ten comparable fictional jobs is more defensible than a claim about lifetime emissions. Document the result, the measurement limits, one trade-off and the person who will review the next cycle. Keep the original measurement sheet available for verification."
+          ],
+          "example": "Fictional case: Changing a paper cutting layout reduced offcuts from 2.0 to 1.5 kg per ten comparable fictional jobs.",
+          "activity": "Calculate the change and write a continue, adapt or pause decision using one quality measure and one safety check.",
+          "feedback": "Report a 0.5 kg or 25 percent reduction for this comparison and verify quality and safe conditions before repeating.",
+          "sources": [
+            "R142",
+            "S140",
+            "S143"
+          ]
+        }
+      ],
+      "assessment": {
+        "status": "draft_for_review",
+        "assessment_id": null,
+        "version": "0.1.0",
+        "course_code": "SWP-135",
+        "course_slug": "green-skills-and-sustainable-livelihood-pathways",
+        "title": "Green Skills and Sustainable Livelihood Pathways",
+        "proposed_pass_percent": 70,
+        "minimum_correct": 11,
+        "source_hash_encoding": "canonical-json-sorted-keys-utf8",
+        "authoring_source_sha256": "761ae992f91d599e7140e618a3ace0ce99eed014a6146a75d045cc0233ba4958",
+        "catalogue_sha256": "10cf155e5ee8ff670fce04b5f31e49b5bd3bbec8f5b0b84a8d7f0d34050fff85",
+        "modules": [
+          {
+            "order": 1,
+            "title": "Map resource use and work tasks",
+            "outcome": "Identify where a work activity consumes resources, generates waste and creates risk.",
+            "teaching_points": [
+              {
+                "id": "SWP-135-M1-T1",
+                "text": "Define the task boundary."
+              },
+              {
+                "id": "SWP-135-M1-T2",
+                "text": "Normalize the resource measure."
+              },
+              {
+                "id": "SWP-135-M1-T3",
+                "text": "Include relevant work roles."
+              },
+              {
+                "id": "SWP-135-M1-T4",
+                "text": "Recognise specialist work limits."
+              },
+              {
+                "id": "SWP-135-M1-T5",
+                "text": "Record unobserved material flows."
+              }
+            ]
+          },
+          {
+            "order": 2,
+            "title": "Compare green livelihood options",
+            "outcome": "Compare work quality, viability and environmental effects before selecting a pathway.",
+            "teaching_points": [
+              {
+                "id": "SWP-135-M2-T1",
+                "text": "Verify demand for the service."
+              },
+              {
+                "id": "SWP-135-M2-T2",
+                "text": "Distinguish receipts and net income."
+              },
+              {
+                "id": "SWP-135-M2-T3",
+                "text": "Check the scope of green claims."
+              },
+              {
+                "id": "SWP-135-M2-T4",
+                "text": "Consider work quality."
+              },
+              {
+                "id": "SWP-135-M2-T5",
+                "text": "Compare options at the same scale."
+              }
+            ]
+          },
+          {
+            "order": 3,
+            "title": "Test and review an improvement",
+            "outcome": "Run a low-risk comparison, communicate its limits and decide what to do next.",
+            "teaching_points": [
+              {
+                "id": "SWP-135-M3-T1",
+                "text": "Select a safe trial."
+              },
+              {
+                "id": "SWP-135-M3-T2",
+                "text": "Calculate percentage reduction."
+              },
+              {
+                "id": "SWP-135-M3-T3",
+                "text": "Track consequences beyond the target."
+              },
+              {
+                "id": "SWP-135-M3-T4",
+                "text": "Respond to an unsafe trial condition."
+              },
+              {
+                "id": "SWP-135-M3-T5",
+                "text": "Limit the public claim to the evidence."
+              }
+            ]
+          }
+        ],
+        "questions": [
+          {
+            "id": "SWP-135-Q01",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 1,
+            "teaching_point_id": "SWP-135-M1-T1",
+            "question": "Which map can reveal where fabric waste arises?",
+            "options": [
+              {
+                "text": "Only the income of the site manager",
+                "correct": false
+              },
+              {
+                "text": "Only the final number of customers",
+                "correct": false
+              },
+              {
+                "text": "Fabric input, cutting, finished jobs, reuse, storage and disposal",
+                "correct": true
+              },
+              {
+                "text": "Only the colour of the bins",
+                "correct": false
+              }
+            ],
+            "rationale": "The relevant steps expose possible losses and destinations."
+          },
+          {
+            "id": "SWP-135-Q02",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 1,
+            "teaching_point_id": "SWP-135-M1-T2",
+            "question": "Which metric is more comparable when work volume changes?",
+            "options": [
+              {
+                "text": "Total offcuts without order counts",
+                "correct": false
+              },
+              {
+                "text": "Number of refuse bags regardless of size",
+                "correct": false
+              },
+              {
+                "text": "Hours since the last collection",
+                "correct": false
+              },
+              {
+                "text": "Kilograms of offcuts per ten similar orders",
+                "correct": true
+              }
+            ],
+            "rationale": "A meaningful denominator adjusts for comparable production volume."
+          },
+          {
+            "id": "SWP-135-Q03",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 1,
+            "teaching_point_id": "SWP-135-M1-T3",
+            "question": "Who could help identify where discarded offcuts actually go?",
+            "options": [
+              {
+                "text": "Workers who clear the table and collect the waste",
+                "correct": true
+              },
+              {
+                "text": "An unrelated online reviewer",
+                "correct": false
+              },
+              {
+                "text": "Only a prospective customer",
+                "correct": false
+              },
+              {
+                "text": "A person who never enters the site",
+                "correct": false
+              }
+            ],
+            "rationale": "Direct observation from affected workers improves the map."
+          },
+          {
+            "id": "SWP-135-Q04",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 1,
+            "teaching_point_id": "SWP-135-M1-T4",
+            "question": "Which activity needs referral to an authorised specialist route?",
+            "options": [
+              {
+                "text": "Using fictional purchasing figures",
+                "correct": false
+              },
+              {
+                "text": "Working on a battery electrical system",
+                "correct": true
+              },
+              {
+                "text": "Drawing a material-flow map",
+                "correct": false
+              },
+              {
+                "text": "Measuring clean fabric samples",
+                "correct": false
+              }
+            ],
+            "rationale": "The site must verify competence for specialist hazardous work."
+          },
+          {
+            "id": "SWP-135-Q05",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 1,
+            "teaching_point_id": "SWP-135-M1-T5",
+            "question": "What should the group enter when it could not weigh a waste stream?",
+            "options": [
+              {
+                "text": "Zero kilograms by default",
+                "correct": false
+              },
+              {
+                "text": "The exact business average with no calculation",
+                "correct": false
+              },
+              {
+                "text": "Unmeasured, with a dated plan to check it",
+                "correct": true
+              },
+              {
+                "text": "Recovered material with no evidence",
+                "correct": false
+              }
+            ],
+            "rationale": "An unknown quantity remains visible."
+          },
+          {
+            "id": "SWP-135-Q06",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 2,
+            "teaching_point_id": "SWP-135-M2-T1",
+            "question": "Which finding best supports testing a local repair service?",
+            "options": [
+              {
+                "text": "A general global forecast alone",
+                "correct": false
+              },
+              {
+                "text": "An undated claim that green work pays more",
+                "correct": false
+              },
+              {
+                "text": "A label placed on every product",
+                "correct": false
+              },
+              {
+                "text": "Several customers report a specific repair need and accept a trial price",
+                "correct": true
+              }
+            ],
+            "rationale": "Local demand and willingness to pay support a bounded test."
+          },
+          {
+            "id": "SWP-135-Q07",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 2,
+            "teaching_point_id": "SWP-135-M2-T2",
+            "question": "What remains after NGN 16,000 receipts and NGN 9,000 listed costs?",
+            "options": [
+              {
+                "text": "NGN 7,000 before other costs",
+                "correct": true
+              },
+              {
+                "text": "NGN 9,000 net profit",
+                "correct": false
+              },
+              {
+                "text": "NGN 16,000 after all costs",
+                "correct": false
+              },
+              {
+                "text": "NGN 25,000 before overhead",
+                "correct": false
+              }
+            ],
+            "rationale": "The difference excludes labour and other unrecorded expenses."
+          },
+          {
+            "id": "SWP-135-Q08",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 2,
+            "teaching_point_id": "SWP-135-M2-T3",
+            "question": "Which evidence supports a claim about product life after a repair?",
+            "options": [
+              {
+                "text": "A shop sign calling the repair sustainable",
+                "correct": false
+              },
+              {
+                "text": "A follow-up showing the repaired item continued in use",
+                "correct": true
+              },
+              {
+                "text": "An advert with a leaf logo",
+                "correct": false
+              },
+              {
+                "text": "A lower initial selling price alone",
+                "correct": false
+              }
+            ],
+            "rationale": "Continued use is evidence relevant to life extension."
+          },
+          {
+            "id": "SWP-135-Q09",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 2,
+            "teaching_point_id": "SWP-135-M2-T4",
+            "question": "Which question belongs in a green job comparison?",
+            "options": [
+              {
+                "text": "How persuasive is the job title?",
+                "correct": false
+              },
+              {
+                "text": "How many colours are used in the poster?",
+                "correct": false
+              },
+              {
+                "text": "What training, supervision and safe conditions will workers receive?",
+                "correct": true
+              },
+              {
+                "text": "Can the host skip the access conversation?",
+                "correct": false
+              }
+            ],
+            "rationale": "Work quality and green performance require distinct evidence."
+          },
+          {
+            "id": "SWP-135-Q10",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 2,
+            "teaching_point_id": "SWP-135-M2-T5",
+            "question": "How should a learner compare two offers reporting different time periods?",
+            "options": [
+              {
+                "text": "Assume the two reported totals are directly comparable",
+                "correct": false
+              },
+              {
+                "text": "Multiply the higher amount by the number of applicants",
+                "correct": false
+              },
+              {
+                "text": "Ignore the period that includes material costs",
+                "correct": false
+              },
+              {
+                "text": "Convert estimates to the same period and state the assumptions",
+                "correct": true
+              }
+            ],
+            "rationale": "Comparable periods support a fair choice."
+          },
+          {
+            "id": "SWP-135-Q11",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 3,
+            "teaching_point_id": "SWP-135-M3-T1",
+            "question": "Which pilot fits introductory green-skills practice?",
+            "options": [
+              {
+                "text": "Compare clean paper layouts for the same mock garment",
+                "correct": true
+              },
+              {
+                "text": "Work independently on a live electrical installation",
+                "correct": false
+              },
+              {
+                "text": "Burn discarded packaging to observe smoke",
+                "correct": false
+              },
+              {
+                "text": "Open a sealed chemical drum",
+                "correct": false
+              }
+            ],
+            "rationale": "A paper simulation tests material efficiency at low risk."
+          },
+          {
+            "id": "SWP-135-Q12",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 3,
+            "teaching_point_id": "SWP-135-M3-T2",
+            "question": "What is the reduction from 2.0 kg to 1.5 kg per ten jobs relative to baseline?",
+            "options": [
+              {
+                "text": "0.5 percent",
+                "correct": false
+              },
+              {
+                "text": "25 percent",
+                "correct": true
+              },
+              {
+                "text": "33 percent",
+                "correct": false
+              },
+              {
+                "text": "75 percent",
+                "correct": false
+              }
+            ],
+            "rationale": "Divide the 0.5 kg reduction by the 2.0 kg baseline."
+          },
+          {
+            "id": "SWP-135-Q13",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 3,
+            "teaching_point_id": "SWP-135-M3-T3",
+            "question": "What should the group check alongside fewer offcuts?",
+            "options": [
+              {
+                "text": "Only the number of photographs taken",
+                "correct": false
+              },
+              {
+                "text": "The colour of the measuring scale",
+                "correct": false
+              },
+              {
+                "text": "Fit, work time, rework and safety",
+                "correct": true
+              },
+              {
+                "text": "Only whether the supervisor liked the headline",
+                "correct": false
+              }
+            ],
+            "rationale": "Quality and work conditions may change with the intervention."
+          },
+          {
+            "id": "SWP-135-Q14",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 3,
+            "teaching_point_id": "SWP-135-M3-T4",
+            "question": "How should the team respond if a new handling risk appears during a site pilot?",
+            "options": [
+              {
+                "text": "Continue until the target weight is reached",
+                "correct": false
+              },
+              {
+                "text": "Delete the safety observation",
+                "correct": false
+              },
+              {
+                "text": "Ask new learners to take over the task",
+                "correct": false
+              },
+              {
+                "text": "Follow the stop and reporting protocol and seek competent review",
+                "correct": true
+              }
+            ],
+            "rationale": "Safety conditions take priority over collecting pilot data."
+          },
+          {
+            "id": "SWP-135-Q15",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 3,
+            "teaching_point_id": "SWP-135-M3-T5",
+            "question": "Which statement is justified by a ten-job comparison with a 25 percent reduction?",
+            "options": [
+              {
+                "text": "Measured offcuts fell by 25 percent in this comparison",
+                "correct": true
+              },
+              {
+                "text": "All shops will save 25 percent of material",
+                "correct": false
+              },
+              {
+                "text": "Lifetime emissions fell by 25 percent",
+                "correct": false
+              },
+              {
+                "text": "Every worker will earn 25 percent more",
+                "correct": false
+              }
+            ],
+            "rationale": "The result supports a bounded statement."
+          }
+        ]
+      }
+    },
+    {
+      "code": "SWP-136",
+      "title": "Occupational Safety Rights and Inclusive Workplaces",
+      "slug": "occupational-safety-rights-and-inclusive-workplaces",
+      "cover_title": "Occupational Safety\nRights and Inclusive\nWorkplaces",
+      "school_code": "VTS",
+      "school_name": "School of Vocational and Technical Skills for Livelihoods",
+      "school_display": "Vocational and Technical\nSkills for Livelihoods",
+      "estimated_minutes": 180,
+      "audience": "Adult learners preparing for vocational training, supported work placements or livelihood transitions in Nigeria.",
+      "study_guidance": "Use only fictional records and low-risk, supervised simulations. Actual work requires local safety checks, authorisation and competent supervision. Complete each practice task before reading the feedback.",
+      "practice_safety_note": "Use only fictional records and low-risk, supervised simulations. Actual work requires local safety checks, authorisation and competent supervision.",
+      "outcome": "Recognise unsafe or exclusionary conditions and document an appropriate prevention, reporting or accommodation response.",
+      "modules": [
+        {
+          "order": 1,
+          "title": "Identify hazards and evaluate controls",
+          "outcome": "Recommend stronger preventive controls and identify who can verify them.",
+          "paragraphs": [
+            "A hazard is a source of potential harm. Risk depends on how exposure can occur and how likely and severe the harm may be. Start a fictional walk-through by listing the task, potentially exposed people, existing safeguards and an observed uncertainty. Include cleaners, apprentices and visitors when assigning exposure scenarios. [S142] [S143]",
+            "Consider prevention in the hierarchy of controls. Eliminating a task or replacing a hazardous material may remove or reduce exposure. Engineering measures separate workers from hazards. Training and procedures shape how work is done. Protective equipment can reduce exposure when selected and used properly alongside stronger feasible measures. A competent person must verify actual controls. [S143]",
+            "At Aro Creek Works a damaged power lead is reported beside a wet walkway. A beginner must not touch the equipment or attempt repair. From a safe place use the site’s stop and reporting procedure, inform the responsible role and keep people outside the affected area if the procedure allows. An authorised specialist checks the condition.",
+            "Make controls auditable. Record what action was taken, by whom and when someone competent checked effectiveness. A promise to clear a walkway is weaker than confirmation it is clear, traffic has an alternative path and floor conditions can be maintained. Verify whether the change creates another hazard or an access barrier.",
+            "Use this exercise with a paper floor plan and fictional reports. Real sites require an induction, task-specific supervision, emergency contacts and a procedure for immediate danger. The Ministry’s Occupational Safety and Health Department describes inspections and enforcement under relevant Nigerian instruments. Confirm coverage and correct escalation for the actual setting. [S142]"
+          ],
+          "example": "Fictional case: A fictional workshop stores scrap where learners cross a shared walkway.",
+          "activity": "Describe who is exposed and propose two controls with a competent verifier and review timing.",
+          "feedback": "Prioritise removing the obstruction and controlling how scrap is handled, then check an accessible clear route.",
+          "sources": [
+            "S142",
+            "S143"
+          ]
+        },
+        {
+          "order": 2,
+          "title": "Report incidents and verify rights routes",
+          "outcome": "Record an incident factually and choose the appropriate internal or external escalation.",
+          "paragraphs": [
+            "Start with immediate safety and follow the local emergency response. A near miss is an event in which harm could have occurred. Report it while information is fresh and preserve only evidence that can be collected safely and lawfully. Do not enter a restricted area or investigate machinery without authorisation. [S142] [S143]",
+            "Write a factual record that includes when and where the event occurred, what was directly observed, who received the report and what remains uncertain. Attribute witness descriptions to their sources rather than treating them as findings. If an internal form requires identifiable information, use the approved channel and keep access restricted. [S139]",
+            "A workplace supervisor may implement controls and pass reports to the employer’s safety role. An inspectorate has a distinct statutory role. The Nigerian ministry describes safety inspections, investigation and enforcement functions. The correct external channel, coverage and reporting deadlines depend on the case. Verify them with the competent authority or qualified advice. [S142]",
+            "Rights and protections are especially important for learners and others in insecure roles. Explain the site’s grievance and safeguarding channels during induction. Provide a route that can bypass a supervisor involved in the complaint. Discuss a safe contact method and protect the person’s information. Document any agreed protective steps and follow-up. [S141] [S139]",
+            "When a case remains unresolved, set a named owner and due time for review. Close the action only after checking the control and communicating the result as permitted. If the report is disputed, preserve the dated accounts and escalate for competent review. Do not require a learner to establish legal liability before reporting a concern."
+          ],
+          "example": "Fictional case: A trainee saw a load almost fall. A colleague describes a different time and no injury has been recorded.",
+          "activity": "Write a near-miss report and identify a follow-up owner, with any disagreement attributed.",
+          "feedback": "Keep direct observations and attributed accounts distinct, report promptly and verify the action before closing.",
+          "sources": [
+            "S139",
+            "S141",
+            "S142",
+            "S143"
+          ]
+        },
+        {
+          "order": 3,
+          "title": "Plan access and safe participation",
+          "outcome": "Propose an accommodation that preserves the job requirement and enables participation.",
+          "paragraphs": [
+            "Ask the participant to describe access needs for specific work steps. A learner may need an accessible route, plain text instructions, time to practise or an agreed communication cue. Keep the conversation focused on participation and give the learner a way to discuss it privately. Verify the relevant Nigerian accessibility requirements for the site. [S144] [S139]",
+            "Separate essential work performance from one customary way of showing it. If the requirement is accurate stock reconciliation, a learner might use screen-reader compatible tables and an accessible calculator. Use the same accuracy and safety criteria and test that the format works on the actual device. Avoid changing the competency being assessed. [S134] [S144]",
+            "Agree how the support will work before practice begins. Record who arranges it and the review date. Include access to emergency information, exits, facilities and supervision. A space that is accessible during normal hours may still need a different safe response during an emergency. Ask the responsible site lead to check the plan with the learner. [S142] [S144]",
+            "Address harassment and unsafe supervision in the orientation. Describe expected conduct, an accessible route to report difficulties and what happens after a report. Agree how sensitive information is shared and protect it under the relevant procedures. Where an access or protection issue remains unresolved, pause the practical placement and arrange an equivalent alternative. [S141] [S139]",
+            "In Aro Creek, a learner receives spoken-only instructions in a noisy room and asks for a readable version. The supervisor and learner agree a written sequence and a confirmation cue before a low-risk practice task. They verify that it preserves the expected performance, and the supervisor checks the arrangement again at the end of the first session."
+          ],
+          "example": "Fictional case: A trainee requests written instructions, and the workshop uses spoken instructions during noisy shifts.",
+          "activity": "Agree an accessible instruction format, check emergency communication and set a review date.",
+          "feedback": "Confirm the agreed format with the learner and verify equivalent performance, emergency access and privacy.",
+          "sources": [
+            "S134",
+            "S139",
+            "S141",
+            "S142",
+            "S144"
+          ]
+        }
+      ],
+      "assessment": {
+        "status": "draft_for_review",
+        "assessment_id": null,
+        "version": "0.1.0",
+        "course_code": "SWP-136",
+        "course_slug": "occupational-safety-rights-and-inclusive-workplaces",
+        "title": "Occupational Safety Rights and Inclusive Workplaces",
+        "proposed_pass_percent": 70,
+        "minimum_correct": 11,
+        "source_hash_encoding": "canonical-json-sorted-keys-utf8",
+        "authoring_source_sha256": "4bfadd1aad4043c7d23e7d93269eb330de76bbf9146dab0de5d978ec4a1279fc",
+        "catalogue_sha256": "48a738e4fbc8defc198a4575b985278d67cdfbd01c74b45784e81fee606f59dd",
+        "modules": [
+          {
+            "order": 1,
+            "title": "Identify hazards and evaluate controls",
+            "outcome": "Recommend stronger preventive controls and identify who can verify them.",
+            "teaching_points": [
+              {
+                "id": "SWP-136-M1-T1",
+                "text": "Distinguish hazard from risk."
+              },
+              {
+                "id": "SWP-136-M1-T2",
+                "text": "Prefer source control."
+              },
+              {
+                "id": "SWP-136-M1-T3",
+                "text": "Respect electrical safety boundaries."
+              },
+              {
+                "id": "SWP-136-M1-T4",
+                "text": "Verify a completed control."
+              },
+              {
+                "id": "SWP-136-M1-T5",
+                "text": "Include all exposed people."
+              }
+            ]
+          },
+          {
+            "order": 2,
+            "title": "Report incidents and verify rights routes",
+            "outcome": "Record an incident factually and choose the appropriate internal or external escalation.",
+            "teaching_points": [
+              {
+                "id": "SWP-136-M2-T1",
+                "text": "Recognise a reportable near miss under site procedure."
+              },
+              {
+                "id": "SWP-136-M2-T2",
+                "text": "Attribute an uncertain observation."
+              },
+              {
+                "id": "SWP-136-M2-T3",
+                "text": "Identify the competent route."
+              },
+              {
+                "id": "SWP-136-M2-T4",
+                "text": "Provide a route around conflicts."
+              },
+              {
+                "id": "SWP-136-M2-T5",
+                "text": "Check corrective action closure."
+              }
+            ]
+          },
+          {
+            "order": 3,
+            "title": "Plan access and safe participation",
+            "outcome": "Propose an accommodation that preserves the job requirement and enables participation.",
+            "teaching_points": [
+              {
+                "id": "SWP-136-M3-T1",
+                "text": "Consult the participant about access."
+              },
+              {
+                "id": "SWP-136-M3-T2",
+                "text": "Preserve essential criteria."
+              },
+              {
+                "id": "SWP-136-M3-T3",
+                "text": "Check emergency accessibility."
+              },
+              {
+                "id": "SWP-136-M3-T4",
+                "text": "Protect confidential details."
+              },
+              {
+                "id": "SWP-136-M3-T5",
+                "text": "Review after use."
+              }
+            ]
+          }
+        ],
+        "questions": [
+          {
+            "id": "SWP-136-Q01",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 1,
+            "teaching_point_id": "SWP-136-M1-T1",
+            "question": "Which part of a walkway case describes a hazard?",
+            "options": [
+              {
+                "text": "The probability and severity of a fall",
+                "correct": false
+              },
+              {
+                "text": "The number of reporting forms issued",
+                "correct": false
+              },
+              {
+                "text": "Scrap creating a trip obstruction",
+                "correct": true
+              },
+              {
+                "text": "A completed inspection score",
+                "correct": false
+              }
+            ],
+            "rationale": "The obstruction is a potential source of harm."
+          },
+          {
+            "id": "SWP-136-Q02",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 1,
+            "teaching_point_id": "SWP-136-M1-T2",
+            "question": "Which response removes a trip hazard from an access route?",
+            "options": [
+              {
+                "text": "Give workers another warning talk only",
+                "correct": false
+              },
+              {
+                "text": "Issue ear protection",
+                "correct": false
+              },
+              {
+                "text": "Post an attendance sheet by the obstruction",
+                "correct": false
+              },
+              {
+                "text": "Move scrap to a designated safe storage point",
+                "correct": true
+              }
+            ],
+            "rationale": "Removing the obstruction addresses exposure directly."
+          },
+          {
+            "id": "SWP-136-Q03",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 1,
+            "teaching_point_id": "SWP-136-M1-T3",
+            "question": "What should a new learner do about a damaged lead near water?",
+            "options": [
+              {
+                "text": "Stay clear and report through the site's stop procedure",
+                "correct": true
+              },
+              {
+                "text": "Unplug it by pulling the damaged section",
+                "correct": false
+              },
+              {
+                "text": "Test it using a spare device",
+                "correct": false
+              },
+              {
+                "text": "Move it with bare hands",
+                "correct": false
+              }
+            ],
+            "rationale": "Competent personnel handle the electrical condition."
+          },
+          {
+            "id": "SWP-136-Q04",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 1,
+            "teaching_point_id": "SWP-136-M1-T4",
+            "question": "Which finding supports closing an obstruction action?",
+            "options": [
+              {
+                "text": "Someone promised to tidy it later",
+                "correct": false
+              },
+              {
+                "text": "A competent check confirms the route is clear and storage arrangements work",
+                "correct": true
+              },
+              {
+                "text": "A poster was printed",
+                "correct": false
+              },
+              {
+                "text": "Nobody has complained today",
+                "correct": false
+              }
+            ],
+            "rationale": "Effectiveness must be checked against the actual condition."
+          },
+          {
+            "id": "SWP-136-Q05",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 1,
+            "teaching_point_id": "SWP-136-M1-T5",
+            "question": "Who should be considered in planning safe access to a work area?",
+            "options": [
+              {
+                "text": "Only permanent staff",
+                "correct": false
+              },
+              {
+                "text": "Only the person who made the report",
+                "correct": false
+              },
+              {
+                "text": "Everyone who could use or service the route, including cleaners and visitors",
+                "correct": true
+              },
+              {
+                "text": "Only people working at the main machine",
+                "correct": false
+              }
+            ],
+            "rationale": "Exposure can affect people outside the primary task."
+          },
+          {
+            "id": "SWP-136-Q06",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 2,
+            "teaching_point_id": "SWP-136-M2-T1",
+            "question": "What should the trainee do about a load that almost fell without injuring anyone?",
+            "options": [
+              {
+                "text": "Wait for an injury before recording it",
+                "correct": false
+              },
+              {
+                "text": "Try to recreate the event",
+                "correct": false
+              },
+              {
+                "text": "Discuss it only in a public group",
+                "correct": false
+              },
+              {
+                "text": "Report the near miss promptly through the approved procedure",
+                "correct": true
+              }
+            ],
+            "rationale": "Reporting a near miss can support prevention."
+          },
+          {
+            "id": "SWP-136-Q07",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 2,
+            "teaching_point_id": "SWP-136-M2-T2",
+            "question": "How should conflicting descriptions of the event time be recorded?",
+            "options": [
+              {
+                "text": "Preserve each dated account with its source",
+                "correct": true
+              },
+              {
+                "text": "Pick the earlier time and mark it confirmed",
+                "correct": false
+              },
+              {
+                "text": "Remove both accounts from the record",
+                "correct": false
+              },
+              {
+                "text": "Publish the witnesses’ details",
+                "correct": false
+              }
+            ],
+            "rationale": "Attribution distinguishes evidence from findings."
+          },
+          {
+            "id": "SWP-136-Q08",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 2,
+            "teaching_point_id": "SWP-136-M2-T3",
+            "question": "Who can confirm statutory reporting requirements for a Nigerian site?",
+            "options": [
+              {
+                "text": "A social media account making a generic claim",
+                "correct": false
+              },
+              {
+                "text": "The competent Nigerian authority or qualified adviser",
+                "correct": true
+              },
+              {
+                "text": "A supplier with no relevant role",
+                "correct": false
+              },
+              {
+                "text": "Any co-worker who recalls a training slide",
+                "correct": false
+              }
+            ],
+            "rationale": "Coverage and deadlines require applicable authority."
+          },
+          {
+            "id": "SWP-136-Q09",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 2,
+            "teaching_point_id": "SWP-136-M2-T4",
+            "question": "What helps when a safety complaint concerns the immediate supervisor?",
+            "options": [
+              {
+                "text": "A rule requiring that supervisor to approve every complaint",
+                "correct": false
+              },
+              {
+                "text": "A public list of complainants",
+                "correct": false
+              },
+              {
+                "text": "An approved independent channel the learner can access safely",
+                "correct": true
+              },
+              {
+                "text": "A requirement to argue the case in front of colleagues",
+                "correct": false
+              }
+            ],
+            "rationale": "An alternative reduces the barrier created by a conflict."
+          },
+          {
+            "id": "SWP-136-Q10",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 2,
+            "teaching_point_id": "SWP-136-M2-T5",
+            "question": "What should the responsible role verify before marking an action closed?",
+            "options": [
+              {
+                "text": "The date on the original form is readable",
+                "correct": false
+              },
+              {
+                "text": "The reporter stopped following up",
+                "correct": false
+              },
+              {
+                "text": "The file has moved to an archive folder",
+                "correct": false
+              },
+              {
+                "text": "The measure works and the relevant people have been informed appropriately",
+                "correct": true
+              }
+            ],
+            "rationale": "Closure requires evidence that the measure works."
+          },
+          {
+            "id": "SWP-136-Q11",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 3,
+            "teaching_point_id": "SWP-136-M3-T1",
+            "question": "What is the most appropriate first question about an access difficulty?",
+            "options": [
+              {
+                "text": "Which parts of this task or environment need adjustment for you to participate?",
+                "correct": true
+              },
+              {
+                "text": "What is your complete medical history?",
+                "correct": false
+              },
+              {
+                "text": "Can a supervisor choose the format without consulting you?",
+                "correct": false
+              },
+              {
+                "text": "Why can you not use the same method as everyone else?",
+                "correct": false
+              }
+            ],
+            "rationale": "Task-focused consultation identifies relevant supports."
+          },
+          {
+            "id": "SWP-136-Q12",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 3,
+            "teaching_point_id": "SWP-136-M3-T2",
+            "question": "Which adaptation preserves an accurate stock reconciliation outcome?",
+            "options": [
+              {
+                "text": "Remove the calculation criterion",
+                "correct": false
+              },
+              {
+                "text": "Use an accessible spreadsheet with the same accuracy criteria",
+                "correct": true
+              },
+              {
+                "text": "Award full marks for attendance alone",
+                "correct": false
+              },
+              {
+                "text": "Substitute an unrelated task",
+                "correct": false
+              }
+            ],
+            "rationale": "The access method can change while the competence stays constant."
+          },
+          {
+            "id": "SWP-136-Q13",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 3,
+            "teaching_point_id": "SWP-136-M3-T3",
+            "question": "Which part of an accommodation plan needs site confirmation before work begins?",
+            "options": [
+              {
+                "text": "The brand of the classroom notebook",
+                "correct": false
+              },
+              {
+                "text": "A preferred poster colour",
+                "correct": false
+              },
+              {
+                "text": "The learner can receive emergency information and reach a safe exit",
+                "correct": true
+              },
+              {
+                "text": "The availability of social media",
+                "correct": false
+              }
+            ],
+            "rationale": "Emergency participation is part of a safe placement."
+          },
+          {
+            "id": "SWP-136-Q14",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 3,
+            "teaching_point_id": "SWP-136-M3-T4",
+            "question": "What should an assessor share with the host about an agreed support?",
+            "options": [
+              {
+                "text": "The learner’s entire personal file",
+                "correct": false
+              },
+              {
+                "text": "A public explanation of the learner’s history",
+                "correct": false
+              },
+              {
+                "text": "A group message with unrelated details",
+                "correct": false
+              },
+              {
+                "text": "The work-relevant arrangement through the approved channel",
+                "correct": true
+              }
+            ],
+            "rationale": "Minimisation protects privacy and enables action."
+          },
+          {
+            "id": "SWP-136-Q15",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 3,
+            "teaching_point_id": "SWP-136-M3-T5",
+            "question": "What evidence would justify continuing a written instruction adjustment?",
+            "options": [
+              {
+                "text": "The learner can use it safely and meet the agreed performance criteria",
+                "correct": true
+              },
+              {
+                "text": "The document was printed once",
+                "correct": false
+              },
+              {
+                "text": "The host prefers spoken directions",
+                "correct": false
+              },
+              {
+                "text": "No review has been scheduled",
+                "correct": false
+              }
+            ],
+            "rationale": "Observed use and learner feedback establish whether it works."
+          }
+        ]
+      }
+    },
+    {
+      "code": "SWP-137",
+      "title": "Apprenticeship Employer Partnerships and Placement",
+      "slug": "apprenticeship-employer-partnerships-and-placement",
+      "cover_title": "Apprenticeship\nEmployer Partnerships\nand Placement",
+      "school_code": "VTS",
+      "school_name": "School of Vocational and Technical Skills for Livelihoods",
+      "school_display": "Vocational and Technical\nSkills for Livelihoods",
+      "estimated_minutes": 180,
+      "audience": "Adult learners preparing for vocational training, supported work placements or livelihood transitions in Nigeria.",
+      "study_guidance": "Use only fictional records and low-risk, supervised simulations. Actual work requires local safety checks, authorisation and competent supervision. Complete each practice task before reading the feedback.",
+      "practice_safety_note": "Use only fictional records and low-risk, supervised simulations. Actual work requires local safety checks, authorisation and competent supervision.",
+      "outcome": "Assess a prospective host, agree a structured placement and review learning, safety and outcomes.",
+      "modules": [
+        {
+          "order": 1,
+          "title": "Check host capacity before placement",
+          "outcome": "Use documented criteria to assess supervision, safety and the quality of a training offer.",
+          "paragraphs": [
+            "Begin by establishing what the learner is expected to learn and how the workplace can support it. ILO Recommendation No. 208 describes quality apprenticeships as structured work-based and off-the-job learning under an agreement with financial compensation and a route to a recognised qualification. Use those elements as a benchmark, and verify local requirements. [S141]",
+            "Ask the host to show the tasks that learners will practise and which mentors are available during each shift. Check whether the mentors have relevant competence, time and backup cover. Identify where learning away from the workstation will occur. Ask for a staged sequence from observation to supervised practice, with sign-off criteria defined in advance. [S134] [S141]",
+            "Visit or verify the location through the approved procedure. Review foreseeable hazards, emergency arrangements, accessible transport and facilities, and how learners can report problems independently. If a condition is unverified, keep it open with an owner and due date. An unresolved serious safeguarding or supervision concern prevents approval. [S142] [S144]",
+            "Verify the claimed qualification route with the appropriate regulator or recognised awarding body. A placement can offer work experience without meeting the requirements for an apprenticeship under an approved qualification. Explain the route accurately to learners. Review insurance or social protection arrangements, hours and compensation with responsible parties and keep verified terms on record. [S134] [S141]",
+            "In fictional Aro Creek, a host offers ten places for one mentor who is unavailable two mornings a week. Ask the mentor to demonstrate the coverage plan, capacity for feedback and safeguards if a worker is absent. Set a maximum intake that the verified resources can support and pause remaining offers."
+          ],
+          "example": "Fictional case: A host offers ten places and provides one mentor whose rota leaves two mornings uncovered.",
+          "activity": "Create a host screening decision with conditions, evidence and a person responsible for verifying each condition.",
+          "feedback": "Check competence, backup supervision, access and complaint channels before confirming capacity.",
+          "sources": [
+            "S134",
+            "S141",
+            "S142",
+            "S144"
+          ]
+        },
+        {
+          "order": 2,
+          "title": "Agree terms and learning responsibilities",
+          "outcome": "Draft a placement agreement covering competencies, supervision, compensation and safeguards.",
+          "paragraphs": [
+            "A written agreement should identify the parties and the occupation or agreed learning purpose. Include dates, hours, work location, financial terms, supervision and expected competencies. Give the learner a readable copy and discuss the obligations before anyone signs. Use a competent local reviewer to verify employment, safeguarding and other applicable duties. [S141]",
+            "Connect each competency to a practice opportunity and evidence. If a learner is expected to reconcile stock, specify approved synthetic or correctly protected records, the permissible equipment and what the mentor will observe. Schedule both workplace and off-the-job learning. The provider should verify how any evidence relates to the relevant occupational standard. [S134] [S139] [S141]",
+            "Specify who approves responsibilities and changes. The host provides the agreed safe setting and supervision. The learning provider checks progress and the quality of learning. The learner follows verified procedures and can raise problems through a named independent channel. Record the alternative mentor or task when the planned person or equipment is unavailable.",
+            "Plan for reasonable access adjustments and safe interruption. Discuss communication preferences and emergency access while protecting personal information. Explain absence, notice, complaint, termination and appeal routes in plain language. If tasks, timing or compensation change, record the revised terms and confirm acceptance before proceeding where appropriate. [S144] [S141]",
+            "In Aro Creek, a host asks a learner to replace absent staff on an unsupervised duty. The agreement lists observation and supported practice only. The learner checks the schedule with the mentor and alerts the placement coordinator through the agreed channel. The coordinator verifies safe alternate learning and records the disputed change and response."
+          ],
+          "example": "Fictional case: An Aro Creek host asks a trainee to cover a solo shift outside the learning agreement.",
+          "activity": "Draft a clause on role boundaries and a related change and grievance procedure.",
+          "feedback": "Identify what is authorised, who approves changes, the independent contact and a safe alternative learning task.",
+          "sources": [
+            "S134",
+            "S139",
+            "S141",
+            "S144"
+          ]
+        },
+        {
+          "order": 3,
+          "title": "Monitor placements and outcomes",
+          "outcome": "Use follow-up evidence to improve match quality and respond to access or safety concerns.",
+          "paragraphs": [
+            "Agree what is measured before placements start. Track referral, offer, start, retention, completion and verified progression as separate events. A learner may accept an offer but be unable to travel to the first session. Completion requires evidence against the planned learning criteria. A job, self-employment or further study can be recorded separately. [S141] [R141]",
+            "Keep people in the appropriate denominator. In fictional Aro Creek, 20 learners received offers, 15 started and 12 of the starters remained at day 30. The start rate is 15 out of 20 or 75 percent. Observed retention against all starters is 12 out of 15 or 80 percent. If two of the other starters are uncontacted, retain their unknown status explicitly.",
+            "Review both host and learner evidence. A mentor log, learner account and supervised demonstration illuminate different parts of progress. Record dates and agree where performance needs more practice. A low completion rate could reflect inaccessible hours, supervision or transport rather than learner motivation. Consult participants privately before changing the programme. [S134] [S141]",
+            "Open experimental studies in Ghana and Uganda show why training route and labour outcomes should be measured carefully. Participation, wage work, self-employment and earnings describe different results. Use those studies to design follow-up questions and record context. A particular local host still needs its own feedback and checks. [R140] [R141]",
+            "If a serious issue emerges, follow the agreed safety and safeguarding route and arrange alternative learning as appropriate. Record responsibilities, next dates and the learner’s preferences. Close a monitoring action with evidence that the issue was assessed and the agreed response happened. Share aggregate patterns when useful and protect identifiable records. [S139] [S141]"
+          ],
+          "example": "Fictional case: Twenty learners received offers, 15 started and 12 are confirmed active at day 30. Two starters are uncontacted.",
+          "activity": "Calculate starts and confirmed retention, preserve unknowns and suggest an accessible follow-up route.",
+          "feedback": "Use 15/20 and 12/15, record two unknown outcomes and follow up by the learner’s agreed safe route.",
+          "sources": [
+            "R140",
+            "R141",
+            "S134",
+            "S139",
+            "S141"
+          ]
+        }
+      ],
+      "assessment": {
+        "status": "draft_for_review",
+        "assessment_id": null,
+        "version": "0.1.0",
+        "course_code": "SWP-137",
+        "course_slug": "apprenticeship-employer-partnerships-and-placement",
+        "title": "Apprenticeship Employer Partnerships and Placement",
+        "proposed_pass_percent": 70,
+        "minimum_correct": 11,
+        "source_hash_encoding": "canonical-json-sorted-keys-utf8",
+        "authoring_source_sha256": "71cebf2d485dd86b1d74b8a411d9401c7a38afee3077e544065e8f326064436a",
+        "catalogue_sha256": "b734dace83146dc762dbf5036e738a7805ad4d01bac978c0bc29baa6fc114e56",
+        "modules": [
+          {
+            "order": 1,
+            "title": "Check host capacity before placement",
+            "outcome": "Use documented criteria to assess supervision, safety and the quality of a training offer.",
+            "teaching_points": [
+              {
+                "id": "SWP-137-M1-T1",
+                "text": "Check supervised capacity."
+              },
+              {
+                "id": "SWP-137-M1-T2",
+                "text": "Verify off-the-job learning."
+              },
+              {
+                "id": "SWP-137-M1-T3",
+                "text": "Verify qualification claims."
+              },
+              {
+                "id": "SWP-137-M1-T4",
+                "text": "Record an unresolved risk."
+              },
+              {
+                "id": "SWP-137-M1-T5",
+                "text": "Check the proposed terms."
+              }
+            ]
+          },
+          {
+            "order": 2,
+            "title": "Agree terms and learning responsibilities",
+            "outcome": "Draft a placement agreement covering competencies, supervision, compensation and safeguards.",
+            "teaching_points": [
+              {
+                "id": "SWP-137-M2-T1",
+                "text": "Specify the competency evidence."
+              },
+              {
+                "id": "SWP-137-M2-T2",
+                "text": "Confirm informed agreement."
+              },
+              {
+                "id": "SWP-137-M2-T3",
+                "text": "Manage changed work duties."
+              },
+              {
+                "id": "SWP-137-M2-T4",
+                "text": "Allocate independent oversight."
+              },
+              {
+                "id": "SWP-137-M2-T5",
+                "text": "Provide an alternative if supervision lapses."
+              }
+            ]
+          },
+          {
+            "order": 3,
+            "title": "Monitor placements and outcomes",
+            "outcome": "Use follow-up evidence to improve match quality and respond to access or safety concerns.",
+            "teaching_points": [
+              {
+                "id": "SWP-137-M3-T1",
+                "text": "Separate offers and starts."
+              },
+              {
+                "id": "SWP-137-M3-T2",
+                "text": "Preserve uncertainty in retention."
+              },
+              {
+                "id": "SWP-137-M3-T3",
+                "text": "Compare outcome categories."
+              },
+              {
+                "id": "SWP-137-M3-T4",
+                "text": "Investigate barriers with participants."
+              },
+              {
+                "id": "SWP-137-M3-T5",
+                "text": "Verify corrective action."
+              }
+            ]
+          }
+        ],
+        "questions": [
+          {
+            "id": "SWP-137-Q01",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 1,
+            "teaching_point_id": "SWP-137-M1-T1",
+            "question": "What would verify safe capacity for ten new apprentices?",
+            "options": [
+              {
+                "text": "The host’s statement that space is available",
+                "correct": false
+              },
+              {
+                "text": "The number of previous applications",
+                "correct": false
+              },
+              {
+                "text": "A duty rota, suitable tasks and evidence mentors can supervise the proposed group",
+                "correct": true
+              },
+              {
+                "text": "A general promise to rearrange schedules later",
+                "correct": false
+              }
+            ],
+            "rationale": "Capacity includes supervision at the actual times required."
+          },
+          {
+            "id": "SWP-137-Q02",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 1,
+            "teaching_point_id": "SWP-137-M1-T2",
+            "question": "Which record shows that training beyond production is planned?",
+            "options": [
+              {
+                "text": "A list of sales targets",
+                "correct": false
+              },
+              {
+                "text": "A blank timetable",
+                "correct": false
+              },
+              {
+                "text": "A description of deliveries alone",
+                "correct": false
+              },
+              {
+                "text": "A schedule and named trainer for structured away-from-task learning",
+                "correct": true
+              }
+            ],
+            "rationale": "Quality arrangements cover planned learning outside routine production."
+          },
+          {
+            "id": "SWP-137-Q03",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 1,
+            "teaching_point_id": "SWP-137-M1-T3",
+            "question": "Who should confirm a host’s claimed route to an NSQ?",
+            "options": [
+              {
+                "text": "The recognised awarding body or NBTE route for the occupation",
+                "correct": true
+              },
+              {
+                "text": "A prospective customer",
+                "correct": false
+              },
+              {
+                "text": "A former learner without documentation",
+                "correct": false
+              },
+              {
+                "text": "An association member unfamiliar with the programme",
+                "correct": false
+              }
+            ],
+            "rationale": "Use an authority able to verify recognition."
+          },
+          {
+            "id": "SWP-137-Q04",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 1,
+            "teaching_point_id": "SWP-137-M1-T4",
+            "question": "What is appropriate when the host cannot show an independent safeguarding route?",
+            "options": [
+              {
+                "text": "Mark safeguarding complete based on reputation",
+                "correct": false
+              },
+              {
+                "text": "Pause approval and assign a dated verification action",
+                "correct": true
+              },
+              {
+                "text": "Start all placements and verify later",
+                "correct": false
+              },
+              {
+                "text": "Remove the item from the screening record",
+                "correct": false
+              }
+            ],
+            "rationale": "A critical protection condition should be verified before placement."
+          },
+          {
+            "id": "SWP-137-Q05",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 1,
+            "teaching_point_id": "SWP-137-M1-T5",
+            "question": "Which issue needs explicit review before placement approval?",
+            "options": [
+              {
+                "text": "The design of the host’s badge",
+                "correct": false
+              },
+              {
+                "text": "The order of logos on the agreement",
+                "correct": false
+              },
+              {
+                "text": "Financial compensation, coverage and actual learning arrangements",
+                "correct": true
+              },
+              {
+                "text": "The preferred colour of the attendance sheet",
+                "correct": false
+              }
+            ],
+            "rationale": "Terms affect protection, participation and training quality."
+          },
+          {
+            "id": "SWP-137-Q06",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 2,
+            "teaching_point_id": "SWP-137-M2-T1",
+            "question": "Which learning clause makes stock competence observable?",
+            "options": [
+              {
+                "text": "Learner attends for some time",
+                "correct": false
+              },
+              {
+                "text": "Host promises general support",
+                "correct": false
+              },
+              {
+                "text": "Trainer expects improvement by the end",
+                "correct": false
+              },
+              {
+                "text": "Mentor observes a reconciliation using approved records and records accuracy and feedback",
+                "correct": true
+              }
+            ],
+            "rationale": "Observable criteria allow fair feedback."
+          },
+          {
+            "id": "SWP-137-Q07",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 2,
+            "teaching_point_id": "SWP-137-M2-T2",
+            "question": "How can the provider check the learner understands the key terms?",
+            "options": [
+              {
+                "text": "Offer a readable copy and ask the learner to explain hours, pay and how to raise concerns",
+                "correct": true
+              },
+              {
+                "text": "Record only that the signature is legible",
+                "correct": false
+              },
+              {
+                "text": "Provide the agreement after the placement has started",
+                "correct": false
+              },
+              {
+                "text": "Require the learner to accept an unread document",
+                "correct": false
+              }
+            ],
+            "rationale": "Teach-back tests whether terms are usable."
+          },
+          {
+            "id": "SWP-137-Q08",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 2,
+            "teaching_point_id": "SWP-137-M2-T3",
+            "question": "What should happen before a material change to agreed placement duties?",
+            "options": [
+              {
+                "text": "Treat any supervisor request as sufficient",
+                "correct": false
+              },
+              {
+                "text": "Check scope and safety, agree the change with responsible parties and document it",
+                "correct": true
+              },
+              {
+                "text": "Change the duties silently",
+                "correct": false
+              },
+              {
+                "text": "Ask the learner to work alone until paperwork is ready",
+                "correct": false
+              }
+            ],
+            "rationale": "Documented change control protects agreed learning conditions."
+          },
+          {
+            "id": "SWP-137-Q09",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 2,
+            "teaching_point_id": "SWP-137-M2-T4",
+            "question": "Which role should check learning progress across shifts and handle a disputed assignment?",
+            "options": [
+              {
+                "text": "An unrelated shop customer",
+                "correct": false
+              },
+              {
+                "text": "Any trainee who happens to be present",
+                "correct": false
+              },
+              {
+                "text": "A named placement coordinator with authority to follow up",
+                "correct": true
+              },
+              {
+                "text": "A public messaging group",
+                "correct": false
+              }
+            ],
+            "rationale": "Named oversight allows a reliable and confidential response."
+          },
+          {
+            "id": "SWP-137-Q10",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 2,
+            "teaching_point_id": "SWP-137-M2-T5",
+            "question": "Which temporary option fits a missed mentor shift?",
+            "options": [
+              {
+                "text": "Independent hazardous practice",
+                "correct": false
+              },
+              {
+                "text": "Silent changes to the placement hours",
+                "correct": false
+              },
+              {
+                "text": "Mandatory unpaid cover of all tasks",
+                "correct": false
+              },
+              {
+                "text": "Approved off-the-job practice or an authorised backup mentor",
+                "correct": true
+              }
+            ],
+            "rationale": "The contingency preserves training and safety boundaries."
+          },
+          {
+            "id": "SWP-137-Q11",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 3,
+            "teaching_point_id": "SWP-137-M3-T1",
+            "question": "Which calculation measures starts among the 20 learners offered a place?",
+            "options": [
+              {
+                "text": "15 divided by 20",
+                "correct": true
+              },
+              {
+                "text": "12 divided by 15",
+                "correct": false
+              },
+              {
+                "text": "20 divided by 15",
+                "correct": false
+              },
+              {
+                "text": "12 divided by 20",
+                "correct": false
+              }
+            ],
+            "rationale": "The numerator is starts and the denominator is offers."
+          },
+          {
+            "id": "SWP-137-Q12",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 3,
+            "teaching_point_id": "SWP-137-M3-T2",
+            "question": "How should the record treat two uncontacted starters at day 30?",
+            "options": [
+              {
+                "text": "Classify them as confirmed active",
+                "correct": false
+              },
+              {
+                "text": "Keep both in the starter denominator and record status as unknown",
+                "correct": true
+              },
+              {
+                "text": "Remove them and recalculate without a note",
+                "correct": false
+              },
+              {
+                "text": "Record them as confirmed completions",
+                "correct": false
+              }
+            ],
+            "rationale": "Unknown status is tracked separately from the denominator."
+          },
+          {
+            "id": "SWP-137-Q13",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 3,
+            "teaching_point_id": "SWP-137-M3-T3",
+            "question": "Which follow-up distinguishes wage work from self-employment?",
+            "options": [
+              {
+                "text": "Ask only whether the learner completed a form",
+                "correct": false
+              },
+              {
+                "text": "Count all placements as wage jobs",
+                "correct": false
+              },
+              {
+                "text": "Ask separately about paid employment, own-account work and earnings",
+                "correct": true
+              },
+              {
+                "text": "Count all income as business revenue",
+                "correct": false
+              }
+            ],
+            "rationale": "The categories describe different kinds of transitions."
+          },
+          {
+            "id": "SWP-137-Q14",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 3,
+            "teaching_point_id": "SWP-137-M3-T4",
+            "question": "What is a useful first investigation when several trainees miss early shifts?",
+            "options": [
+              {
+                "text": "Attribute all absences to motivation",
+                "correct": false
+              },
+              {
+                "text": "Remove missed shifts from the report",
+                "correct": false
+              },
+              {
+                "text": "Publish names and reasons on a public site",
+                "correct": false
+              },
+              {
+                "text": "Ask learners and hosts privately about timing, transport and supervision",
+                "correct": true
+              }
+            ],
+            "rationale": "Comparing perspectives supports a proportionate response."
+          },
+          {
+            "id": "SWP-137-Q15",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 3,
+            "teaching_point_id": "SWP-137-M3-T5",
+            "question": "What evidence should close a confirmed mentor-coverage issue?",
+            "options": [
+              {
+                "text": "A checked new rota and confirmation supervision worked on the affected shifts",
+                "correct": true
+              },
+              {
+                "text": "A verbal promise alone",
+                "correct": false
+              },
+              {
+                "text": "The placement ends naturally",
+                "correct": false
+              },
+              {
+                "text": "The learner stops asking questions",
+                "correct": false
+              }
+            ],
+            "rationale": "Closure needs evidence of implementation and effect."
+          }
+        ]
+      }
+    },
+    {
+      "code": "SWP-138",
+      "title": "Vocational Pathway Portfolio and Practice Assessment",
+      "slug": "vocational-pathway-portfolio-and-practice-assessment",
+      "cover_title": "Vocational Pathway\nPortfolio and Practice\nAssessment",
+      "school_code": "VTS",
+      "school_name": "School of Vocational and Technical Skills for Livelihoods",
+      "school_display": "Vocational and Technical\nSkills for Livelihoods",
+      "estimated_minutes": 180,
+      "audience": "Adult learners preparing for vocational training, supported work placements or livelihood transitions in Nigeria.",
+      "study_guidance": "Use only fictional records and low-risk, supervised simulations. Actual work requires local safety checks, authorisation and competent supervision. Complete each practice task before reading the feedback.",
+      "practice_safety_note": "Use only fictional records and low-risk, supervised simulations. Actual work requires local safety checks, authorisation and competent supervision.",
+      "outcome": "Assemble a traceable portfolio, demonstrate a safe task and act on criterion-based assessment feedback.",
+      "modules": [
+        {
+          "order": 1,
+          "title": "Map portfolio evidence to competencies",
+          "outcome": "Select authentic work samples and cross-reference them to defined performance criteria.",
+          "paragraphs": [
+            "Start with the performance statement. A useful criterion describes something an assessor can observe, such as calculating expected stock from a correctly labelled ledger and explaining a discrepancy. Check the current standard and assessment guidance for any formal recognition route. A classroom portfolio may prepare evidence for a later application. [S134] [S135]",
+            "Create an index with an evidence identifier, date, task, context, criterion and verification route. A work sample can show what was made. An observation can show how it was made and under which conditions. A short reflection can explain choices and next steps. Select the combination that supports the claim you are making.",
+            "Appraise the evidence for relevance, authenticity, recency and sufficiency. An attractive sample may not establish who performed the task. A dated supervisor observation might establish safe behaviour on one occasion without showing consistency. Resolve gaps with supervised evidence rather than collecting more copies of the same document. [S134]",
+            "Respect confidentiality and consent procedures. Redact or replace personal and commercially sensitive details as appropriate and confirm the approved route for sharing evidence. Mark synthetic work as a simulation. Keep originals in the authorised location and give the assessor only the version they need to make a decision. [S139]",
+            "In fictional Aro Creek, a trainee submits a photo of a finished garment and records that the task was performed with a partner. The portfolio should specify which repair steps the trainee performed and add a dated mentor observation and a check of the result. Link each record to a criterion and list the remaining gap."
+          ],
+          "example": "Fictional case: A learner submits a group photograph of finished work and cannot show their individual contribution.",
+          "activity": "Build an evidence index with a criterion, two records that can support it and one gap to close.",
+          "feedback": "Attribute the contribution, use a supervised observation and restrict or replace identifying records.",
+          "sources": [
+            "S134",
+            "S135",
+            "S139"
+          ]
+        },
+        {
+          "order": 2,
+          "title": "Demonstrate and assess safe performance",
+          "outcome": "Use a criterion-based observation to judge a low-risk task and identify evidence gaps.",
+          "paragraphs": [
+            "A performance assessment begins with transparent instructions. Give the learner the task purpose, criteria, time, resources and allowed supports in advance. Check that the environment and simulation are safe and accessible. Agree adjustments that preserve the job competence, then record how the assessment conditions were applied. Give the same preparation information to every candidate. [S134] [S144]",
+            "For a fictional handover task, provide a stock sheet with labelled units and one missing entry. Ask the learner to calculate the supported balance, flag what cannot be determined and prepare an accessible handover. Record what is observed. Ask a neutral follow-up question to check reasoning where the evidence policy allows it. [S138]",
+            "Use an observation checklist or rubric that describes performance. Apply the same standard to different valid work methods. Clearly distinguish a critical safety or privacy requirement from criteria that can improve with feedback. Stop an unsafe exercise, protect the participants and record evidence within the approved process. [S134] [S143]",
+            "Agree how to handle absent evidence and disagreements. The assessor can reserve judgement and request a targeted new observation. A second assessor or internal quality reviewer can sample judgements against the criteria and compare anchors. Record the reason for changes and preserve the original evidence as permitted. [S134]",
+            "In Aro Creek, one assessor values quick calculation and another prioritises a correctly labelled unknown. Review the actual rubric and the candidate evidence to resolve their ratings. Where successful performance requires both accuracy and a transparent handover, record separate decisions. Plan appropriate feedback and another observation if a criterion remains unverified."
+          ],
+          "example": "Fictional case: A candidate calculates accurately but states that a missing delivery was zero without verification.",
+          "activity": "Write a short observation and rate the calculation and uncertainty criteria separately.",
+          "feedback": "Credit the accurate work where justified, explain the evidence gap and arrange a targeted demonstration.",
+          "sources": [
+            "S134",
+            "S138",
+            "S143",
+            "S144"
+          ]
+        },
+        {
+          "order": 3,
+          "title": "Use feedback and plan recognition",
+          "outcome": "Turn assessment feedback into a dated improvement, verification and progression plan.",
+          "paragraphs": [
+            "Useful feedback states the observed evidence, the criterion and what a successful revision would show. Invite the learner to explain their reasoning and identify a next opportunity to demonstrate the missing competence. Specify a review date and responsible assessor. Keep any progression decision tied to the evidence and current policy. [S134]",
+            "Design a targeted retry. If a learner’s calculations were sound but the handover failed to preserve a genuine unknown, use a new comparable scenario that tests the same distinction. Provide practice examples beforehand without revealing future graded items. Apply the agreed scoring criteria and preserve a trace of both attempts.",
+            "If a learner questions a judgement, explain the appropriate review or appeal route in accessible terms. Keep the original evidence, marks and reasons under the approved recording procedures. A qualified reviewer should record any revised determination and the basis for it. Protect the candidate’s information throughout the process. [S134] [S139]",
+            "Use the portfolio to plan next steps with employers or training providers. Share only authorised extracts and explain whether an artefact came from a simulation or the workplace. The Nigerian framework links recognition of prior learning to an approved process and occupational evidence. Consult the recognised body about current entry, evidence and assessment requirements. [S134] [S135]",
+            "At SWEEP Academy, course badges follow successful completion through verified course assessment. The VTS school certificate requires completion of all six courses and passing a verified comprehensive exam with moderated written marking. Issuance also requires authorised signatures from Founder Prof. Mina Ogbanga and the Head of Learning. Keep a separate record of any formal trade qualification awarded by an authorised body."
+          ],
+          "example": "Fictional case: A trainee’s evidence supports accurate calculations but fails to demonstrate that unknown stock data remain flagged.",
+          "activity": "Draft feedback, a targeted retry and a two-step plan for checking an approved recognition route.",
+          "feedback": "Name the evidence gap and a comparable retry, confirm a recognised assessment route, and record the decision.",
+          "sources": [
+            "S134",
+            "S135",
+            "S139"
+          ]
+        }
+      ],
+      "assessment": {
+        "status": "draft_for_review",
+        "assessment_id": null,
+        "version": "0.1.0",
+        "course_code": "SWP-138",
+        "course_slug": "vocational-pathway-portfolio-and-practice-assessment",
+        "title": "Vocational Pathway Portfolio and Practice Assessment",
+        "proposed_pass_percent": 70,
+        "minimum_correct": 11,
+        "source_hash_encoding": "canonical-json-sorted-keys-utf8",
+        "authoring_source_sha256": "9d34b7c895a7c6ee48dbb8dfbd2589ee91711fbefa3bf98cd45cec6f554d1b4b",
+        "catalogue_sha256": "b9c78e5d99d8246c4d86f4b696778ff2637ecf7c5fad4431243f2f6ad0a3f551",
+        "modules": [
+          {
+            "order": 1,
+            "title": "Map portfolio evidence to competencies",
+            "outcome": "Select authentic work samples and cross-reference them to defined performance criteria.",
+            "teaching_points": [
+              {
+                "id": "SWP-138-M1-T1",
+                "text": "Tie evidence to the job criterion."
+              },
+              {
+                "id": "SWP-138-M1-T2",
+                "text": "Establish individual authenticity."
+              },
+              {
+                "id": "SWP-138-M1-T3",
+                "text": "Judge sufficiency."
+              },
+              {
+                "id": "SWP-138-M1-T4",
+                "text": "Protect information in portfolios."
+              },
+              {
+                "id": "SWP-138-M1-T5",
+                "text": "State the evidence context."
+              }
+            ]
+          },
+          {
+            "order": 2,
+            "title": "Demonstrate and assess safe performance",
+            "outcome": "Use a criterion-based observation to judge a low-risk task and identify evidence gaps.",
+            "teaching_points": [
+              {
+                "id": "SWP-138-M2-T1",
+                "text": "Set assessment conditions in advance."
+              },
+              {
+                "id": "SWP-138-M2-T2",
+                "text": "Gather observable evidence."
+              },
+              {
+                "id": "SWP-138-M2-T3",
+                "text": "Maintain an essential requirement."
+              },
+              {
+                "id": "SWP-138-M2-T4",
+                "text": "Apply rubric criteria independently."
+              },
+              {
+                "id": "SWP-138-M2-T5",
+                "text": "Moderate a disagreement."
+              }
+            ]
+          },
+          {
+            "order": 3,
+            "title": "Use feedback and plan recognition",
+            "outcome": "Turn assessment feedback into a dated improvement, verification and progression plan.",
+            "teaching_points": [
+              {
+                "id": "SWP-138-M3-T1",
+                "text": "Use criterion-based feedback."
+              },
+              {
+                "id": "SWP-138-M3-T2",
+                "text": "Design an equivalent retry."
+              },
+              {
+                "id": "SWP-138-M3-T3",
+                "text": "Keep an appeal trail."
+              },
+              {
+                "id": "SWP-138-M3-T4",
+                "text": "Distinguish recognised occupational routes."
+              },
+              {
+                "id": "SWP-138-M3-T5",
+                "text": "Track Academy completion requirements."
+              }
+            ]
+          }
+        ],
+        "questions": [
+          {
+            "id": "SWP-138-Q01",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 1,
+            "teaching_point_id": "SWP-138-M1-T1",
+            "question": "Which item directly supports a stock reconciliation criterion?",
+            "options": [
+              {
+                "text": "A training room selfie",
+                "correct": false
+              },
+              {
+                "text": "A list of unrelated courses",
+                "correct": false
+              },
+              {
+                "text": "A dated ledger and worked reconciliation with checked units",
+                "correct": true
+              },
+              {
+                "text": "A generic attendance certificate alone",
+                "correct": false
+              }
+            ],
+            "rationale": "A relevant record makes performance visible."
+          },
+          {
+            "id": "SWP-138-Q02",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 1,
+            "teaching_point_id": "SWP-138-M1-T2",
+            "question": "What helps verify a learner’s part in a team repair?",
+            "options": [
+              {
+                "text": "A photo with no annotation",
+                "correct": false
+              },
+              {
+                "text": "A collective claim without attribution",
+                "correct": false
+              },
+              {
+                "text": "A copy of another member’s work",
+                "correct": false
+              },
+              {
+                "text": "A dated observation naming the task steps that learner performed",
+                "correct": true
+              }
+            ],
+            "rationale": "Observation can establish individual contribution."
+          },
+          {
+            "id": "SWP-138-Q03",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 1,
+            "teaching_point_id": "SWP-138-M1-T3",
+            "question": "What should an assessor do when one sample covers only part of a criterion?",
+            "options": [
+              {
+                "text": "Request appropriate additional evidence for the gap",
+                "correct": true
+              },
+              {
+                "text": "Treat the entire criterion as met",
+                "correct": false
+              },
+              {
+                "text": "Ask for ten identical copies",
+                "correct": false
+              },
+              {
+                "text": "Discard all evidence collected so far",
+                "correct": false
+              }
+            ],
+            "rationale": "Targeted evidence addresses the unobserved part."
+          },
+          {
+            "id": "SWP-138-Q04",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 1,
+            "teaching_point_id": "SWP-138-M1-T4",
+            "question": "How should a real customer record be handled for a classroom demonstration?",
+            "options": [
+              {
+                "text": "Upload the original to a public folder",
+                "correct": false
+              },
+              {
+                "text": "Use a synthetic equivalent or properly authorised redacted copy",
+                "correct": true
+              },
+              {
+                "text": "Submit the full records of every customer",
+                "correct": false
+              },
+              {
+                "text": "Circulate it to peers for comments without checking",
+                "correct": false
+              }
+            ],
+            "rationale": "Use only the information and access needed."
+          },
+          {
+            "id": "SWP-138-Q05",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 1,
+            "teaching_point_id": "SWP-138-M1-T5",
+            "question": "Which portfolio entry makes simulation status clear?",
+            "options": [
+              {
+                "text": "A description implying the learner performed live work",
+                "correct": false
+              },
+              {
+                "text": "An unlabeled screenshot",
+                "correct": false
+              },
+              {
+                "text": "Dated fictional scenario with assessment conditions and verifier",
+                "correct": true
+              },
+              {
+                "text": "An entry with only the grade",
+                "correct": false
+              }
+            ],
+            "rationale": "Context allows the assessor to interpret what was demonstrated."
+          },
+          {
+            "id": "SWP-138-Q06",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 2,
+            "teaching_point_id": "SWP-138-M2-T1",
+            "question": "What should the learner receive before a simulation?",
+            "options": [
+              {
+                "text": "Only the final grade calculation after the exercise",
+                "correct": false
+              },
+              {
+                "text": "A hidden list of allowed tools",
+                "correct": false
+              },
+              {
+                "text": "Instructions from an unrelated occupational role",
+                "correct": false
+              },
+              {
+                "text": "Task, criteria, resources, time and agreed supports",
+                "correct": true
+              }
+            ],
+            "rationale": "Clear conditions allow ethical preparation and comparable judgement."
+          },
+          {
+            "id": "SWP-138-Q07",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 2,
+            "teaching_point_id": "SWP-138-M2-T2",
+            "question": "Which note belongs in an assessor’s observation?",
+            "options": [
+              {
+                "text": "Candidate labelled the missing receipt and requested verification",
+                "correct": true
+              },
+              {
+                "text": "Candidate seems careless",
+                "correct": false
+              },
+              {
+                "text": "Everyone expected a better answer",
+                "correct": false
+              },
+              {
+                "text": "The assessor preferred a different person’s style",
+                "correct": false
+              }
+            ],
+            "rationale": "Observable actions support a reproducible decision."
+          },
+          {
+            "id": "SWP-138-Q08",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 2,
+            "teaching_point_id": "SWP-138-M2-T3",
+            "question": "What should happen if a learner begins an unsafe action in practice?",
+            "options": [
+              {
+                "text": "Continue to gather a complete score",
+                "correct": false
+              },
+              {
+                "text": "Stop the exercise under the safety procedure and document the observed criterion",
+                "correct": true
+              },
+              {
+                "text": "Remove safety from the rubric mid-task",
+                "correct": false
+              },
+              {
+                "text": "Ask another learner to copy the action",
+                "correct": false
+              }
+            ],
+            "rationale": "Safety takes priority and remains assessable."
+          },
+          {
+            "id": "SWP-138-Q09",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 2,
+            "teaching_point_id": "SWP-138-M2-T4",
+            "question": "How should accurate arithmetic and a misleading statement about a missing entry be rated?",
+            "options": [
+              {
+                "text": "Give one overall rating based on presentation style",
+                "correct": false
+              },
+              {
+                "text": "Ignore the misleading statement because the arithmetic was quick",
+                "correct": false
+              },
+              {
+                "text": "Record separate criterion decisions with evidence for each",
+                "correct": true
+              },
+              {
+                "text": "Remove the arithmetic evidence",
+                "correct": false
+              }
+            ],
+            "rationale": "Separate ratings explain criterion-specific performance."
+          },
+          {
+            "id": "SWP-138-Q10",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 2,
+            "teaching_point_id": "SWP-138-M2-T5",
+            "question": "What should an independent reviewer use to resolve different assessor scores?",
+            "options": [
+              {
+                "text": "The average of guesses without reviewing evidence",
+                "correct": false
+              },
+              {
+                "text": "The popularity of the assessor",
+                "correct": false
+              },
+              {
+                "text": "The order the submissions arrived",
+                "correct": false
+              },
+              {
+                "text": "The agreed rubric, observed evidence and calibration anchors",
+                "correct": true
+              }
+            ],
+            "rationale": "Moderation compares judgements against shared evidence and standards."
+          },
+          {
+            "id": "SWP-138-Q11",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 3,
+            "teaching_point_id": "SWP-138-M3-T1",
+            "question": "Which feedback gives a learner a practicable next step?",
+            "options": [
+              {
+                "text": "The sheet balances, and the missing receipt must be flagged and assigned for verification before handover",
+                "correct": true
+              },
+              {
+                "text": "Work more carefully in future",
+                "correct": false
+              },
+              {
+                "text": "The examiner disliked your approach",
+                "correct": false
+              },
+              {
+                "text": "Repeat every module without further explanation",
+                "correct": false
+              }
+            ],
+            "rationale": "The evidence and expected improvement are specific."
+          },
+          {
+            "id": "SWP-138-Q12",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 3,
+            "teaching_point_id": "SWP-138-M3-T2",
+            "question": "Which retry addresses an unverified unknown-data criterion?",
+            "options": [
+              {
+                "text": "An identical graded item with the answer supplied",
+                "correct": false
+              },
+              {
+                "text": "A new stock scenario with a different missing entry and the same rubric",
+                "correct": true
+              },
+              {
+                "text": "An unrelated writing task",
+                "correct": false
+              },
+              {
+                "text": "An automatic pass for attendance",
+                "correct": false
+              }
+            ],
+            "rationale": "A comparable scenario gathers fresh evidence for the criterion."
+          },
+          {
+            "id": "SWP-138-Q13",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 3,
+            "teaching_point_id": "SWP-138-M3-T3",
+            "question": "Which record supports independent review of an assessment appeal?",
+            "options": [
+              {
+                "text": "Only the changed score",
+                "correct": false
+              },
+              {
+                "text": "An oral decision never documented",
+                "correct": false
+              },
+              {
+                "text": "Original evidence, criterion decisions, reasons and dated review outcome",
+                "correct": true
+              },
+              {
+                "text": "A list of other learners’ results",
+                "correct": false
+              }
+            ],
+            "rationale": "A review needs the evidence and rationale behind the judgement."
+          },
+          {
+            "id": "SWP-138-Q14",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 3,
+            "teaching_point_id": "SWP-138-M3-T4",
+            "question": "What can confirm whether a portfolio is admissible for prior learning recognition?",
+            "options": [
+              {
+                "text": "The learner’s choice of folder colour",
+                "correct": false
+              },
+              {
+                "text": "The number of pages alone",
+                "correct": false
+              },
+              {
+                "text": "A promise from an unrelated placement host",
+                "correct": false
+              },
+              {
+                "text": "The authorised body’s current requirements for that occupation",
+                "correct": true
+              }
+            ],
+            "rationale": "Formal recognition depends on the approved route and applicable requirements."
+          },
+          {
+            "id": "SWP-138-Q15",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 3,
+            "teaching_point_id": "SWP-138-M3-T5",
+            "question": "What academic evidence is required for the VTS school certificate?",
+            "options": [
+              {
+                "text": "Completion of all six courses and a passed verified comprehensive exam with moderated written marking",
+                "correct": true
+              },
+              {
+                "text": "Attendance at one placement",
+                "correct": false
+              },
+              {
+                "text": "Submission of any portfolio without review",
+                "correct": false
+              },
+              {
+                "text": "A single course badge",
+                "correct": false
+              }
+            ],
+            "rationale": "School certification follows verified programme completion and assessment."
+          }
+        ]
+      }
+    }
+  ],
+  "evidence_note": "Sources checked 29 November 2026. The curriculum uses Nigerian occupational standards as references for planning and evidence. Trade qualifications and recognition of prior learning depend on the authorised provider, standard and awarding body. All practice cases and figures are fictional."
+}

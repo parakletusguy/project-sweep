@@ -1,0 +1,132 @@
+{
+  "profile": "pdf_slides",
+  "source_package_sha256": "843e74b9935aee6ef457b52ede7fb101bfea9243014bd9c2f9567d8b7365b176",
+  "summary": {
+    "assets": 24,
+    "asset_courses": 6
+  },
+  "files": [
+    {
+      "path": "pdf/SWP-133-livelihood-assessment-and-vocational-pathway-planning-learner-guide.pdf",
+      "pages": 6,
+      "sha256": "4beaeb7b64bd71b7dc5553abe59a717a4fe355c1ebd8342591a9022d2c3f6085"
+    },
+    {
+      "path": "pdf/SWP-133-livelihood-assessment-and-vocational-pathway-planning-practice-worksheet.pdf",
+      "pages": 3,
+      "sha256": "480f6aff431c465faa14173a83040a0673cd10665569f65dcae2ddfd0c6e167b"
+    },
+    {
+      "path": "pptx/SWP-133-livelihood-assessment-and-vocational-pathway-planning-course-slides.pptx",
+      "pages": null,
+      "sha256": "0c7939bbe7130a723bc3bef77fd9c00b5504ec058af1f2c1a4ce137fe91e21c6"
+    },
+    {
+      "path": "pdf/SWP-133-livelihood-assessment-and-vocational-pathway-planning-course-slides.pdf",
+      "pages": 17,
+      "sha256": "b72ac564b736e492def0ccf294b308b576f53fde60c7abae0452185dc6070ef4"
+    },
+    {
+      "path": "pdf/SWP-134-foundational-digital-and-workplace-skills-learner-guide.pdf",
+      "pages": 5,
+      "sha256": "c9124bd2736b4adecdb8b4c43a4e13e152cf290dde17e0b1bebaa8034ac736e8"
+    },
+    {
+      "path": "pdf/SWP-134-foundational-digital-and-workplace-skills-practice-worksheet.pdf",
+      "pages": 3,
+      "sha256": "695aa3f4fd75a4d583d0b7b9f345c07313590c38ff503fb726b4f00ed9792da8"
+    },
+    {
+      "path": "pptx/SWP-134-foundational-digital-and-workplace-skills-course-slides.pptx",
+      "pages": null,
+      "sha256": "8b5d77b1031400dfd4e73a9f2f666071230dfdee28099db05c18d05c168e9054"
+    },
+    {
+      "path": "pdf/SWP-134-foundational-digital-and-workplace-skills-course-slides.pdf",
+      "pages": 15,
+      "sha256": "d0ae1a6e4695fe14721bafd78213924d93bb61e797eea0805c140048abd0d603"
+    },
+    {
+      "path": "pdf/SWP-135-green-skills-and-sustainable-livelihood-pathways-learner-guide.pdf",
+      "pages": 5,
+      "sha256": "6a9f2ad79991de957f6ddc822d28c76f5ecb9942045c652836ada8fcaf5f24d7"
+    },
+    {
+      "path": "pdf/SWP-135-green-skills-and-sustainable-livelihood-pathways-practice-worksheet.pdf",
+      "pages": 3,
+      "sha256": "558c4e19af7833a131d0b2816ead54b54b732b92e66ef6be3cce20f733b46907"
+    },
+    {
+      "path": "pptx/SWP-135-green-skills-and-sustainable-livelihood-pathways-course-slides.pptx",
+      "pages": null,
+      "sha256": "07990accb50eabad92961878b4bb5ceb596ce8ffe54ba102f8b480ab3d7dc636"
+    },
+    {
+      "path": "pdf/SWP-135-green-skills-and-sustainable-livelihood-pathways-course-slides.pdf",
+      "pages": 16,
+      "sha256": "4a49d51323dfa368d0a084756f7d0badd93c640e9c34112b2bd8cf429df4c22f"
+    },
+    {
+      "path": "pdf/SWP-136-occupational-safety-rights-and-inclusive-workplaces-learner-guide.pdf",
+      "pages": 6,
+      "sha256": "237caef5d11ac00b40ec6f52bb3cca94cee482a1dc2a088d2bdfe69c04214bb1"
+    },
+    {
+      "path": "pdf/SWP-136-occupational-safety-rights-and-inclusive-workplaces-practice-worksheet.pdf",
+      "pages": 3,
+      "sha256": "8184c9b9dcf47a0475f8b2ce643b9cf4e5e6246be0b5274329642e0cce65dad7"
+    },
+    {
+      "path": "pptx/SWP-136-occupational-safety-rights-and-inclusive-workplaces-course-slides.pptx",
+      "pages": null,
+      "sha256": "f95d9530ebef1bcff18147aab35cc8bcf19754d43c72a1df272e1bc737635509"
+    },
+    {
+      "path": "pdf/SWP-136-occupational-safety-rights-and-inclusive-workplaces-course-slides.pdf",
+      "pages": 16,
+      "sha256": "905c50f7cf3ee005894f727dc2ef3530fa39e4673cdffca3aa402bea9dcd9a79"
+    },
+    {
+      "path": "pdf/SWP-137-apprenticeship-employer-partnerships-and-placement-learner-guide.pdf",
+      "pages": 6,
+      "sha256": "b3a996b4f34048aeca50fe04710eb0fe5dbda88aa547c4d51b25da19533a9af6"
+    },
+    {
+      "path": "pdf/SWP-137-apprenticeship-employer-partnerships-and-placement-practice-worksheet.pdf",
+      "pages": 3,
+      "sha256": "ebe86a30d7c97ce8fcd3ab326cb2977237da0376e0378aad3c07bc707e9348c4"
+    },
+    {
+      "path": "pptx/SWP-137-apprenticeship-employer-partnerships-and-placement-course-slides.pptx",
+      "pages": null,
+      "sha256": "f539c1903fee696c036808c110233be9f30dbde5dfb5d93f88a011075555a737"
+    },
+    {
+      "path": "pdf/SWP-137-apprenticeship-employer-partnerships-and-placement-course-slides.pdf",
+      "pages": 17,
+      "sha256": "2e848d85fe80b40ce26c0c5e928766c294e6504a52c32fd97179ad50158924db"
+    },
+    {
+      "path": "pdf/SWP-138-vocational-pathway-portfolio-and-practice-assessment-learner-guide.pdf",
+      "pages": 6,
+      "sha256": "878d7b1fac33092c706d960ef79112991c3e1df4ea792e20fdca4fa6abbab618"
+    },
+    {
+      "path": "pdf/SWP-138-vocational-pathway-portfolio-and-practice-assessment-practice-worksheet.pdf",
+      "pages": 3,
+      "sha256": "8248b68c9213eeba9c00e1c74ece05e45817803d897819008ed768bafe64cd27"
+    },
+    {
+      "path": "pptx/SWP-138-vocational-pathway-portfolio-and-practice-assessment-course-slides.pptx",
+      "pages": null,
+      "sha256": "5f7029bf6f3cae305867698bbf187dafa449324f0b3cb03182cf1d3efd7cfb57"
+    },
+    {
+      "path": "pdf/SWP-138-vocational-pathway-portfolio-and-practice-assessment-course-slides.pdf",
+      "pages": 16,
+      "sha256": "4df8a428b5458857c0be72af4cfe094f4d58d8e76f55aec43095ff2762ce4473"
+    }
+  ],
+  "video_status": "not_produced",
+  "academic_review": "pending"
+}

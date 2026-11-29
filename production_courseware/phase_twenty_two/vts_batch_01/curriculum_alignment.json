@@ -1,0 +1,277 @@
+{
+  "school_code": "VTS",
+  "evidence_checked_on": "2026-11-29",
+  "qualification_scope": "Introductory TVET aligned to the cited standards. Academy credentials do not confer a Nigerian Skills Qualification.",
+  "retained_courses": [],
+  "courses": [
+    {
+      "course_code": "SWP-133",
+      "title": "Livelihood Assessment and Vocational Pathway Planning",
+      "modules": [
+        {
+          "order": 1,
+          "title": "Build a learner-led livelihood profile",
+          "outcome": "Gather relevant strengths, constraints and preferences with the learner.",
+          "evidence_sources": [
+            "S134",
+            "S135",
+            "S136",
+            "S139"
+          ],
+          "practice_evidence": "Draft a one-page profile with strengths, practical barriers, one access adjustment and two things to verify.",
+          "school_exam_mcq_slots": 2
+        },
+        {
+          "order": 2,
+          "title": "Compare opportunities with local evidence",
+          "outcome": "Evaluate real training routes using triangulated demand, access and cost information.",
+          "evidence_sources": [
+            "R140",
+            "S134",
+            "S135",
+            "S137"
+          ],
+          "practice_evidence": "Compare both providers on cost, evidence of practice and an access condition. Identify the first claim you will verify.",
+          "school_exam_mcq_slots": 3
+        },
+        {
+          "order": 3,
+          "title": "Plan a supported transition",
+          "outcome": "Write a time-bound pathway and agree triggers for review or revision.",
+          "evidence_sources": [
+            "R140",
+            "S134",
+            "S135",
+            "S136",
+            "S141"
+          ],
+          "practice_evidence": "Write a 30-day plan with two dated milestones, a review owner and a fallback that meets Nene’s schedule.",
+          "school_exam_mcq_slots": 2
+        }
+      ]
+    },
+    {
+      "course_code": "SWP-134",
+      "title": "Foundational Digital and Workplace Skills",
+      "modules": [
+        {
+          "order": 1,
+          "title": "Verify information and organise files",
+          "outcome": "Find a reliable work instruction and retain a traceable offline copy.",
+          "evidence_sources": [
+            "S136",
+            "S138",
+            "S139"
+          ],
+          "practice_evidence": "Create a file naming rule and a verification note for a low-data handover.",
+          "school_exam_mcq_slots": 2
+        },
+        {
+          "order": 2,
+          "title": "Record, calculate and check routine work",
+          "outcome": "Create a simple job record and reconcile stock or cash figures against evidence.",
+          "evidence_sources": [
+            "S138",
+            "S139"
+          ],
+          "practice_evidence": "Prepare a six-column stock sheet, calculate the variance, and write a one-sentence handover.",
+          "school_exam_mcq_slots": 3
+        },
+        {
+          "order": 3,
+          "title": "Communicate safely and confirm handovers",
+          "outcome": "Send a concise and accessible handover through an authorised channel.",
+          "evidence_sources": [
+            "S136",
+            "S138",
+            "S139"
+          ],
+          "practice_evidence": "Write an accessible handover and specify how to check the suspicious message safely.",
+          "school_exam_mcq_slots": 2
+        }
+      ]
+    },
+    {
+      "course_code": "SWP-135",
+      "title": "Green Skills and Sustainable Livelihood Pathways",
+      "modules": [
+        {
+          "order": 1,
+          "title": "Map resource use and work tasks",
+          "outcome": "Identify where a work activity consumes resources, generates waste and creates risk.",
+          "evidence_sources": [
+            "R142",
+            "S135",
+            "S140",
+            "S143"
+          ],
+          "practice_evidence": "Draw a flow from raw fabric to completed orders and three offcut destinations. Choose one baseline indicator.",
+          "school_exam_mcq_slots": 2
+        },
+        {
+          "order": 2,
+          "title": "Compare green livelihood options",
+          "outcome": "Compare work quality, viability and environmental effects before selecting a pathway.",
+          "evidence_sources": [
+            "S140",
+            "S141"
+          ],
+          "practice_evidence": "Calculate available revenue after listed costs and compare the offer with a lower-risk repair route.",
+          "school_exam_mcq_slots": 2
+        },
+        {
+          "order": 3,
+          "title": "Test and review an improvement",
+          "outcome": "Run a low-risk comparison, communicate its limits and decide what to do next.",
+          "evidence_sources": [
+            "R142",
+            "S140",
+            "S143"
+          ],
+          "practice_evidence": "Calculate the change and write a continue, adapt or pause decision using one quality measure and one safety check.",
+          "school_exam_mcq_slots": 2
+        }
+      ]
+    },
+    {
+      "course_code": "SWP-136",
+      "title": "Occupational Safety Rights and Inclusive Workplaces",
+      "modules": [
+        {
+          "order": 1,
+          "title": "Identify hazards and evaluate controls",
+          "outcome": "Recommend stronger preventive controls and identify who can verify them.",
+          "evidence_sources": [
+            "S142",
+            "S143"
+          ],
+          "practice_evidence": "Describe who is exposed and propose two controls with a competent verifier and review timing.",
+          "school_exam_mcq_slots": 3
+        },
+        {
+          "order": 2,
+          "title": "Report incidents and verify rights routes",
+          "outcome": "Record an incident factually and choose the appropriate internal or external escalation.",
+          "evidence_sources": [
+            "S139",
+            "S141",
+            "S142",
+            "S143"
+          ],
+          "practice_evidence": "Write a near-miss report and identify a follow-up owner, with any disagreement attributed.",
+          "school_exam_mcq_slots": 2
+        },
+        {
+          "order": 3,
+          "title": "Plan access and safe participation",
+          "outcome": "Propose an accommodation that preserves the job requirement and enables participation.",
+          "evidence_sources": [
+            "S134",
+            "S139",
+            "S141",
+            "S142",
+            "S144"
+          ],
+          "practice_evidence": "Agree an accessible instruction format, check emergency communication and set a review date.",
+          "school_exam_mcq_slots": 2
+        }
+      ]
+    },
+    {
+      "course_code": "SWP-137",
+      "title": "Apprenticeship Employer Partnerships and Placement",
+      "modules": [
+        {
+          "order": 1,
+          "title": "Check host capacity before placement",
+          "outcome": "Use documented criteria to assess supervision, safety and the quality of a training offer.",
+          "evidence_sources": [
+            "S134",
+            "S141",
+            "S142",
+            "S144"
+          ],
+          "practice_evidence": "Create a host screening decision with conditions, evidence and a person responsible for verifying each condition.",
+          "school_exam_mcq_slots": 2
+        },
+        {
+          "order": 2,
+          "title": "Agree terms and learning responsibilities",
+          "outcome": "Draft a placement agreement covering competencies, supervision, compensation and safeguards.",
+          "evidence_sources": [
+            "S134",
+            "S139",
+            "S141",
+            "S144"
+          ],
+          "practice_evidence": "Draft a clause on role boundaries and a related change and grievance procedure.",
+          "school_exam_mcq_slots": 3
+        },
+        {
+          "order": 3,
+          "title": "Monitor placements and outcomes",
+          "outcome": "Use follow-up evidence to improve match quality and respond to access or safety concerns.",
+          "evidence_sources": [
+            "R140",
+            "R141",
+            "S134",
+            "S139",
+            "S141"
+          ],
+          "practice_evidence": "Calculate starts and confirmed retention, preserve unknowns and suggest an accessible follow-up route.",
+          "school_exam_mcq_slots": 2
+        }
+      ]
+    },
+    {
+      "course_code": "SWP-138",
+      "title": "Vocational Pathway Portfolio and Practice Assessment",
+      "modules": [
+        {
+          "order": 1,
+          "title": "Map portfolio evidence to competencies",
+          "outcome": "Select authentic work samples and cross-reference them to defined performance criteria.",
+          "evidence_sources": [
+            "S134",
+            "S135",
+            "S139"
+          ],
+          "practice_evidence": "Build an evidence index with a criterion, two records that can support it and one gap to close.",
+          "school_exam_mcq_slots": 2
+        },
+        {
+          "order": 2,
+          "title": "Demonstrate and assess safe performance",
+          "outcome": "Use a criterion-based observation to judge a low-risk task and identify evidence gaps.",
+          "evidence_sources": [
+            "S134",
+            "S138",
+            "S143",
+            "S144"
+          ],
+          "practice_evidence": "Write a short observation and rate the calculation and uncertainty criteria separately.",
+          "school_exam_mcq_slots": 2
+        },
+        {
+          "order": 3,
+          "title": "Use feedback and plan recognition",
+          "outcome": "Turn assessment feedback into a dated improvement, verification and progression plan.",
+          "evidence_sources": [
+            "S134",
+            "S135",
+            "S139"
+          ],
+          "practice_evidence": "Draft feedback, a targeted retry and a two-step plan for checking an approved recognition route.",
+          "school_exam_mcq_slots": 2
+        }
+      ]
+    }
+  ],
+  "school_exam": {
+    "courses": 6,
+    "items": 48,
+    "marks": 100,
+    "unbound_mcqs": 40,
+    "ready_for_launch": false
+  }
+}

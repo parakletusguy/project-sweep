@@ -1,0 +1,25 @@
+"""Compile VTS teaching and review questions against earlier authored packages."""
+
+from pathlib import Path
+import subprocess
+import sys
+
+from build_ahr_source import PRIOR
+
+
+ROOT = Path(__file__).resolve().parents[1]
+BATCH = 'production_courseware/phase_twenty_two/vts_batch_01'
+
+
+def main():
+    args = [
+        sys.executable, 'scripts/build_course_review_batch.py',
+        '--authoring', f'{BATCH}/authoring.py', '--output', BATCH,
+    ]
+    for batch in [*PRIOR, 'phase_twenty_one/ahr_batch_01']:
+        args.extend(['--previous-package', f'production_courseware/{batch}/review_package.json'])
+    subprocess.run(args, cwd=ROOT, check=True)
+
+
+if __name__ == '__main__':
+    main()

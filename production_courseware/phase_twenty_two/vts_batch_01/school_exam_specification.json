@@ -1,0 +1,54 @@
+{
+  "status": "draft_for_review",
+  "school_code": "VTS",
+  "curriculum_version": "VTS-proposed-six-course-0.1.0",
+  "provider": "ParaLearn CBT",
+  "provider_assessment_id": null,
+  "provider_contract_verified": false,
+  "required_courses": [
+    "SWP-133",
+    "SWP-134",
+    "SWP-135",
+    "SWP-136",
+    "SWP-137",
+    "SWP-138"
+  ],
+  "scope_note": "40 unbound MCQ slots mapped to 18 modules, one short answer per course, and two integrated essays.",
+  "proposed_duration_minutes": 210,
+  "duration_status": "Proposed pending accessibility and timing pilot.",
+  "marking_policy": {
+    "proposed_pass_percent": 70,
+    "moderation_required": true,
+    "ai_only_finalisation": false,
+    "rubric_rule": "Human markers record criterion scores and evidence. An independent moderator checks anchors, borderline cases and disagreements before marks are final.",
+    "appeals": "Retain marked responses, rubric version, reasons, moderator and dated appeal or amendment records through the approved process."
+  },
+  "certification": {
+    "authorised": false,
+    "requirements": [
+      "Complete all six courses and pass the verified mixed-format ParaLearn exam.",
+      "Human marking and independent moderation for written responses.",
+      "Authorised signatures from Founder Prof. Mina Ogbanga and the Head of Learning. Head of Learning name and signature are pending."
+    ]
+  },
+  "sections": [
+    {
+      "type": "MCQ",
+      "items": 40,
+      "marks_each": 1,
+      "marks": 40
+    },
+    {
+      "type": "SHORT_ANSWER",
+      "items": 6,
+      "marks_each": 5,
+      "marks": 30
+    },
+    {
+      "type": "ESSAY",
+      "items": 2,
+      "marks_each": 15,
+      "marks": 30
+    }
+  ]
+}

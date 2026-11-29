@@ -1,0 +1,7 @@
+{
+  "approved_on": "2026-11-29",
+  "scope": "SWP-133-SWP-138 materials and individual course access",
+  "owner_statement": "Once the Phase 22 build is verified, use the established LMS workflow to approve and publish",
+  "interpretation": "Phase 22 release authorisation is conditional on a verified build and applies to the six VTS courses and their learning materials.",
+  "edition_note": "School-level enrolment, assessments and credential issuance require their own prerequisites."
+}
