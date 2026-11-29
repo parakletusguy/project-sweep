@@ -1,0 +1,276 @@
+{
+  "school_code": "SUS",
+  "evidence_checked_on": "2026-11-29",
+  "retained_courses": [],
+  "curriculum_scope": "Eco-social practice, sustainable institutions, circular recovery, education, impact reporting and an integrated action practicum.",
+  "courses": [
+    {
+      "course_code": "SWP-155",
+      "title": "Sustainability Systems and Social Work Practice",
+      "retained": false,
+      "modules": [
+        {
+          "order": 1,
+          "title": "Map a linked social and environmental system",
+          "outcome": "Describe a system boundary, actors, feedback and delays using a service access problem.",
+          "evidence_sources": [
+            "S174",
+            "S175"
+          ],
+          "practice_evidence": "Draw a six-node map. Label one feedback loop, one delay, one outside authority and evidence for revising a disputed arrow.",
+          "school_exam_mcq_slots": 2
+        },
+        {
+          "order": 2,
+          "title": "Analyse exposure, distribution and voice",
+          "outcome": "Compare who is exposed, who can respond and who has a say in an environmental decision.",
+          "evidence_sources": [
+            "R150",
+            "S174",
+            "S175"
+          ],
+          "practice_evidence": "Compare the original and proposed locations from the perspectives of learners, workers and nearby vendors. Identify an accessible way to hear each group.",
+          "school_exam_mcq_slots": 3
+        },
+        {
+          "order": 3,
+          "title": "Turn engagement into an accountable response",
+          "outcome": "Agree priorities, authority and follow-up for a community-informed sustainability action.",
+          "evidence_sources": [
+            "R149",
+            "S174",
+            "S175"
+          ],
+          "practice_evidence": "Write a four-row decision log with a feasible pilot, an external request, participant feedback and the review evidence.",
+          "school_exam_mcq_slots": 2
+        }
+      ]
+    },
+    {
+      "course_code": "SWP-156",
+      "title": "Sustainable Institutions Procurement and Operations",
+      "retained": false,
+      "modules": [
+        {
+          "order": 1,
+          "title": "Specify outcomes and verify procurement criteria",
+          "outcome": "Translate institutional priorities into verifiable, proportionate purchasing criteria.",
+          "evidence_sources": [
+            "S175",
+            "S176"
+          ],
+          "practice_evidence": "Write two mandatory requirements, two evaluated advantages and one delivery obligation. Identify equivalent evidence and the responsible evaluator.",
+          "school_exam_mcq_slots": 3
+        },
+        {
+          "order": 2,
+          "title": "Compare life-cycle cost and service impacts",
+          "outcome": "Compare alternatives across the same boundary and time period using a documented life-cycle cost.",
+          "evidence_sources": [
+            "S175",
+            "S176"
+          ],
+          "practice_evidence": "Recreate the totals and sensitivity check. Name one service impact that needs its own measure and one source for validating repair costs.",
+          "school_exam_mcq_slots": 2
+        },
+        {
+          "order": 3,
+          "title": "Pilot a sustainable operating change",
+          "outcome": "Plan an operations trial with a baseline, monitoring duties and a service protection rule.",
+          "evidence_sources": [
+            "R149",
+            "S175",
+            "S176"
+          ],
+          "practice_evidence": "Draft a pilot review with an environmental result, two service checks and a corrective step. Explain what is still uncertain.",
+          "school_exam_mcq_slots": 2
+        }
+      ]
+    },
+    {
+      "course_code": "SWP-157",
+      "title": "Circular Economy Waste and Community Wellbeing",
+      "retained": false,
+      "modules": [
+        {
+          "order": 1,
+          "title": "Map the material flow and apply the hierarchy",
+          "outcome": "Read a material-flow record and compare prevention, reuse, recycling and disposal.",
+          "evidence_sources": [
+            "R149",
+            "S177",
+            "S180"
+          ],
+          "practice_evidence": "Draw the flow, label the missing 6 kg and describe a feasible prevention action. State how to substantiate that action.",
+          "school_exam_mcq_slots": 2
+        },
+        {
+          "order": 2,
+          "title": "Protect workers and include recovery partners",
+          "outcome": "Identify worker and community safeguards for a circular recovery agreement.",
+          "evidence_sources": [
+            "S174",
+            "S177",
+            "S178"
+          ],
+          "practice_evidence": "Draft a safeguard and inclusion matrix with five rows. Give each a named institutional role and evidence or an escalation route.",
+          "school_exam_mcq_slots": 2
+        },
+        {
+          "order": 3,
+          "title": "Test an inclusive material recovery service",
+          "outcome": "Design a small recovery trial with service, quality and distribution measures.",
+          "evidence_sources": [
+            "R149",
+            "R150",
+            "S177",
+            "S178"
+          ],
+          "practice_evidence": "Compute the participation change and propose one testable correction. Define a measure for quality and a measure for access.",
+          "school_exam_mcq_slots": 2
+        }
+      ]
+    },
+    {
+      "course_code": "SWP-158",
+      "title": "Environmental Education and Behaviour Change",
+      "retained": false,
+      "modules": [
+        {
+          "order": 1,
+          "title": "Align a sustainability competency with evidence",
+          "outcome": "Write an applied learning outcome and identify credible evidence of performance.",
+          "evidence_sources": [
+            "R149",
+            "S175",
+            "S179"
+          ],
+          "practice_evidence": "Write one outcome, a practice activity and two rubric criteria. Provide equivalent response formats.",
+          "school_exam_mcq_slots": 2
+        },
+        {
+          "order": 2,
+          "title": "Diagnose the conditions for a behaviour",
+          "outcome": "Distinguish capability, opportunity and motivation and match each barrier to a response.",
+          "evidence_sources": [
+            "R150",
+            "R151",
+            "S179"
+          ],
+          "practice_evidence": "Describe the behaviour in one sentence, diagnose the main barrier and choose an operational response and a check.",
+          "school_exam_mcq_slots": 3
+        },
+        {
+          "order": 3,
+          "title": "Evaluate a small learning or behaviour trial",
+          "outcome": "Plan a comparison, interpret observed behaviour and record possible unintended effects.",
+          "evidence_sources": [
+            "R149",
+            "R151",
+            "S179"
+          ],
+          "practice_evidence": "Interpret the result in one paragraph and propose a more comparable follow-up. Include one access measure and one implementation check.",
+          "school_exam_mcq_slots": 2
+        }
+      ]
+    },
+    {
+      "course_code": "SWP-159",
+      "title": "Sustainability Indicators and Impact Reporting",
+      "retained": false,
+      "modules": [
+        {
+          "order": 1,
+          "title": "Define material impacts and a measurement boundary",
+          "outcome": "Select a useful indicator and document its definition, boundary, responsibility and limitations.",
+          "evidence_sources": [
+            "R150",
+            "S175",
+            "S180"
+          ],
+          "practice_evidence": "Draft two indicator records, one for sorting and one for equitable service access. State the scope and an important limitation for each.",
+          "school_exam_mcq_slots": 2
+        },
+        {
+          "order": 2,
+          "title": "Calculate and reconcile indicator results",
+          "outcome": "Reconcile waste flows and make a clearly bounded classroom emissions estimate.",
+          "evidence_sources": [
+            "S180",
+            "S181"
+          ],
+          "practice_evidence": "Calculate confirmed recovery and the illustrative electricity estimate. Explain two checks that a reviewer should reproduce.",
+          "school_exam_mcq_slots": 2
+        },
+        {
+          "order": 3,
+          "title": "Report fairly and maintain an audit trail",
+          "outcome": "Write a balanced claim, a limitation and a correction plan for a sustainability dashboard.",
+          "evidence_sources": [
+            "R149",
+            "S175",
+            "S180"
+          ],
+          "practice_evidence": "Write a four-sentence public result with a scope, observed change, material limitation and corrective commitment.",
+          "school_exam_mcq_slots": 2
+        }
+      ]
+    },
+    {
+      "course_code": "SWP-160",
+      "title": "Institutional Sustainability Action Practicum",
+      "retained": false,
+      "modules": [
+        {
+          "order": 1,
+          "title": "Draft a charter and decide what can be tested",
+          "outcome": "Define an institutional sustainability problem, the proposed scope and the people who approve or shape the work.",
+          "evidence_sources": [
+            "R149",
+            "S174",
+            "S175",
+            "S176"
+          ],
+          "practice_evidence": "Prepare a one-page charter with a baseline question, scope, sponsor, people affected, responsibilities and a provisional decision rule.",
+          "school_exam_mcq_slots": 2
+        },
+        {
+          "order": 2,
+          "title": "Run a tabletop review and manage deviations",
+          "outcome": "Use a simulated oversight meeting to resolve a deviation and document a bounded response.",
+          "evidence_sources": [
+            "S174",
+            "S175",
+            "S177",
+            "S179",
+            "S180"
+          ],
+          "practice_evidence": "Write a deviation record and run a five-minute review. Decide on immediate action, corrective evidence and who can resume the trial.",
+          "school_exam_mcq_slots": 2
+        },
+        {
+          "order": 3,
+          "title": "Defend a decision and hand over monitoring",
+          "outcome": "Present a portfolio with verified findings, limits, equity effects, ownership and a recommendation.",
+          "evidence_sources": [
+            "R149",
+            "S174",
+            "S175",
+            "S176",
+            "S179",
+            "S180"
+          ],
+          "practice_evidence": "Write a two-paragraph recommendation with a calculation, the unmet conditions, an adaptation and the handover owner.",
+          "school_exam_mcq_slots": 3
+        }
+      ]
+    }
+  ],
+  "school_exam": {
+    "courses": 6,
+    "items": 48,
+    "marks": 100,
+    "unbound_mcqs": 40,
+    "ready_for_launch": false
+  }
+}

@@ -1,0 +1,132 @@
+{
+  "profile": "pdf_slides",
+  "source_package_sha256": "7ba51b8cc047b8dfe053020875c314de408c356ed217b94256dc3a4a08523ff7",
+  "summary": {
+    "assets": 24,
+    "asset_courses": 6
+  },
+  "files": [
+    {
+      "path": "pdf/SWP-155-sustainability-systems-and-social-work-practice-learner-guide.pdf",
+      "pages": 5,
+      "sha256": "158848965e30e640f64477496f02e91c74b180edbfe289717c30cc196f2875d1"
+    },
+    {
+      "path": "pdf/SWP-155-sustainability-systems-and-social-work-practice-practice-worksheet.pdf",
+      "pages": 3,
+      "sha256": "ab08ef00898cdc57dd7e7d98a37632bf86dea3d5b29fde2076ea140db883b749"
+    },
+    {
+      "path": "pptx/SWP-155-sustainability-systems-and-social-work-practice-course-slides.pptx",
+      "pages": null,
+      "sha256": "946bb8e4507efff730e663a4474ac2999b8a4405e59265ea833536b203c74456"
+    },
+    {
+      "path": "pdf/SWP-155-sustainability-systems-and-social-work-practice-course-slides.pdf",
+      "pages": 15,
+      "sha256": "c4e26a4ef6329712ab779d9b286ff609e8d1d9f435a156930fb41000dd867dac"
+    },
+    {
+      "path": "pdf/SWP-156-sustainable-institutions-procurement-and-operations-learner-guide.pdf",
+      "pages": 5,
+      "sha256": "2ddb7820310618a4c8181fa1d8cb4f150df3457a497418bac5907a31eeafa3ae"
+    },
+    {
+      "path": "pdf/SWP-156-sustainable-institutions-procurement-and-operations-practice-worksheet.pdf",
+      "pages": 3,
+      "sha256": "fd3654201d935c45a8574bed5391a08873f4d1b303e0879dda001663f9605b44"
+    },
+    {
+      "path": "pptx/SWP-156-sustainable-institutions-procurement-and-operations-course-slides.pptx",
+      "pages": null,
+      "sha256": "f9e92de74d29b72e5e69e786ac8930048506173bde1fc6075a0561b775c65aa6"
+    },
+    {
+      "path": "pdf/SWP-156-sustainable-institutions-procurement-and-operations-course-slides.pdf",
+      "pages": 15,
+      "sha256": "714c660b029f33a3ba548f3a9a956c0ff1a4bca32ad8145a7fe2bbd7ad90cd14"
+    },
+    {
+      "path": "pdf/SWP-157-circular-economy-waste-and-community-wellbeing-learner-guide.pdf",
+      "pages": 6,
+      "sha256": "a8295baaa3689eb34c27a856ccc2974adec9d2265ee6b4d5bf1938fa6d4a58b8"
+    },
+    {
+      "path": "pdf/SWP-157-circular-economy-waste-and-community-wellbeing-practice-worksheet.pdf",
+      "pages": 3,
+      "sha256": "c9b50377f56124819cc8160c3313d1a1cb1f3000f2e5e6e57a477f60bdfefe12"
+    },
+    {
+      "path": "pptx/SWP-157-circular-economy-waste-and-community-wellbeing-course-slides.pptx",
+      "pages": null,
+      "sha256": "b791e499f67253e9f26a817b9db07542eca876ec3f31dca2652947cde8df4cb4"
+    },
+    {
+      "path": "pdf/SWP-157-circular-economy-waste-and-community-wellbeing-course-slides.pdf",
+      "pages": 16,
+      "sha256": "9da1b8a12fd83bb3fae72b6bb03dcff558367e5dd5cdbea0bc401121b1a23fe8"
+    },
+    {
+      "path": "pdf/SWP-158-environmental-education-and-behaviour-change-learner-guide.pdf",
+      "pages": 6,
+      "sha256": "f1dec4362fc4d2b05856234c51bcc514956302573e86d890ba95e90d2a77bc3d"
+    },
+    {
+      "path": "pdf/SWP-158-environmental-education-and-behaviour-change-practice-worksheet.pdf",
+      "pages": 3,
+      "sha256": "059c379a0f449ef355ba2a58eb2270c895f36dff381577868014f485a4a32c3d"
+    },
+    {
+      "path": "pptx/SWP-158-environmental-education-and-behaviour-change-course-slides.pptx",
+      "pages": null,
+      "sha256": "7cc6f7904e0c68783f2f12f5738bc55f0fb7fdb09f89e72b7e4b841217f39531"
+    },
+    {
+      "path": "pdf/SWP-158-environmental-education-and-behaviour-change-course-slides.pdf",
+      "pages": 16,
+      "sha256": "a6e0488bb072ce6e8982b69c85dfb0549c6a737bc2d692349dd6f9bf260268a1"
+    },
+    {
+      "path": "pdf/SWP-159-sustainability-indicators-and-impact-reporting-learner-guide.pdf",
+      "pages": 6,
+      "sha256": "ff0c5c6be875d1018306b037d36da6d4d947a3246e7dadc08b881f0eef2f2e28"
+    },
+    {
+      "path": "pdf/SWP-159-sustainability-indicators-and-impact-reporting-practice-worksheet.pdf",
+      "pages": 3,
+      "sha256": "50805593c0a0e7ea130f1d9d2a4969658edeb04ba8a092c2c6c9a21a19f5b124"
+    },
+    {
+      "path": "pptx/SWP-159-sustainability-indicators-and-impact-reporting-course-slides.pptx",
+      "pages": null,
+      "sha256": "fdae9fd28da282266c36f5d056de1dbb54f37ac1ac27dfdecd937a4eb1bce16e"
+    },
+    {
+      "path": "pdf/SWP-159-sustainability-indicators-and-impact-reporting-course-slides.pdf",
+      "pages": 16,
+      "sha256": "f0e3d6acc2970e07bdf7c968cdbbfa4bcf77b97c2c4e467239d19c6168c6fdbe"
+    },
+    {
+      "path": "pdf/SWP-160-institutional-sustainability-action-practicum-learner-guide.pdf",
+      "pages": 6,
+      "sha256": "d939b231a8eaa18799711d5e0ef6a34f46b1f05d8e95fc51e94e978542bb21f7"
+    },
+    {
+      "path": "pdf/SWP-160-institutional-sustainability-action-practicum-practice-worksheet.pdf",
+      "pages": 3,
+      "sha256": "b74ce1723465090bb0d16841aa644d055daa32ad000dff136db92e9a71f76588"
+    },
+    {
+      "path": "pptx/SWP-160-institutional-sustainability-action-practicum-course-slides.pptx",
+      "pages": null,
+      "sha256": "1d91240804e7016e6b67138309ff5c280468fb52671a1c3c9c671f4254aba251"
+    },
+    {
+      "path": "pdf/SWP-160-institutional-sustainability-action-practicum-course-slides.pdf",
+      "pages": 17,
+      "sha256": "f0921838d8390a62b5db288394837da1fc29979134bb5bac69409f5116004bef"
+    }
+  ],
+  "video_status": "not_produced",
+  "academic_review": "pending"
+}

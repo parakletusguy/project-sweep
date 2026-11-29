@@ -1,0 +1,16 @@
+{
+  "phase": 27,
+  "school_code": "SDG",
+  "school_name": "School of Social Work and the SDGs",
+  "target_courses": 6,
+  "planned_retained_codes": [],
+  "proposed_additions": [
+    "SDG Architecture Targets and Social Work Roles",
+    "Localizing the SDGs through Community Planning",
+    "Poverty Inequality Gender and Inclusion across SDGs",
+    "SDG Indicators Data and Accountability",
+    "SDG Partnerships Financing and Policy Coherence",
+    "Integrated SDG Action Plan Practicum"
+  ],
+  "first_step": "Verify the live inventory, existing CBT bindings and current main before assigning course codes."
+}

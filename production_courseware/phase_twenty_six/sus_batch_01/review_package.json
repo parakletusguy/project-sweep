@@ -1,0 +1,3643 @@
+{
+  "version": "0.1.0",
+  "status": "draft_for_review",
+  "evidence_checked_on": "2026-11-29",
+  "review": {
+    "subject_matter": "pending",
+    "Nigerian_practice_and_legal": "pending",
+    "accessibility_and_pilot": "pending",
+    "publication": "not_approved",
+    "paralearn_mixed_exam": "unverified"
+  },
+  "references": [
+    {
+      "id": "S174",
+      "author": "IFSW",
+      "year": 2022,
+      "title": "The Role of Social Workers in Advancing a New Eco-Social World",
+      "url": "https://www.ifsw.org/the-role-of-social-workers-in-advancing-a-new-eco-social-world/",
+      "use": "Connect social and environmental justice, participation and collective action.",
+      "appraisal": "International professional policy. Verify local duties, jurisdiction and referral arrangements separately.",
+      "kind": "official_or_contextual_source",
+      "licence": "Open to read at the linked source. Teaching cases and commentary are original.",
+      "checked_on": "2026-11-29",
+      "slide_title": "IFSW eco-social practice policy",
+      "slide_limit": "Check the scope and limitations in the learner guide.",
+      "link_label": "www.ifsw.org"
+    },
+    {
+      "id": "S175",
+      "author": "Kohl et al. and UNESCO",
+      "year": 2026,
+      "title": "Driving Sustainability in Education through a Whole-Institution Approach",
+      "url": "https://www.unesco.org/en/articles/driving-sustainability-education-through-whole-institution-approach",
+      "use": "Link institutional governance, operations, teaching and community partnerships.",
+      "appraisal": "Action-research guidance from participating institutions. Adapt entry points and verify local outcomes.",
+      "kind": "official_or_contextual_source",
+      "licence": "Open to read at the linked source. Teaching cases and commentary are original.",
+      "checked_on": "2026-11-29",
+      "slide_title": "UNESCO whole-institution guidance",
+      "slide_limit": "Check the scope and limitations in the learner guide.",
+      "link_label": "www.unesco.org"
+    },
+    {
+      "id": "S176",
+      "author": "UNEP",
+      "year": 2021,
+      "title": "Sustainable Public Procurement Implementation Guidelines, Second Edition",
+      "url": "https://wedocs.unep.org/items/5d5e3783-579c-46e2-b06a-114d81bc310d",
+      "use": "Define sustainability objectives, consult the market and verify contract performance.",
+      "appraisal": "Implementation guidance. Applicable procurement rules, institutional authority and evidence terms govern a real tender.",
+      "kind": "official_or_contextual_source",
+      "licence": "Open to read at the linked source. Teaching cases and commentary are original.",
+      "checked_on": "2026-11-29",
+      "slide_title": "UNEP sustainable procurement guidance",
+      "slide_limit": "Check the scope and limitations in the learner guide.",
+      "link_label": "wedocs.unep.org"
+    },
+    {
+      "id": "S177",
+      "author": "UNEP and ISWA",
+      "year": 2024,
+      "title": "Global Waste Management Outlook 2024",
+      "url": "https://wedocs.unep.org/handle/20.500.11822/44939",
+      "use": "Compare prevention, reuse, recycling and disposal in a material system.",
+      "appraisal": "Global synthesis and scenarios. Obtain local flow, operator, safety and service evidence before implementation.",
+      "kind": "official_or_contextual_source",
+      "licence": "Open to read at the linked source. Teaching cases and commentary are original.",
+      "checked_on": "2026-11-29",
+      "slide_title": "UNEP global waste outlook",
+      "slide_limit": "Check the scope and limitations in the learner guide.",
+      "link_label": "wedocs.unep.org"
+    },
+    {
+      "id": "S178",
+      "author": "Federal Republic of Nigeria",
+      "year": 2009,
+      "title": "National Environmental Sanitation and Wastes Control Regulations",
+      "url": "https://nesrea.gov.ng/wp-content/uploads/2025/05/Sanitation_and_Wastes_Control_Regulations-2009.pdf",
+      "use": "Identify waste handling controls and responsible operators for local verification.",
+      "appraisal": "Official gazetted text. Confirm current federal, state and local requirements and material-specific duties with competent authorities.",
+      "kind": "official_or_contextual_source",
+      "licence": "Open to read at the linked source. Teaching cases and commentary are original.",
+      "checked_on": "2026-11-29",
+      "slide_title": "Nigeria sanitation and waste regulations",
+      "slide_limit": "Check the scope and limitations in the learner guide.",
+      "link_label": "nesrea.gov.ng"
+    },
+    {
+      "id": "S179",
+      "author": "UNESCO",
+      "year": 2026,
+      "title": "New Guidance Tools for Education for Sustainable Development",
+      "url": "https://www.unesco.org/en/articles/unesco-launches-new-guidance-tools-strengthen-education-sustainable-development-education-systems",
+      "use": "Align sustainability competencies, participatory learning and performance evidence.",
+      "appraisal": "International action-research tools. Adapt accessibility and context and measure local learning.",
+      "kind": "official_or_contextual_source",
+      "licence": "Open to read at the linked source. Teaching cases and commentary are original.",
+      "checked_on": "2026-11-29",
+      "slide_title": "UNESCO sustainability learning and assessment",
+      "slide_limit": "Check the scope and limitations in the learner guide.",
+      "link_label": "www.unesco.org"
+    },
+    {
+      "id": "S180",
+      "author": "Global Sustainability Standards Board",
+      "year": 2020,
+      "title": "GRI 306 Waste 2020",
+      "url": "https://www.globalreporting.org/publications/documents/english/gri-306-waste-2020/",
+      "use": "Define waste impacts, generation, diversion, disposal and supporting method notes.",
+      "appraisal": "Reporting standard for relevant impacts. Classroom examples demonstrate selected concepts without a claim of GRI conformance.",
+      "kind": "official_or_contextual_source",
+      "licence": "Open to read at the linked source. Teaching cases and commentary are original.",
+      "checked_on": "2026-11-29",
+      "slide_title": "GRI waste reporting standard",
+      "slide_limit": "Check the scope and limitations in the learner guide.",
+      "link_label": "www.globalreporting.org"
+    },
+    {
+      "id": "S181",
+      "author": "WRI and WBCSD",
+      "year": 2004,
+      "title": "GHG Protocol Corporate Accounting and Reporting Standard",
+      "url": "https://ghgprotocol.org/corporate-standard",
+      "use": "Set inventory boundaries and distinguish direct, purchased-energy and other indirect emissions.",
+      "appraisal": "Apply current guidance and documented factors for formal inventories. Worked examples use fictional factors.",
+      "kind": "official_or_contextual_source",
+      "licence": "Open to read at the linked source. Teaching cases and commentary are original.",
+      "checked_on": "2026-11-29",
+      "slide_title": "GHG Protocol inventory boundaries",
+      "slide_limit": "Check the scope and limitations in the learner guide.",
+      "link_label": "ghgprotocol.org"
+    },
+    {
+      "id": "R149",
+      "author": "Ortuka and Ogbanga",
+      "year": 2026,
+      "title": "Sustainable Waste Management Practices and Student Engagement",
+      "url": "https://www.ijsds.org/api/pdf/bcda0823-25a2-4ae6-9343-ce4061dd87ae.pdf",
+      "use": "Use the University of Port Harcourt-focused review to frame campus participation and infrastructure questions.",
+      "appraisal": "IJSDS desktop synthesis. Nigerian primary evidence is sparse and the review does not establish a causal effect at the university.",
+      "kind": "peer_reviewed_research",
+      "licence": "Open to read at the linked source. Teaching cases and commentary are original.",
+      "checked_on": "2026-11-29",
+      "slide_title": "IJSDS campus waste and engagement review",
+      "slide_limit": "Check the scope and limitations in the learner guide.",
+      "link_label": "www.ijsds.org"
+    },
+    {
+      "id": "R150",
+      "author": "Chukwuone et al.",
+      "year": 2022,
+      "title": "Household Waste Disposal and Plastic Reduction Participation in Lagos",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9049445/",
+      "use": "Consider service access and distinguish reported willingness from observed disposal practice.",
+      "appraisal": "Cross-sectional Lagos household study. Statistical associations and reported intentions do not establish effects of a new intervention.",
+      "kind": "peer_reviewed_research",
+      "licence": "Open to read at the linked source. Teaching cases and commentary are original.",
+      "checked_on": "2026-11-29",
+      "slide_title": "Lagos household waste study",
+      "slide_limit": "Check the scope and limitations in the learner guide.",
+      "link_label": "pmc.ncbi.nlm.nih.gov",
+      "quartile": "PLOS ONE, SCImago 2025 Q1 in Multidisciplinary. https://www.scimagojr.com/journalrank.php?openaccess=true&ord=desc&order=cd&year=2025"
+    },
+    {
+      "id": "R151",
+      "author": "Salazar et al.",
+      "year": 2021,
+      "title": "Using Normative Messages to Reduce Waste",
+      "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0261734",
+      "use": "Use a randomized field experiment on straw use to discuss testing a single message against an observable behaviour.",
+      "appraisal": "One leisure site in Portugal and a specific product choice. Verify local transfer and preserve access for people who need the product.",
+      "kind": "peer_reviewed_research",
+      "licence": "Open to read at the linked source. Teaching cases and commentary are original.",
+      "checked_on": "2026-11-29",
+      "slide_title": "Field experiment on waste messages",
+      "slide_limit": "Check the scope and limitations in the learner guide.",
+      "link_label": "journals.plos.org",
+      "quartile": "PLOS ONE, SCImago 2025 Q1 in Multidisciplinary. https://www.scimagojr.com/journalrank.php?openaccess=true&ord=desc&order=cd&year=2025"
+    }
+  ],
+  "courses": [
+    {
+      "code": "SWP-155",
+      "title": "Sustainability Systems and Social Work Practice",
+      "slug": "sustainability-systems-and-social-work-practice",
+      "cover_title": "Sustainability Systems\nand Social Work Practice",
+      "school_code": "SUS",
+      "school_name": "School of Social Work and Environmental Sustainability",
+      "school_display": "Social Work and\nEnvironmental Sustainability",
+      "estimated_minutes": 180,
+      "audience": "Social work learners, community practitioners and staff who plan or review institutional sustainability initiatives.",
+      "study_guidance": "Work from the fictional Abeni Learning Centre records. Use authorised, accessible methods and refer hazardous materials and technical decisions to the responsible qualified teams. Complete each case exercise before reading the feedback.",
+      "practice_safety_note": "Work from the fictional Abeni Learning Centre records. Use authorised, accessible methods and refer hazardous materials and technical decisions to the responsible qualified teams.",
+      "outcome": "Use a systems map and an equity analysis to propose a proportionate eco-social response.",
+      "modules": [
+        {
+          "order": 1,
+          "title": "Map a linked social and environmental system",
+          "outcome": "Describe a system boundary, actors, feedback and delays using a service access problem.",
+          "paragraphs": [
+            "Start with a specific social work decision. At Abeni Learning Centre, learners miss afternoon sessions when floodwater interrupts the bus route. The sustainability team also hears that when attendance falls, transport management is less willing to retain the route. A systems map can show how an environmental disruption, a service arrangement and an institutional response influence one another. The IFSW eco-social policy gives practitioners a basis for investigating those links with affected groups. [S174]",
+            "Draw a boundary around the campus, the route and the period under review. Locate actors with decision power, such as transport managers and facilities staff, and people affected by those decisions, such as night learners, drivers and people with mobility impairments. Keep relevant influences outside the boundary visible. For example, municipal drainage maintenance can affect the route even where the centre has no authority over the drain. Record whose account supports each connection.",
+            "A directional arrow needs a testable explanation. Bad access can reduce attendance. Lower attendance can reduce viable service frequency. Lower frequency can make access worse again. That is a reinforcing loop. A temporary shuttle might interrupt the loop within days, while changing infrastructure may take months. A lag in attendance recovery after restoring access need not mean the shuttle has failed. Compare route conditions, attendance and reasons for absence over a suitable time window.",
+            "Mark well-supported links, plausible links and open questions. Ask who bears the cost of a shuttle and whether its collection points work for evening learners. Add a review date and a source of evidence for every proposed intervention. Whole-institution approaches help connect classroom participation with decisions about operations and partnerships. [S175]"
+          ],
+          "example": "Fictional case: One bus route breaks down after rain, while the service budget responds to monthly attendance.",
+          "activity": "Draw a six-node map. Label one feedback loop, one delay, one outside authority and evidence for revising a disputed arrow.",
+          "feedback": "A good map connects transport reliability to attendance and future service supply. Identify an affected group, the evidence source and the authority for each proposed action.",
+          "sources": [
+            "S174",
+            "S175"
+          ]
+        },
+        {
+          "order": 2,
+          "title": "Analyse exposure, distribution and voice",
+          "outcome": "Compare who is exposed, who can respond and who has a say in an environmental decision.",
+          "paragraphs": [
+            "Environmental justice concerns the distribution of harm and benefit, the decision process and whether people’s experiences are taken seriously. Describe the hazard separately from exposure. Heat is a hazard. Exposure differs for cleaners working indoors without ventilation, students queued outside and staff in cooled offices. Differences in transport, resources, disability access and contract conditions affect how people can respond. Eco-social social work asks which changes could reduce the burden while preserving meaningful participation. [S174]",
+            "Build an equity table using rows for groups or locations and columns for exposure, available resources, potential benefit, possible new burden and a practical voice in the decision. Confirm facts with people who live or work in the affected settings. A contractor's agreement to an afternoon schedule does not show that cleaners can safely change their working hours. Provide an accessible and confidential route for contract workers to speak without managers present.",
+            "Evidence from a Lagos household survey can prompt questions about which households have reliable collection and which disposal choices they report. That study cannot show that a campus intervention will cause the same outcome. Similarly, a photo of one crowded collection point does not measure how frequently people encounter it. Use more than one evidence source, document disagreements and let people correct an interpretation that misrepresents what they said. [R150]",
+            "At Abeni, moving collection to the metro gate reduces noise outside one classroom, but doubles the distance for mobility-aid users and creates delays for a waste crew working before dawn. A trial could test a second accessible collection location and staggered pickup. Compare user travel burden, worker feedback, nuisance reports and response time. Agree in advance who may pause the trial if access or safety deteriorates and how affected people receive the decision. [S175]"
+          ],
+          "example": "Fictional case: The centre proposes moving its collection point further from the classroom and closer to a shared entrance.",
+          "activity": "Compare the original and proposed locations from the perspectives of learners, workers and nearby vendors. Identify an accessible way to hear each group.",
+          "feedback": "Record a genuine trade-off and protect worker input. Put an accessible trial, monitoring criterion and pause authority into the decision.",
+          "sources": [
+            "R150",
+            "S174",
+            "S175"
+          ]
+        },
+        {
+          "order": 3,
+          "title": "Turn engagement into an accountable response",
+          "outcome": "Agree priorities, authority and follow-up for a community-informed sustainability action.",
+          "paragraphs": [
+            "Community engagement begins with a decision people can influence and a clear explanation of the limits. Write a one-sentence decision question, name the accountable role and state how advice will be considered. At Abeni the centre can alter the hours and positioning of its service desk. Flood engineering work lies with competent authorities. Separate an immediate service adaptation from a request to an external authority. [S174]",
+            "Plan ways to hear people missed by an open meeting. Use accessible written, spoken or assisted options, and make it safe to decline. Offer reimbursement or practical participation support through approved arrangements when time or transport would otherwise exclude people. Use group-level, non-identifying records wherever they are sufficient. Return draft findings to participants in a usable format, including how people can correct the team’s interpretation.",
+            "Turn feedback into a small set of options. Show the service impact, resources, authority and risks for each. The Abeni group asks for night access to the desk and a route that remains passable during rainfall. A short evening service pilot can use existing staff capacity, subject to approval. An access-route claim needs site evidence and a competent inspection. Assign a lead for each decision and a date to review the effects. Whole-institution planning connects these service responses with operations instead of leaving follow-up to a single project team. [S175]",
+            "Close the feedback loop with a dated public response that says what was agreed, the reason, who owns it and when participants will hear again. Track whether the response actually reaches people and whether the affected service became more usable. The IJSDS campus review supports investigating participation and institutional support, while its methodological limits make local follow-up especially important. [R149]"
+          ],
+          "example": "Fictional case: The evening learner forum prioritises later desk hours and an inspection of a wet-weather route.",
+          "activity": "Write a four-row decision log with a feasible pilot, an external request, participant feedback and the review evidence.",
+          "feedback": "Give each item a responsible role, deadline and response route. Distinguish what people proposed from what the centre approved.",
+          "sources": [
+            "R149",
+            "S174",
+            "S175"
+          ]
+        }
+      ],
+      "assessment": {
+        "status": "draft_for_review",
+        "assessment_id": null,
+        "version": "0.1.0",
+        "course_code": "SWP-155",
+        "course_slug": "sustainability-systems-and-social-work-practice",
+        "title": "Sustainability Systems and Social Work Practice",
+        "proposed_pass_percent": 70,
+        "minimum_correct": 11,
+        "source_hash_encoding": "canonical-json-sorted-keys-utf8",
+        "authoring_source_sha256": "9faa58186eacb45f83e09f3f5ac3e06f7c6137ec34ce953e455ebc9e9ea51111",
+        "catalogue_sha256": "efd6fa89076291b0ea5260e6d0b3c9aec9fc9ea8d027c30876b552ed2ea6b0de",
+        "modules": [
+          {
+            "order": 1,
+            "title": "Map a linked social and environmental system",
+            "outcome": "Describe a system boundary, actors, feedback and delays using a service access problem.",
+            "teaching_points": [
+              {
+                "id": "SWP-155-M1-T1",
+                "text": "Set the decision boundary."
+              },
+              {
+                "id": "SWP-155-M1-T2",
+                "text": "Trace a reinforcing loop."
+              },
+              {
+                "id": "SWP-155-M1-T3",
+                "text": "Represent a delay."
+              },
+              {
+                "id": "SWP-155-M1-T4",
+                "text": "Test a disputed link."
+              },
+              {
+                "id": "SWP-155-M1-T5",
+                "text": "Locate decision ownership."
+              }
+            ]
+          },
+          {
+            "order": 2,
+            "title": "Analyse exposure, distribution and voice",
+            "outcome": "Compare who is exposed, who can respond and who has a say in an environmental decision.",
+            "teaching_points": [
+              {
+                "id": "SWP-155-M2-T1",
+                "text": "Distinguish hazard from exposure."
+              },
+              {
+                "id": "SWP-155-M2-T2",
+                "text": "Trace distribution of burden."
+              },
+              {
+                "id": "SWP-155-M2-T3",
+                "text": "Support procedural justice."
+              },
+              {
+                "id": "SWP-155-M2-T4",
+                "text": "Appraise transferability."
+              },
+              {
+                "id": "SWP-155-M2-T5",
+                "text": "Choose a pause rule."
+              }
+            ]
+          },
+          {
+            "order": 3,
+            "title": "Turn engagement into an accountable response",
+            "outcome": "Agree priorities, authority and follow-up for a community-informed sustainability action.",
+            "teaching_points": [
+              {
+                "id": "SWP-155-M3-T1",
+                "text": "Frame a genuine decision."
+              },
+              {
+                "id": "SWP-155-M3-T2",
+                "text": "Reduce exclusion from participation."
+              },
+              {
+                "id": "SWP-155-M3-T3",
+                "text": "Keep escalation within scope."
+              },
+              {
+                "id": "SWP-155-M3-T4",
+                "text": "Complete the feedback loop."
+              },
+              {
+                "id": "SWP-155-M3-T5",
+                "text": "Measure response quality."
+              }
+            ]
+          }
+        ],
+        "questions": [
+          {
+            "id": "SWP-155-Q01",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 1,
+            "teaching_point_id": "SWP-155-M1-T1",
+            "question": "Which scope best fits a decision about temporary transport during this term?",
+            "options": [
+              {
+                "text": "Only building-level attendance data averaged across years",
+                "correct": false
+              },
+              {
+                "text": "All regional emissions sources with a five-year timeline",
+                "correct": false
+              },
+              {
+                "text": "The campus, connecting routes and affected classes within the term",
+                "correct": true
+              },
+              {
+                "text": "The transport operator's audited balance sheet alone",
+                "correct": false
+              }
+            ],
+            "rationale": "The useful boundary fits the decision while preserving relevant external influences."
+          },
+          {
+            "id": "SWP-155-Q02",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 1,
+            "teaching_point_id": "SWP-155-M1-T2",
+            "question": "Which chain can deepen the original access problem?",
+            "options": [
+              {
+                "text": "Poor access prompts a shuttle that restores attendance and demand",
+                "correct": false
+              },
+              {
+                "text": "An attendance survey records losses and informs grants",
+                "correct": false
+              },
+              {
+                "text": "A drain inspection determines the condition of an upstream culvert",
+                "correct": false
+              },
+              {
+                "text": "Poor access lowers attendance, lower attendance reduces bus frequency, and lower frequency worsens access",
+                "correct": true
+              }
+            ],
+            "rationale": "The effects return to amplify the initial change."
+          },
+          {
+            "id": "SWP-155-Q03",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 1,
+            "teaching_point_id": "SWP-155-M1-T3",
+            "question": "What marks a lag in an intervention map?",
+            "options": [
+              {
+                "text": "Attendance may take several weeks to recover after transport improves",
+                "correct": true
+              },
+              {
+                "text": "A route closure and a campus closure are announced together",
+                "correct": false
+              },
+              {
+                "text": "The facilities officer changes the map during a meeting",
+                "correct": false
+              },
+              {
+                "text": "The revised timetable includes fewer stops",
+                "correct": false
+              }
+            ],
+            "rationale": "A lag is elapsed time between a change and its observable effect."
+          },
+          {
+            "id": "SWP-155-Q04",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 1,
+            "teaching_point_id": "SWP-155-M1-T4",
+            "question": "What evidence best tests whether interruptions contribute to missed classes?",
+            "options": [
+              {
+                "text": "Total enrolment in every programme combined",
+                "correct": false
+              },
+              {
+                "text": "Dated route interruptions matched to attendance and learners' reported travel barriers",
+                "correct": true
+              },
+              {
+                "text": "A photograph of a flooded road with no date",
+                "correct": false
+              },
+              {
+                "text": "A transport budget forecast alone",
+                "correct": false
+              }
+            ],
+            "rationale": "A matched record supports a more specific explanation and still leaves room for other causes."
+          },
+          {
+            "id": "SWP-155-Q05",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 1,
+            "teaching_point_id": "SWP-155-M1-T5",
+            "question": "Who should investigate a possible fault in public drainage near campus?",
+            "options": [
+              {
+                "text": "The learners' class representative as the approving engineer",
+                "correct": false
+              },
+              {
+                "text": "The centre's teaching team acting as the public asset owner",
+                "correct": false
+              },
+              {
+                "text": "The responsible municipal function, with campus and affected-user input",
+                "correct": true
+              },
+              {
+                "text": "The bus ticket seller as the sole decision-maker",
+                "correct": false
+              }
+            ],
+            "rationale": "External influences need a verified authority and a contact with decision power."
+          },
+          {
+            "id": "SWP-155-Q06",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 2,
+            "teaching_point_id": "SWP-155-M2-T1",
+            "question": "Which observation measures exposure in the pickup comparison?",
+            "options": [
+              {
+                "text": "The maintenance specification for the collection vehicle",
+                "correct": false
+              },
+              {
+                "text": "The number of workshops the team scheduled",
+                "correct": false
+              },
+              {
+                "text": "The classification of the hazard in the risk register",
+                "correct": false
+              },
+              {
+                "text": "Time each group spends beside operating collection vehicles",
+                "correct": true
+              }
+            ],
+            "rationale": "Exposure describes contact with the hazard experienced by people."
+          },
+          {
+            "id": "SWP-155-Q07",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 2,
+            "teaching_point_id": "SWP-155-M2-T2",
+            "question": "What evidence can reveal a shifted burden after moving the station?",
+            "options": [
+              {
+                "text": "Longer accessible travel times and missed pickups recorded by group",
+                "correct": true
+              },
+              {
+                "text": "A fall in noise reports from one classroom only",
+                "correct": false
+              },
+              {
+                "text": "A signed delivery notice from the supplier",
+                "correct": false
+              },
+              {
+                "text": "A larger number of signs at the new station",
+                "correct": false
+              }
+            ],
+            "rationale": "A group-level comparison shows where costs of the decision moved."
+          },
+          {
+            "id": "SWP-155-Q08",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 2,
+            "teaching_point_id": "SWP-155-M2-T3",
+            "question": "What makes participation meaningful for cleaners affected by the change?",
+            "options": [
+              {
+                "text": "An invitation issued after the chosen location opens",
+                "correct": false
+              },
+              {
+                "text": "A confidential channel before the decision and a response to points raised",
+                "correct": true
+              },
+              {
+                "text": "A mandatory meeting in the presence of direct supervisors",
+                "correct": false
+              },
+              {
+                "text": "A survey available only in the management office",
+                "correct": false
+              }
+            ],
+            "rationale": "People need a safe means to shape the choice and learn how it was handled."
+          },
+          {
+            "id": "SWP-155-Q09",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 2,
+            "teaching_point_id": "SWP-155-M2-T4",
+            "question": "How can the Lagos household study inform a campus trial?",
+            "options": [
+              {
+                "text": "Use its associations as guaranteed campus effect sizes",
+                "correct": false
+              },
+              {
+                "text": "Treat all reported intentions as observed campus behaviour",
+                "correct": false
+              },
+              {
+                "text": "Use its findings to ask local questions about reliable access and reported choices",
+                "correct": true
+              },
+              {
+                "text": "Copy its household sampling frame for monitoring campus cleaning crews",
+                "correct": false
+              }
+            ],
+            "rationale": "The local setting and outcome measure need separate verification."
+          },
+          {
+            "id": "SWP-155-Q10",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 2,
+            "teaching_point_id": "SWP-155-M2-T5",
+            "question": "When should the team reconsider an access pilot before its end date?",
+            "options": [
+              {
+                "text": "Only when attendance at the steering group falls",
+                "correct": false
+              },
+              {
+                "text": "When the first poster is taken down",
+                "correct": false
+              },
+              {
+                "text": "When the campaign uses its last printed leaflet",
+                "correct": false
+              },
+              {
+                "text": "When an agreed measure shows material access or safety deterioration",
+                "correct": true
+              }
+            ],
+            "rationale": "A pre-agreed pause rule gives protection an operational consequence."
+          },
+          {
+            "id": "SWP-155-Q11",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 3,
+            "teaching_point_id": "SWP-155-M3-T1",
+            "question": "Which opening best explains what people can influence?",
+            "options": [
+              {
+                "text": "The centre can change desk hours this term and will explain the decision after hearing affected users",
+                "correct": true
+              },
+              {
+                "text": "Feedback is welcome, although finance approved every change before consultation",
+                "correct": false
+              },
+              {
+                "text": "The group can authorise public drainage construction during the meeting",
+                "correct": false
+              },
+              {
+                "text": "The centre seeks comments on sustainability with no decision or owner identified",
+                "correct": false
+              }
+            ],
+            "rationale": "A specific choice and decision authority make participation useful."
+          },
+          {
+            "id": "SWP-155-Q12",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 3,
+            "teaching_point_id": "SWP-155-M3-T2",
+            "question": "How could the team hear learners absent from the evening forum?",
+            "options": [
+              {
+                "text": "Treat attendance at one forum as full representation",
+                "correct": false
+              },
+              {
+                "text": "Offer accessible alternative channels and check which groups are still missing",
+                "correct": true
+              },
+              {
+                "text": "Collect comments only from people who chair committees",
+                "correct": false
+              },
+              {
+                "text": "Require a public statement as a condition of making a suggestion",
+                "correct": false
+              }
+            ],
+            "rationale": "Choice of channels lowers barriers and makes gaps visible."
+          },
+          {
+            "id": "SWP-155-Q13",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 3,
+            "teaching_point_id": "SWP-155-M3-T3",
+            "question": "How should the team pursue a wet-weather route concern outside its authority?",
+            "options": [
+              {
+                "text": "Announce construction as agreed because users supported it",
+                "correct": false
+              },
+              {
+                "text": "Sign contracts before verifying the responsible authority",
+                "correct": false
+              },
+              {
+                "text": "Record the concern, refer it to the authorised function and track the reply",
+                "correct": true
+              },
+              {
+                "text": "Log a comment and close the issue with no named recipient",
+                "correct": false
+              }
+            ],
+            "rationale": "A referral keeps the service concern visible and makes institutional authority explicit."
+          },
+          {
+            "id": "SWP-155-Q14",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 3,
+            "teaching_point_id": "SWP-155-M3-T4",
+            "question": "Which action closes the loop after a decision meeting?",
+            "options": [
+              {
+                "text": "Save the minutes where only the chair can find them",
+                "correct": false
+              },
+              {
+                "text": "Publish how many people attended without sharing decisions",
+                "correct": false
+              },
+              {
+                "text": "Issue a plan with no route for correcting errors",
+                "correct": false
+              },
+              {
+                "text": "Send the decision, reasons, owner and next review date through accessible channels",
+                "correct": true
+              }
+            ],
+            "rationale": "Participants can see whether their feedback affected the decision and how to follow up."
+          },
+          {
+            "id": "SWP-155-Q15",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 3,
+            "teaching_point_id": "SWP-155-M3-T5",
+            "question": "Which follow-up best tests whether new desk hours helped?",
+            "options": [
+              {
+                "text": "Evening users' completed visits and access feedback compared with the baseline",
+                "correct": true
+              },
+              {
+                "text": "The number of posters promoting the timetable",
+                "correct": false
+              },
+              {
+                "text": "The number of scheduling meetings held",
+                "correct": false
+              },
+              {
+                "text": "The printing cost of the revised rota",
+                "correct": false
+              }
+            ],
+            "rationale": "Evidence of use or access captures more than the activity count."
+          }
+        ]
+      }
+    },
+    {
+      "code": "SWP-156",
+      "title": "Sustainable Institutions Procurement and Operations",
+      "slug": "sustainable-institutions-procurement-and-operations",
+      "cover_title": "Sustainable Institutions\nProcurement and Operations",
+      "school_code": "SUS",
+      "school_name": "School of Social Work and Environmental Sustainability",
+      "school_display": "Social Work and\nEnvironmental Sustainability",
+      "estimated_minutes": 180,
+      "audience": "Social work learners, community practitioners and staff who plan or review institutional sustainability initiatives.",
+      "study_guidance": "Work from the fictional Abeni Learning Centre records. Use authorised, accessible methods and refer hazardous materials and technical decisions to the responsible qualified teams. Complete each case exercise before reading the feedback.",
+      "practice_safety_note": "Work from the fictional Abeni Learning Centre records. Use authorised, accessible methods and refer hazardous materials and technical decisions to the responsible qualified teams.",
+      "outcome": "Produce a verified purchasing and operations proposal that accounts for life-cycle cost, service reliability and access.",
+      "modules": [
+        {
+          "order": 1,
+          "title": "Specify outcomes and verify procurement criteria",
+          "outcome": "Translate institutional priorities into verifiable, proportionate purchasing criteria.",
+          "paragraphs": [
+            "Sustainable procurement starts before a specification is written. Describe the service need, the people it should work for and the constraints. Abeni plans to supply drinking water to six meeting rooms. The need is access to safe, usable water throughout the day. Buying a prescribed number of bottles would fix a product before the team had compared refill, rental and purchase options. UNEP’s implementation guidance treats procurement as a process that begins with policies, priorities and market information. [S176]",
+            "Distinguish mandatory requirements from evaluated advantages and delivery obligations. An accessible operating height and compliance evidence for applicable drinking-water requirements may be mandatory. Evaluated advantages might include expected durability and repair response, subject to criteria and a scoring method disclosed in advance. A delivery obligation could require service downtime and repair records. Consult the approved procurement function on whether and how each criterion is appropriate.",
+            "Market engagement should follow the institution’s procedure and treat prospective bidders fairly. Document what suppliers can substantiate. If there are multiple ways to show that replacement components are available, define equivalent proof and apply it uniformly. Procurement staff should avoid preferences that exclude capable suppliers without a justified link to the service. Keep declarations of interest and approval steps separate from technical scoring. [S176]",
+            "At Abeni one supplier calls its dispenser carbon neutral. The purchasing team asks which product and period the statement covers, how emissions were estimated and what evidence is available. They also check accessibility and running costs, because an emissions claim alone cannot establish performance on those criteria. The whole-institution approach connects the purchasing decision with user access and with the team that will operate and maintain the service. [S175]"
+          ],
+          "example": "Fictional case: A supplier offers a low-carbon dispenser with a vague claim and no plan for repairing it locally.",
+          "activity": "Write two mandatory requirements, two evaluated advantages and one delivery obligation. Identify equivalent evidence and the responsible evaluator.",
+          "feedback": "Give each criterion one verifiable purpose and a fair evidence route. Name the evaluator and record practical checks before award.",
+          "sources": [
+            "S175",
+            "S176"
+          ]
+        },
+        {
+          "order": 2,
+          "title": "Compare life-cycle cost and service impacts",
+          "outcome": "Compare alternatives across the same boundary and time period using a documented life-cycle cost.",
+          "paragraphs": [
+            "Life-cycle cost asks which costs arise across the service period. Use the same horizon, installed capacity and operating assumptions for the options under comparison. Include capital cost, energy and water where material, consumables, labour, maintenance and expected end-of-life costs. Record any residual value separately. Institutional finance procedures determine whether discounting or additional cost adjustments are required. [S176]",
+            "For a three-year fictional comparison, unit A costs NGN 160,000 to buy and NGN 55,000 each year to operate and maintain. An agreed disposal cost is NGN 15,000. The undiscounted total is NGN 340,000. Unit B costs NGN 205,000 to buy, NGN 34,000 annually and NGN 10,000 at end of life. Its total is NGN 317,000. Both entries assume the same number of learners served and include scheduled maintenance. Show the arithmetic and currency so a reviewer can reproduce both totals.",
+            "Then challenge the assumptions. An additional NGN 30,000 repair outside the original forecast would bring unit B to NGN 347,000 and reverse its cost ranking. Check local spare-parts availability, response time and costs under heavy use. If the units provide different levels of service, compare the alternatives for a defined level of service or report the difference. Track wider impacts such as access, packaging and disposal in their appropriate units, and follow the approved rules for scoring them.",
+            "Consider the experience of people using and cleaning the equipment. A low operating figure may depend on labour that the institution never budgeted. Identify the person responsible for approving each assumption and ask the operations team how it will collect actual data. Review the estimate after the first operating period and share what changed. [S175]"
+          ],
+          "example": "Fictional case: Unit B costs more to buy and less to operate. A possible unscheduled repair can change the ranking.",
+          "activity": "Recreate the totals and sensitivity check. Name one service impact that needs its own measure and one source for validating repair costs.",
+          "feedback": "Calculate NGN 340,000 and NGN 317,000. Recalculate unit B at NGN 347,000 with the repair. Keep service quality assumptions visible.",
+          "sources": [
+            "S175",
+            "S176"
+          ]
+        },
+        {
+          "order": 3,
+          "title": "Pilot a sustainable operating change",
+          "outcome": "Plan an operations trial with a baseline, monitoring duties and a service protection rule.",
+          "paragraphs": [
+            "Operational sustainability depends on what happens after a purchase or procedure change. Choose a pilot aligned to a decision, such as where refill stations should be offered and how often they should be serviced. Observe a comparable baseline for disposable bottles, service uptime, evening access and maintenance hours. Record event schedules and any temporary interruptions. Assign collection and review duties before the pilot begins. [S175]",
+            "At Abeni, the team chooses two rooms for a four-week refill trial. At baseline they use 240 disposable bottles for 120 supported participant visits. In the comparable trial period they use 90 bottles for 150 visits. The rate falls from 2.0 to 0.6 bottles per visit. Report the raw counts as well as the rate and check whether refreshments or attendance changed. The rate does not tell the team whether anyone had difficulty obtaining water.",
+            "Gather access and reliability measures alongside the environmental outcome. Test whether dispensers are usable during evening sessions and reachable along the accessible route. Keep an approved fallback supply available when hygiene or maintenance standards are breached. Give the responsible manager authority to suspend the trial and agree a response deadline. Use no identifiable records where aggregate checks are enough.",
+            "Review delivery with staff, facility users and the procurement function. Ask whether the vendor met maintenance terms, staff workload was reasonable and the disposable reduction persisted. Compare the service and maintenance burdens under alternative locations. Simple dated records, such as purchase invoices and signed service logs, support a repeatable decision. Name which procedures and training should be updated if the pilot expands, and identify who handles recurring maintenance and user feedback. [S176] [R149]"
+          ],
+          "example": "Fictional case: Refills reduce bottles per visit, but access and outage logs are incomplete.",
+          "activity": "Draft a pilot review with an environmental result, two service checks and a corrective step. Explain what is still uncertain.",
+          "feedback": "Report 2.0 and 0.6 bottles per visit, their counts and the comparison limits. Check evening access and outages before expansion.",
+          "sources": [
+            "R149",
+            "S175",
+            "S176"
+          ]
+        }
+      ],
+      "assessment": {
+        "status": "draft_for_review",
+        "assessment_id": null,
+        "version": "0.1.0",
+        "course_code": "SWP-156",
+        "course_slug": "sustainable-institutions-procurement-and-operations",
+        "title": "Sustainable Institutions Procurement and Operations",
+        "proposed_pass_percent": 70,
+        "minimum_correct": 11,
+        "source_hash_encoding": "canonical-json-sorted-keys-utf8",
+        "authoring_source_sha256": "087e1200051de83c5329a1dd9182abf730d4bd7446cb736e2630d172f05d0e31",
+        "catalogue_sha256": "5854209f2e2d0a3c7617d944ae09706f4e816f5cc3f73020c13c6da6048d5756",
+        "modules": [
+          {
+            "order": 1,
+            "title": "Specify outcomes and verify procurement criteria",
+            "outcome": "Translate institutional priorities into verifiable, proportionate purchasing criteria.",
+            "teaching_points": [
+              {
+                "id": "SWP-156-M1-T1",
+                "text": "Define the service before the product."
+              },
+              {
+                "id": "SWP-156-M1-T2",
+                "text": "Distinguish criterion roles."
+              },
+              {
+                "id": "SWP-156-M1-T3",
+                "text": "Check an environmental claim."
+              },
+              {
+                "id": "SWP-156-M1-T4",
+                "text": "Preserve fair market engagement."
+              },
+              {
+                "id": "SWP-156-M1-T5",
+                "text": "Verify post-award delivery."
+              }
+            ]
+          },
+          {
+            "order": 2,
+            "title": "Compare life-cycle cost and service impacts",
+            "outcome": "Compare alternatives across the same boundary and time period using a documented life-cycle cost.",
+            "teaching_points": [
+              {
+                "id": "SWP-156-M2-T1",
+                "text": "Compare equivalent service."
+              },
+              {
+                "id": "SWP-156-M2-T2",
+                "text": "Calculate a full cost."
+              },
+              {
+                "id": "SWP-156-M2-T3",
+                "text": "Test a cost reversal."
+              },
+              {
+                "id": "SWP-156-M2-T4",
+                "text": "Keep indicators interpretable."
+              },
+              {
+                "id": "SWP-156-M2-T5",
+                "text": "Check who carries uncounted costs."
+              }
+            ]
+          },
+          {
+            "order": 3,
+            "title": "Pilot a sustainable operating change",
+            "outcome": "Plan an operations trial with a baseline, monitoring duties and a service protection rule.",
+            "teaching_points": [
+              {
+                "id": "SWP-156-M3-T1",
+                "text": "Normalise by activity."
+              },
+              {
+                "id": "SWP-156-M3-T2",
+                "text": "Monitor a balancing measure."
+              },
+              {
+                "id": "SWP-156-M3-T3",
+                "text": "Decide when to suspend."
+              },
+              {
+                "id": "SWP-156-M3-T4",
+                "text": "Track other influences."
+              },
+              {
+                "id": "SWP-156-M3-T5",
+                "text": "Check readiness to maintain service."
+              }
+            ]
+          }
+        ],
+        "questions": [
+          {
+            "id": "SWP-156-Q01",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 1,
+            "teaching_point_id": "SWP-156-M1-T1",
+            "question": "What is the best starting point for specifying the campus water purchase?",
+            "options": [
+              {
+                "text": "Specify the existing bottle size and invite quotations before consulting users",
+                "correct": false
+              },
+              {
+                "text": "Define the supplier's brand as a mandatory service requirement",
+                "correct": false
+              },
+              {
+                "text": "Describe accessible and reliable drinking water provision and the hours it must work",
+                "correct": true
+              },
+              {
+                "text": "Start with the total number of purchase orders raised last year",
+                "correct": false
+              }
+            ],
+            "rationale": "A clear functional requirement allows suitable options to be compared."
+          },
+          {
+            "id": "SWP-156-Q02",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 1,
+            "teaching_point_id": "SWP-156-M1-T2",
+            "question": "How should a priority repair response be evaluated when it is a scored advantage?",
+            "options": [
+              {
+                "text": "Treat it as mandatory after opening bids",
+                "correct": false
+              },
+              {
+                "text": "Give extra credit only when a preferred bidder provides a plan",
+                "correct": false
+              },
+              {
+                "text": "Record it only after making the award",
+                "correct": false
+              },
+              {
+                "text": "Apply the disclosed scoring method to equivalent evidence of response capability",
+                "correct": true
+              }
+            ],
+            "rationale": "Disclosed rules and consistent evidence support fair comparison."
+          },
+          {
+            "id": "SWP-156-Q03",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 1,
+            "teaching_point_id": "SWP-156-M1-T3",
+            "question": "What record best supports reviewing a dispenser's carbon-neutral claim?",
+            "options": [
+              {
+                "text": "The product boundary, covered period, calculation method and supporting evidence",
+                "correct": true
+              },
+              {
+                "text": "A general sustainability statement issued by the distributor",
+                "correct": false
+              },
+              {
+                "text": "A guarantee that the dispenser is simple to operate",
+                "correct": false
+              },
+              {
+                "text": "A photograph of the supplier's recycling bins",
+                "correct": false
+              }
+            ],
+            "rationale": "A specific and traceable claim can be tested."
+          },
+          {
+            "id": "SWP-156-Q04",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 1,
+            "teaching_point_id": "SWP-156-M1-T4",
+            "question": "How should useful information from early supplier discussions be handled?",
+            "options": [
+              {
+                "text": "Share updated evaluation weights only with participants in the first meeting",
+                "correct": false
+              },
+              {
+                "text": "Follow the approved procedure and provide relevant information fairly to potential bidders",
+                "correct": true
+              },
+              {
+                "text": "Copy the first supplier's model details into every requirement",
+                "correct": false
+              },
+              {
+                "text": "Allow every supplier to choose its own unannounced scoring rules",
+                "correct": false
+              }
+            ],
+            "rationale": "Fair access and a consistent record reduce unequal advantage."
+          },
+          {
+            "id": "SWP-156-Q05",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 1,
+            "teaching_point_id": "SWP-156-M1-T5",
+            "question": "Which term makes the repair promise measurable during delivery?",
+            "options": [
+              {
+                "text": "An aspiration to provide excellent service",
+                "correct": false
+              },
+              {
+                "text": "A second quotation with a lower list price",
+                "correct": false
+              },
+              {
+                "text": "Monthly downtime and repair logs against the agreed service levels",
+                "correct": true
+              },
+              {
+                "text": "A staff vote conducted before installation",
+                "correct": false
+              }
+            ],
+            "rationale": "A measurable contract term gives an owner an evidence route."
+          },
+          {
+            "id": "SWP-156-Q06",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 2,
+            "teaching_point_id": "SWP-156-M2-T1",
+            "question": "Which assumption should be held comparable in the cost table?",
+            "options": [
+              {
+                "text": "The purchase price only, with a different horizon for each unit",
+                "correct": false
+              },
+              {
+                "text": "Each vendor's preferred exchange rate and accounting period",
+                "correct": false
+              },
+              {
+                "text": "The number of brochures supplied with each bid",
+                "correct": false
+              },
+              {
+                "text": "The amount of service delivered over the same time horizon",
+                "correct": true
+              }
+            ],
+            "rationale": "Equivalent service and period keep the cost comparison interpretable."
+          },
+          {
+            "id": "SWP-156-Q07",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 2,
+            "teaching_point_id": "SWP-156-M2-T2",
+            "question": "What is unit A's undiscounted total over three years in the Abeni example?",
+            "options": [
+              {
+                "text": "NGN 340,000",
+                "correct": true
+              },
+              {
+                "text": "NGN 325,000",
+                "correct": false
+              },
+              {
+                "text": "NGN 230,000",
+                "correct": false
+              },
+              {
+                "text": "NGN 165,000",
+                "correct": false
+              }
+            ],
+            "rationale": "Add purchase, three annual costs and disposal."
+          },
+          {
+            "id": "SWP-156-Q08",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 2,
+            "teaching_point_id": "SWP-156-M2-T3",
+            "question": "What happens when NGN 30,000 of unplanned repair is added to unit B?",
+            "options": [
+              {
+                "text": "B totals NGN 337,000 and remains the lower-cost option",
+                "correct": false
+              },
+              {
+                "text": "B totals NGN 347,000 and A becomes the lower-cost option",
+                "correct": true
+              },
+              {
+                "text": "A totals NGN 370,000 and B remains the lower-cost option",
+                "correct": false
+              },
+              {
+                "text": "B remains at NGN 317,000 because maintenance was already listed",
+                "correct": false
+              }
+            ],
+            "rationale": "The new repair is additional to the specified annual costs."
+          },
+          {
+            "id": "SWP-156-Q09",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 2,
+            "teaching_point_id": "SWP-156-M2-T4",
+            "question": "How should wheelchair access be represented if the tender treats it as a mandatory service requirement?",
+            "options": [
+              {
+                "text": "Convert it to an invented cash saving and add it to the lowest bid",
+                "correct": false
+              },
+              {
+                "text": "Count it as equivalent to a lower maintenance estimate",
+                "correct": false
+              },
+              {
+                "text": "Verify it independently with an applicable access test or equivalent specified evidence",
+                "correct": true
+              },
+              {
+                "text": "Average it with the number of units purchased",
+                "correct": false
+              }
+            ],
+            "rationale": "Separate evidence preserves a necessary service requirement."
+          },
+          {
+            "id": "SWP-156-Q10",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 2,
+            "teaching_point_id": "SWP-156-M2-T5",
+            "question": "Which addition addresses labour omitted from a vendor's operation estimate?",
+            "options": [
+              {
+                "text": "Assume the facilities team absorbs the work at zero cost",
+                "correct": false
+              },
+              {
+                "text": "Omit labour because both products are new",
+                "correct": false
+              },
+              {
+                "text": "Use the number of staff badges as the labour cost",
+                "correct": false
+              },
+              {
+                "text": "Record cleaning time, duties, staff input and approved labour-cost assumptions",
+                "correct": true
+              }
+            ],
+            "rationale": "An auditable comparison includes material work required to sustain service."
+          },
+          {
+            "id": "SWP-156-Q11",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 3,
+            "teaching_point_id": "SWP-156-M3-T1",
+            "question": "Which use rate is supported by 90 bottles and 150 visits?",
+            "options": [
+              {
+                "text": "0.6 bottles per visit",
+                "correct": true
+              },
+              {
+                "text": "1.7 bottles per visit",
+                "correct": false
+              },
+              {
+                "text": "60 bottles per visit",
+                "correct": false
+              },
+              {
+                "text": "0.4 bottles per visit",
+                "correct": false
+              }
+            ],
+            "rationale": "Divide bottle count by visits for the defined period."
+          },
+          {
+            "id": "SWP-156-Q12",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 3,
+            "teaching_point_id": "SWP-156-M3-T2",
+            "question": "Which measure checks whether lower bottle use also reduced access to drinking water?",
+            "options": [
+              {
+                "text": "Total logins to the sustainability dashboard",
+                "correct": false
+              },
+              {
+                "text": "Proportion of scheduled evening sessions with accessible, functioning water provision",
+                "correct": true
+              },
+              {
+                "text": "Number of posters about reducing plastics",
+                "correct": false
+              },
+              {
+                "text": "Average acquisition cost for empty dispensers",
+                "correct": false
+              }
+            ],
+            "rationale": "Balancing measures reveal harm to service while the headline metric improves."
+          },
+          {
+            "id": "SWP-156-Q13",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 3,
+            "teaching_point_id": "SWP-156-M3-T3",
+            "question": "What situation should trigger the agreed fallback process?",
+            "options": [
+              {
+                "text": "A supplier reports an office address update",
+                "correct": false
+              },
+              {
+                "text": "A second room asks for more publicity",
+                "correct": false
+              },
+              {
+                "text": "A verified sanitation problem or prolonged supply outage meeting the trial's pause rule",
+                "correct": true
+              },
+              {
+                "text": "Trial use exceeds the baseline number of visits",
+                "correct": false
+              }
+            ],
+            "rationale": "Service and safety thresholds determine when to invoke a fallback."
+          },
+          {
+            "id": "SWP-156-Q14",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 3,
+            "teaching_point_id": "SWP-156-M3-T4",
+            "question": "What records help interpret lower bottle use in a busy trial period?",
+            "options": [
+              {
+                "text": "Only one total from the supplier with no dates",
+                "correct": false
+              },
+              {
+                "text": "The announcement date of a separate recycling campaign",
+                "correct": false
+              },
+              {
+                "text": "The total number of rooms in other institutions",
+                "correct": false
+              },
+              {
+                "text": "Matched attendance, event types and other changes in refreshments or supply",
+                "correct": true
+              }
+            ],
+            "rationale": "Comparability depends on documented changes in activity and service."
+          },
+          {
+            "id": "SWP-156-Q15",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 3,
+            "teaching_point_id": "SWP-156-M3-T5",
+            "question": "What evidence best supports a decision to expand the trial?",
+            "options": [
+              {
+                "text": "Verified performance, acceptable service and workload, and named maintenance ownership",
+                "correct": true
+              },
+              {
+                "text": "The supplier offers more stickers before the review",
+                "correct": false
+              },
+              {
+                "text": "Waste declined once while water access was unrecorded",
+                "correct": false
+              },
+              {
+                "text": "The procurement team sent the draft budget early",
+                "correct": false
+              }
+            ],
+            "rationale": "Expansion depends on environmental change, service protection and ongoing ownership."
+          }
+        ]
+      }
+    },
+    {
+      "code": "SWP-157",
+      "title": "Circular Economy Waste and Community Wellbeing",
+      "slug": "circular-economy-waste-and-community-wellbeing",
+      "cover_title": "Circular Economy, Waste\nand Community Wellbeing",
+      "school_code": "SUS",
+      "school_name": "School of Social Work and Environmental Sustainability",
+      "school_display": "Social Work and\nEnvironmental Sustainability",
+      "estimated_minutes": 180,
+      "audience": "Social work learners, community practitioners and staff who plan or review institutional sustainability initiatives.",
+      "study_guidance": "Work from the fictional Abeni Learning Centre records. Use authorised, accessible methods and refer hazardous materials and technical decisions to the responsible qualified teams. Complete each case exercise before reading the feedback.",
+      "practice_safety_note": "Work from the fictional Abeni Learning Centre records. Use authorised, accessible methods and refer hazardous materials and technical decisions to the responsible qualified teams.",
+      "outcome": "Use a safe material-flow map to recommend waste prevention and equitable recovery.",
+      "modules": [
+        {
+          "order": 1,
+          "title": "Map the material flow and apply the hierarchy",
+          "outcome": "Read a material-flow record and compare prevention, reuse, recycling and disposal.",
+          "paragraphs": [
+            "Circular design starts with the service that a material provides. Abeni buys disposable bowls to serve meals. Options include ordering less surplus stock, using reusable containers where sanitation and access can be verified, collecting a clean stream for recycling and arranging compliant residual disposal. The waste hierarchy gives priority to avoiding and reducing waste, then preparing for reuse and recovering value before disposal. Local feasibility and service quality still matter. [S177]",
+            "Draw the flow from supplier to use and onward destination. For each junction record mass or count, measurement period, data source and ownership. If incoming bowls are counted by item and outgoing packaging by kilogram, do not add the figures. Compare common units or record the conversion basis and its uncertainty. Note usable stock retained across periods, contamination, mixed loads and any transfer without a destination record.",
+            "Abeni’s one-week clean packaging log shows 100 kg leaving campus. A verified recycling delivery accounts for 54 kg and a disposal receipt accounts for 40 kg. Six kilograms have no verified destination. Describe 54 kg as confirmed recycling, 40 kg as confirmed disposal and 6 kg as unverified. Check weights and record timing before classifying the gap. A collection contractor’s pickup alone provides evidence of collection. The destination statement requires supporting evidence for recovery or disposal. GRI 306 gives organisations a way to distinguish these categories. [S180]",
+            "Consider prevention as a separate improvement. If better ordering reduces unused packaging by 10 kg while meal counts stay comparable, report the change in generation and its basis. Evaluate the burden of a reuse system on cleaners and vendors and ensure reusable options work for people with access or hygiene requirements. Verify the downstream route before expanding. [R149]"
+          ],
+          "example": "Fictional case: Campus receipts account for 94 kg of the 100 kg of clean packaging that left campus.",
+          "activity": "Draw the flow, label the missing 6 kg and describe a feasible prevention action. State how to substantiate that action.",
+          "feedback": "Keep unverified destination mass visible. Compare prevention evidence with comparable meal counts and distinguish it from recycling evidence.",
+          "sources": [
+            "R149",
+            "S177",
+            "S180"
+          ]
+        },
+        {
+          "order": 2,
+          "title": "Protect workers and include recovery partners",
+          "outcome": "Identify worker and community safeguards for a circular recovery agreement.",
+          "paragraphs": [
+            "A circular initiative changes jobs and exposure as well as material flows. Map the people who handle material between the point of use and its verified destination. Include cleaning staff, haulers, traders, informal recovery workers and nearby residents. Ask who performs unpaid sorting, who earns income from particular streams and who can raise concerns about conditions without putting their work at risk. IFSW’s eco-social policy supports considering participation and distribution together. [S174]",
+            "At Abeni, a contract that pays only for maximum weight could reward unsafe sorting or delivery of contaminated material. Change the specification to cover a verified clean stream, contamination reporting, documented destinations and accessible grievance routes. Consult the approved institutional and regulatory functions about eligibility, duties, evidence and the status of operators. Nigerian sanitation and waste control regulations provide a starting point alongside applicable state, local and material-specific requirements. [S178]",
+            "Learners can use fictional logs and observe authorised clean activities from a safe place. Unknown, sharp, chemical, clinical and electronic materials may require specialised handling. Ask the responsible qualified team to identify and manage suspect materials. Do not open unknown bags, enter disposal areas or attempt chemical identification as a teaching task. Record a pause when hazards fall outside the approved scope and follow the site’s reporting procedure.",
+            "A move to formal contracts can exclude people who previously depended on a stream for income. Discuss realistic routes for participation with recovery workers and the appropriate functions, and document which protections can lawfully be promised. Compare grievance response, injury and nuisance reports, continuity of work and access to a safe handover point. Use aggregated reporting where possible. Verify worker experience independently of the contracting organisation. Global evidence on waste systems highlights the social costs of unmanaged disposal and the role of workers in recovery. [S177]"
+          ],
+          "example": "Fictional case: A contractor offers high recovery rates under a tonnage-only contract. Recovery workers ask about safeguards and income.",
+          "activity": "Draft a safeguard and inclusion matrix with five rows. Give each a named institutional role and evidence or an escalation route.",
+          "feedback": "Cover contamination triage, authorised handling, receiving evidence, worker voice and livelihood impacts. Use the centre’s approved channels.",
+          "sources": [
+            "S174",
+            "S177",
+            "S178"
+          ]
+        },
+        {
+          "order": 3,
+          "title": "Test an inclusive material recovery service",
+          "outcome": "Design a small recovery trial with service, quality and distribution measures.",
+          "paragraphs": [
+            "Define a behaviour and a working service together. Abeni wants food vendors to place clean flattened cartons in a dry station during collection hours. Ask whether space, signage and a reliable pickup make that possible. The Lagos household study distinguishes factors associated with waste practices and willingness to act. Use it to ask about local access and service barriers rather than to predict a numerical participation rate for vendors. [R150]",
+            "Start with a baseline of vendor participation, contamination and missed collections. Use the number of eligible vendors present during observation as the participation denominator. If 18 of 30 vendors practise the agreed behaviour during baseline and 24 of 32 during the trial, rates are 60 and 75 percent. The change is 15 percentage points. Record denominators, differences in market days and the possibility that a schedule change affected which vendors attended.",
+            "Plan collection with vendor representatives, cleaners and the authorised operator. Identify the responsibilities for keeping the station dry, confirming destination and resolving rejected loads. Ask vendors who use the station at busy times whether they can participate without blocking an accessible route. Invite workers to propose corrections without linking their views to contract or employment decisions. The Port Harcourt-focused review highlights why facilities and decision participation should be considered together. [R149]",
+            "Decide in advance how to respond to poor performance. Higher participation with rising contamination could justify a revised layout, service schedule or demonstration. If storage conditions or access violate approved requirements, pause and correct them before continuing. Use the same observation window for comparable reviews where practical. Report which group or site the observations represent and where better data are needed before expansion. [S177] [S178]"
+          ],
+          "example": "Fictional case: Participation rises from 18 of 30 vendors to 24 of 32 while the operator reports more damp cartons.",
+          "activity": "Compute the participation change and propose one testable correction. Define a measure for quality and a measure for access.",
+          "feedback": "Report 60 percent, 75 percent and the 15-point change. Check wet loads and eligible vendor access before expanding.",
+          "sources": [
+            "R149",
+            "R150",
+            "S177",
+            "S178"
+          ]
+        }
+      ],
+      "assessment": {
+        "status": "draft_for_review",
+        "assessment_id": null,
+        "version": "0.1.0",
+        "course_code": "SWP-157",
+        "course_slug": "circular-economy-waste-and-community-wellbeing",
+        "title": "Circular Economy Waste and Community Wellbeing",
+        "proposed_pass_percent": 70,
+        "minimum_correct": 11,
+        "source_hash_encoding": "canonical-json-sorted-keys-utf8",
+        "authoring_source_sha256": "588ed32591a0344f83a2b8ffd8cd5d696ca9bae92c2e928519a42225a9fc89b3",
+        "catalogue_sha256": "2af41a74f1063dd3f76db01e3062a502c3c24ba5fd421a053e9ad1b9ca6ced3c",
+        "modules": [
+          {
+            "order": 1,
+            "title": "Map the material flow and apply the hierarchy",
+            "outcome": "Read a material-flow record and compare prevention, reuse, recycling and disposal.",
+            "teaching_points": [
+              {
+                "id": "SWP-157-M1-T1",
+                "text": "Select a prevention measure."
+              },
+              {
+                "id": "SWP-157-M1-T2",
+                "text": "Reconcile material destinations."
+              },
+              {
+                "id": "SWP-157-M1-T3",
+                "text": "Avoid incompatible units."
+              },
+              {
+                "id": "SWP-157-M1-T4",
+                "text": "Substantiate downstream recovery."
+              },
+              {
+                "id": "SWP-157-M1-T5",
+                "text": "Separate generation from routing."
+              }
+            ]
+          },
+          {
+            "order": 2,
+            "title": "Protect workers and include recovery partners",
+            "outcome": "Identify worker and community safeguards for a circular recovery agreement.",
+            "teaching_points": [
+              {
+                "id": "SWP-157-M2-T1",
+                "text": "Flag perverse incentives."
+              },
+              {
+                "id": "SWP-157-M2-T2",
+                "text": "Respond to suspect material."
+              },
+              {
+                "id": "SWP-157-M2-T3",
+                "text": "Check route authority."
+              },
+              {
+                "id": "SWP-157-M2-T4",
+                "text": "Include affected workers."
+              },
+              {
+                "id": "SWP-157-M2-T5",
+                "text": "Protect community wellbeing."
+              }
+            ]
+          },
+          {
+            "order": 3,
+            "title": "Test an inclusive material recovery service",
+            "outcome": "Design a small recovery trial with service, quality and distribution measures.",
+            "teaching_points": [
+              {
+                "id": "SWP-157-M3-T1",
+                "text": "Choose a suitable denominator."
+              },
+              {
+                "id": "SWP-157-M3-T2",
+                "text": "Compute the rate change."
+              },
+              {
+                "id": "SWP-157-M3-T3",
+                "text": "Interpret service quality."
+              },
+              {
+                "id": "SWP-157-M3-T4",
+                "text": "Protect vendor access."
+              },
+              {
+                "id": "SWP-157-M3-T5",
+                "text": "Avoid overstating causality."
+              }
+            ]
+          }
+        ],
+        "questions": [
+          {
+            "id": "SWP-157-Q01",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 1,
+            "teaching_point_id": "SWP-157-M1-T1",
+            "question": "Which approach acts before Abeni generates excess packaging?",
+            "options": [
+              {
+                "text": "Send already-used bowls to a verified recycler",
+                "correct": false
+              },
+              {
+                "text": "Transfer mixed residual material to an approved operator",
+                "correct": false
+              },
+              {
+                "text": "Change order quantities using meal demand and unused-stock records",
+                "correct": true
+              },
+              {
+                "text": "Weigh collected bowls before they leave campus",
+                "correct": false
+              }
+            ],
+            "rationale": "Prevention reduces material entering the waste stream."
+          },
+          {
+            "id": "SWP-157-Q02",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 1,
+            "teaching_point_id": "SWP-157-M1-T2",
+            "question": "How should the untraced portion of Abeni's 100 kg be reported?",
+            "options": [
+              {
+                "text": "Add 6 kg to recycling because the recycler had capacity",
+                "correct": false
+              },
+              {
+                "text": "Replace the 40 kg disposal result with 46 kg of confirmed disposal",
+                "correct": false
+              },
+              {
+                "text": "Drop the missing 6 kg and present 94 kg as all campus waste",
+                "correct": false
+              },
+              {
+                "text": "Record 6 kg with unverified destination pending reconciliation",
+                "correct": true
+              }
+            ],
+            "rationale": "The discrepancy must remain separate until supported by records."
+          },
+          {
+            "id": "SWP-157-Q03",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 1,
+            "teaching_point_id": "SWP-157-M1-T3",
+            "question": "Which step is required before combining item counts and kilograms in one total?",
+            "options": [
+              {
+                "text": "Use an evidenced conversion to a common unit and record uncertainty",
+                "correct": true
+              },
+              {
+                "text": "Average the numbers and treat the result as kilograms",
+                "correct": false
+              },
+              {
+                "text": "Convert the smaller number to a percentage without a denominator",
+                "correct": false
+              },
+              {
+                "text": "Assign item counts to recycling and kilograms to disposal",
+                "correct": false
+              }
+            ],
+            "rationale": "Consistent units make totals meaningful."
+          },
+          {
+            "id": "SWP-157-Q04",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 1,
+            "teaching_point_id": "SWP-157-M1-T4",
+            "question": "What verifies the material actually reached recycling?",
+            "options": [
+              {
+                "text": "A collection truck left campus on time",
+                "correct": false
+              },
+              {
+                "text": "A dated receiving record linked to the material and an appropriate destination",
+                "correct": true
+              },
+              {
+                "text": "Students recall placing material in a marked bin",
+                "correct": false
+              },
+              {
+                "text": "The pickup contractor displayed a recycling symbol",
+                "correct": false
+              }
+            ],
+            "rationale": "Recovery claims require evidence for the destination or treatment."
+          },
+          {
+            "id": "SWP-157-Q05",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 1,
+            "teaching_point_id": "SWP-157-M1-T5",
+            "question": "Which result best supports a waste-prevention claim?",
+            "options": [
+              {
+                "text": "More kilograms diverted during a larger event week",
+                "correct": false
+              },
+              {
+                "text": "An increase in the number of waste stations",
+                "correct": false
+              },
+              {
+                "text": "Less packaging generated over comparable meal counts and periods",
+                "correct": true
+              },
+              {
+                "text": "A higher percentage of shipments sent to the same recycler",
+                "correct": false
+              }
+            ],
+            "rationale": "Comparable generation measures test prevention before downstream sorting."
+          },
+          {
+            "id": "SWP-157-Q06",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 2,
+            "teaching_point_id": "SWP-157-M2-T1",
+            "question": "What risk does a tonnage-only incentive introduce?",
+            "options": [
+              {
+                "text": "The contract automatically reduces the amount of waste generated",
+                "correct": false
+              },
+              {
+                "text": "The regulator no longer needs to verify authorised waste routes",
+                "correct": false
+              },
+              {
+                "text": "Recovery workers gain independent grievance access automatically",
+                "correct": false
+              },
+              {
+                "text": "A collector may accept contaminated loads or encourage unnecessary generation",
+                "correct": true
+              }
+            ],
+            "rationale": "Paying only for mass can reward behaviours that conflict with safety and prevention."
+          },
+          {
+            "id": "SWP-157-Q07",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 2,
+            "teaching_point_id": "SWP-157-M2-T2",
+            "question": "What should learners do when an unknown sealed bag enters a clean teaching stream?",
+            "options": [
+              {
+                "text": "Pause the activity and refer it to the responsible qualified team",
+                "correct": true
+              },
+              {
+                "text": "Open it with improvised protection to verify contamination",
+                "correct": false
+              },
+              {
+                "text": "Send it to the ordinary recycler and ask for a later report",
+                "correct": false
+              },
+              {
+                "text": "Conceal it so the audit totals remain consistent",
+                "correct": false
+              }
+            ],
+            "rationale": "Unknown materials fall outside the supervised clean-stream scope."
+          },
+          {
+            "id": "SWP-157-Q08",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 2,
+            "teaching_point_id": "SWP-157-M2-T3",
+            "question": "Which evidence belongs in a recovery agreement before an operator is engaged?",
+            "options": [
+              {
+                "text": "A headline recovery claim on a vendor flyer",
+                "correct": false
+              },
+              {
+                "text": "Applicable authorisation, material scope and destination arrangements verified with the responsible function",
+                "correct": true
+              },
+              {
+                "text": "Student consensus on the operator's preferred route",
+                "correct": false
+              },
+              {
+                "text": "A receipt for an unrelated service purchase",
+                "correct": false
+              }
+            ],
+            "rationale": "Verify duties and suitable operators for the material and jurisdiction."
+          },
+          {
+            "id": "SWP-157-Q09",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 2,
+            "teaching_point_id": "SWP-157-M2-T4",
+            "question": "How can the centre evaluate livelihood effects of contract formalisation?",
+            "options": [
+              {
+                "text": "Ask the winning bidder alone to estimate benefits for all workers",
+                "correct": false
+              },
+              {
+                "text": "Use a rise in tonnage as evidence of improved livelihoods",
+                "correct": false
+              },
+              {
+                "text": "Consult recovery workers safely and track access to work and grievance responses through agreed measures",
+                "correct": true
+              },
+              {
+                "text": "Release names of all complainants in a public report",
+                "correct": false
+              }
+            ],
+            "rationale": "Workers can report distributional impacts directly when channels are safe."
+          },
+          {
+            "id": "SWP-157-Q10",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 2,
+            "teaching_point_id": "SWP-157-M2-T5",
+            "question": "Which result could reveal a burden transferred to neighbours?",
+            "options": [
+              {
+                "text": "More course enrolments in an unrelated programme",
+                "correct": false
+              },
+              {
+                "text": "A higher total of clean material recovered without any location information",
+                "correct": false
+              },
+              {
+                "text": "A lower purchase price for bins",
+                "correct": false
+              },
+              {
+                "text": "More verified noise or traffic complaints at the handover point after the change",
+                "correct": true
+              }
+            ],
+            "rationale": "Track where burdens appear as operations change."
+          },
+          {
+            "id": "SWP-157-Q11",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 3,
+            "teaching_point_id": "SWP-157-M3-T1",
+            "question": "Who belongs in the participation denominator for an observed vendor collection period?",
+            "options": [
+              {
+                "text": "Vendors eligible for the collection and present during that observation period",
+                "correct": true
+              },
+              {
+                "text": "All vendors who ever traded at the centre",
+                "correct": false
+              },
+              {
+                "text": "All visitors who passed the front gate",
+                "correct": false
+              },
+              {
+                "text": "Only vendors with correctly placed cartons",
+                "correct": false
+              }
+            ],
+            "rationale": "The denominator describes who could have demonstrated the behaviour."
+          },
+          {
+            "id": "SWP-157-Q12",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 3,
+            "teaching_point_id": "SWP-157-M3-T2",
+            "question": "How did participation change from 18 of 30 to 24 of 32?",
+            "options": [
+              {
+                "text": "From 60 to 75 percent, an increase of 25 percentage points",
+                "correct": false
+              },
+              {
+                "text": "From 60 to 75 percent, an increase of 15 percentage points",
+                "correct": true
+              },
+              {
+                "text": "From 18 to 24 percent, an increase of 6 percentage points",
+                "correct": false
+              },
+              {
+                "text": "From 56 to 80 percent, an increase of 24 percentage points",
+                "correct": false
+              }
+            ],
+            "rationale": "Rates are computed separately for each eligible group."
+          },
+          {
+            "id": "SWP-157-Q13",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 3,
+            "teaching_point_id": "SWP-157-M3-T3",
+            "question": "What should the team do when participation rises and carton contamination also rises?",
+            "options": [
+              {
+                "text": "Report participation as a complete measure of service success",
+                "correct": false
+              },
+              {
+                "text": "Treat every damp carton as verified recovery",
+                "correct": false
+              },
+              {
+                "text": "Test a correction to storage or collection and track participation and contamination together",
+                "correct": true
+              },
+              {
+                "text": "Exclude rejects from all oversight to protect the reported result",
+                "correct": false
+              }
+            ],
+            "rationale": "Quality and participation can change in different directions."
+          },
+          {
+            "id": "SWP-157-Q14",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 3,
+            "teaching_point_id": "SWP-157-M3-T4",
+            "question": "Which check tests whether the station works for vendors at busy times?",
+            "options": [
+              {
+                "text": "Read the station's purchase specification without site observations",
+                "correct": false
+              },
+              {
+                "text": "Ask vendors to assess the route after the market closes only",
+                "correct": false
+              },
+              {
+                "text": "Use cartons collected as the sole access measure",
+                "correct": false
+              },
+              {
+                "text": "Observe waiting, route clearance and access complaints during realistic peak periods",
+                "correct": true
+              }
+            ],
+            "rationale": "Realistic conditions reveal whether an option can be used."
+          },
+          {
+            "id": "SWP-157-Q15",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 3,
+            "teaching_point_id": "SWP-157-M3-T5",
+            "question": "What limitation matters if different vendors attended baseline and trial days?",
+            "options": [
+              {
+                "text": "The change in attendance composition may affect the apparent programme result",
+                "correct": true
+              },
+              {
+                "text": "Different participants make the rate automatically invalid for both days",
+                "correct": false
+              },
+              {
+                "text": "The rate alone establishes each individual's improvement",
+                "correct": false
+              },
+              {
+                "text": "Attendance composition matters only to the invoice",
+                "correct": false
+              }
+            ],
+            "rationale": "Comparable observations and known limitations support cautious interpretation."
+          }
+        ]
+      }
+    },
+    {
+      "code": "SWP-158",
+      "title": "Environmental Education and Behaviour Change",
+      "slug": "environmental-education-and-behaviour-change",
+      "cover_title": "Environmental Education\nand Behaviour Change",
+      "school_code": "SUS",
+      "school_name": "School of Social Work and Environmental Sustainability",
+      "school_display": "Social Work and\nEnvironmental Sustainability",
+      "estimated_minutes": 180,
+      "audience": "Social work learners, community practitioners and staff who plan or review institutional sustainability initiatives.",
+      "study_guidance": "Work from the fictional Abeni Learning Centre records. Use authorised, accessible methods and refer hazardous materials and technical decisions to the responsible qualified teams. Complete each case exercise before reading the feedback.",
+      "practice_safety_note": "Work from the fictional Abeni Learning Centre records. Use authorised, accessible methods and refer hazardous materials and technical decisions to the responsible qualified teams.",
+      "outcome": "Design an accessible learning intervention and test whether participants can use a sustainability practice.",
+      "modules": [
+        {
+          "order": 1,
+          "title": "Align a sustainability competency with evidence",
+          "outcome": "Write an applied learning outcome and identify credible evidence of performance.",
+          "paragraphs": [
+            "Education for sustainable development involves what learners can understand, do and reflect on in a decision. UNESCO’s tools link sustainability competencies, participatory teaching and assessment. Select a task that integrates thinking and action. At Abeni, learners should be able to explain a materials flow, discuss competing interests and propose a practical change with a measure of performance. A lesson that ends with memorising slogans gives limited evidence for that competency. [S179]",
+            "State the outcome as an observable action with the conditions and a quality criterion. For example, given a fictional campus waste sheet, learners will identify two collection barriers and justify one prevention action that preserves access. Use a case, visual map or short role play to prepare them. Assess the learners’ evidence and reasoning using a simple rubric shared in advance.",
+            "Access involves both format and the task design. Provide a readable written case, explain symbols aloud or in text, and allow an oral or written response where either can demonstrate the same competency. Use locally understood language and allow participants time to recognise how a concept relates to their work. Ask someone from the intended audience to test both the teaching material and the exercise instructions. A whole-institution approach links this learning to how the campus actually handles materials. [S175]",
+            "Collect an example before instruction and an equivalent example afterwards. Retain only the records needed to review learning, following the applicable procedure. A learner who can apply the concept in a new scenario supplies stronger evidence than a satisfaction rating. Feed recurring misconceptions into the next session. The UniPort-focused review indicates why educational and operational support should be examined together when designing campus sustainability learning. [R149]"
+          ],
+          "example": "Fictional case: A workshop has strong satisfaction scores, but learners struggle to choose an access-preserving waste measure.",
+          "activity": "Write one outcome, a practice activity and two rubric criteria. Provide equivalent response formats.",
+          "feedback": "Align the task and criteria to a practical choice. Check decision quality and use of evidence in both response modes.",
+          "sources": [
+            "R149",
+            "S175",
+            "S179"
+          ]
+        },
+        {
+          "order": 2,
+          "title": "Diagnose the conditions for a behaviour",
+          "outcome": "Distinguish capability, opportunity and motivation and match each barrier to a response.",
+          "paragraphs": [
+            "Define a behaviour precisely enough to observe without identifying individuals. At Abeni, the target is that vendors flatten clean cartons and leave them at the marked dry station during the afternoon collection period. A request to become greener does not specify the actor, action, setting or time. Ask people who perform the work what currently happens before selecting a response. [S179]",
+            "Capability concerns whether people understand and can perform the task. A short demonstration and feedback can address confusion about clean and contaminated cartons. Opportunity concerns whether the physical and social conditions support the behaviour. A locked station or an inaccessible route will block participation even when the instruction is clear. Motivation includes attitudes, habits and perceived consequences. A prompt may help at a busy point of choice if the underlying service works.",
+            "Use respectful observation and brief interviews to distinguish possible barriers. Ask about competing tasks, prices and inconvenience. Abeni vendors know how to flatten cartons but report queues and a station closed at the end of their shift. Moving the pickup window and keeping the route clear address opportunity. A sign could support the new procedure, but it would leave the closed station unchanged. The Lagos survey helps frame questions about service access and willingness while leaving local relationships to be tested. [R150]",
+            "When using social norms, describe actual evidence and avoid shaming or making up popularity. Salazar and colleagues observed reduced paper straw use in one trial using a message about approval of a behaviour. That result suggests a local test, and its setting and product limit transfer. Keep necessary products and alternative access available. Record the behaviour that will change and how people can report unintended pressure or reduced access. [R151]"
+          ],
+          "example": "Fictional case: Vendors know how to prepare cartons, but the station is closed when they finish work.",
+          "activity": "Describe the behaviour in one sentence, diagnose the main barrier and choose an operational response and a check.",
+          "feedback": "Treat station hours and accessible routes as opportunity. Use observation and worker input to test whether the revised service works.",
+          "sources": [
+            "R150",
+            "R151",
+            "S179"
+          ]
+        },
+        {
+          "order": 3,
+          "title": "Evaluate a small learning or behaviour trial",
+          "outcome": "Plan a comparison, interpret observed behaviour and record possible unintended effects.",
+          "paragraphs": [
+            "Choose the decision first. Abeni wants to know whether a revised collection sign improves accurate placement once the station is reliably open. Keep access and operating hours stable during the comparison where practical. Record which stations have the sign, when observations occur and who had an opportunity to act. Arrange ethical review or institutional approval if required, and protect privacy through aggregate records wherever feasible. [S179]",
+            "In a fictional comparison, 28 of 50 eligible placements are correct with the standard sign and 36 of 50 with the new sign. The recorded difference is 16 percentage points. Report the count, denominator and timing. If the groups used different stations on different collection days, congestion or staffing may explain part of the difference. Where authorised and feasible, random allocation or a balanced switching design can help address differences across places or periods.",
+            "Track side effects as well as the target behaviour. Observe whether queues grow, users with visual impairments can still identify the station and vendors receive respectful feedback. Record whether the sign was installed and legible throughout the trial. If a change works only because a volunteer explained it for two days, distinguish the prompt from the extra service in conclusions. Research on normative waste messages illustrates the value of defining an observable outcome, a comparison and contextual limits. [R151]",
+            "Invite participants to explain confusing instructions and consider changes they propose. Decide whether to keep, adapt or discontinue the intervention using the agreed result and access criteria. A short pilot supports a local decision for the period studied. Check maintenance and repeated performance before presenting the activity as sustained institutional change. Participation and ongoing institutional resources matter in the Nigerian campus evidence synthesis. [R149]"
+          ],
+          "example": "Fictional case: Correct placements rise to 36 of 50 from 28 of 50, but observation days and congestion differ.",
+          "activity": "Interpret the result in one paragraph and propose a more comparable follow-up. Include one access measure and one implementation check.",
+          "feedback": "Report 56 percent, 72 percent and a 16-point difference, compare station conditions, retain an accessible alternative and verify sign use.",
+          "sources": [
+            "R149",
+            "R151",
+            "S179"
+          ]
+        }
+      ],
+      "assessment": {
+        "status": "draft_for_review",
+        "assessment_id": null,
+        "version": "0.1.0",
+        "course_code": "SWP-158",
+        "course_slug": "environmental-education-and-behaviour-change",
+        "title": "Environmental Education and Behaviour Change",
+        "proposed_pass_percent": 70,
+        "minimum_correct": 11,
+        "source_hash_encoding": "canonical-json-sorted-keys-utf8",
+        "authoring_source_sha256": "40eb32d029a2fc591f7e40aff10dc2a3672bb2f622612d3d49893a181da86d33",
+        "catalogue_sha256": "08c8a2fc707fd7eb5f1124f7712efafe3734d797b5a5edc9d9b2b27c8fa83178",
+        "modules": [
+          {
+            "order": 1,
+            "title": "Align a sustainability competency with evidence",
+            "outcome": "Write an applied learning outcome and identify credible evidence of performance.",
+            "teaching_points": [
+              {
+                "id": "SWP-158-M1-T1",
+                "text": "Write an observable outcome."
+              },
+              {
+                "id": "SWP-158-M1-T2",
+                "text": "Select direct evidence."
+              },
+              {
+                "id": "SWP-158-M1-T3",
+                "text": "Design equivalent access."
+              },
+              {
+                "id": "SWP-158-M1-T4",
+                "text": "Use a rubric for instruction."
+              },
+              {
+                "id": "SWP-158-M1-T5",
+                "text": "Use learning results to improve teaching."
+              }
+            ]
+          },
+          {
+            "order": 2,
+            "title": "Diagnose the conditions for a behaviour",
+            "outcome": "Distinguish capability, opportunity and motivation and match each barrier to a response.",
+            "teaching_points": [
+              {
+                "id": "SWP-158-M2-T1",
+                "text": "Define an observable behaviour."
+              },
+              {
+                "id": "SWP-158-M2-T2",
+                "text": "Identify an opportunity barrier."
+              },
+              {
+                "id": "SWP-158-M2-T3",
+                "text": "Match response to capability."
+              },
+              {
+                "id": "SWP-158-M2-T4",
+                "text": "Use norms truthfully."
+              },
+              {
+                "id": "SWP-158-M2-T5",
+                "text": "Appraise transfer from a trial."
+              }
+            ]
+          },
+          {
+            "order": 3,
+            "title": "Evaluate a small learning or behaviour trial",
+            "outcome": "Plan a comparison, interpret observed behaviour and record possible unintended effects.",
+            "teaching_points": [
+              {
+                "id": "SWP-158-M3-T1",
+                "text": "Compute a comparison."
+              },
+              {
+                "id": "SWP-158-M3-T2",
+                "text": "Identify a plausible confounder."
+              },
+              {
+                "id": "SWP-158-M3-T3",
+                "text": "Check implementation fidelity."
+              },
+              {
+                "id": "SWP-158-M3-T4",
+                "text": "Monitor an unintended effect."
+              },
+              {
+                "id": "SWP-158-M3-T5",
+                "text": "Use findings proportionately."
+              }
+            ]
+          }
+        ],
+        "questions": [
+          {
+            "id": "SWP-158-Q01",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 1,
+            "teaching_point_id": "SWP-158-M1-T1",
+            "question": "Which outcome can be assessed directly in a case exercise?",
+            "options": [
+              {
+                "text": "Become more aware of environmental problems",
+                "correct": false
+              },
+              {
+                "text": "Understand everything in the handbook",
+                "correct": false
+              },
+              {
+                "text": "Identify two access barriers and justify a prevention action using the supplied data",
+                "correct": true
+              },
+              {
+                "text": "Enjoy the campus sustainability session",
+                "correct": false
+              }
+            ],
+            "rationale": "A defined performance and condition can be assessed with a rubric."
+          },
+          {
+            "id": "SWP-158-Q02",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 1,
+            "teaching_point_id": "SWP-158-M1-T2",
+            "question": "What shows learners can apply the concept beyond the example they were taught?",
+            "options": [
+              {
+                "text": "Satisfaction with the facilitator's presentation",
+                "correct": false
+              },
+              {
+                "text": "Attendance for all three scheduled breaks",
+                "correct": false
+              },
+              {
+                "text": "Agreement that the course title is important",
+                "correct": false
+              },
+              {
+                "text": "A reasoned decision in an equivalent unfamiliar case",
+                "correct": true
+              }
+            ],
+            "rationale": "Transfer to another case tests application."
+          },
+          {
+            "id": "SWP-158-Q03",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 1,
+            "teaching_point_id": "SWP-158-M1-T3",
+            "question": "When are oral and written response options equivalent in this exercise?",
+            "options": [
+              {
+                "text": "Both use the same case criteria and require a supported recommendation",
+                "correct": true
+              },
+              {
+                "text": "Only written responses need to justify the choice",
+                "correct": false
+              },
+              {
+                "text": "Each mode is scored for a different sustainability competency",
+                "correct": false
+              },
+              {
+                "text": "Only oral responses are allowed to use the supplied data",
+                "correct": false
+              }
+            ],
+            "rationale": "Different modes can show the same performance when the evidence criteria match."
+          },
+          {
+            "id": "SWP-158-Q04",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 1,
+            "teaching_point_id": "SWP-158-M1-T4",
+            "question": "Which criterion fits a prevention recommendation exercise?",
+            "options": [
+              {
+                "text": "The participant uses the longest possible paragraph",
+                "correct": false
+              },
+              {
+                "text": "The choice addresses the measured source of waste and preserves stated access requirements",
+                "correct": true
+              },
+              {
+                "text": "The learner chooses the instructor's favourite colour for the diagram",
+                "correct": false
+              },
+              {
+                "text": "The learner attends a second class on an unrelated topic",
+                "correct": false
+              }
+            ],
+            "rationale": "Assess the stated outcome and the reasoning behind a choice."
+          },
+          {
+            "id": "SWP-158-Q05",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 1,
+            "teaching_point_id": "SWP-158-M1-T5",
+            "question": "What should the facilitator do if learners consistently confuse recovery with prevention?",
+            "options": [
+              {
+                "text": "Increase the weight of satisfaction ratings",
+                "correct": false
+              },
+              {
+                "text": "Change the attendance sheet without addressing the distinction",
+                "correct": false
+              },
+              {
+                "text": "Review their case evidence, correct the distinction and retest with a comparable example",
+                "correct": true
+              },
+              {
+                "text": "Conclude the audience cannot learn the topic",
+                "correct": false
+              }
+            ],
+            "rationale": "Error patterns can identify where teaching or instructions need revision."
+          },
+          {
+            "id": "SWP-158-Q06",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 2,
+            "teaching_point_id": "SWP-158-M2-T1",
+            "question": "Which description can an observer consistently count?",
+            "options": [
+              {
+                "text": "Vendors support a sustainable future",
+                "correct": false
+              },
+              {
+                "text": "Everyone develops a better environmental attitude",
+                "correct": false
+              },
+              {
+                "text": "Campus culture becomes responsible over time",
+                "correct": false
+              },
+              {
+                "text": "Vendors place clean flattened cartons in the marked station during collection hours",
+                "correct": true
+              }
+            ],
+            "rationale": "Actor, action, place and time make observation possible."
+          },
+          {
+            "id": "SWP-158-Q07",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 2,
+            "teaching_point_id": "SWP-158-M2-T2",
+            "question": "What is the main barrier when informed vendors find the station locked at closing time?",
+            "options": [
+              {
+                "text": "Limited physical opportunity to perform the behaviour",
+                "correct": true
+              },
+              {
+                "text": "Insufficient capability to recognise a carton",
+                "correct": false
+              },
+              {
+                "text": "Lower motivation demonstrated by buying more packaging",
+                "correct": false
+              },
+              {
+                "text": "Poor recall of the course title",
+                "correct": false
+              }
+            ],
+            "rationale": "Knowing what to do is insufficient if the service is unavailable."
+          },
+          {
+            "id": "SWP-158-Q08",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 2,
+            "teaching_point_id": "SWP-158-M2-T3",
+            "question": "Which response addresses confusion about which cartons belong in the stream?",
+            "options": [
+              {
+                "text": "Increase penalties before explaining the classification",
+                "correct": false
+              },
+              {
+                "text": "Demonstrate accepted items and give immediate feedback during supervised practice",
+                "correct": true
+              },
+              {
+                "text": "Open the station later without clarifying accepted items",
+                "correct": false
+              },
+              {
+                "text": "Ask vendors about repairs to nearby water taps",
+                "correct": false
+              }
+            ],
+            "rationale": "Demonstration and practice support task knowledge and skill."
+          },
+          {
+            "id": "SWP-158-Q09",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 2,
+            "teaching_point_id": "SWP-158-M2-T4",
+            "question": "When is a message about peer behaviour appropriate?",
+            "options": [
+              {
+                "text": "When staff can invent a large response rate to motivate compliance",
+                "correct": false
+              },
+              {
+                "text": "When removing accommodations increases the apparent effect",
+                "correct": false
+              },
+              {
+                "text": "When the claim is substantiated, relevant, respectful and suitable for local testing",
+                "correct": true
+              },
+              {
+                "text": "When the test uses only printed materials with no measure of action",
+                "correct": false
+              }
+            ],
+            "rationale": "Accurate and respectful prompts preserve trust and room for individual needs."
+          },
+          {
+            "id": "SWP-158-Q10",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 2,
+            "teaching_point_id": "SWP-158-M2-T5",
+            "question": "What can the Portugal straw experiment support for Abeni?",
+            "options": [
+              {
+                "text": "A guaranteed percentage reduction on every campus",
+                "correct": false
+              },
+              {
+                "text": "The expectation that messaging fixes a closed collection station",
+                "correct": false
+              },
+              {
+                "text": "The replacement of all accessible service options with a single default",
+                "correct": false
+              },
+              {
+                "text": "A hypothesis that a locally tested message might influence a specific behaviour",
+                "correct": true
+              }
+            ],
+            "rationale": "Site, audience, product and available alternatives affect transfer."
+          },
+          {
+            "id": "SWP-158-Q11",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 3,
+            "teaching_point_id": "SWP-158-M3-T1",
+            "question": "What is the percentage-point difference between 28 of 50 and 36 of 50 correct placements?",
+            "options": [
+              {
+                "text": "16 percentage points",
+                "correct": true
+              },
+              {
+                "text": "8 percentage points",
+                "correct": false
+              },
+              {
+                "text": "28 percentage points",
+                "correct": false
+              },
+              {
+                "text": "36 percentage points",
+                "correct": false
+              }
+            ],
+            "rationale": "The respective rates are 56 and 72 percent."
+          },
+          {
+            "id": "SWP-158-Q12",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 3,
+            "teaching_point_id": "SWP-158-M3-T2",
+            "question": "Which difference could complicate the interpretation of the sign comparison?",
+            "options": [
+              {
+                "text": "Both comparisons recorded 50 eligible placements",
+                "correct": false
+              },
+              {
+                "text": "Different congestion and staffing on observation days",
+                "correct": true
+              },
+              {
+                "text": "The use of correct placement as a shared observation category",
+                "correct": false
+              },
+              {
+                "text": "Recording dates with each tally",
+                "correct": false
+              }
+            ],
+            "rationale": "Other conditions could affect placement independently of signage."
+          },
+          {
+            "id": "SWP-158-Q13",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 3,
+            "teaching_point_id": "SWP-158-M3-T3",
+            "question": "Which observation shows whether the sign was delivered as intended?",
+            "options": [
+              {
+                "text": "The learner guide describes a strong sign design",
+                "correct": false
+              },
+              {
+                "text": "One volunteer plans to buy extra signs next month",
+                "correct": false
+              },
+              {
+                "text": "Its assigned version was visible and legible throughout the agreed observation period",
+                "correct": true
+              },
+              {
+                "text": "The final report gives the sign a memorable name",
+                "correct": false
+              }
+            ],
+            "rationale": "Interpreting an effect requires evidence that the change was implemented."
+          },
+          {
+            "id": "SWP-158-Q14",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 3,
+            "teaching_point_id": "SWP-158-M3-T4",
+            "question": "What should be checked if a new sign relies mainly on icons?",
+            "options": [
+              {
+                "text": "Whether the device used to print it had a new battery",
+                "correct": false
+              },
+              {
+                "text": "Whether posters in other buildings match its colour",
+                "correct": false
+              },
+              {
+                "text": "Whether staff can remember the designer's name",
+                "correct": false
+              },
+              {
+                "text": "Whether users with different access needs can still locate and use the station",
+                "correct": true
+              }
+            ],
+            "rationale": "A change in communication can affect access differently across groups."
+          },
+          {
+            "id": "SWP-158-Q15",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 3,
+            "teaching_point_id": "SWP-158-M3-T5",
+            "question": "What can this short comparison justify if quality and access criteria are met?",
+            "options": [
+              {
+                "text": "A local keep-or-adapt decision with continued monitoring",
+                "correct": true
+              },
+              {
+                "text": "A guarantee of lasting behaviour change across every institution",
+                "correct": false
+              },
+              {
+                "text": "Formal attribution without considering competing explanations",
+                "correct": false
+              },
+              {
+                "text": "Removal of support for anyone who struggled with the new sign",
+                "correct": false
+              }
+            ],
+            "rationale": "Short trials inform bounded decisions and further checks."
+          }
+        ]
+      }
+    },
+    {
+      "code": "SWP-159",
+      "title": "Sustainability Indicators and Impact Reporting",
+      "slug": "sustainability-indicators-and-impact-reporting",
+      "cover_title": "Sustainability Indicators\nand Impact Reporting",
+      "school_code": "SUS",
+      "school_name": "School of Social Work and Environmental Sustainability",
+      "school_display": "Social Work and\nEnvironmental Sustainability",
+      "estimated_minutes": 180,
+      "audience": "Social work learners, community practitioners and staff who plan or review institutional sustainability initiatives.",
+      "study_guidance": "Work from the fictional Abeni Learning Centre records. Use authorised, accessible methods and refer hazardous materials and technical decisions to the responsible qualified teams. Complete each case exercise before reading the feedback.",
+      "practice_safety_note": "Work from the fictional Abeni Learning Centre records. Use authorised, accessible methods and refer hazardous materials and technical decisions to the responsible qualified teams.",
+      "outcome": "Build an indicator register and defend a sustainability statement using traceable and appropriately qualified evidence.",
+      "modules": [
+        {
+          "order": 1,
+          "title": "Define material impacts and a measurement boundary",
+          "outcome": "Select a useful indicator and document its definition, boundary, responsibility and limitations.",
+          "paragraphs": [
+            "An indicator is a defined measure used to answer a decision question. Start with what the organisation or its relationships could affect, the people exposed to those effects and the activities within the reporting boundary. Use stakeholder accounts and operational evidence to assess which impacts need attention. Abeni may consider waste generated and recovered, reliable service access and extra worker handling. GRI 306 explains how waste impacts can arise within an organisation and along its value chain. [S180]",
+            "For each indicator record the purpose, population or location, period, definition, formula, unit, denominator where applicable, collection method, data source, owner and review date. Include known limitations and how to resolve disputed readings. A measure of correct sorting at one canteen applies to that canteen and observation window. Labeling it a centre-wide rate adds a claim the data cannot support.",
+            "Distinguish activity, output, outcome and wider impact. Staff training is an activity. The number completing an exercise is an output. Fewer wrongly sorted items per hundred eligible placements is an observable outcome. Lower downstream impacts or better health require additional evidence and a credible explanation. A whole-institution approach connects evidence with the roles and decisions that can respond to it. [S175]",
+            "Set a baseline that uses the same definition and feasible period for comparison. If a boundary changes, report which items changed and restate prior values only where data permit. Use access measures alongside headline results, and avoid collecting identifiable information without a clear need and appropriate permission. The Lagos survey is useful for questions about household access and behaviour. It also illustrates why conclusions should preserve the unit of analysis and limits of reported choices. [R150]"
+          ],
+          "example": "Fictional case: A team proposes publishing one canteen’s sorting rate as a campus-wide success.",
+          "activity": "Draft two indicator records, one for sorting and one for equitable service access. State the scope and an important limitation for each.",
+          "feedback": "Keep the measured canteen, period and population visible. Assign an owner and report the access measure beside the headline rate.",
+          "sources": [
+            "R150",
+            "S175",
+            "S180"
+          ]
+        },
+        {
+          "order": 2,
+          "title": "Calculate and reconcile indicator results",
+          "outcome": "Reconcile waste flows and make a clearly bounded classroom emissions estimate.",
+          "paragraphs": [
+            "Abeni’s fictional waste dashboard shows generation of 200 kg, verified recovery of 110 kg, confirmed disposal of 70 kg and 20 kg without a verified destination. The confirmed recovery fraction is 110 divided by 200, or 55 percent. Treat the remaining 10 percent as unverified. Reconcile weights and receipts, state how stock carried between periods is handled and keep evidence of changes to the ledger. The exercise uses concepts from GRI 306 without claiming conformance. [S180]",
+            "An emissions inventory begins with a boundary and activity data linked to suitable factors. In a corporate inventory, scope 1 covers direct emissions from sources the organisation owns or controls, scope 2 covers purchased or acquired electricity and other energy covered by the standard, and scope 3 covers other indirect emissions in the value chain. Report the boundary approach and verify the current guidance, reporting period, factor source and relevant method. [S181]",
+            "For practice, use an invented electricity factor of 0.40 kg CO2e per kWh and 1,250 kWh of purchased power over the term. Multiplication gives 500 kg CO2e, or 0.50 t CO2e. Label the factor as fictional. This is a classroom estimate of one component and cannot stand for a complete inventory or an actual grid factor. Use comparable meter records, dates and units when testing a trend.",
+            "Check gaps before summing. A meter period that ends before the report period may need an estimated portion with a disclosed method. Enter missing values as missing instead of zero and keep estimates identifiable. Cross-check totals and percentages, preserve primary documents and record the effect of revisions. A second reviewer should be able to distinguish an error in the arithmetic from an uncertainty in the underlying value."
+          ],
+          "example": "Fictional case: The dashboard shows 200 kg generated, 110 kg recovered, 70 kg disposed and a purchased-electricity figure for the same term.",
+          "activity": "Calculate confirmed recovery and the illustrative electricity estimate. Explain two checks that a reviewer should reproduce.",
+          "feedback": "Use 55 percent recovery, mark 20 kg unverified and label 0.50 t CO2e as a partial estimate using a fictional factor.",
+          "sources": [
+            "S180",
+            "S181"
+          ]
+        },
+        {
+          "order": 3,
+          "title": "Report fairly and maintain an audit trail",
+          "outcome": "Write a balanced claim, a limitation and a correction plan for a sustainability dashboard.",
+          "paragraphs": [
+            "A concise report connects a decision, an observed result and the evidence used. Show the baseline and comparison, units and boundary. Include a balancing measure or an adverse result that bears on the decision. State where records are incomplete. GRI 306 separates management of waste impacts from quantities by destination, so an organisation can report what it did and where measured outcomes remain uncertain. [S180]",
+            "Abeni’s recovery trial reports that confirmed recovery rose from 45 to 55 percent at one canteen. The service desk also received access complaints after pickup moved. A fair statement gives the counts and measurement period, explains that 20 kg still have no verified destination, and records the corrective action for access complaints. A verified rise can inform a local decision. Evidence from a short comparison does not establish causation at all sites or a complete benefit estimate.",
+            "Review qualitative evidence by checking its origin, limits and apparent contradictions. A remark that many students support recycling is difficult to interpret without knowing who was heard and when. The IJSDS Port Harcourt synthesis discusses why weak local evidence limits causal conclusions. Pair appropriate local feedback with measured service data and give affected groups an accessible way to correct the report. Keep identifiers private and disclose only what is necessary. [R149]",
+            "Maintain a version history. Each published number should point to a dated source, any calculation and the review sign-off. If a receiver corrects a weight, preserve the earlier record, update the total and publish a dated correction that describes the effect. Share how readers can raise concerns and who owns resolution. Separate verified evidence, hypotheses and future targets so a proposed improvement is not mistaken for a completed one. [S175]"
+          ],
+          "example": "Fictional case: Confirmed recovery improved at one canteen. Some material remains untraced, and a pickup change prompted access complaints.",
+          "activity": "Write a four-sentence public result with a scope, observed change, material limitation and corrective commitment.",
+          "feedback": "State the canteen, dates and known flows. Include access concerns, a correction deadline and the responsible team.",
+          "sources": [
+            "R149",
+            "S175",
+            "S180"
+          ]
+        }
+      ],
+      "assessment": {
+        "status": "draft_for_review",
+        "assessment_id": null,
+        "version": "0.1.0",
+        "course_code": "SWP-159",
+        "course_slug": "sustainability-indicators-and-impact-reporting",
+        "title": "Sustainability Indicators and Impact Reporting",
+        "proposed_pass_percent": 70,
+        "minimum_correct": 11,
+        "source_hash_encoding": "canonical-json-sorted-keys-utf8",
+        "authoring_source_sha256": "4e1abd7f01f8824cebf10167b26b4e5c82e2f28c08f71b2b6ee5ce1e3b3adda4",
+        "catalogue_sha256": "e4ee7a13d138e798d3206ebf8e6bb59b1370af7b857306baa1bf10fed471eb36",
+        "modules": [
+          {
+            "order": 1,
+            "title": "Define material impacts and a measurement boundary",
+            "outcome": "Select a useful indicator and document its definition, boundary, responsibility and limitations.",
+            "teaching_points": [
+              {
+                "id": "SWP-159-M1-T1",
+                "text": "Define a reporting boundary."
+              },
+              {
+                "id": "SWP-159-M1-T2",
+                "text": "Choose a complete indicator entry."
+              },
+              {
+                "id": "SWP-159-M1-T3",
+                "text": "Distinguish an output from an outcome."
+              },
+              {
+                "id": "SWP-159-M1-T4",
+                "text": "Handle boundary change."
+              },
+              {
+                "id": "SWP-159-M1-T5",
+                "text": "Include a balancing measure."
+              }
+            ]
+          },
+          {
+            "order": 2,
+            "title": "Calculate and reconcile indicator results",
+            "outcome": "Reconcile waste flows and make a clearly bounded classroom emissions estimate.",
+            "teaching_points": [
+              {
+                "id": "SWP-159-M2-T1",
+                "text": "Compute confirmed recovery."
+              },
+              {
+                "id": "SWP-159-M2-T2",
+                "text": "Record an unverified flow."
+              },
+              {
+                "id": "SWP-159-M2-T3",
+                "text": "Classify purchased power."
+              },
+              {
+                "id": "SWP-159-M2-T4",
+                "text": "Check factor units and arithmetic."
+              },
+              {
+                "id": "SWP-159-M2-T5",
+                "text": "Represent missing values correctly."
+              }
+            ]
+          },
+          {
+            "order": 3,
+            "title": "Report fairly and maintain an audit trail",
+            "outcome": "Write a balanced claim, a limitation and a correction plan for a sustainability dashboard.",
+            "teaching_points": [
+              {
+                "id": "SWP-159-M3-T1",
+                "text": "Write a bounded result."
+              },
+              {
+                "id": "SWP-159-M3-T2",
+                "text": "Preserve material adverse findings."
+              },
+              {
+                "id": "SWP-159-M3-T3",
+                "text": "Describe evidence limits."
+              },
+              {
+                "id": "SWP-159-M3-T4",
+                "text": "Correct an auditable record."
+              },
+              {
+                "id": "SWP-159-M3-T5",
+                "text": "Protect feedback and accountability."
+              }
+            ]
+          }
+        ],
+        "questions": [
+          {
+            "id": "SWP-159-Q01",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 1,
+            "teaching_point_id": "SWP-159-M1-T1",
+            "question": "How should Abeni describe a rate measured only at the Riverside canteen?",
+            "options": [
+              {
+                "text": "Correct sorting across the centre across the full year",
+                "correct": false
+              },
+              {
+                "text": "The proportion of all material recycled in the municipality",
+                "correct": false
+              },
+              {
+                "text": "Correct placements among eligible observed placements at Riverside during the stated period",
+                "correct": true
+              },
+              {
+                "text": "The community's average level of environmental awareness",
+                "correct": false
+              }
+            ],
+            "rationale": "The claim should follow the observed scope."
+          },
+          {
+            "id": "SWP-159-Q02",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 1,
+            "teaching_point_id": "SWP-159-M1-T2",
+            "question": "Which entry enables another reviewer to recreate the rate?",
+            "options": [
+              {
+                "text": "A percentage, slide heading and author's job title",
+                "correct": false
+              },
+              {
+                "text": "A target with no prior measurement or unit",
+                "correct": false
+              },
+              {
+                "text": "The title of the training and the printing budget",
+                "correct": false
+              },
+              {
+                "text": "Definition, observation window, eligible denominator, tally source and data owner",
+                "correct": true
+              }
+            ],
+            "rationale": "A definition, boundary and source make the rate reproducible."
+          },
+          {
+            "id": "SWP-159-Q03",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 1,
+            "teaching_point_id": "SWP-159-M1-T3",
+            "question": "Which observation is a sorting outcome?",
+            "options": [
+              {
+                "text": "A lower count of incorrect placements per hundred eligible placements",
+                "correct": true
+              },
+              {
+                "text": "The number of learners who completed a sorting workshop",
+                "correct": false
+              },
+              {
+                "text": "The number of signs installed during an activity",
+                "correct": false
+              },
+              {
+                "text": "The number of orientation sessions scheduled",
+                "correct": false
+              }
+            ],
+            "rationale": "An outcome records a subsequent change in practice."
+          },
+          {
+            "id": "SWP-159-Q04",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 1,
+            "teaching_point_id": "SWP-159-M1-T4",
+            "question": "What should the report do when the second canteen joins the measure midyear?",
+            "options": [
+              {
+                "text": "Combine all months without explaining the added canteen",
+                "correct": false
+              },
+              {
+                "text": "Show the boundary change and provide a like-for-like series if the data permit",
+                "correct": true
+              },
+              {
+                "text": "Erase the baseline and report the new rate as a verified trend",
+                "correct": false
+              },
+              {
+                "text": "Assume both sites had the same historical result",
+                "correct": false
+              }
+            ],
+            "rationale": "Like-for-like comparison and transparent method notes preserve interpretation."
+          },
+          {
+            "id": "SWP-159-Q05",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 1,
+            "teaching_point_id": "SWP-159-M1-T5",
+            "question": "Which addition helps detect a participation burden hidden by a high sorting rate?",
+            "options": [
+              {
+                "text": "The font size in the internal dashboard logo",
+                "correct": false
+              },
+              {
+                "text": "A count of the number of steering group agenda items",
+                "correct": false
+              },
+              {
+                "text": "Accessible service availability and reported access barriers during the same period",
+                "correct": true
+              },
+              {
+                "text": "The budget for teaching a separate programme",
+                "correct": false
+              }
+            ],
+            "rationale": "Measure effects on service users as well as the intended outcome."
+          },
+          {
+            "id": "SWP-159-Q06",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 2,
+            "teaching_point_id": "SWP-159-M2-T1",
+            "question": "What is the confirmed recovery fraction for 110 kg recovered out of 200 kg generated?",
+            "options": [
+              {
+                "text": "61 percent",
+                "correct": false
+              },
+              {
+                "text": "65 percent",
+                "correct": false
+              },
+              {
+                "text": "45 percent",
+                "correct": false
+              },
+              {
+                "text": "55 percent",
+                "correct": true
+              }
+            ],
+            "rationale": "The denominator is total waste generated in the defined record."
+          },
+          {
+            "id": "SWP-159-Q07",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 2,
+            "teaching_point_id": "SWP-159-M2-T2",
+            "question": "What share of the Abeni stream has no verified destination?",
+            "options": [
+              {
+                "text": "10 percent",
+                "correct": true
+              },
+              {
+                "text": "35 percent",
+                "correct": false
+              },
+              {
+                "text": "45 percent",
+                "correct": false
+              },
+              {
+                "text": "20 percent",
+                "correct": false
+              }
+            ],
+            "rationale": "The 20 kg gap divided by 200 kg is 10 percent."
+          },
+          {
+            "id": "SWP-159-Q08",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 2,
+            "teaching_point_id": "SWP-159-M2-T3",
+            "question": "Which scope generally covers emissions from purchased electricity under the GHG Protocol Corporate Standard?",
+            "options": [
+              {
+                "text": "Scope 1",
+                "correct": false
+              },
+              {
+                "text": "Scope 2",
+                "correct": true
+              },
+              {
+                "text": "Scope 3 only",
+                "correct": false
+              },
+              {
+                "text": "No scope regardless of the inventory boundary",
+                "correct": false
+              }
+            ],
+            "rationale": "Purchased energy is accounted for under scope 2 using applicable guidance."
+          },
+          {
+            "id": "SWP-159-Q09",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 2,
+            "teaching_point_id": "SWP-159-M2-T4",
+            "question": "What is the illustrative estimate for 1,250 kWh multiplied by 0.40 kg CO2e per kWh?",
+            "options": [
+              {
+                "text": "5.00 tonnes CO2e",
+                "correct": false
+              },
+              {
+                "text": "0.32 tonnes CO2e",
+                "correct": false
+              },
+              {
+                "text": "0.50 tonnes CO2e",
+                "correct": true
+              },
+              {
+                "text": "500 tonnes CO2e",
+                "correct": false
+              }
+            ],
+            "rationale": "The calculation gives 500 kg, equivalent to 0.50 tonnes."
+          },
+          {
+            "id": "SWP-159-Q10",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 2,
+            "teaching_point_id": "SWP-159-M2-T5",
+            "question": "How should an unrecorded electricity period appear before reconciliation?",
+            "options": [
+              {
+                "text": "Enter zero and classify it as verified meter data",
+                "correct": false
+              },
+              {
+                "text": "Replace the figure with last year's total and suppress the method",
+                "correct": false
+              },
+              {
+                "text": "Expand the period silently to exclude the gap",
+                "correct": false
+              },
+              {
+                "text": "Identify it as missing or as an estimate with a disclosed basis",
+                "correct": true
+              }
+            ],
+            "rationale": "Missing evidence and an observed zero describe different situations."
+          },
+          {
+            "id": "SWP-159-Q11",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 3,
+            "teaching_point_id": "SWP-159-M3-T1",
+            "question": "Which claim matches the reported canteen evidence?",
+            "options": [
+              {
+                "text": "Confirmed recovery rose by 10 points at the measured canteen and some destinations remain unverified",
+                "correct": true
+              },
+              {
+                "text": "Abeni eliminated unnecessary waste throughout its operations",
+                "correct": false
+              },
+              {
+                "text": "The intervention guarantees improved access and reduced emissions",
+                "correct": false
+              },
+              {
+                "text": "The recovery contract succeeded in every location",
+                "correct": false
+              }
+            ],
+            "rationale": "A report claim follows the actual scope and methods."
+          },
+          {
+            "id": "SWP-159-Q12",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 3,
+            "teaching_point_id": "SWP-159-M3-T2",
+            "question": "What belongs beside the improvement if the change caused access complaints?",
+            "options": [
+              {
+                "text": "Move it to a separate unpublished file to avoid confusing readers",
+                "correct": false
+              },
+              {
+                "text": "Report the issue, its evidence and the assigned response",
+                "correct": true
+              },
+              {
+                "text": "Replace it with a goal about future inclusion",
+                "correct": false
+              },
+              {
+                "text": "List the names of people who complained in the public report",
+                "correct": false
+              }
+            ],
+            "rationale": "Relevant adverse effects matter for interpreting success and accountability."
+          },
+          {
+            "id": "SWP-159-Q13",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 3,
+            "teaching_point_id": "SWP-159-M3-T3",
+            "question": "What does a short local comparison support on its own?",
+            "options": [
+              {
+                "text": "Proven causation in every branch of the institution",
+                "correct": false
+              },
+              {
+                "text": "A regional projection with no assumptions",
+                "correct": false
+              },
+              {
+                "text": "A bounded observation and a decision about further local testing",
+                "correct": true
+              },
+              {
+                "text": "Compliance with every disclosure requirement in the reporting standard",
+                "correct": false
+              }
+            ],
+            "rationale": "Observed change and causal impact require different evidence."
+          },
+          {
+            "id": "SWP-159-Q14",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 3,
+            "teaching_point_id": "SWP-159-M3-T4",
+            "question": "What should happen when a receiver corrects a recorded weight?",
+            "options": [
+              {
+                "text": "Overwrite the old evidence and leave no note",
+                "correct": false
+              },
+              {
+                "text": "Keep the published number even after confirming it is wrong",
+                "correct": false
+              },
+              {
+                "text": "Use the new figure only in reports to people who ask privately",
+                "correct": false
+              },
+              {
+                "text": "Keep the earlier version and publish a dated correction with its effect",
+                "correct": true
+              }
+            ],
+            "rationale": "Version history shows the reason and effect of a correction."
+          },
+          {
+            "id": "SWP-159-Q15",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 3,
+            "teaching_point_id": "SWP-159-M3-T5",
+            "question": "Which reporting practice respects contributors and invites correction?",
+            "options": [
+              {
+                "text": "Summarise views without unnecessary identifiers and give an accessible correction contact",
+                "correct": true
+              },
+              {
+                "text": "Publish identifiable interview notes for all readers",
+                "correct": false
+              },
+              {
+                "text": "Keep the data owner secret to prevent questions",
+                "correct": false
+              },
+              {
+                "text": "Treat one supportive comment as the view of every learner",
+                "correct": false
+              }
+            ],
+            "rationale": "A safe response route strengthens trust and reviewability."
+          }
+        ]
+      }
+    },
+    {
+      "code": "SWP-160",
+      "title": "Institutional Sustainability Action Practicum",
+      "slug": "institutional-sustainability-action-practicum",
+      "cover_title": "Institutional Sustainability\nAction Practicum",
+      "school_code": "SUS",
+      "school_name": "School of Social Work and Environmental Sustainability",
+      "school_display": "Social Work and\nEnvironmental Sustainability",
+      "estimated_minutes": 180,
+      "audience": "Social work learners, community practitioners and staff who plan or review institutional sustainability initiatives.",
+      "study_guidance": "Work from the fictional Abeni Learning Centre records. Use authorised, accessible methods and refer hazardous materials and technical decisions to the responsible qualified teams. Complete each case exercise before reading the feedback.",
+      "practice_safety_note": "Work from the fictional Abeni Learning Centre records. Use authorised, accessible methods and refer hazardous materials and technical decisions to the responsible qualified teams.",
+      "outcome": "Design and defend a feasible institutional sustainability pilot with evidence, safeguards and a review decision.",
+      "modules": [
+        {
+          "order": 1,
+          "title": "Draft a charter and decide what can be tested",
+          "outcome": "Define an institutional sustainability problem, the proposed scope and the people who approve or shape the work.",
+          "paragraphs": [
+            "Use the Abeni case to develop a practicum charter. The centre wants to reduce unnecessary meal packaging while keeping affordable, accessible and dependable service. Bound the first trial to one canteen and a four-week operating period. State why the decision matters, which changes learners may simulate and which activities require approval. UNESCO’s whole-institution guidance connects leadership, teaching, operations and community engagement in decisions like this. [S175]",
+            "Draw a link between the proposed activities and expected outcomes. Better ordering may reduce unused packaging. Reliable reusable options may reduce disposable units per meal. The links depend on practical assumptions about storage, water, accessibility and cleaning work. Name each assumption, an evidence source and the person who can investigate it. Address the downstream waste route and the experiences of workers and users. IFSW policy supports investigating how benefits and burdens fall across groups. [S174]",
+            "Name the accountable sponsor, the people who deliver the trial and the bodies that must be consulted or give approval. For fictional classroom work, use the supplied records and simulate approvals. In practice, procurement, environmental and facilities teams approve work within their remit. Existing service must remain available if the pilot has to pause. Any trial with operational or privacy risks requires the appropriate institutional checks and authorisation. [S176]",
+            "Agree a decision rule in advance. The centre might require a reduction in packaging per meal without loss of accessible service or unfair changes in staff workload. Define numerical thresholds only when the team can justify them and verify the measures. Include a checkpoint at which participants can change the proposal. The charter should fit on a page supported by evidence notes and a transparent decision record. [R149]"
+          ],
+          "example": "Fictional case: Abeni asks for a packaging pilot and expects it to preserve meal access and fit the cleaning rota.",
+          "activity": "Prepare a one-page charter with a baseline question, scope, sponsor, people affected, responsibilities and a provisional decision rule.",
+          "feedback": "Keep authority and service access explicit. Tie at least two design assumptions to a person, evidence and a review date.",
+          "sources": [
+            "R149",
+            "S174",
+            "S175",
+            "S176"
+          ]
+        },
+        {
+          "order": 2,
+          "title": "Run a tabletop review and manage deviations",
+          "outcome": "Use a simulated oversight meeting to resolve a deviation and document a bounded response.",
+          "paragraphs": [
+            "A tabletop exercise helps a team practise decision-making without changing operations. Assign learner roles in social work, facilities, procurement and participant representation. Give them the same baseline, decision rule and review date. Update the mock monitoring record when a new incident occurs. Define who records the evidence, who can pause the activity and who can authorise changes beyond the original scope. [S175]",
+            "In the scenario, packaging use falls, but the accessible return station is blocked at lunchtime and cleaners report unplanned work. Check both observations through the agreed sources. Ensure accessible alternatives remain available, pause the affected workflow if it crosses the safety or access rule and escalate to the authorised roles. Discuss practical revisions with users and workers. Preserve their ability to report problems without loss of access or work. [S174]",
+            "A deviation record includes the time, trigger, service affected, evidence, immediate action, accountable owner and time for the next review. Add the consultation outcome and any authorisation needed to resume. Keep interpretations provisional where evidence is missing. For example, a lower waste figure may reflect a delivery disruption or lower meal attendance. Reconcile service records and destinations before claiming an environmental benefit. [S177] [S180]",
+            "Decide how to test the corrective action. Review route clearance at the busiest times, record cleaning effort and verify the reliability of both the accessible return station and the fallback. Compare like practice windows when feasible. An environmental education component can help people use the service after the barrier is fixed. Evaluate whether they can perform the task and whether the setting supports it. [S179]"
+          ],
+          "example": "Fictional case: The tabletop inject describes a blocked return route and extra cleaning work during a lower-packaging trial.",
+          "activity": "Write a deviation record and run a five-minute review. Decide on immediate action, corrective evidence and who can resume the trial.",
+          "feedback": "Protect service access, verify the sources, agree a deadline and record the authority and conditions for restarting.",
+          "sources": [
+            "S174",
+            "S175",
+            "S177",
+            "S179",
+            "S180"
+          ]
+        },
+        {
+          "order": 3,
+          "title": "Defend a decision and hand over monitoring",
+          "outcome": "Present a portfolio with verified findings, limits, equity effects, ownership and a recommendation.",
+          "paragraphs": [
+            "Build a portfolio that another reviewer can follow from question to decision. Include the charter, system or process map, affected-group analysis, option comparison, risk and procurement notes, evidence register, indicator sheets, deviation records and a response to feedback. Cross-reference the source for each result and indicate which materials were directly observed, assumed or presented as fictional evidence. Use consistent dates, units and decision language. [S175] [S180]",
+            "For a final exercise, assume the centre reduced packaging from 100 to 72 units during comparable 100-meal periods. Cleaner overtime rose by two hours and accessible service was interrupted once. The accompanying pilot rule requires a reduction of at least 20 percent, no interruption and no unplanned overtime without a funded correction. The environmental threshold is met. The service and labour conditions call for adaptation before expansion. Explain the evidence and give the affected groups the decision and rationale.",
+            "Present alternatives with their trade-offs. Continue the current pilot after correcting its return route, staffing and operating assumptions, run a smaller retest, or restore the previous arrangement while options are reviewed. Decide only within the authorised scope. State the cost, accountable role, timeline and conditions for further review. Consider how the lessons can inform purchasing and teaching without claiming that the same outcome is established at other facilities. [S176] [S179]",
+            "Finish with a handover note. Name the person receiving the work, what records transfer, the measure to check next and the date to report. Include safe access to evidence and feedback routes. Reflect on how social work practice protected participation and helped operational staff address distributional effects. The IJSDS campus synthesis provides a useful reminder to test participation, institutional support and local outcomes over time. [S174] [R149]"
+          ],
+          "example": "Fictional case: Packaging falls from 100 to 72 units per 100 meals. One access interruption and two hours of unplanned overtime breach the pilot rule.",
+          "activity": "Write a two-paragraph recommendation with a calculation, the unmet conditions, an adaptation and the handover owner.",
+          "feedback": "Report a 28 percent reduction. Record the access and workload failures, propose a bounded retest and identify who owns follow-up.",
+          "sources": [
+            "R149",
+            "S174",
+            "S175",
+            "S176",
+            "S179",
+            "S180"
+          ]
+        }
+      ],
+      "assessment": {
+        "status": "draft_for_review",
+        "assessment_id": null,
+        "version": "0.1.0",
+        "course_code": "SWP-160",
+        "course_slug": "institutional-sustainability-action-practicum",
+        "title": "Institutional Sustainability Action Practicum",
+        "proposed_pass_percent": 70,
+        "minimum_correct": 11,
+        "source_hash_encoding": "canonical-json-sorted-keys-utf8",
+        "authoring_source_sha256": "79c5a1507a2cc8b3b062f5b87449e406a6c6a69c44d7e434ee92951b463f1836",
+        "catalogue_sha256": "0ca8c936c581a3c75ff9f18ce5d075e21bd67992da23817b30b4047ba0d0002c",
+        "modules": [
+          {
+            "order": 1,
+            "title": "Draft a charter and decide what can be tested",
+            "outcome": "Define an institutional sustainability problem, the proposed scope and the people who approve or shape the work.",
+            "teaching_points": [
+              {
+                "id": "SWP-160-M1-T1",
+                "text": "Bound the practicum."
+              },
+              {
+                "id": "SWP-160-M1-T2",
+                "text": "Record an assumption."
+              },
+              {
+                "id": "SWP-160-M1-T3",
+                "text": "Assign decision authority."
+              },
+              {
+                "id": "SWP-160-M1-T4",
+                "text": "Include a distribution check."
+              },
+              {
+                "id": "SWP-160-M1-T5",
+                "text": "Write a testable decision rule."
+              }
+            ]
+          },
+          {
+            "order": 2,
+            "title": "Run a tabletop review and manage deviations",
+            "outcome": "Use a simulated oversight meeting to resolve a deviation and document a bounded response.",
+            "teaching_points": [
+              {
+                "id": "SWP-160-M2-T1",
+                "text": "Identify the appropriate initial response."
+              },
+              {
+                "id": "SWP-160-M2-T2",
+                "text": "Record a deviation precisely."
+              },
+              {
+                "id": "SWP-160-M2-T3",
+                "text": "Check a competing explanation."
+              },
+              {
+                "id": "SWP-160-M2-T4",
+                "text": "Verify the correction."
+              },
+              {
+                "id": "SWP-160-M2-T5",
+                "text": "Place education in the right sequence."
+              }
+            ]
+          },
+          {
+            "order": 3,
+            "title": "Defend a decision and hand over monitoring",
+            "outcome": "Present a portfolio with verified findings, limits, equity effects, ownership and a recommendation.",
+            "teaching_points": [
+              {
+                "id": "SWP-160-M3-T1",
+                "text": "Calculate a comparable change."
+              },
+              {
+                "id": "SWP-160-M3-T2",
+                "text": "Apply the full decision rule."
+              },
+              {
+                "id": "SWP-160-M3-T3",
+                "text": "Choose a responsible next experiment."
+              },
+              {
+                "id": "SWP-160-M3-T4",
+                "text": "Build source traceability."
+              },
+              {
+                "id": "SWP-160-M3-T5",
+                "text": "Handover responsibilities."
+              }
+            ]
+          }
+        ],
+        "questions": [
+          {
+            "id": "SWP-160-Q01",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 1,
+            "teaching_point_id": "SWP-160-M1-T1",
+            "question": "Which charter scope fits an initial trial with limited staff time?",
+            "options": [
+              {
+                "text": "Every campus service permanently changed from the first day",
+                "correct": false
+              },
+              {
+                "text": "Purchasing by every supplier nationwide for the full year",
+                "correct": false
+              },
+              {
+                "text": "One canteen for an agreed period with comparable service and access measures",
+                "correct": true
+              },
+              {
+                "text": "A general commitment with no location, dates or owner",
+                "correct": false
+              }
+            ],
+            "rationale": "A bounded pilot makes oversight, comparison and correction practical."
+          },
+          {
+            "id": "SWP-160-Q02",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 1,
+            "teaching_point_id": "SWP-160-M1-T2",
+            "question": "Which assumption matters for linking a reusable-container trial to lower disposable use?",
+            "options": [
+              {
+                "text": "The steering group can design an attractive report cover",
+                "correct": false
+              },
+              {
+                "text": "Other institutions have already used the word circular in their plans",
+                "correct": false
+              },
+              {
+                "text": "The host can hold an extra publicity meeting",
+                "correct": false
+              },
+              {
+                "text": "Users and staff can reliably access and maintain the approved reusable option",
+                "correct": true
+              }
+            ],
+            "rationale": "A mechanism depends on conditions that make the new service work."
+          },
+          {
+            "id": "SWP-160-Q03",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 1,
+            "teaching_point_id": "SWP-160-M1-T3",
+            "question": "Who should authorise an actual change to purchased packaging?",
+            "options": [
+              {
+                "text": "The competent institutional roles under the applicable procurement and operational procedures",
+                "correct": true
+              },
+              {
+                "text": "The learner who proposes the best simulation",
+                "correct": false
+              },
+              {
+                "text": "All participants through an informal popularity vote",
+                "correct": false
+              },
+              {
+                "text": "The bidder who supplied the earliest price",
+                "correct": false
+              }
+            ],
+            "rationale": "A live change requires verified authority and any applicable safeguards."
+          },
+          {
+            "id": "SWP-160-Q04",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 1,
+            "teaching_point_id": "SWP-160-M1-T4",
+            "question": "Which charter measure helps test whether the pilot preserves equitable access?",
+            "options": [
+              {
+                "text": "A count of sustainability mentions on social media",
+                "correct": false
+              },
+              {
+                "text": "Access complaints and verified availability of an appropriate option across service sessions",
+                "correct": true
+              },
+              {
+                "text": "The number of suppliers who sent decorative brochures",
+                "correct": false
+              },
+              {
+                "text": "Only the total number of cartons on campus",
+                "correct": false
+              }
+            ],
+            "rationale": "A practicable access check captures effects beyond the environmental count."
+          },
+          {
+            "id": "SWP-160-Q05",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 1,
+            "teaching_point_id": "SWP-160-M1-T5",
+            "question": "What makes a continuation rule credible?",
+            "options": [
+              {
+                "text": "It says the greenest proposal will be selected without defining the term",
+                "correct": false
+              },
+              {
+                "text": "It uses the most impressive headline after data are collected",
+                "correct": false
+              },
+              {
+                "text": "It states a measurable improvement, service limits, evidence sources and the review owner",
+                "correct": true
+              },
+              {
+                "text": "It sets an absolute expansion commitment before the pilot begins",
+                "correct": false
+              }
+            ],
+            "rationale": "A pre-agreed rule explains how evidence will govern the next decision."
+          },
+          {
+            "id": "SWP-160-Q06",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 2,
+            "teaching_point_id": "SWP-160-M2-T1",
+            "question": "What should the team do after verifying the blocked accessible return route meets its pause rule?",
+            "options": [
+              {
+                "text": "Expand the workflow because packaging use fell",
+                "correct": false
+              },
+              {
+                "text": "Wait for the annual report before acting on verified access problems",
+                "correct": false
+              },
+              {
+                "text": "Discontinue the fallback to simplify data collection",
+                "correct": false
+              },
+              {
+                "text": "Pause the affected workflow, maintain accessible fallback service and notify the authorised owner",
+                "correct": true
+              }
+            ],
+            "rationale": "A pause rule and fallback protect access while the cause is addressed."
+          },
+          {
+            "id": "SWP-160-Q07",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 2,
+            "teaching_point_id": "SWP-160-M2-T2",
+            "question": "Which entry supports action at the simulated review?",
+            "options": [
+              {
+                "text": "Dated evidence, affected service, interim action, owner and next check",
+                "correct": true
+              },
+              {
+                "text": "An unsigned summary with no times or actions",
+                "correct": false
+              },
+              {
+                "text": "A revised target without the original decision record",
+                "correct": false
+              },
+              {
+                "text": "A list of all learners' names with no event description",
+                "correct": false
+              }
+            ],
+            "rationale": "The review needs traceable evidence and accountable actions."
+          },
+          {
+            "id": "SWP-160-Q08",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 2,
+            "teaching_point_id": "SWP-160-M2-T3",
+            "question": "What could help explain fewer packages without a change in material choice per meal?",
+            "options": [
+              {
+                "text": "A different file name on the same packaging spreadsheet",
+                "correct": false
+              },
+              {
+                "text": "A delivery disruption or reduced meals served in the period",
+                "correct": true
+              },
+              {
+                "text": "An unrelated survey on library hours",
+                "correct": false
+              },
+              {
+                "text": "The acronym chosen for the refurbishment team",
+                "correct": false
+              }
+            ],
+            "rationale": "A change in activity may affect totals independently of the intervention."
+          },
+          {
+            "id": "SWP-160-Q09",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 2,
+            "teaching_point_id": "SWP-160-M2-T4",
+            "question": "When does evidence support resuming the revised service?",
+            "options": [
+              {
+                "text": "The project report contains a plan to check access later",
+                "correct": false
+              },
+              {
+                "text": "One staff member approves an untested change privately",
+                "correct": false
+              },
+              {
+                "text": "The authorised owner verifies route function and acceptable workload under relevant conditions",
+                "correct": true
+              },
+              {
+                "text": "The route is clear only during a quiet out-of-hours visit",
+                "correct": false
+              }
+            ],
+            "rationale": "A resumed service should meet the stated conditions during realistic operation."
+          },
+          {
+            "id": "SWP-160-Q10",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 2,
+            "teaching_point_id": "SWP-160-M2-T5",
+            "question": "When is task training most useful in the return-station example?",
+            "options": [
+              {
+                "text": "As a substitute for clearing the blocked route",
+                "correct": false
+              },
+              {
+                "text": "Only after every worker agrees no problems occurred",
+                "correct": false
+              },
+              {
+                "text": "Before identifying which behaviour the station requires",
+                "correct": false
+              },
+              {
+                "text": "After the service and access barriers are addressed, with a check of correct use",
+                "correct": true
+              }
+            ],
+            "rationale": "Practice and feedback work when the environment permits the task."
+          },
+          {
+            "id": "SWP-160-Q11",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 3,
+            "teaching_point_id": "SWP-160-M3-T1",
+            "question": "What is the reduction from 100 to 72 units when both periods served 100 meals?",
+            "options": [
+              {
+                "text": "28 percent",
+                "correct": true
+              },
+              {
+                "text": "72 percent",
+                "correct": false
+              },
+              {
+                "text": "38.9 percent",
+                "correct": false
+              },
+              {
+                "text": "0.28 percent",
+                "correct": false
+              }
+            ],
+            "rationale": "The reduction is 28 units divided by the 100-unit baseline."
+          },
+          {
+            "id": "SWP-160-Q12",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 3,
+            "teaching_point_id": "SWP-160-M3-T2",
+            "question": "Does the case meet the rule for expansion?",
+            "options": [
+              {
+                "text": "It meets every threshold because the packaging reduction exceeds 20 percent",
+                "correct": false
+              },
+              {
+                "text": "The packaging threshold is met, but access and overtime fail the rule",
+                "correct": true
+              },
+              {
+                "text": "It misses the packaging threshold but satisfies access and workload",
+                "correct": false
+              },
+              {
+                "text": "It qualifies automatically because the same number of meals were served",
+                "correct": false
+              }
+            ],
+            "rationale": "Apply the environmental, access and workload conditions together."
+          },
+          {
+            "id": "SWP-160-Q13",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 3,
+            "teaching_point_id": "SWP-160-M3-T3",
+            "question": "What is a defensible next step if an authorised correction is feasible?",
+            "options": [
+              {
+                "text": "Expand first and measure access afterwards",
+                "correct": false
+              },
+              {
+                "text": "Remove access and workload conditions from past records",
+                "correct": false
+              },
+              {
+                "text": "Resolve and verify access and staffing problems in a bounded retest before expansion",
+                "correct": true
+              },
+              {
+                "text": "Increase packaging indefinitely without considering further alternatives",
+                "correct": false
+              }
+            ],
+            "rationale": "A retest addresses the observed failures before scaling."
+          },
+          {
+            "id": "SWP-160-Q14",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 3,
+            "teaching_point_id": "SWP-160-M3-T4",
+            "question": "What should a reviewer be able to do with the portfolio?",
+            "options": [
+              {
+                "text": "Confirm only that it contains a conclusion slide",
+                "correct": false
+              },
+              {
+                "text": "Read cited reports without finding the pilot records",
+                "correct": false
+              },
+              {
+                "text": "Infer the evidence from the project title",
+                "correct": false
+              },
+              {
+                "text": "Connect claim, source record, formula, limitation and decision approval",
+                "correct": true
+              }
+            ],
+            "rationale": "Traceability makes results and decisions independently reviewable."
+          },
+          {
+            "id": "SWP-160-Q15",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 3,
+            "teaching_point_id": "SWP-160-M3-T5",
+            "question": "Which handover item keeps the improvement under review?",
+            "options": [
+              {
+                "text": "A named owner, protected evidence, next measure, date and feedback route",
+                "correct": true
+              },
+              {
+                "text": "A verbal promise that somebody will check eventually",
+                "correct": false
+              },
+              {
+                "text": "The supplier's name without an internal service contact",
+                "correct": false
+              },
+              {
+                "text": "A certificate for attending the practicum without an operational record",
+                "correct": false
+              }
+            ],
+            "rationale": "Handover assigns continuing attention and gives people a route to report issues."
+          }
+        ]
+      }
+    }
+  ],
+  "evidence_note": "Sources checked 29 November 2026. The Abeni Learning Centre and its records are fictional. Use international frameworks as benchmarks and verify applicable Nigerian requirements."
+}

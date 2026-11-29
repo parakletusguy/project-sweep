@@ -47,6 +47,7 @@ RELEASE_PLANS = {
     'yde-2026-11-29': dict(batches=[('phase_twenty_three/yde_batch_01', 'phase_twenty_three/yde_media_01')], codes=range(139, 144), scope='SWP-139-SWP-143 materials and individual course access'),
     'adi-2026-11-29': dict(batches=[('phase_twenty_four/adi_batch_01', 'phase_twenty_four/adi_media_01')], codes=range(144, 149), scope='SWP-144-SWP-148 materials and individual course access'),
     'gps-2026-11-29': dict(batches=[('phase_twenty_five/gps_batch_01', 'phase_twenty_five/gps_media_01')], codes=range(149, 155), scope='SWP-149-SWP-154 materials and individual course access'),
+    'sus-2026-11-29': dict(batches=[('phase_twenty_six/sus_batch_01', 'phase_twenty_six/sus_media_01')], codes=range(155, 161), scope='SWP-155-SWP-160 materials and individual course access'),
 }
 
 

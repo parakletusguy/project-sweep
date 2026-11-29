@@ -1,0 +1,59 @@
+{
+  "status": "draft_for_review",
+  "school_code": "SUS",
+  "curriculum_version": "SUS-proposed-six-course-0.1.0",
+  "provider": "ParaLearn CBT",
+  "provider_assessment_id": null,
+  "provider_contract_verified": false,
+  "required_courses": [
+    "SWP-155",
+    "SWP-156",
+    "SWP-157",
+    "SWP-158",
+    "SWP-159",
+    "SWP-160"
+  ],
+  "programme_target_course_count": 6,
+  "retained_course_domains": [],
+  "draft_catalogue_complete": true,
+  "curriculum_complete": false,
+  "remaining_curriculum_titles": [],
+  "scope_note": "Six or seven unbound MCQ slots per course. One short answer per course. Both essays integrate all six courses.",
+  "proposed_duration_minutes": 210,
+  "duration_status": "Proposed pending accessibility and timing pilot.",
+  "marking_policy": {
+    "proposed_pass_percent": 70,
+    "moderation_required": true,
+    "ai_only_finalisation": false,
+    "rubric_rule": "Human markers record criterion scores and reasons. An independent moderator checks anchors, borderline decisions and disagreements.",
+    "appeals": "Retain the evidence, marks, rubric version, moderation, reasons and dated appeal decisions in the approved system."
+  },
+  "certification": {
+    "authorised": false,
+    "requirements": [
+      "Complete all six courses and pass the verified comprehensive ParaLearn exam.",
+      "Human marking and independent moderation for written responses.",
+      "Authorised signatures from Founder Prof. Mina Ogbanga and the Head of Learning. Head of Learning name and signature are pending."
+    ]
+  },
+  "sections": [
+    {
+      "type": "MCQ",
+      "items": 40,
+      "marks_each": 1,
+      "marks": 40
+    },
+    {
+      "type": "SHORT_ANSWER",
+      "items": 6,
+      "marks_each": 5,
+      "marks": 30
+    },
+    {
+      "type": "ESSAY",
+      "items": 2,
+      "marks_each": 15,
+      "marks": 30
+    }
+  ]
+}
