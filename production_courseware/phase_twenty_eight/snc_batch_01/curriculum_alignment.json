@@ -1,0 +1,288 @@
+{
+  "school_code": "SNC",
+  "evidence_checked_on": "2026-11-29",
+  "retained_courses": [],
+  "curriculum_scope": "Nigerian content policy, participatory planning, supplier readiness, skills pathways, accountability and integrated practice.",
+  "courses": [
+    {
+      "course_code": "SWP-167",
+      "title": "Nigerian Content Policy and Social Work Roles",
+      "retained": false,
+      "modules": [
+        {
+          "order": 1,
+          "title": "Read Nigerian content instruments in scope",
+          "outcome": "Distinguish the Act, implementation instruments, formal decisions and community programme commitments.",
+          "evidence_sources": [
+            "R156",
+            "S191",
+            "S192",
+            "S193"
+          ],
+          "practice_evidence": "Write a source and authority note that distinguishes the relevant provision, official procedure and tender decision.",
+          "school_exam_mcq_slots": 2
+        },
+        {
+          "order": 2,
+          "title": "Distinguish Nigerian content from host community trust governance",
+          "outcome": "Route a supplier opportunity, placement question and trust project request through different mandates.",
+          "evidence_sources": [
+            "R157",
+            "S191",
+            "S195"
+          ],
+          "practice_evidence": "Write separate routing entries for the three decisions, with a minimum-data handoff and follow-up date.",
+          "school_exam_mcq_slots": 3
+        },
+        {
+          "order": 3,
+          "title": "Provide accountable social work support",
+          "outcome": "Prepare an accessible briefing, safe referral and follow-up process for an opportunity announcement.",
+          "evidence_sources": [
+            "R155",
+            "R157",
+            "S191",
+            "S194"
+          ],
+          "practice_evidence": "Draft a learner-facing correction and a private referral entry. Include an authority check and a measure of whether access improved.",
+          "school_exam_mcq_slots": 2
+        }
+      ]
+    },
+    {
+      "course_code": "SWP-168",
+      "title": "Community Assets Needs and Development Planning",
+      "retained": false,
+      "modules": [
+        {
+          "order": 1,
+          "title": "Map assets, livelihoods and unmet needs",
+          "outcome": "Combine local experience and service records to define a bounded planning problem.",
+          "evidence_sources": [
+            "R156",
+            "R157",
+            "S195"
+          ],
+          "practice_evidence": "Prepare an asset and barrier table showing who can use each resource, when, under whose authority and with what evidence.",
+          "school_exam_mcq_slots": 3
+        },
+        {
+          "order": 2,
+          "title": "Agree priorities and compare options",
+          "outcome": "Use transparent criteria and safe participation to choose a feasible development priority.",
+          "evidence_sources": [
+            "R157",
+            "S191",
+            "S195"
+          ],
+          "practice_evidence": "Compare three options, apply two mandatory conditions, and record one uncertainty and one way to correct the group's interpretation.",
+          "school_exam_mcq_slots": 2
+        },
+        {
+          "order": 3,
+          "title": "Write a costed plan and accountability schedule",
+          "outcome": "Assign costs, outcomes, authority and milestones to a community development plan.",
+          "evidence_sources": [
+            "R156",
+            "R157",
+            "S195"
+          ],
+          "practice_evidence": "Write a plan row with the cash gap, separate in-kind help, output, outcome, responsible approver and a safe fallback.",
+          "school_exam_mcq_slots": 2
+        }
+      ]
+    },
+    {
+      "course_code": "SWP-169",
+      "title": "Local Supplier Participation and Enterprise Readiness",
+      "retained": false,
+      "modules": [
+        {
+          "order": 1,
+          "title": "Read opportunities and map readiness",
+          "outcome": "Compare the requirements of a defined package with the documented capacity of local enterprises.",
+          "evidence_sources": [
+            "R155",
+            "S191",
+            "S192",
+            "S193"
+          ],
+          "practice_evidence": "Build four readiness entries. Give a responsible verifier, a feasible improvement and a condition that could rule out the opportunity.",
+          "school_exam_mcq_slots": 2
+        },
+        {
+          "order": 2,
+          "title": "Protect fair access and genuine participation",
+          "outcome": "Design a supplier support process that protects consistent criteria and disclosure of conflicts.",
+          "evidence_sources": [
+            "R156",
+            "S191",
+            "S192",
+            "S193"
+          ],
+          "practice_evidence": "Write a conflict and evidence response. Explain how to share approved information fairly and how to raise process concerns.",
+          "school_exam_mcq_slots": 2
+        },
+        {
+          "order": 3,
+          "title": "Assess delivery, payment and enterprise resilience",
+          "outcome": "Compare supplier options using capacity, working capital, contract performance and real domestic linkages.",
+          "evidence_sources": [
+            "R155",
+            "R156",
+            "S191",
+            "S198"
+          ],
+          "practice_evidence": "Calculate the cash exposure. Recommend one safe action and identify records for delivery acceptance and genuine supplier contribution.",
+          "school_exam_mcq_slots": 2
+        }
+      ]
+    },
+    {
+      "course_code": "SWP-170",
+      "title": "Inclusive Skills Employment and Community Linkages",
+      "retained": false,
+      "modules": [
+        {
+          "order": 1,
+          "title": "Match skill development to verified demand",
+          "outcome": "Build a pathway that links occupational demand, competencies, training and supported transitions.",
+          "evidence_sources": [
+            "R155",
+            "S191",
+            "S194",
+            "S196"
+          ],
+          "practice_evidence": "Draw a skills-to-work pathway with confirmed places, possible vacancies, evidence of competence and two support roles.",
+          "school_exam_mcq_slots": 2
+        },
+        {
+          "order": 2,
+          "title": "Design fair access and safe placements",
+          "outcome": "Review recruitment, reasonable accommodation and workplace protections for a fictional cohort.",
+          "evidence_sources": [
+            "R157",
+            "S194",
+            "S196"
+          ],
+          "practice_evidence": "Prepare an access and placement checklist with approval owners and a safe interim decision.",
+          "school_exam_mcq_slots": 3
+        },
+        {
+          "order": 3,
+          "title": "Measure transitions and sustained employment",
+          "outcome": "Use cohort records to distinguish training outputs, work starts and retention.",
+          "evidence_sources": [
+            "R155",
+            "R156",
+            "S196"
+          ],
+          "practice_evidence": "Compute completion, start and retention rates with denominators. Add a check for missing outcomes or uneven access.",
+          "school_exam_mcq_slots": 2
+        }
+      ]
+    },
+    {
+      "course_code": "SWP-171",
+      "title": "Stakeholder Accountability and Content Monitoring",
+      "retained": false,
+      "modules": [
+        {
+          "order": 1,
+          "title": "Choose definitions and verify delivery evidence",
+          "outcome": "Create an indicator register that distinguishes content requirements from local monitoring.",
+          "evidence_sources": [
+            "R155",
+            "S191",
+            "S197",
+            "S198"
+          ],
+          "practice_evidence": "Write separate definitions, calculate two appropriate rates and show what evidence can validate each value.",
+          "school_exam_mcq_slots": 2
+        },
+        {
+          "order": 2,
+          "title": "Design an accessible grievance and response process",
+          "outcome": "Triage a concern, protect the complainant and verify an accountable response.",
+          "evidence_sources": [
+            "R157",
+            "S191",
+            "S195",
+            "S197"
+          ],
+          "practice_evidence": "Design a triage entry with urgent protection checks, the independent route, safe follow-up and closure evidence.",
+          "school_exam_mcq_slots": 2
+        },
+        {
+          "order": 3,
+          "title": "Publish balanced results and correct the record",
+          "outcome": "Produce a bounded public update with traceable data, gaps and corrective commitments.",
+          "evidence_sources": [
+            "R155",
+            "R156",
+            "S197",
+            "S198"
+          ],
+          "practice_evidence": "Draft a public status paragraph that preserves each milestone, the access concern, a correction route and an owner.",
+          "school_exam_mcq_slots": 2
+        }
+      ]
+    },
+    {
+      "course_code": "SWP-172",
+      "title": "Nigerian Content Community Plan Practicum",
+      "retained": false,
+      "modules": [
+        {
+          "order": 1,
+          "title": "Frame the charter and check authority",
+          "outcome": "Draft a practicum charter with a bounded issue, decision owners and verifiable participation commitments.",
+          "evidence_sources": [
+            "R156",
+            "R157",
+            "S191",
+            "S194",
+            "S195"
+          ],
+          "practice_evidence": "Draft a charter with two pathways, authority, participation, a baseline and one safety or access condition.",
+          "school_exam_mcq_slots": 2
+        },
+        {
+          "order": 2,
+          "title": "Run a tabletop implementation review",
+          "outcome": "Respond to changes in funds, readiness and access while preserving fair procurement and learner protection.",
+          "evidence_sources": [
+            "S192",
+            "S193",
+            "S194",
+            "S196"
+          ],
+          "practice_evidence": "Calculate the gap and role-play a decision about scope, authorised verification, safe placements and communication.",
+          "school_exam_mcq_slots": 2
+        },
+        {
+          "order": 3,
+          "title": "Defend the plan and hand over monitoring",
+          "outcome": "Present defensible results, an equitable decision and a handover that another team can verify.",
+          "evidence_sources": [
+            "R155",
+            "R156",
+            "R157",
+            "S191",
+            "S197",
+            "S198"
+          ],
+          "practice_evidence": "Write a final brief with rates, coverage limits, corrective action, an ownership decision and handover.",
+          "school_exam_mcq_slots": 3
+        }
+      ]
+    }
+  ],
+  "school_exam": {
+    "courses": 6,
+    "items": 48,
+    "marks": 100,
+    "unbound_mcqs": 40,
+    "ready_for_launch": false
+  }
+}

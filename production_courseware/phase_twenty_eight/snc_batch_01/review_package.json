@@ -1,0 +1,3646 @@
+{
+  "version": "0.1.0",
+  "status": "draft_for_review",
+  "evidence_checked_on": "2026-11-29",
+  "review": {
+    "subject_matter": "pending",
+    "Nigerian_practice_and_legal": "pending",
+    "accessibility_and_pilot": "pending",
+    "publication": "not_approved",
+    "paralearn_mixed_exam": "unverified"
+  },
+  "references": [
+    {
+      "id": "S191",
+      "author": "Federal Republic of Nigeria",
+      "year": 2010,
+      "title": "Nigerian Oil and Gas Industry Content Development Act",
+      "url": "https://placng.org/lawsofnigeria/laws/NIGERIAN%20OIL%20AND%20GAS%20INDUSTRY%20CONTENT%20DEVELOPMENT%20ACT,%202010.pdf",
+      "use": "Read the scope, Nigerian content plan, first-consideration provisions, employment and training provisions and Board oversight.",
+      "appraisal": "Read current instruments and official project-specific requirements with qualified compliance staff. A classroom example does not decide eligibility.",
+      "kind": "official_or_contextual_source",
+      "checked_on": "2026-11-29",
+      "slide_title": "Nigerian oil and gas content legislation",
+      "link_label": "placng.org",
+      "slide_limit": "See the learner guide for the source's scope and limitations.",
+      "licence": "Free to read at source. Teaching cases and commentary are original."
+    },
+    {
+      "id": "S192",
+      "author": "Federal Republic of Nigeria",
+      "year": 2024,
+      "title": "Presidential Directive on Local Content Compliance in the Oil and Gas Industry",
+      "url": "https://www.nuprc.gov.ng/wp-content/uploads/2024/03/Presidential-Directive-on-Local-Content-Compliance-2024-publication.pdf",
+      "use": "Check the importance of demonstrable capacity and distinguish genuine value creation from intermediary activity.",
+      "appraisal": "Apply only within its scope and with current NCDMB implementation procedures and qualified advice.",
+      "kind": "official_or_contextual_source",
+      "checked_on": "2026-11-29",
+      "slide_title": "Local Content Compliance Directive",
+      "link_label": "www.nuprc.gov.ng",
+      "slide_limit": "See the learner guide for the source's scope and limitations.",
+      "licence": "Free to read at source. Teaching cases and commentary are original."
+    },
+    {
+      "id": "S193",
+      "author": "NCDMB",
+      "year": 2025,
+      "title": "Nigerian Content Equipment Certificate Application Guidance Notes",
+      "url": "https://ncdmb.gov.ng/wp-content/uploads/2025/12/NCDMB-NCEC-APPLICATION-GUIDANCE-NOTES-Issued-Dec2025-1.pdf",
+      "use": "Identify the purpose, scope and evidence of equipment certification in covered packages.",
+      "appraisal": "Equipment-specific guidance. A certificate is not transferable or a substitute for the tender's full requirements.",
+      "kind": "official_or_contextual_source",
+      "checked_on": "2026-11-29",
+      "slide_title": "NCDMB equipment certificate guidance",
+      "link_label": "ncdmb.gov.ng",
+      "slide_limit": "See the learner guide for the source's scope and limitations.",
+      "licence": "Free to read at source. Teaching cases and commentary are original."
+    },
+    {
+      "id": "S194",
+      "author": "NCDMB",
+      "year": 2026,
+      "title": "Human Capacity Development",
+      "url": "https://www.ncdmb.gov.ng/human-capacity-development/",
+      "use": "Use the Board's public description of skills and training functions as an entry point to programme checks.",
+      "appraisal": "Live service page checked in 2026. Verify applicable current procedures and employer and training obligations for a real placement.",
+      "kind": "official_or_contextual_source",
+      "checked_on": "2026-11-29",
+      "slide_title": "NCDMB human capacity development",
+      "link_label": "www.ncdmb.gov.ng",
+      "slide_limit": "See the learner guide for the source's scope and limitations.",
+      "licence": "Free to read at source. Teaching cases and commentary are original."
+    },
+    {
+      "id": "S195",
+      "author": "Federal Republic of Nigeria",
+      "year": 2021,
+      "title": "Petroleum Industry Act, Chapter 3",
+      "url": "https://br2025.nuprc.gov.ng/media/ggwk4wxe/petroleum-industry-act-2021.pdf",
+      "use": "Identify the separate host community development trust framework and refer requests to its responsible bodies.",
+      "appraisal": "Boundary source for this school. Trust decisions require operative rules and authorised bodies. Detailed trust administration belongs in SPIA.",
+      "kind": "official_or_contextual_source",
+      "checked_on": "2026-11-29",
+      "slide_title": "PIA host community development boundary",
+      "link_label": "br2025.nuprc.gov.ng",
+      "slide_limit": "See the learner guide for the source's scope and limitations.",
+      "licence": "Free to read at source. Teaching cases and commentary are original."
+    },
+    {
+      "id": "S196",
+      "author": "ILO",
+      "year": 2023,
+      "title": "Quality Apprenticeships Recommendation, No. 208",
+      "url": "https://www.ilo.org/resource/other/r208-quality-apprenticeships-recommendation-2023",
+      "use": "Review agreements, supervised occupational learning, inclusion, compensation and protection.",
+      "appraisal": "International recommendation and practice benchmark. Verify Nigerian requirements and approved employer procedures.",
+      "kind": "official_or_contextual_source",
+      "checked_on": "2026-11-29",
+      "slide_title": "ILO quality apprenticeships benchmark",
+      "link_label": "www.ilo.org",
+      "slide_limit": "See the learner guide for the source's scope and limitations.",
+      "licence": "Free to read at source. Teaching cases and commentary are original."
+    },
+    {
+      "id": "S197",
+      "author": "EITI",
+      "year": 2023,
+      "title": "EITI Standard 2023",
+      "url": "https://eiti.org/eiti-standard",
+      "use": "Discuss extractive transparency, data scope and contextual reporting across stakeholders.",
+      "appraisal": "National reporting benchmarks do not set tender rules or make a local programme a statutory EITI disclosure.",
+      "kind": "official_or_contextual_source",
+      "checked_on": "2026-11-29",
+      "slide_title": "EITI transparency benchmark",
+      "link_label": "eiti.org",
+      "slide_limit": "See the learner guide for the source's scope and limitations.",
+      "licence": "Free to read at source. Teaching cases and commentary are original."
+    },
+    {
+      "id": "S198",
+      "author": "NCDMB",
+      "year": 2025,
+      "title": "Monitoring and Evaluation Reporting Templates",
+      "url": "https://www.ncdmb.gov.ng/monitoring-evaluation-reporting-templates/",
+      "use": "Locate official monitoring resources and distinguish statutory submissions from programme measures.",
+      "appraisal": "Confirm current version, intended filer, reporting period and authorised submission channel.",
+      "kind": "official_or_contextual_source",
+      "checked_on": "2026-11-29",
+      "slide_title": "NCDMB monitoring templates",
+      "link_label": "www.ncdmb.gov.ng",
+      "slide_limit": "See the learner guide for the source's scope and limitations.",
+      "licence": "Free to read at source. Teaching cases and commentary are original."
+    },
+    {
+      "id": "R155",
+      "author": "Adedeji et al.",
+      "year": 2018,
+      "title": "Mediating Effects of Indigenous Oil Firms' Participation and Backward Linkages on the Relationship Between Local Content Policy and Job Creation",
+      "url": "https://doi.org/10.1080/23311975.2018.1515576",
+      "use": "Consider domestic purchasing linkages and supplier participation in theories of job creation.",
+      "appraisal": "Cross-sectional study of local oil service firms. Modelled associations do not establish a causal effect or a community placement rate.",
+      "kind": "peer_reviewed_research",
+      "checked_on": "2026-11-29",
+      "slide_title": "Nigerian firm linkages and jobs study",
+      "link_label": "doi.org",
+      "slide_limit": "See the learner guide for the source's scope and limitations.",
+      "licence": "Open-access publisher article.",
+      "quartile": "Cogent Business & Management, SCImago 2025 Q2 in Business, Management and Accounting (miscellaneous). https://www.scimagojr.com/journalsearch.php?clean=0&q=21100855822&tip=sid"
+    },
+    {
+      "id": "R156",
+      "author": "Tsani, Chitou and Overland",
+      "year": 2024,
+      "title": "Local Content Policies: Knowledge Stock and Future Directions for Research and Policy Making in View of the Sustainability Agenda",
+      "url": "https://doi.org/10.1016/j.envsci.2024.103919",
+      "use": "Examine supplier capability, economic linkages and the need for broader sustainability outcomes.",
+      "appraisal": "Research synthesis across settings. It cannot predict the effects of one Nigerian tender or community plan.",
+      "kind": "peer_reviewed_research",
+      "checked_on": "2026-11-29",
+      "slide_title": "Review of local content policy evidence",
+      "link_label": "doi.org",
+      "slide_limit": "See the learner guide for the source's scope and limitations.",
+      "licence": "CC BY 4.0."
+    },
+    {
+      "id": "R157",
+      "author": "Obuzor and Emeodu",
+      "year": 2025,
+      "title": "Oil Resource Crisis and Social Work Intervention in Emohua Local Government Area, Rivers State, Nigeria",
+      "url": "https://www.ijsds.org/papers/e343acde-7d37-4abc-bfb2-21a4bb21e9f2",
+      "use": "Use the published IJSDS abstract to frame questions about livelihoods, advocacy and community mobilisation.",
+      "appraisal": "Descriptive qualitative analysis of secondary evidence. The public abstract supports context and does not estimate intervention effects.",
+      "kind": "peer_reviewed_research",
+      "checked_on": "2026-11-29",
+      "slide_title": "IJSDS study on livelihoods and social work",
+      "link_label": "www.ijsds.org",
+      "slide_limit": "See the learner guide for the source's scope and limitations.",
+      "licence": "Free to read at source. Teaching cases and commentary are original."
+    }
+  ],
+  "courses": [
+    {
+      "code": "SWP-167",
+      "title": "Nigerian Content Policy and Social Work Roles",
+      "slug": "nigerian-content-policy-and-social-work-roles",
+      "cover_title": "Nigerian Content Policy\nand Social Work Roles",
+      "school_code": "SNC",
+      "school_name": "School of Social Work Nigerian Content and Community Development Planning",
+      "school_display": "Social Work Nigerian Content\nand Community Development\nPlanning",
+      "estimated_minutes": 180,
+      "audience": "Social work learners, community planners and livelihoods programme staff working near oil and gas value chains.",
+      "study_guidance": "Use fictional Oroko district records. Refer legal, procurement, employment, safety and trust decisions to the responsible authorised functions. Complete each practice exercise before reading the feedback.",
+      "practice_safety_note": "Use fictional Oroko district records. Refer legal, procurement, employment, safety and trust decisions to the responsible authorised functions.",
+      "outcome": "Explain Nigerian content instruments and guide a community query to the correct decision-maker.",
+      "modules": [
+        {
+          "order": 1,
+          "title": "Read Nigerian content instruments in scope",
+          "outcome": "Distinguish the Act, implementation instruments, formal decisions and community programme commitments.",
+          "paragraphs": [
+            "Nigerian content concerns the use and development of domestic capacity and value in the Nigerian oil and gas industry. Start with the Nigerian Oil and Gas Industry Content Development Act. The Act sets out responsibilities, Nigerian content planning and monitoring arrangements. Its first-consideration provisions address different subjects, including Nigerian independent operators and Nigerian goods and services in the relevant settings. Read the actual provision before saying who qualifies or which preference applies. National participation, proximity to an operating site and an approved community programme are different facts. [S191]",
+            "Add the current implementation instruments to the source register. The 2024 compliance directive addresses genuine capacity and intermediary arrangements. The Board's equipment certificate guidance shows how the type of equipment and the evidence of ownership or capacity can matter in a covered application. Verify current official procedures and which instrument applies to the particular package. An operator announcement may explain its planned programme but does not alter the law or replace a decision by the responsible authority. [S192] [S193]",
+            "Oroko district's forum hears that first consideration guarantees a transport contract to any enterprise based in the district. The team should ask which contract, eligibility criteria, invitation and authority are involved. A vendor's address alone does not establish the firm's suitability, service capacity or final award. Take the question to the current official tender channel or qualified compliance function. Record the source, provision, date checked, owner and any unresolved point. Open research shows why value creation is best assessed through capability and economic linkages as well as participation counts. Preserve that distinction when briefing residents. [S191] [R156]"
+          ],
+          "example": "Fictional case: A residents' meeting hears that a local address guarantees a tender award.",
+          "activity": "Write a source and authority note that distinguishes the relevant provision, official procedure and tender decision.",
+          "feedback": "Verify the specific package and decision route. Explain the preference in its context and record uncertainty rather than promising an award.",
+          "sources": [
+            "R156",
+            "S191",
+            "S192",
+            "S193"
+          ]
+        },
+        {
+          "order": 2,
+          "title": "Distinguish Nigerian content from host community trust governance",
+          "outcome": "Route a supplier opportunity, placement question and trust project request through different mandates.",
+          "paragraphs": [
+            "An extractive-sector initiative can affect local employment, enterprise and community services at the same time. Begin by describing what the person wants decided. Questions about Nigerian content plans, a covered supplier package or an operator training obligation point to the appropriate operator function and NCDMB requirements. Questions about host community trust governance, development plans or trust resources come from a separate framework under Chapter 3 of the Petroleum Industry Act. A single meeting or shared location does not combine these powers. [S191] [S195]",
+            "In Oroko, a fish processors' association wants equipment support and a clinic project. A proposed supply opportunity requires the current procurement and capability criteria. A request for a trust-funded clinic belongs with the authorised trust route if applicable. A health referral belongs with the appropriate service. Clarify whether the proposed enterprise programme is voluntary, funded through a contract, or a separate approved public intervention. Ask the responsible bodies to confirm scope and do not spend or commit resources before authorisation.",
+            "Prepare a routing table with the question, decision sought, relevant instrument or programme, referral recipient, minimum information and response date. This allows a community worker to follow up without collecting the same personal details in several offices. Tell the resident what is known, what needs review and how to raise a concern about access or unfair treatment. Preserve consent and confidentiality where required. The IJSDS Emohua study raises relevant livelihood and coordination questions in a specific setting. Use it to ask about local experiences while obtaining direct evidence of the barriers and needs in the actual programme. [R157]"
+          ],
+          "example": "Fictional case: A forum asks the same committee to select a tender winner, allocate trust funds and approve a health referral.",
+          "activity": "Write separate routing entries for the three decisions, with a minimum-data handoff and follow-up date.",
+          "feedback": "Refer each decision to its competent route. Support access and follow-up without promising an outcome that the social work team cannot authorise.",
+          "sources": [
+            "R157",
+            "S191",
+            "S195"
+          ]
+        },
+        {
+          "order": 3,
+          "title": "Provide accountable social work support",
+          "outcome": "Prepare an accessible briefing, safe referral and follow-up process for an opportunity announcement.",
+          "paragraphs": [
+            "A social work contribution may include helping people understand a notice, documenting access barriers, facilitating input and referring concerns. The role should be explained before asking people for information. It does not include signing a compliance conclusion, choosing a winning supplier or adjudicating a statutory trust matter without the proper role. Verify the actual criteria with the relevant function, and use a date and accessible route for any later correction. [S191] [S194]",
+            "Oroko's fictional training notice is first shared through one association. Residents without a smartphone and workers on late shifts learn about it after registration closes. Ask the responsible provider what it can lawfully do about the notice and deadline. Offer accessible explanations, approved ways to obtain the form and a way to report disadvantage. Keep assistance separate from selection. Track whether supported applicants could use the official route, and document any group the outreach still missed.",
+            "Avoid collecting identification documents if the provider can receive them through its approved process. Record the purpose, referral consent where required, receiving role, response date and safe contact method. Explain that application, selection and an eventual placement each require separate evidence. If an agency confirms a correction, share it through the same channels that carried the initial message and through additional channels needed to reach excluded people.",
+            "Research on Nigerian firm linkages can inform questions about how domestic participation affects jobs. It does not justify promising local vacancies. Identify a verification source, an accountable partner and a distribution check before claiming an employment benefit. Use local accounts and programme records to assess consequences rather than interpreting a national policy objective as an outcome already achieved. [R155] [R157]"
+          ],
+          "example": "Fictional case: A public training notice circulated only through one group, and many potential applicants did not receive it in time.",
+          "activity": "Draft a learner-facing correction and a private referral entry. Include an authority check and a measure of whether access improved.",
+          "feedback": "Consult the provider, preserve fair selection and offer usable information. Track safe follow-up without collecting unnecessary documents.",
+          "sources": [
+            "R155",
+            "R157",
+            "S191",
+            "S194"
+          ]
+        }
+      ],
+      "assessment": {
+        "status": "draft_for_review",
+        "assessment_id": null,
+        "version": "0.1.0",
+        "course_code": "SWP-167",
+        "course_slug": "nigerian-content-policy-and-social-work-roles",
+        "title": "Nigerian Content Policy and Social Work Roles",
+        "proposed_pass_percent": 70,
+        "minimum_correct": 11,
+        "source_hash_encoding": "canonical-json-sorted-keys-utf8",
+        "authoring_source_sha256": "31f560f2dcddb165e1d283f532b987dd49a7465993bde7d4e48ddf398e37508c",
+        "catalogue_sha256": "a03c09c2f567607d129474a0f79db3b1e43191ec8fc934ddebfde94e0c06f569",
+        "modules": [
+          {
+            "order": 1,
+            "title": "Read Nigerian content instruments in scope",
+            "outcome": "Distinguish the Act, implementation instruments, formal decisions and community programme commitments.",
+            "teaching_points": [
+              {
+                "id": "SWP-167-M1-T1",
+                "text": "Identify the instrument."
+              },
+              {
+                "id": "SWP-167-M1-T2",
+                "text": "Identify genuine capacity."
+              },
+              {
+                "id": "SWP-167-M1-T3",
+                "text": "Separate entitlement from process."
+              },
+              {
+                "id": "SWP-167-M1-T4",
+                "text": "Trace a source."
+              },
+              {
+                "id": "SWP-167-M1-T5",
+                "text": "Place research in context."
+              }
+            ]
+          },
+          {
+            "order": 2,
+            "title": "Distinguish Nigerian content from host community trust governance",
+            "outcome": "Route a supplier opportunity, placement question and trust project request through different mandates.",
+            "teaching_points": [
+              {
+                "id": "SWP-167-M2-T1",
+                "text": "Route a trust request."
+              },
+              {
+                "id": "SWP-167-M2-T2",
+                "text": "Route the tender query."
+              },
+              {
+                "id": "SWP-167-M2-T3",
+                "text": "Clarify a voluntary commitment."
+              },
+              {
+                "id": "SWP-167-M2-T4",
+                "text": "Make a useful handoff."
+              },
+              {
+                "id": "SWP-167-M2-T5",
+                "text": "Appraise community evidence."
+              }
+            ]
+          },
+          {
+            "order": 3,
+            "title": "Provide accountable social work support",
+            "outcome": "Prepare an accessible briefing, safe referral and follow-up process for an opportunity announcement.",
+            "teaching_points": [
+              {
+                "id": "SWP-167-M3-T1",
+                "text": "Define an appropriate practice role."
+              },
+              {
+                "id": "SWP-167-M3-T2",
+                "text": "Check communication reach."
+              },
+              {
+                "id": "SWP-167-M3-T3",
+                "text": "Separate intake from selection."
+              },
+              {
+                "id": "SWP-167-M3-T4",
+                "text": "Protect documents."
+              },
+              {
+                "id": "SWP-167-M3-T5",
+                "text": "Check an employment claim."
+              }
+            ]
+          }
+        ],
+        "questions": [
+          {
+            "id": "SWP-167-Q01",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 1,
+            "teaching_point_id": "SWP-167-M1-T1",
+            "question": "Which source governs the statutory meaning and scope of first consideration?",
+            "options": [
+              {
+                "text": "A project flyer announcing an outreach meeting",
+                "correct": false
+              },
+              {
+                "text": "The district transport association's membership register",
+                "correct": false
+              },
+              {
+                "text": "The applicable provision of the Nigerian Oil and Gas Industry Content Development Act",
+                "correct": true
+              },
+              {
+                "text": "A past training provider's campaign brochure",
+                "correct": false
+              }
+            ],
+            "rationale": "The legal provision defines the obligation and its scope."
+          },
+          {
+            "id": "SWP-167-Q02",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 1,
+            "teaching_point_id": "SWP-167-M1-T2",
+            "question": "Which fact is most relevant when a supplier claims it will perform the covered work itself?",
+            "options": [
+              {
+                "text": "A new address near the project gate",
+                "correct": false
+              },
+              {
+                "text": "A relative's name on a community committee",
+                "correct": false
+              },
+              {
+                "text": "A brochure printed on the operator's preferred paper",
+                "correct": false
+              },
+              {
+                "text": "Evidence of resources and capability to deliver the actual work under the applicable requirements",
+                "correct": true
+              }
+            ],
+            "rationale": "Demonstrable delivery capability matters alongside identity and eligibility."
+          },
+          {
+            "id": "SWP-167-Q03",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 1,
+            "teaching_point_id": "SWP-167-M1-T3",
+            "question": "How should the team explain the claim that a nearby address guarantees the transport contract?",
+            "options": [
+              {
+                "text": "Explain that eligibility, applicable preference and award depend on the verified procurement process",
+                "correct": true
+              },
+              {
+                "text": "Promise the award if the business is located in the district",
+                "correct": false
+              },
+              {
+                "text": "Tell applicants that the community forum can issue the contract",
+                "correct": false
+              },
+              {
+                "text": "Treat local address as the only required qualification",
+                "correct": false
+              }
+            ],
+            "rationale": "Participation and selection have defined conditions and an authorised decision-maker."
+          },
+          {
+            "id": "SWP-167-Q04",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 1,
+            "teaching_point_id": "SWP-167-M1-T4",
+            "question": "What makes the source register useful at the next review?",
+            "options": [
+              {
+                "text": "A screenshot of a generic policy slogan",
+                "correct": false
+              },
+              {
+                "text": "The instrument, provision, version or check date, scope, owner and unresolved issues",
+                "correct": true
+              },
+              {
+                "text": "Only the name of the person who gave the briefing",
+                "correct": false
+              },
+              {
+                "text": "A private assurance with no record of the provision",
+                "correct": false
+              }
+            ],
+            "rationale": "A reviewer must be able to reproduce the check."
+          },
+          {
+            "id": "SWP-167-Q05",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 1,
+            "teaching_point_id": "SWP-167-M1-T5",
+            "question": "How does evidence about economic linkages inform the source note?",
+            "options": [
+              {
+                "text": "It substitutes for the official tender requirements",
+                "correct": false
+              },
+              {
+                "text": "It gives the practitioner power to approve equipment certificates",
+                "correct": false
+              },
+              {
+                "text": "It prompts questions about value and capabilities beyond participation counts",
+                "correct": true
+              },
+              {
+                "text": "It predicts which firm will win the tender",
+                "correct": false
+              }
+            ],
+            "rationale": "Research helps interpret impacts while official processes determine eligibility."
+          },
+          {
+            "id": "SWP-167-Q06",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 2,
+            "teaching_point_id": "SWP-167-M2-T1",
+            "question": "Which instrument establishes the separate statutory host community trust framework covered in this lesson?",
+            "options": [
+              {
+                "text": "The operator's voluntary supplier announcement",
+                "correct": false
+              },
+              {
+                "text": "The equipment certificate application checklist",
+                "correct": false
+              },
+              {
+                "text": "A community transport association's invoice",
+                "correct": false
+              },
+              {
+                "text": "Chapter 3 of the Petroleum Industry Act",
+                "correct": true
+              }
+            ],
+            "rationale": "Use the applicable trust framework and its authorised decision channels."
+          },
+          {
+            "id": "SWP-167-Q07",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 2,
+            "teaching_point_id": "SWP-167-M2-T2",
+            "question": "Where should an enterprise clarify criteria for a particular current package?",
+            "options": [
+              {
+                "text": "The approved tender channel or qualified Nigerian content compliance function",
+                "correct": true
+              },
+              {
+                "text": "The family support worker acting as purchaser",
+                "correct": false
+              },
+              {
+                "text": "Any elected ward volunteer as final decision-maker",
+                "correct": false
+              },
+              {
+                "text": "The health desk because the business reported a clinic need",
+                "correct": false
+              }
+            ],
+            "rationale": "Procurement and compliance authority must be checked for the actual package."
+          },
+          {
+            "id": "SWP-167-Q08",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 2,
+            "teaching_point_id": "SWP-167-M2-T3",
+            "question": "What should be verified before promising a supplier support grant announced at a meeting?",
+            "options": [
+              {
+                "text": "Whether the meeting was well attended",
+                "correct": false
+              },
+              {
+                "text": "The funding source, terms, responsible approver and approval status",
+                "correct": true
+              },
+              {
+                "text": "Whether the supplier is listed in the ward contact sheet",
+                "correct": false
+              },
+              {
+                "text": "Whether an earlier project used the same hall",
+                "correct": false
+              }
+            ],
+            "rationale": "An announcement is not evidence of a funded authority to spend."
+          },
+          {
+            "id": "SWP-167-Q09",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 2,
+            "teaching_point_id": "SWP-167-M2-T4",
+            "question": "Which entry allows a community worker to follow the issue safely?",
+            "options": [
+              {
+                "text": "Copies of everyone's case records sent to all partners",
+                "correct": false
+              },
+              {
+                "text": "A referral with no recipient or question",
+                "correct": false
+              },
+              {
+                "text": "A defined request, appropriate recipient, minimum necessary information and review date",
+                "correct": true
+              },
+              {
+                "text": "A promise of immediate selection with no record",
+                "correct": false
+              }
+            ],
+            "rationale": "Handoffs require clear ownership and proportionate information."
+          },
+          {
+            "id": "SWP-167-Q10",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 2,
+            "teaching_point_id": "SWP-167-M2-T5",
+            "question": "How should the Emohua article be used when discussing needs in Oroko?",
+            "options": [
+              {
+                "text": "Treat it as proof that every resident has the same priorities",
+                "correct": false
+              },
+              {
+                "text": "Use it to allocate the trust budget",
+                "correct": false
+              },
+              {
+                "text": "Use the article alone to predict intervention effectiveness",
+                "correct": false
+              },
+              {
+                "text": "Use it to frame livelihood and mobilisation questions, then verify local evidence",
+                "correct": true
+              }
+            ],
+            "rationale": "Contextual evidence suggests questions and cannot replace a local assessment."
+          },
+          {
+            "id": "SWP-167-Q11",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 3,
+            "teaching_point_id": "SWP-167-M3-T1",
+            "question": "Which action fits a social worker supporting the training notice?",
+            "options": [
+              {
+                "text": "Explain verified information, document access barriers and refer concerns through the official process",
+                "correct": true
+              },
+              {
+                "text": "Decide which applicants receive training places",
+                "correct": false
+              },
+              {
+                "text": "Certify each applicant's eligibility without checking the provider",
+                "correct": false
+              },
+              {
+                "text": "Guarantee every resident a paid placement",
+                "correct": false
+              }
+            ],
+            "rationale": "Support and advocacy can improve access without assuming selection authority."
+          },
+          {
+            "id": "SWP-167-Q12",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 3,
+            "teaching_point_id": "SWP-167-M3-T2",
+            "question": "Which evidence would help establish whether a corrected notice improved access?",
+            "options": [
+              {
+                "text": "The length of the organiser's email signature",
+                "correct": false
+              },
+              {
+                "text": "Representative feedback and use of approved channels by people who missed the first notice",
+                "correct": true
+              },
+              {
+                "text": "A single message confirming that the file was posted",
+                "correct": false
+              },
+              {
+                "text": "The number of meetings held before the correction alone",
+                "correct": false
+              }
+            ],
+            "rationale": "Notice publication alone does not show that excluded people could act on it."
+          },
+          {
+            "id": "SWP-167-Q13",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 3,
+            "teaching_point_id": "SWP-167-M3-T3",
+            "question": "How should staff describe an assisted application that reaches the provider?",
+            "options": [
+              {
+                "text": "As a verified training place",
+                "correct": false
+              },
+              {
+                "text": "As proof of completed training",
+                "correct": false
+              },
+              {
+                "text": "As an application submitted for consideration under the provider's process",
+                "correct": true
+              },
+              {
+                "text": "As a signed employment contract",
+                "correct": false
+              }
+            ],
+            "rationale": "Intake is an earlier stage than selection or employment."
+          },
+          {
+            "id": "SWP-167-Q14",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 3,
+            "teaching_point_id": "SWP-167-M3-T4",
+            "question": "What is appropriate when the provider has an authorised verification channel?",
+            "options": [
+              {
+                "text": "Send copies to every community representative",
+                "correct": false
+              },
+              {
+                "text": "Store all documents in a public folder for convenience",
+                "correct": false
+              },
+              {
+                "text": "Collect identity files before deciding their purpose",
+                "correct": false
+              },
+              {
+                "text": "Direct applicants to it and keep only information needed for the agreed referral",
+                "correct": true
+              }
+            ],
+            "rationale": "Use the approved channel and minimise records."
+          },
+          {
+            "id": "SWP-167-Q15",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 3,
+            "teaching_point_id": "SWP-167-M3-T5",
+            "question": "What evidence supports reporting a verified job outcome?",
+            "options": [
+              {
+                "text": "A defined start or retention outcome confirmed through an authorised source",
+                "correct": true
+              },
+              {
+                "text": "The national intent of the Nigerian content policy",
+                "correct": false
+              },
+              {
+                "text": "The number of people who received a notice alone",
+                "correct": false
+              },
+              {
+                "text": "The expected benefits printed on a leaflet",
+                "correct": false
+              }
+            ],
+            "rationale": "Outcome claims require evidence at the stated stage and scope."
+          }
+        ]
+      }
+    },
+    {
+      "code": "SWP-168",
+      "title": "Community Assets Needs and Development Planning",
+      "slug": "community-assets-needs-and-development-planning",
+      "cover_title": "Community Assets, Needs\nand Development Planning",
+      "school_code": "SNC",
+      "school_name": "School of Social Work Nigerian Content and Community Development Planning",
+      "school_display": "Social Work Nigerian Content\nand Community Development\nPlanning",
+      "estimated_minutes": 180,
+      "audience": "Social work learners, community planners and livelihoods programme staff working near oil and gas value chains.",
+      "study_guidance": "Use fictional Oroko district records. Refer legal, procurement, employment, safety and trust decisions to the responsible authorised functions. Complete each practice exercise before reading the feedback.",
+      "practice_safety_note": "Use fictional Oroko district records. Refer legal, procurement, employment, safety and trust decisions to the responsible authorised functions.",
+      "outcome": "Translate community assets and barriers into a costed, inclusive plan with verified ownership.",
+      "modules": [
+        {
+          "order": 1,
+          "title": "Map assets, livelihoods and unmet needs",
+          "outcome": "Combine local experience and service records to define a bounded planning problem.",
+          "paragraphs": [
+            "An asset map describes usable strengths. A needs analysis describes the gaps that people experience and which conditions sustain them. Begin with one decision and a defined period. Oroko's fish processors want lower losses during rainy months. An asset map might include experienced processors, a cooperative, repair technicians, savings groups, storage rooms and a maintained road. A needs map might identify inaccessible storage, fluctuating power, costly travel and limited access to credit. Verify whether each resource is actually available and which groups are able to use it. [R157]",
+            "Use more than one form of evidence. Compare service records and market hours with direct observation and accessible small-group discussions. Ask people who work at home and those without association membership, since a register may omit both. Note how season and time influence each observation. Offer a safe way to raise problems without exposing earnings or family circumstances. Check which reports are direct observations and which need verification. Avoid labelling barriers as deficits in individual motivation when design, costs or rules may be responsible.",
+            "Draw a boundary around people, geography and institutions affected by the proposed decision. Record the problem, a locally proposed improvement, which evidence supports it and which roles can act. Some services depend on public authorities, others on business decisions or cooperative resources. A voluntary livelihoods plan does not become a statutory host community development plan merely by being written near an oil field. Refer trust questions through the applicable PIA route. A local content policy synthesis reinforces that capabilities and supply relationships depend on conditions outside the individual firm. [S195] [R156]"
+          ],
+          "example": "Fictional case: A cooperative lists a storage room as an asset. Women processing from home report it opens after their transport ends.",
+          "activity": "Prepare an asset and barrier table showing who can use each resource, when, under whose authority and with what evidence.",
+          "feedback": "Test actual access and readiness. Include views outside the cooperative register and state the appropriate authority for each decision.",
+          "sources": [
+            "R156",
+            "R157",
+            "S195"
+          ]
+        },
+        {
+          "order": 2,
+          "title": "Agree priorities and compare options",
+          "outcome": "Use transparent criteria and safe participation to choose a feasible development priority.",
+          "paragraphs": [
+            "Start with a decision that participants can influence. Agree comparison criteria before reviewing preferred projects. A practical matrix can include severity, distribution, expected benefit, feasibility, maintenance commitments and continuing costs. Treat safety, an accessible route and the relevant approvals as requirements. A high popularity score does not remedy a missing protection or authority. Explain how ratings or rankings will be decided and share a route for challenging the evidence.",
+            "Oroko considers earlier opening hours, a second pickup point or a shared insulated transport service. Each option affects households and operators differently. Record who's likely to benefit, who would carry extra work, the expected cash and staff effort, and the person who could verify availability. Check whether people outside the cooperative and people with access needs can use the service. The Emohua study highlights why livelihood impacts and accountability deserve attention, though its findings cannot resolve these local choices. [R157]",
+            "Invite input in feasible formats such as an accessible site review, an oral interview or a written submission. Explain privacy and limits of representation. Keep private comments available only through the approved process. Report the decision, key reasons, recorded dissent and what evidence would lead to reconsideration. If priorities conflict, ask whether a bounded trial can resolve the difference without exposing anyone to unacceptable cost or risk.",
+            "Continue to distinguish a community planning suggestion from the requirements of an operator package, an official development process or a proposed trust project. Identify the authorising body and document whether each partner merely supports the idea or has confirmed the resources. Ask the right decision-maker to review any proposal outside the group's remit. [S191] [S195]"
+          ],
+          "example": "Fictional case: Residents prefer a second pickup point, but an access audit and staffing confirmation are outstanding.",
+          "activity": "Compare three options, apply two mandatory conditions, and record one uncertainty and one way to correct the group's interpretation.",
+          "feedback": "Check approval, access and realistic staffing before ranking. Show which groups could gain or bear extra work.",
+          "sources": [
+            "R157",
+            "S191",
+            "S195"
+          ]
+        },
+        {
+          "order": 3,
+          "title": "Write a costed plan and accountability schedule",
+          "outcome": "Assign costs, outcomes, authority and milestones to a community development plan.",
+          "paragraphs": [
+            "A delivery plan begins with a verified problem, a change to test and a decision owner. Include an outcome, actions, deadlines, budget, assumptions, operational risks, affected groups and the evidence to report. List resources already secured, resources offered conditionally and dependencies that another body must resolve. Use a baseline that covers the expected population and period. Keep approvals and authority records distinct from the reasons for choosing the project. [R156]",
+            "Oroko models a three-month storage trial. It estimates NGN 180,000 for staffing, NGN 90,000 for transport and NGN 60,000 for communications and access supports. The total cash requirement is NGN 330,000. A confirmed contribution of NGN 250,000 leaves an NGN 80,000 gap. Donated venue time is valuable but cannot pay travel costs. Resolve the gap through proper approval or reduce the scope while maintaining required safeguards and access.",
+            "Assign separate output and outcome measures. The number of support sessions delivered is an output. An observed change in safely stored batches or reductions in rejected stock can be an outcome. Track access by relevant user groups without reporting identifying details. Note other influences such as weather, demand and supplier quality, and use comparable periods where possible. A short change in losses may support a local decision without demonstrating wide livelihood impact.",
+            "Agree a review date and who can amend delivery or pause the pilot. A public update should explain decisions, confirmed resources, unresolved obstacles and who is responsible for action. Use accessible formats and respond to concerns that the project shifts a burden to people already disadvantaged. If a project belongs under another statutory arrangement, submit a referral through the responsible route rather than relabelling the plan. [S195] [R157]"
+          ],
+          "example": "Fictional case: A storage trial needs NGN 330,000 cash. Confirmed cash covers NGN 250,000 and the venue is offered in kind.",
+          "activity": "Write a plan row with the cash gap, separate in-kind help, output, outcome, responsible approver and a safe fallback.",
+          "feedback": "The gap is NGN 80,000. Verify funds or approve a smaller safe trial, and record measures of use and access.",
+          "sources": [
+            "R156",
+            "R157",
+            "S195"
+          ]
+        }
+      ],
+      "assessment": {
+        "status": "draft_for_review",
+        "assessment_id": null,
+        "version": "0.1.0",
+        "course_code": "SWP-168",
+        "course_slug": "community-assets-needs-and-development-planning",
+        "title": "Community Assets Needs and Development Planning",
+        "proposed_pass_percent": 70,
+        "minimum_correct": 11,
+        "source_hash_encoding": "canonical-json-sorted-keys-utf8",
+        "authoring_source_sha256": "7df0e1a94082973afb834074f5bff013855318ad55aa44c0ed224d683836d7cd",
+        "catalogue_sha256": "de2ae2ec6dc681ca32930d75e56b3a67026e6062037a111778acdb2e7d08784e",
+        "modules": [
+          {
+            "order": 1,
+            "title": "Map assets, livelihoods and unmet needs",
+            "outcome": "Combine local experience and service records to define a bounded planning problem.",
+            "teaching_points": [
+              {
+                "id": "SWP-168-M1-T1",
+                "text": "Identify a usable asset."
+              },
+              {
+                "id": "SWP-168-M1-T2",
+                "text": "Locate missing voices."
+              },
+              {
+                "id": "SWP-168-M1-T3",
+                "text": "Separate barriers and attributed causes."
+              },
+              {
+                "id": "SWP-168-M1-T4",
+                "text": "Choose a study boundary."
+              },
+              {
+                "id": "SWP-168-M1-T5",
+                "text": "Handle statutory scope correctly."
+              }
+            ]
+          },
+          {
+            "order": 2,
+            "title": "Agree priorities and compare options",
+            "outcome": "Use transparent criteria and safe participation to choose a feasible development priority.",
+            "teaching_points": [
+              {
+                "id": "SWP-168-M2-T1",
+                "text": "Agree comparison rules."
+              },
+              {
+                "id": "SWP-168-M2-T2",
+                "text": "Apply a protection condition."
+              },
+              {
+                "id": "SWP-168-M2-T3",
+                "text": "Locate hidden effort."
+              },
+              {
+                "id": "SWP-168-M2-T4",
+                "text": "Represent disagreement."
+              },
+              {
+                "id": "SWP-168-M2-T5",
+                "text": "Test a contested option."
+              }
+            ]
+          },
+          {
+            "order": 3,
+            "title": "Write a costed plan and accountability schedule",
+            "outcome": "Assign costs, outcomes, authority and milestones to a community development plan.",
+            "teaching_points": [
+              {
+                "id": "SWP-168-M3-T1",
+                "text": "Compute a funding gap."
+              },
+              {
+                "id": "SWP-168-M3-T2",
+                "text": "Distinguish plan stages."
+              },
+              {
+                "id": "SWP-168-M3-T3",
+                "text": "Track participation fairly."
+              },
+              {
+                "id": "SWP-168-M3-T4",
+                "text": "Respond to a budget dependency."
+              },
+              {
+                "id": "SWP-168-M3-T5",
+                "text": "Make the plan reviewable."
+              }
+            ]
+          }
+        ],
+        "questions": [
+          {
+            "id": "SWP-168-Q01",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 1,
+            "teaching_point_id": "SWP-168-M1-T1",
+            "question": "What should the Oroko team check before counting the storage room as available?",
+            "options": [
+              {
+                "text": "Whether storage appears in an old directory",
+                "correct": false
+              },
+              {
+                "text": "Whether a nearby building has a similar name",
+                "correct": false
+              },
+              {
+                "text": "Actual opening hours, access conditions, permission and fit with users' transport",
+                "correct": true
+              },
+              {
+                "text": "Whether a community leader mentions it in a speech",
+                "correct": false
+              }
+            ],
+            "rationale": "A resource must be usable by intended participants to support the plan."
+          },
+          {
+            "id": "SWP-168-Q02",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 1,
+            "teaching_point_id": "SWP-168-M1-T2",
+            "question": "Who could be missed if all evidence comes from the cooperative's formal meeting?",
+            "options": [
+              {
+                "text": "Only the officers managing the attendance sheet",
+                "correct": false
+              },
+              {
+                "text": "Every person who represented the cooperative",
+                "correct": false
+              },
+              {
+                "text": "No one, because attendance proves full coverage",
+                "correct": false
+              },
+              {
+                "text": "Processors working at home or outside the membership register",
+                "correct": true
+              }
+            ],
+            "rationale": "Formal membership and meeting attendance can exclude important experiences."
+          },
+          {
+            "id": "SWP-168-Q03",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 1,
+            "teaching_point_id": "SWP-168-M1-T3",
+            "question": "How should a recorded late opening and a claim of low motivation be handled?",
+            "options": [
+              {
+                "text": "Record the verified operating barrier and test explanations separately",
+                "correct": true
+              },
+              {
+                "text": "Use the motivation claim to replace observations",
+                "correct": false
+              },
+              {
+                "text": "Classify all nonusers as unwilling to work",
+                "correct": false
+              },
+              {
+                "text": "Treat both statements as equally established facts",
+                "correct": false
+              }
+            ],
+            "rationale": "Distinguish direct evidence from an interpretation."
+          },
+          {
+            "id": "SWP-168-Q04",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 1,
+            "teaching_point_id": "SWP-168-M1-T4",
+            "question": "Which scope fits the proposed Oroko decision?",
+            "options": [
+              {
+                "text": "Every oil-producing community without a timeframe",
+                "correct": false
+              },
+              {
+                "text": "Processors using or seeking storage in the district during the rainy period",
+                "correct": true
+              },
+              {
+                "text": "All members of one national association for all years",
+                "correct": false
+              },
+              {
+                "text": "The name of the storage supplier alone",
+                "correct": false
+              }
+            ],
+            "rationale": "The boundary should match the population, place, period and decision."
+          },
+          {
+            "id": "SWP-168-Q05",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 1,
+            "teaching_point_id": "SWP-168-M1-T5",
+            "question": "When does an enterprise support plan become a PIA trust development plan?",
+            "options": [
+              {
+                "text": "Whenever a community organisation writes it",
+                "correct": false
+              },
+              {
+                "text": "Whenever it mentions an oil company",
+                "correct": false
+              },
+              {
+                "text": "Only through the applicable trust framework and its authorised process",
+                "correct": true
+              },
+              {
+                "text": "When the document includes a list of needs",
+                "correct": false
+              }
+            ],
+            "rationale": "Proximity and content do not confer statutory status."
+          },
+          {
+            "id": "SWP-168-Q06",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 2,
+            "teaching_point_id": "SWP-168-M2-T1",
+            "question": "When should the group define how options will be scored?",
+            "options": [
+              {
+                "text": "After choosing a project so the scoring matches the decision",
+                "correct": false
+              },
+              {
+                "text": "Only after the closing report is published",
+                "correct": false
+              },
+              {
+                "text": "When the first vendor submits an invoice",
+                "correct": false
+              },
+              {
+                "text": "Before ranking preferred proposals and while affected groups can shape the criteria",
+                "correct": true
+              }
+            ],
+            "rationale": "Early criteria establish a fair and repeatable comparison."
+          },
+          {
+            "id": "SWP-168-Q07",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 2,
+            "teaching_point_id": "SWP-168-M2-T2",
+            "question": "What should happen if a site fails an essential safety check?",
+            "options": [
+              {
+                "text": "Correct the failure or exclude the site until it meets the condition",
+                "correct": true
+              },
+              {
+                "text": "Select it if it won the highest popularity score",
+                "correct": false
+              },
+              {
+                "text": "Record it as safe because the majority supports it",
+                "correct": false
+              },
+              {
+                "text": "Remove the safety record from the decision file",
+                "correct": false
+              }
+            ],
+            "rationale": "An essential condition must be met before a site is used."
+          },
+          {
+            "id": "SWP-168-Q08",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 2,
+            "teaching_point_id": "SWP-168-M2-T3",
+            "question": "What evidence would show an option transfers unpaid work to some processors?",
+            "options": [
+              {
+                "text": "The number of logos on the consultation document",
+                "correct": false
+              },
+              {
+                "text": "Time and workload accounts from people expected to operate or maintain the service",
+                "correct": true
+              },
+              {
+                "text": "A tally of noticeboard advertisements",
+                "correct": false
+              },
+              {
+                "text": "The room's estimated rental payment alone",
+                "correct": false
+              }
+            ],
+            "rationale": "Work distribution belongs in an equity and feasibility check."
+          },
+          {
+            "id": "SWP-168-Q09",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 2,
+            "teaching_point_id": "SWP-168-M2-T4",
+            "question": "Which response best respects dissent about a proposed opening time?",
+            "options": [
+              {
+                "text": "Record all dissenting people's names publicly",
+                "correct": false
+              },
+              {
+                "text": "Close feedback as soon as the majority votes",
+                "correct": false
+              },
+              {
+                "text": "Keep a safe entry of the concern, explain the decision and offer a review route",
+                "correct": true
+              },
+              {
+                "text": "Treat every invitation as an agreement to the result",
+                "correct": false
+              }
+            ],
+            "rationale": "Participants need a safe opportunity to challenge evidence and decisions."
+          },
+          {
+            "id": "SWP-168-Q10",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 2,
+            "teaching_point_id": "SWP-168-M2-T5",
+            "question": "What would make a trial of earlier opening hours defensible?",
+            "options": [
+              {
+                "text": "An open-ended commitment before staff agree",
+                "correct": false
+              },
+              {
+                "text": "A prediction used as a report of verified access",
+                "correct": false
+              },
+              {
+                "text": "A promise to change procurement eligibility",
+                "correct": false
+              },
+              {
+                "text": "A feasible authorisation, stated period, access measures, safeguards and agreed review",
+                "correct": true
+              }
+            ],
+            "rationale": "Bounded trials can test a real decision under verified conditions."
+          },
+          {
+            "id": "SWP-168-Q11",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 3,
+            "teaching_point_id": "SWP-168-M3-T1",
+            "question": "What remains in the three-month storage cash budget after NGN 250,000 is confirmed?",
+            "options": [
+              {
+                "text": "NGN 80,000",
+                "correct": true
+              },
+              {
+                "text": "NGN 60,000",
+                "correct": false
+              },
+              {
+                "text": "NGN 150,000",
+                "correct": false
+              },
+              {
+                "text": "NGN 330,000",
+                "correct": false
+              }
+            ],
+            "rationale": "Subtract verified cash from the cash requirement without counting venue-time as cash."
+          },
+          {
+            "id": "SWP-168-Q12",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 3,
+            "teaching_point_id": "SWP-168-M3-T2",
+            "question": "Which measure describes an output of the storage support plan?",
+            "options": [
+              {
+                "text": "The change in safely stored batches",
+                "correct": false
+              },
+              {
+                "text": "The number of scheduled support sessions actually delivered",
+                "correct": true
+              },
+              {
+                "text": "A lasting reduction in household livelihood vulnerability",
+                "correct": false
+              },
+              {
+                "text": "The verified share of batches no longer rejected",
+                "correct": false
+              }
+            ],
+            "rationale": "Outputs record services delivered. Changes in use or quality occur at the outcome stage."
+          },
+          {
+            "id": "SWP-168-Q13",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 3,
+            "teaching_point_id": "SWP-168-M3-T3",
+            "question": "What should the team add if it wants to check whether the facility serves home-based processors?",
+            "options": [
+              {
+                "text": "Only the total amount paid for the venue",
+                "correct": false
+              },
+              {
+                "text": "A list of processors' household addresses in the public report",
+                "correct": false
+              },
+              {
+                "text": "Time-specific aggregate use and protected feedback from eligible home-based processors",
+                "correct": true
+              },
+              {
+                "text": "The number of posters issued near the operator offices",
+                "correct": false
+              }
+            ],
+            "rationale": "A relevant subgroup and safe evidence improve the access check."
+          },
+          {
+            "id": "SWP-168-Q14",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 3,
+            "teaching_point_id": "SWP-168-M3-T4",
+            "question": "What should happen when the gap remains unresolved at the launch review?",
+            "options": [
+              {
+                "text": "Begin the full model before checking cash",
+                "correct": false
+              },
+              {
+                "text": "Omit required access support to match funding",
+                "correct": false
+              },
+              {
+                "text": "Count unapproved funding as available",
+                "correct": false
+              },
+              {
+                "text": "Obtain approval for an affordable scope that preserves safeguards or defer the trial",
+                "correct": true
+              }
+            ],
+            "rationale": "A plan needs real resources and authorised safeguards."
+          },
+          {
+            "id": "SWP-168-Q15",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 3,
+            "teaching_point_id": "SWP-168-M3-T5",
+            "question": "Which record shows what participants can expect after decisions?",
+            "options": [
+              {
+                "text": "A dated accessible update with reasons, resources, owner and next review",
+                "correct": true
+              },
+              {
+                "text": "A bare approval statement with no action or owner",
+                "correct": false
+              },
+              {
+                "text": "An unverified statement that losses have already stopped",
+                "correct": false
+              },
+              {
+                "text": "Only the funding request in a private folder",
+                "correct": false
+              }
+            ],
+            "rationale": "Reviewable decisions make responsibility and timing clear."
+          }
+        ]
+      }
+    },
+    {
+      "code": "SWP-169",
+      "title": "Local Supplier Participation and Enterprise Readiness",
+      "slug": "local-supplier-participation-and-enterprise-readiness",
+      "cover_title": "Local Supplier Participation\nand Enterprise Readiness",
+      "school_code": "SNC",
+      "school_name": "School of Social Work Nigerian Content and Community Development Planning",
+      "school_display": "Social Work Nigerian Content\nand Community Development\nPlanning",
+      "estimated_minutes": 180,
+      "audience": "Social work learners, community planners and livelihoods programme staff working near oil and gas value chains.",
+      "study_guidance": "Use fictional Oroko district records. Refer legal, procurement, employment, safety and trust decisions to the responsible authorised functions. Complete each practice exercise before reading the feedback.",
+      "practice_safety_note": "Use fictional Oroko district records. Refer legal, procurement, employment, safety and trust decisions to the responsible authorised functions.",
+      "outcome": "Assess realistic supplier readiness and design fair access support within verified tender requirements.",
+      "modules": [
+        {
+          "order": 1,
+          "title": "Read opportunities and map readiness",
+          "outcome": "Compare the requirements of a defined package with the documented capacity of local enterprises.",
+          "paragraphs": [
+            "Read the actual package before designing any supplier support. Identify the work, timing, quality controls, resources, evidence and procurement channels. A community can map enterprises by service capability and readiness, but the responsible buyer and compliance authority determine which criteria apply and how they are verified. Board equipment certificate guidance is relevant only for covered equipment. Check the current invitation, guidance and approvals before assuming a certificate is mandatory for a given business. [S191] [S193]",
+            "Oroko's transport cooperative is considering a package with trained staff, reliable vehicles and insurance evidence. Use a readiness table with requirements, verified evidence, missing items, effort to close gaps and a responsible adviser. Some gaps can be addressed through training or documented service records. Others may require capital, minimum work experience or a scope the enterprise cannot reasonably deliver. An ownership claim, rented resources and actual ability to carry out work are different assertions. Check valid arrangements through the owner and official procedure. [S192]",
+            "Trace the steps from opportunity awareness through submission, eligibility, evaluation, award and performance. Collect evidence separately at each step. A low submission rate may reflect language or internet barriers. A low verification rate can indicate documentation or capability gaps. Count firms with verified progress under consistent definitions and do not use a single successful contract to promise all businesses similar results. Studies of domestic oil service firms suggest evaluating local participation alongside the purchasing links and capabilities it supports. Their historic associations should prompt investigation of current local conditions. Ask whether the package supports the supplier's own service capacity or mainly transfers work to another contractor. [R155]"
+          ],
+          "example": "Fictional case: The cooperative can describe prior deliveries, but it has yet to verify insurance, technical capability and the timing of the tender.",
+          "activity": "Build four readiness entries. Give a responsible verifier, a feasible improvement and a condition that could rule out the opportunity.",
+          "feedback": "Verify the live package and the evidence. Offer support for addressable gaps without certifying eligibility or promising award.",
+          "sources": [
+            "R155",
+            "S191",
+            "S192",
+            "S193"
+          ]
+        },
+        {
+          "order": 2,
+          "title": "Protect fair access and genuine participation",
+          "outcome": "Design a supplier support process that protects consistent criteria and disclosure of conflicts.",
+          "paragraphs": [
+            "An enterprise support clinic can explain requirements, organise accessible practice and refer firms to qualified advisers. It has to distinguish common guidance from individual selection. Publish the same approved information, timetable and help routes to all eligible interested firms. Offer accessible formats and verify that enterprises without specialist staff or reliable connectivity can participate. Protect confidential commercial information and avoid passing one bidder's documents to another. [S191] [S192]",
+            "Oroko proposes a demonstration day for a small maintenance package. One organiser owns a firm intending to bid. Record the interest promptly and follow the responsible process for disclosure, independent evaluation and recusal where required. Information that materially affects competition should be released through official channels so it reaches prospective bidders consistently. Judge evidence against the stated requirements and keep decision logs. An applicant's business location or membership of a familiar group cannot replace capability evidence.",
+            "A proposed firm arrangement also needs scrutiny. A registered intermediary may add little to delivery if it can offer only another company's equipment, staff or references as its own. Verify real roles, capacity, contractual support and permitted evidence rather than filling a gap with a nominal partner or another firm's certificate. Check the package requirements and official certificate guidance for applicable limits. A community adviser should refer legally or technically disputed arrangements to responsible functions. [S193]",
+            "Build a review route so excluded firms can ask about process and correct information where allowed. Report how many learned about the offer, submitted evidence or reached each legitimate milestone separately. A literature review of local content policies highlights the wider goal of productive capabilities and linkages. Apply that insight to skill transfer and delivery quality rather than confusing registration with genuine participation. [R156]"
+          ],
+          "example": "Fictional case: A supplier clinic organiser owns a bidder, and another enterprise offers a certificate issued to a different company.",
+          "activity": "Write a conflict and evidence response. Explain how to share approved information fairly and how to raise process concerns.",
+          "feedback": "Use the official criteria and equivalent authorised evidence, protect commercial information, and refer conflict and certificate decisions.",
+          "sources": [
+            "R156",
+            "S191",
+            "S192",
+            "S193"
+          ]
+        },
+        {
+          "order": 3,
+          "title": "Assess delivery, payment and enterprise resilience",
+          "outcome": "Compare supplier options using capacity, working capital, contract performance and real domestic linkages.",
+          "paragraphs": [
+            "Supplier readiness continues after an award. Read service standards, acceptance checks, delivery timetable, relevant insurance, payment terms and responsibilities for corrections. Compare the firm's cash need with available funds at each point. A promised invoice payment may occur after substantial expenses. Helping an enterprise understand the timing can prevent an opportunity from transferring unaffordable risk. Verify required assurances with a qualified adviser and avoid misrepresenting expected receipts as available cash.",
+            "Oroko's classroom cash forecast shows NGN 350,000 due before expected invoice payment. An authorised advance of NGN 150,000 and usable cash of NGN 90,000 leave an NGN 110,000 gap. A pending grant application has no authorised award and cannot close the gap. Ask how dates, rejected work or delayed payment would affect the forecast. Consider a lawfully smaller scope or an authorised financing option and examine the consequences for staffing, quality and safety.",
+            "Keep separate delivery indicators for verification, accepted service, payment and domestic inputs. A local subcontract may contribute productive value if the supplier genuinely performs a documented activity. Registration, local spending and payments are different measures. Do not add a prime contract value to a subcontract value as if wholly independent when that subcontract value is already included. Trace costs to a defined scope and choose the accountable record owner. [S191] [S198]",
+            "Ask what remains after the contract ends. A recognised skill, tested process, new domestic supplier arrangement or maintained equipment can strengthen future capability. Collect evidence of delivery and the contribution's scope before claiming broader value. Nigerian firm research and the wider literature caution that linkages and jobs are questions for evidence, and they may vary by industry and supplier conditions. [R155] [R156]"
+          ],
+          "example": "Fictional case: Pre-payment costs total NGN 350,000. The enterprise has NGN 150,000 from an approved advance and NGN 90,000 in usable cash.",
+          "activity": "Calculate the cash exposure. Recommend one safe action and identify records for delivery acceptance and genuine supplier contribution.",
+          "feedback": "Report NGN 110,000 unfunded. Review timing and rules before taking on new obligations. Verify delivery and avoid double counting.",
+          "sources": [
+            "R155",
+            "R156",
+            "S191",
+            "S198"
+          ]
+        }
+      ],
+      "assessment": {
+        "status": "draft_for_review",
+        "assessment_id": null,
+        "version": "0.1.0",
+        "course_code": "SWP-169",
+        "course_slug": "local-supplier-participation-and-enterprise-readiness",
+        "title": "Local Supplier Participation and Enterprise Readiness",
+        "proposed_pass_percent": 70,
+        "minimum_correct": 11,
+        "source_hash_encoding": "canonical-json-sorted-keys-utf8",
+        "authoring_source_sha256": "097245458cd00c2c3104793d11e0fecea481afce76941f0daa13a6b2aa19835c",
+        "catalogue_sha256": "9a8b841e5a2e1921d3368b3e44f74869f66ed52a22611ca330fdc0ee12c7e6f2",
+        "modules": [
+          {
+            "order": 1,
+            "title": "Read opportunities and map readiness",
+            "outcome": "Compare the requirements of a defined package with the documented capacity of local enterprises.",
+            "teaching_points": [
+              {
+                "id": "SWP-169-M1-T1",
+                "text": "Start with a defined package."
+              },
+              {
+                "id": "SWP-169-M1-T2",
+                "text": "Verify the status of a certificate."
+              },
+              {
+                "id": "SWP-169-M1-T3",
+                "text": "Identify an addressable gap."
+              },
+              {
+                "id": "SWP-169-M1-T4",
+                "text": "Distinguish readiness stages."
+              },
+              {
+                "id": "SWP-169-M1-T5",
+                "text": "Use firm evidence carefully."
+              }
+            ]
+          },
+          {
+            "order": 2,
+            "title": "Protect fair access and genuine participation",
+            "outcome": "Design a supplier support process that protects consistent criteria and disclosure of conflicts.",
+            "teaching_points": [
+              {
+                "id": "SWP-169-M2-T1",
+                "text": "Protect information symmetry."
+              },
+              {
+                "id": "SWP-169-M2-T2",
+                "text": "Manage a conflict."
+              },
+              {
+                "id": "SWP-169-M2-T3",
+                "text": "Check delivery capacity."
+              },
+              {
+                "id": "SWP-169-M2-T4",
+                "text": "Check equipment proof."
+              },
+              {
+                "id": "SWP-169-M2-T5",
+                "text": "Respond to a process complaint."
+              }
+            ]
+          },
+          {
+            "order": 3,
+            "title": "Assess delivery, payment and enterprise resilience",
+            "outcome": "Compare supplier options using capacity, working capital, contract performance and real domestic linkages.",
+            "teaching_points": [
+              {
+                "id": "SWP-169-M3-T1",
+                "text": "Compute pre-payment exposure."
+              },
+              {
+                "id": "SWP-169-M3-T2",
+                "text": "Handle uncertain funding."
+              },
+              {
+                "id": "SWP-169-M3-T3",
+                "text": "Check acceptance evidence."
+              },
+              {
+                "id": "SWP-169-M3-T4",
+                "text": "Avoid double counting."
+              },
+              {
+                "id": "SWP-169-M3-T5",
+                "text": "Report capability beyond award."
+              }
+            ]
+          }
+        ],
+        "questions": [
+          {
+            "id": "SWP-169-Q01",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 1,
+            "teaching_point_id": "SWP-169-M1-T1",
+            "question": "What should a facilitator read before designing a readiness session?",
+            "options": [
+              {
+                "text": "Only a list of businesses from an older community programme",
+                "correct": false
+              },
+              {
+                "text": "An equipment guide unrelated to the service",
+                "correct": false
+              },
+              {
+                "text": "The current invitation, work scope, eligibility, evidence requirements and deadline",
+                "correct": true
+              },
+              {
+                "text": "A meeting notice without the package terms",
+                "correct": false
+              }
+            ],
+            "rationale": "Readiness depends on the actual work and rules."
+          },
+          {
+            "id": "SWP-169-Q02",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 1,
+            "teaching_point_id": "SWP-169-M1-T2",
+            "question": "When should equipment certificate guidance be treated as relevant to a supplier?",
+            "options": [
+              {
+                "text": "Whenever any enterprise hopes to work near an oil field",
+                "correct": false
+              },
+              {
+                "text": "Whenever an operator holds a community meeting",
+                "correct": false
+              },
+              {
+                "text": "Whenever a worker has completed a general training course",
+                "correct": false
+              },
+              {
+                "text": "When the covered equipment and applicable package requirements are verified",
+                "correct": true
+              }
+            ],
+            "rationale": "The equipment evidence must fit the package and current guidance."
+          },
+          {
+            "id": "SWP-169-Q03",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 1,
+            "teaching_point_id": "SWP-169-M1-T3",
+            "question": "Which readiness gap could reasonably be the focus of a short clinic?",
+            "options": [
+              {
+                "text": "The enterprise can perform the work but needs help assembling permitted evidence of past jobs",
+                "correct": true
+              },
+              {
+                "text": "The enterprise lacks an essential operating capacity and cannot acquire it in time",
+                "correct": false
+              },
+              {
+                "text": "The deadline already passed and no extension is authorised",
+                "correct": false
+              },
+              {
+                "text": "The enterprise wants to transfer another firm's certificate",
+                "correct": false
+              }
+            ],
+            "rationale": "Support can improve documentation while respecting non-negotiable requirements."
+          },
+          {
+            "id": "SWP-169-Q04",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 1,
+            "teaching_point_id": "SWP-169-M1-T4",
+            "question": "Which observation belongs to the verified eligibility stage?",
+            "options": [
+              {
+                "text": "The firm first hears about the notice",
+                "correct": false
+              },
+              {
+                "text": "The authorised tender process confirms the firm's submitted evidence meets stated entry criteria",
+                "correct": true
+              },
+              {
+                "text": "The cooperative attends an orientation session",
+                "correct": false
+              },
+              {
+                "text": "The firm completes a future contract",
+                "correct": false
+              }
+            ],
+            "rationale": "Eligibility lies between submission and later selection or delivery."
+          },
+          {
+            "id": "SWP-169-Q05",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 1,
+            "teaching_point_id": "SWP-169-M1-T5",
+            "question": "What can the Nigerian firm study inform in a community readiness review?",
+            "options": [
+              {
+                "text": "An exact forecast of awards for new applicants",
+                "correct": false
+              },
+              {
+                "text": "Automatic certification of every cooperative member",
+                "correct": false
+              },
+              {
+                "text": "Questions about capability and domestic supply links that should be checked locally",
+                "correct": true
+              },
+              {
+                "text": "A guarantee that one orientation leads to employment",
+                "correct": false
+              }
+            ],
+            "rationale": "Observed associations guide questions without guaranteeing individual outcomes."
+          },
+          {
+            "id": "SWP-169-Q06",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 2,
+            "teaching_point_id": "SWP-169-M2-T1",
+            "question": "How should a decision that changes the tender clarification be communicated?",
+            "options": [
+              {
+                "text": "Share the clarification privately with the organiser's firm",
+                "correct": false
+              },
+              {
+                "text": "Wait until one applicant submits and then issue different requirements",
+                "correct": false
+              },
+              {
+                "text": "Use it only in a community meeting with no official record",
+                "correct": false
+              },
+              {
+                "text": "Use the authorised channel to make the same material clarification available to affected bidders",
+                "correct": true
+              }
+            ],
+            "rationale": "Consistent access to material information supports a fair process."
+          },
+          {
+            "id": "SWP-169-Q07",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 2,
+            "teaching_point_id": "SWP-169-M2-T2",
+            "question": "What should happen when the clinic organiser owns a prospective bidder?",
+            "options": [
+              {
+                "text": "Disclose the interest and follow the approved independent decision or recusal process",
+                "correct": true
+              },
+              {
+                "text": "Let the organiser score their own firm's submission",
+                "correct": false
+              },
+              {
+                "text": "Keep the interest private until after award",
+                "correct": false
+              },
+              {
+                "text": "Give the organiser the competitors' records to avoid ambiguity",
+                "correct": false
+              }
+            ],
+            "rationale": "Conflicts need formal handling and decision independence."
+          },
+          {
+            "id": "SWP-169-Q08",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 2,
+            "teaching_point_id": "SWP-169-M2-T3",
+            "question": "Which evidence best tests whether a bidder will perform the covered work?",
+            "options": [
+              {
+                "text": "An assertion that the firm knows a well-known company",
+                "correct": false
+              },
+              {
+                "text": "Verified roles, resources and authorised supporting evidence for actual delivery",
+                "correct": true
+              },
+              {
+                "text": "A name on the outside of a brochure",
+                "correct": false
+              },
+              {
+                "text": "A form signed by the bidder without relevant documentation",
+                "correct": false
+              }
+            ],
+            "rationale": "Evidence needs to substantiate the work and the firm's contribution."
+          },
+          {
+            "id": "SWP-169-Q09",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 2,
+            "teaching_point_id": "SWP-169-M2-T4",
+            "question": "What should staff do when a bidder presents a certificate issued to another company as its own?",
+            "options": [
+              {
+                "text": "Approve the certificate because the contractor operates nearby",
+                "correct": false
+              },
+              {
+                "text": "Change the issuer's name on the document",
+                "correct": false
+              },
+              {
+                "text": "Refer the issue to the authorised process and check genuine, permitted evidence",
+                "correct": true
+              },
+              {
+                "text": "Ignore the difference because the deadline is close",
+                "correct": false
+              }
+            ],
+            "rationale": "Certificate identity and applicable rules require verification."
+          },
+          {
+            "id": "SWP-169-Q10",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 2,
+            "teaching_point_id": "SWP-169-M2-T5",
+            "question": "What makes a clarification route useful to a supplier?",
+            "options": [
+              {
+                "text": "A public accusation with bidder details",
+                "correct": false
+              },
+              {
+                "text": "Only an informal verbal discussion after award",
+                "correct": false
+              },
+              {
+                "text": "Promise an award to anyone who contests a decision",
+                "correct": false
+              },
+              {
+                "text": "A known recipient, response timeframe, confidentiality and scope for correcting records where permitted",
+                "correct": true
+              }
+            ],
+            "rationale": "Process feedback should be accessible and remain within official authority."
+          },
+          {
+            "id": "SWP-169-Q11",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 3,
+            "teaching_point_id": "SWP-169-M3-T1",
+            "question": "How much remains to cover before invoice payment under the given forecast?",
+            "options": [
+              {
+                "text": "NGN 110,000",
+                "correct": true
+              },
+              {
+                "text": "NGN 200,000",
+                "correct": false
+              },
+              {
+                "text": "NGN 90,000",
+                "correct": false
+              },
+              {
+                "text": "NGN 260,000",
+                "correct": false
+              }
+            ],
+            "rationale": "Subtract authorised advance and available cash from pre-payment costs."
+          },
+          {
+            "id": "SWP-169-Q12",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 3,
+            "teaching_point_id": "SWP-169-M3-T2",
+            "question": "Which description fits a grant application with no approved award?",
+            "options": [
+              {
+                "text": "A verified payment even before a decision",
+                "correct": false
+              },
+              {
+                "text": "A contingent possibility recorded outside confirmed cash",
+                "correct": true
+              },
+              {
+                "text": "A reduction in the cost of insurance",
+                "correct": false
+              },
+              {
+                "text": "An accepted delivery under the tender",
+                "correct": false
+              }
+            ],
+            "rationale": "Conditional resources cannot support a verified funding commitment."
+          },
+          {
+            "id": "SWP-169-Q13",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 3,
+            "teaching_point_id": "SWP-169-M3-T3",
+            "question": "Which record most directly substantiates accepted work?",
+            "options": [
+              {
+                "text": "The firm's registration at a supplier clinic",
+                "correct": false
+              },
+              {
+                "text": "An invoice date without delivery confirmation",
+                "correct": false
+              },
+              {
+                "text": "Dated service acceptance evidence for the correct package and scope",
+                "correct": true
+              },
+              {
+                "text": "Expected output in a draft proposal",
+                "correct": false
+              }
+            ],
+            "rationale": "Accepted work requires evidence from the responsible contract process."
+          },
+          {
+            "id": "SWP-169-Q14",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 3,
+            "teaching_point_id": "SWP-169-M3-T4",
+            "question": "What is the correct treatment of a subcontract amount already included in the prime contract total?",
+            "options": [
+              {
+                "text": "Add both totals as wholly separate spending",
+                "correct": false
+              },
+              {
+                "text": "Remove all subsidiary detail without a reporting note",
+                "correct": false
+              },
+              {
+                "text": "Record the total as paid before checking invoices",
+                "correct": false
+              },
+              {
+                "text": "Report it as a component or use a deduplicated aggregate",
+                "correct": true
+              }
+            ],
+            "rationale": "A component cannot be counted twice in the same total."
+          },
+          {
+            "id": "SWP-169-Q15",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 3,
+            "teaching_point_id": "SWP-169-M3-T5",
+            "question": "What could support a durable capability claim after completion?",
+            "options": [
+              {
+                "text": "Verified skill, quality or process evidence that the enterprise can use again",
+                "correct": true
+              },
+              {
+                "text": "The number of awards mentioned in a promotional caption",
+                "correct": false
+              },
+              {
+                "text": "A planned staff training date without evidence of attendance or assessment",
+                "correct": false
+              },
+              {
+                "text": "A general statement about the programme's ambitions",
+                "correct": false
+              }
+            ],
+            "rationale": "Durable capability should be observable beyond a single award."
+          }
+        ]
+      }
+    },
+    {
+      "code": "SWP-170",
+      "title": "Inclusive Skills Employment and Community Linkages",
+      "slug": "inclusive-skills-employment-and-community-linkages",
+      "cover_title": "Inclusive Skills,\nEmployment and\nCommunity Linkages",
+      "school_code": "SNC",
+      "school_name": "School of Social Work Nigerian Content and Community Development Planning",
+      "school_display": "Social Work Nigerian Content\nand Community Development\nPlanning",
+      "estimated_minutes": 180,
+      "audience": "Social work learners, community planners and livelihoods programme staff working near oil and gas value chains.",
+      "study_guidance": "Use fictional Oroko district records. Refer legal, procurement, employment, safety and trust decisions to the responsible authorised functions. Complete each practice exercise before reading the feedback.",
+      "practice_safety_note": "Use fictional Oroko district records. Refer legal, procurement, employment, safety and trust decisions to the responsible authorised functions.",
+      "outcome": "Design an inclusive skills-to-work pathway grounded in verified demand, safe learning and measured placement outcomes.",
+      "modules": [
+        {
+          "order": 1,
+          "title": "Match skill development to verified demand",
+          "outcome": "Build a pathway that links occupational demand, competencies, training and supported transitions.",
+          "paragraphs": [
+            "A skills programme begins with realistic demand and clearly described work. Ask employers what tasks are needed, at what level and timeframe, and how they will verify capacity. Check current workplace requirements with the appropriate institution. Identify the training provider and its scope, the available supervised learning settings and the evidence that a learner can perform the task. Programme intake cannot by itself establish whether work is available or suitable. The Board's capacity development function is a starting point for knowing where to check applicable project-linked arrangements. [S191] [S194]",
+            "Oroko considers a course in safe logistics administration. Two companies can describe planned opportunities, but only one confirms supervised placements for a defined period. Record projected demand separately from confirmed opportunities. A pathway may include outreach, readiness support, learning, assessed competence, supervised experience, applications, job start and retention. Ask for service and employer evidence at each stage and explain the uncertainty honestly to applicants.",
+            "Identify a responsible employer, training provider and community support role. Specify who provides instruction, accommodations, communication and complaints handling, and who makes recruitment decisions. ILO Recommendation 208 provides a benchmark for structured, compensated apprenticeship and protections under a valid agreement. Verify local application and distinguish an apprenticeship from a short observation visit. Nigerian firm research suggests investigating supply linkages and participation when considering employment outcomes. A programme should measure local commitments and results directly, including fit, safety and who remains excluded. At the first review, compare training tasks with what supervisors actually assign and correct any mismatch before the next intake. [S196] [R155]"
+          ],
+          "example": "Fictional case: One of two employers confirms ten supervised placements. Both express interest in recruiting later.",
+          "activity": "Draw a skills-to-work pathway with confirmed places, possible vacancies, evidence of competence and two support roles.",
+          "feedback": "List ten verified places within their scope. Record potential vacancies separately and avoid guaranteeing employment.",
+          "sources": [
+            "R155",
+            "S191",
+            "S194",
+            "S196"
+          ]
+        },
+        {
+          "order": 2,
+          "title": "Design fair access and safe placements",
+          "outcome": "Review recruitment, reasonable accommodation and workplace protections for a fictional cohort.",
+          "paragraphs": [
+            "Map how applicants learn about training, apply, complete selection, participate and raise concerns. Publish verified criteria in accessible formats and separate outreach support from scoring. Check how device access, care responsibilities, transport, language and disability affect each step. Offer alternatives and work with the responsible provider to make relevant accommodations. Collect only necessary information under the applicable procedure and explain how decisions may be reviewed. [S194] [S196]",
+            "A fictional employer offers Oroko evening training while the ordinary transport route stops before sessions end. Residents need verified options for return travel and safe reporting of harassment or unsuitable duties. Ask the employer about supervision, agreed task boundaries, contract terms or compensation where applicable, emergency contacts and accessible reporting. If conditions cannot be verified, escalate to the responsible role and keep a safer authorised route available. A training announcement cannot establish that a site meets workplace requirements.",
+            "Check how support affects fair access in practice. An alternative application channel may improve submission while selection remains inaccessible. Track the pathway by relevant groups and protect small cells. Ask candidates who decline a placement why they did so through a non-coercive channel, without requiring sensitive details. Document decisions about scope, contact and fallback. The Emohua study illustrates why livelihoods programmes need to understand context and barriers affecting households in extractive areas. It does not establish which accommodation works for Oroko. Use direct evidence and an agreed review date to test the proposed changes. If an accommodation is promised, check that it is available when and where trainees need it. [R157]"
+          ],
+          "example": "Fictional case: Evening placements were proposed before return travel and an independent safety contact were confirmed.",
+          "activity": "Prepare an access and placement checklist with approval owners and a safe interim decision.",
+          "feedback": "Verify practical travel, supervision, worker protections and reporting. Preserve alternatives while required conditions are unresolved.",
+          "sources": [
+            "R157",
+            "S194",
+            "S196"
+          ]
+        },
+        {
+          "order": 3,
+          "title": "Measure transitions and sustained employment",
+          "outcome": "Use cohort records to distinguish training outputs, work starts and retention.",
+          "paragraphs": [
+            "Agree definitions for enrolment, completion, competence, placement, start and retention before data collection. Completion may require attendance and work evidence. Demonstrated competence needs valid assessment. A placement start needs evidence from an authorised source, and retention is measured at a defined interval using the appropriate denominator. Apprenticeship guidance helps distinguish structured learning from ordinary recruitment. Apply a verified method, local requirements and privacy protections. [S196]",
+            "Oroko enrolls 60 learners and 48 complete training. Thirty learners start confirmed placements and 21 are verified in their placement at day 90. Completions are 80 percent of those enrolled and starts are 50 percent. Retention is 70 percent of confirmed starters if the day-90 window is complete for all 30 and every outcome is resolved. These measures answer different questions. If people are unreachable, list them separately and explain how missing outcomes affect the reported retention.",
+            "Compare participation, progression and outcomes across groups to locate where support is needed. An increase in completion does not establish a change in work starts. Verify acceptances and work records without requiring unrelated sensitive documents. Ask whether staffing, transport, unsafe conditions or insufficient demand are influencing outcomes. Protect consent and confidentiality where applicable and assign a responsible contact for corrections.",
+            "Report what the programme can verify and where a direct comparison is needed to support a causal claim. The firm study associates domestic linkages and participation with job creation mechanisms, and the wider research emphasises sustained capabilities. Neither establishes who in an Oroko cohort started or retained work. Verify those facts through authorised employer records and protected participant accounts and report fair access alongside overall progression. [R155] [R156]"
+          ],
+          "example": "Fictional case: Of 60 enrolled learners, 48 complete, 30 start confirmed placements and 21 are verified at day 90.",
+          "activity": "Compute completion, start and retention rates with denominators. Add a check for missing outcomes or uneven access.",
+          "feedback": "Report 80 percent, 50 percent and 70 percent for the stated denominators and follow-up conditions. Verify and bound missing outcomes.",
+          "sources": [
+            "R155",
+            "R156",
+            "S196"
+          ]
+        }
+      ],
+      "assessment": {
+        "status": "draft_for_review",
+        "assessment_id": null,
+        "version": "0.1.0",
+        "course_code": "SWP-170",
+        "course_slug": "inclusive-skills-employment-and-community-linkages",
+        "title": "Inclusive Skills Employment and Community Linkages",
+        "proposed_pass_percent": 70,
+        "minimum_correct": 11,
+        "source_hash_encoding": "canonical-json-sorted-keys-utf8",
+        "authoring_source_sha256": "17ea5de51106a9279109edb0eda04bf0aa57600903f017de37ad09d8ef0106e8",
+        "catalogue_sha256": "8763e519c4dbb5c4eb3979d7974787d786c359a5556f32ed6fd97e83ffb04de2",
+        "modules": [
+          {
+            "order": 1,
+            "title": "Match skill development to verified demand",
+            "outcome": "Build a pathway that links occupational demand, competencies, training and supported transitions.",
+            "teaching_points": [
+              {
+                "id": "SWP-170-M1-T1",
+                "text": "Start from a skill requirement."
+              },
+              {
+                "id": "SWP-170-M1-T2",
+                "text": "Represent a confirmed placement accurately."
+              },
+              {
+                "id": "SWP-170-M1-T3",
+                "text": "Distinguish occupational learning from observation."
+              },
+              {
+                "id": "SWP-170-M1-T4",
+                "text": "Identify evidence of competence."
+              },
+              {
+                "id": "SWP-170-M1-T5",
+                "text": "Allocate a recruitment decision."
+              }
+            ]
+          },
+          {
+            "order": 2,
+            "title": "Design fair access and safe placements",
+            "outcome": "Review recruitment, reasonable accommodation and workplace protections for a fictional cohort.",
+            "teaching_points": [
+              {
+                "id": "SWP-170-M2-T1",
+                "text": "Offer an accessible recruitment channel."
+              },
+              {
+                "id": "SWP-170-M2-T2",
+                "text": "Protect selection integrity."
+              },
+              {
+                "id": "SWP-170-M2-T3",
+                "text": "Verify safe placement conditions."
+              },
+              {
+                "id": "SWP-170-M2-T4",
+                "text": "Protect protected feedback."
+              },
+              {
+                "id": "SWP-170-M2-T5",
+                "text": "Use contextual research appropriately."
+              }
+            ]
+          },
+          {
+            "order": 3,
+            "title": "Measure transitions and sustained employment",
+            "outcome": "Use cohort records to distinguish training outputs, work starts and retention.",
+            "teaching_points": [
+              {
+                "id": "SWP-170-M3-T1",
+                "text": "Calculate training completion."
+              },
+              {
+                "id": "SWP-170-M3-T2",
+                "text": "Calculate verified starts."
+              },
+              {
+                "id": "SWP-170-M3-T3",
+                "text": "Choose a retention denominator."
+              },
+              {
+                "id": "SWP-170-M3-T4",
+                "text": "Handle incomplete follow-up."
+              },
+              {
+                "id": "SWP-170-M3-T5",
+                "text": "Report a causal limit."
+              }
+            ]
+          }
+        ],
+        "questions": [
+          {
+            "id": "SWP-170-Q01",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 1,
+            "teaching_point_id": "SWP-170-M1-T1",
+            "question": "Which employer information helps a provider design relevant instruction?",
+            "options": [
+              {
+                "text": "The name of a trade association alone",
+                "correct": false
+              },
+              {
+                "text": "A list of course titles without expected workplace tasks",
+                "correct": false
+              },
+              {
+                "text": "Defined tasks, competency level, timetable and how performance will be verified",
+                "correct": true
+              },
+              {
+                "text": "The amount spent on a launch event",
+                "correct": false
+              }
+            ],
+            "rationale": "Instruction should prepare people to perform defined tasks and demonstrate their ability."
+          },
+          {
+            "id": "SWP-170-Q02",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 1,
+            "teaching_point_id": "SWP-170-M1-T2",
+            "question": "How many placements can be counted when only one employer confirms ten places?",
+            "options": [
+              {
+                "text": "Twenty because two employers expressed interest",
+                "correct": false
+              },
+              {
+                "text": "Every anticipated vacancy in the programme brochure",
+                "correct": false
+              },
+              {
+                "text": "Zero because employment is not guaranteed",
+                "correct": false
+              },
+              {
+                "text": "Ten within the documented scope and period",
+                "correct": true
+              }
+            ],
+            "rationale": "Verified placement commitments can be counted distinctly from projected future opportunities."
+          },
+          {
+            "id": "SWP-170-Q03",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 1,
+            "teaching_point_id": "SWP-170-M1-T3",
+            "question": "What feature helps identify a quality apprenticeship under the ILO benchmark?",
+            "options": [
+              {
+                "text": "Structured workplace and off-job learning with an agreement, protections and compensation",
+                "correct": true
+              },
+              {
+                "text": "A one-day tour described as guaranteed work",
+                "correct": false
+              },
+              {
+                "text": "An unsupported promise of a future vacancy after training",
+                "correct": false
+              },
+              {
+                "text": "Any unpaid attendance at a worksite",
+                "correct": false
+              }
+            ],
+            "rationale": "An apprenticeship is a structured and protected pathway rather than any contact with a workplace."
+          },
+          {
+            "id": "SWP-170-Q04",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 1,
+            "teaching_point_id": "SWP-170-M1-T4",
+            "question": "What can demonstrate ability after the classroom component?",
+            "options": [
+              {
+                "text": "A certificate only recording attendance",
+                "correct": false
+              },
+              {
+                "text": "A supervised assessment against relevant occupational criteria",
+                "correct": true
+              },
+              {
+                "text": "The number of leaflets given to applicants",
+                "correct": false
+              },
+              {
+                "text": "A forecast of jobs without a work sample",
+                "correct": false
+              }
+            ],
+            "rationale": "Task performance assessed with clear criteria supports a competence claim."
+          },
+          {
+            "id": "SWP-170-Q05",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 1,
+            "teaching_point_id": "SWP-170-M1-T5",
+            "question": "Who determines whether a candidate is hired?",
+            "options": [
+              {
+                "text": "The outreach facilitator who first contacted the candidate",
+                "correct": false
+              },
+              {
+                "text": "The person calculating enrolment totals",
+                "correct": false
+              },
+              {
+                "text": "The appropriately authorised employer function following applicable rules",
+                "correct": true
+              },
+              {
+                "text": "The supplier who provided classroom materials",
+                "correct": false
+              }
+            ],
+            "rationale": "Recruitment authority remains with the appropriate employer decision process."
+          },
+          {
+            "id": "SWP-170-Q06",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 2,
+            "teaching_point_id": "SWP-170-M2-T1",
+            "question": "Which change helps applicants who lack internet access?",
+            "options": [
+              {
+                "text": "Providing a second website that requires the same unsupported device",
+                "correct": false
+              },
+              {
+                "text": "Sharing the online link only through an exclusive group",
+                "correct": false
+              },
+              {
+                "text": "Removing eligibility information to shorten the announcement",
+                "correct": false
+              },
+              {
+                "text": "An authorised equivalent assisted or in-person application option",
+                "correct": true
+              }
+            ],
+            "rationale": "An equivalent route helps remove a practical barrier without changing criteria."
+          },
+          {
+            "id": "SWP-170-Q07",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 2,
+            "teaching_point_id": "SWP-170-M2-T2",
+            "question": "How should the staff member assisting an applicant treat the final selection process?",
+            "options": [
+              {
+                "text": "Keep assistance separate from scoring and refer the decision to the authorised selection function",
+                "correct": true
+              },
+              {
+                "text": "Award the applicant extra points that were never published",
+                "correct": false
+              },
+              {
+                "text": "Promise a place before the employer checks capacity",
+                "correct": false
+              },
+              {
+                "text": "Share the applicant's documents with other candidates",
+                "correct": false
+              }
+            ],
+            "rationale": "Support should improve access without conferring special selection authority."
+          },
+          {
+            "id": "SWP-170-Q08",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 2,
+            "teaching_point_id": "SWP-170-M2-T3",
+            "question": "What practical issue needs checking before accepting the evening proposal?",
+            "options": [
+              {
+                "text": "The colour of the employer's sign",
+                "correct": false
+              },
+              {
+                "text": "Safe transport, agreed duties, supervision and a usable reporting route",
+                "correct": true
+              },
+              {
+                "text": "Whether the course is promoted at a large event",
+                "correct": false
+              },
+              {
+                "text": "The number of years the company has advertised online",
+                "correct": false
+              }
+            ],
+            "rationale": "A placement needs safeguards that learners can use under actual conditions."
+          },
+          {
+            "id": "SWP-170-Q09",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 2,
+            "teaching_point_id": "SWP-170-M2-T4",
+            "question": "Which approach helps candidates explain why they declined without undue pressure?",
+            "options": [
+              {
+                "text": "Requiring a public explanation before any future application",
+                "correct": false
+              },
+              {
+                "text": "Asking supervisors to publish candidates' reports",
+                "correct": false
+              },
+              {
+                "text": "A voluntary independent feedback route with minimal required information",
+                "correct": true
+              },
+              {
+                "text": "Demanding to see private family records",
+                "correct": false
+              }
+            ],
+            "rationale": "Safe voluntary feedback can reveal barriers without deterring access."
+          },
+          {
+            "id": "SWP-170-Q10",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 2,
+            "teaching_point_id": "SWP-170-M2-T5",
+            "question": "How can the Emohua study help a placement designer?",
+            "options": [
+              {
+                "text": "Identify an exact local attendance rate in Oroko",
+                "correct": false
+              },
+              {
+                "text": "Act as the employer's safety approval",
+                "correct": false
+              },
+              {
+                "text": "Show that one transport plan works in every setting",
+                "correct": false
+              },
+              {
+                "text": "Prompt inquiry into local livelihood constraints, then verify the actual barriers and options",
+                "correct": true
+              }
+            ],
+            "rationale": "Context improves the questions while direct evidence guides the decision."
+          },
+          {
+            "id": "SWP-170-Q11",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 3,
+            "teaching_point_id": "SWP-170-M3-T1",
+            "question": "What is the completion share among 60 enrolled people when 48 finish?",
+            "options": [
+              {
+                "text": "80 percent",
+                "correct": true
+              },
+              {
+                "text": "48 percent",
+                "correct": false
+              },
+              {
+                "text": "62.5 percent",
+                "correct": false
+              },
+              {
+                "text": "125 percent",
+                "correct": false
+              }
+            ],
+            "rationale": "Divide completions by the defined number enrolled."
+          },
+          {
+            "id": "SWP-170-Q12",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 3,
+            "teaching_point_id": "SWP-170-M3-T2",
+            "question": "What share of the original cohort starts a verified placement?",
+            "options": [
+              {
+                "text": "62.5 percent",
+                "correct": false
+              },
+              {
+                "text": "50 percent",
+                "correct": true
+              },
+              {
+                "text": "70 percent",
+                "correct": false
+              },
+              {
+                "text": "80 percent",
+                "correct": false
+              }
+            ],
+            "rationale": "Thirty verified starts out of 60 enrolled produce 50 percent."
+          },
+          {
+            "id": "SWP-170-Q13",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 3,
+            "teaching_point_id": "SWP-170-M3-T3",
+            "question": "What is the stated day-90 retention among 30 resolved starters when 21 remain?",
+            "options": [
+              {
+                "text": "35 percent among all participants and therefore the stated retention",
+                "correct": false
+              },
+              {
+                "text": "48 percent among completers",
+                "correct": false
+              },
+              {
+                "text": "70 percent among starters",
+                "correct": true
+              },
+              {
+                "text": "90 percent among starters",
+                "correct": false
+              }
+            ],
+            "rationale": "The retention measure uses verified starters with the proper observation window."
+          },
+          {
+            "id": "SWP-170-Q14",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 3,
+            "teaching_point_id": "SWP-170-M3-T4",
+            "question": "How should the report treat learners whose day-90 outcome is unresolved?",
+            "options": [
+              {
+                "text": "Automatically record all as sustained placements",
+                "correct": false
+              },
+              {
+                "text": "Omit them without any note",
+                "correct": false
+              },
+              {
+                "text": "Replace their status with the training attendance record",
+                "correct": false
+              },
+              {
+                "text": "Report unresolved cases separately and qualify or bound the observed retention",
+                "correct": true
+              }
+            ],
+            "rationale": "Unknown status cannot be assumed to be a success or a failure."
+          },
+          {
+            "id": "SWP-170-Q15",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 3,
+            "teaching_point_id": "SWP-170-M3-T5",
+            "question": "Can the observed cohort rates prove that the training caused every start?",
+            "options": [
+              {
+                "text": "No. They describe outcomes and need a suitable comparison for causal attribution",
+                "correct": true
+              },
+              {
+                "text": "Yes, because a manual follow-up was used",
+                "correct": false
+              },
+              {
+                "text": "Yes, if the operator is part of a national initiative",
+                "correct": false
+              },
+              {
+                "text": "Yes, because all rates were converted to percentages",
+                "correct": false
+              }
+            ],
+            "rationale": "Accurate outcome measurement is distinct from attributing outcomes to one intervention."
+          }
+        ]
+      }
+    },
+    {
+      "code": "SWP-171",
+      "title": "Stakeholder Accountability and Content Monitoring",
+      "slug": "stakeholder-accountability-and-content-monitoring",
+      "cover_title": "Stakeholder Accountability\nand Content Monitoring",
+      "school_code": "SNC",
+      "school_name": "School of Social Work Nigerian Content and Community Development Planning",
+      "school_display": "Social Work Nigerian Content\nand Community Development\nPlanning",
+      "estimated_minutes": 180,
+      "audience": "Social work learners, community planners and livelihoods programme staff working near oil and gas value chains.",
+      "study_guidance": "Use fictional Oroko district records. Refer legal, procurement, employment, safety and trust decisions to the responsible authorised functions. Complete each practice exercise before reading the feedback.",
+      "practice_safety_note": "Use fictional Oroko district records. Refer legal, procurement, employment, safety and trust decisions to the responsible authorised functions.",
+      "outcome": "Measure and communicate access, performance and grievances with auditable evidence and responsible follow-up.",
+      "modules": [
+        {
+          "order": 1,
+          "title": "Choose definitions and verify delivery evidence",
+          "outcome": "Create an indicator register that distinguishes content requirements from local monitoring.",
+          "paragraphs": [
+            "A Nigerian content monitoring plan should begin with purpose and jurisdiction. An operator or contractor may have duties tied to applicable regulatory templates or an approved content plan. A community programme has its own questions about access, verified work and benefit distribution. Establish who files official information through which channel and which evidence can be reported publicly. Use NCDMB monitoring resources and current requirements to verify definitions and submission scope. Treat EITI disclosure practices as a useful benchmark for transparent presentation of sources and limitations. [S191] [S197] [S198]",
+            "For each measure write its purpose, numerator and denominator, population, period, unit, evidence source, owner and correction process. Oroko's sample training log contains 40 eligible participants, 30 completions and 18 verified starts within the specified window. The completion proportion is 75 percent of the enrolled eligible cohort and the start proportion is 45 percent of that cohort. The start proportion among completers is 60 percent if all 18 starts were completers. Report the denominator and classification beside each result.",
+            "Track supplier invitation, eligibility, award, acceptance and invoice payment separately. A locally registered vendor's presence in the register cannot establish value created or payments received. Check records against the appropriate procurement, employment or programme owner. Use similar reporting periods and record definition changes. Disaggregate where informative and protect small groups and commercial details under approved procedures. The Nigerian firm research highlights the distinction between participation and purchasing linkages. The figures for an Oroko project require separate verification from actual records. Assign someone to investigate missing evidence and issue a dated correction if any published value changes. [R155]"
+          ],
+          "example": "Fictional case: A dashboard describes 40 training enrolments and 18 verified starts as 40 jobs delivered.",
+          "activity": "Write separate definitions, calculate two appropriate rates and show what evidence can validate each value.",
+          "feedback": "Use the stated cohort and dates. Report enrolment, completion and start separately and protect records that identify people.",
+          "sources": [
+            "R155",
+            "S191",
+            "S197",
+            "S198"
+          ]
+        },
+        {
+          "order": 2,
+          "title": "Design an accessible grievance and response process",
+          "outcome": "Triage a concern, protect the complainant and verify an accountable response.",
+          "paragraphs": [
+            "A grievance process gives people a route to raise a decision, access, safety or conduct concern and receive a response. Explain who can use it, the steps and deadlines, confidentiality limits, the scope of the receiver and the route for review. Give people options beyond their immediate supervisor or local broker. Maintain safe ways to report without retaliation, especially where a complaint concerns a person with influence over work or funds. The IJSDS Emohua study gives relevant context for discussing accountability and trust in an extractive setting. [R157]",
+            "Classify the matter under the appropriate authority. A late invoice follows procurement and payment processes. An urgent safety or safeguarding concern needs prompt referral through approved routes with qualified responders. A claim about trust governance needs the appropriate statutory route. A community worker can record and accompany a referral without independently investigating a serious allegation or deciding a matter outside their mandate. Explain the minimum necessary information, receiving contact and time for follow-up. [S191] [S195]",
+            "In Oroko's workshop an apprentice reports exclusion from a group and fears retaliation. Ask about a safe method of contact and check urgency using the agreed procedure. Record observations separately from reported facts and keep access limited. Offer the independent reporting channel. Where possible give regular status updates, connect support and document who can decide on remedies. Verify resolution after referral through the responsible process.",
+            "Verify that the responsible role acted, the outcome was communicated safely and a further review route remains available where appropriate. Share aggregate patterns to improve access and prevent recurrent harm without exposing individuals. Monitor response times along with accessibility and distribution of complaints, because low numbers can reflect low confidence in reporting. [S197]"
+          ],
+          "example": "Fictional case: An apprentice reports exclusion and fears consequences if the usual supervisor receives the complaint.",
+          "activity": "Design a triage entry with urgent protection checks, the independent route, safe follow-up and closure evidence.",
+          "feedback": "Keep details proportionate. Assign a responsible role, confirm corrective action and preserve a protected review route.",
+          "sources": [
+            "R157",
+            "S191",
+            "S195",
+            "S197"
+          ]
+        },
+        {
+          "order": 3,
+          "title": "Publish balanced results and correct the record",
+          "outcome": "Produce a bounded public update with traceable data, gaps and corrective commitments.",
+          "paragraphs": [
+            "Accountability requires a reader to understand what happened, who was affected and what the programme will do next. Use a dated table showing verified output and outcome values, reference periods, denominators and data limitations. Describe scope accurately and avoid translating an incomplete local programme measure into a statutory content figure. If official disclosure applies, use the proper authority and reporting definitions. EITI and Board resources help learners compare transparency and reporting purposes. [S197] [S198]",
+            "Oroko has 35 firms attending an information session, 12 submitting qualifying evidence and 7 delivering accepted work. Two of those seven still await verified payment. Present each stage and do not call all 7 paid. The public update may state that five payments are verified if source records support it. Add what remains unknown and who will reconcile it. Check whether applicants who could not attend the session had an equivalent route and whether results are representative of all eligible firms.",
+            "When a source owner corrects the number, preserve the original report and issue a dated correction showing why the value changed and what it affects. Keep a change log that another reviewer can reproduce. Discuss the correction with affected groups in accessible formats. The practical responsibility to resolve an issue may rest with a buyer, a compliance reviewer, a training provider or another institution.",
+            "Separate a claim about counted activities from evidence of genuine capacity, stronger livelihoods or a lasting impact. Look for sustained supplier performance and verify work conditions where relevant. Research on local content policies highlights both economic linkages and the importance of broader effects. The programme should report adverse and uneven results alongside achievements, then identify proportionate corrective actions. [R155] [R156]"
+          ],
+          "example": "Fictional case: Seven enterprises delivered accepted work, but payment is verified for five. Outlying firms report access barriers.",
+          "activity": "Draft a public status paragraph that preserves each milestone, the access concern, a correction route and an owner.",
+          "feedback": "State the verified counts, scope and unresolved payments. Give an accessible, accountable follow-up for barriers and corrections.",
+          "sources": [
+            "R155",
+            "R156",
+            "S197",
+            "S198"
+          ]
+        }
+      ],
+      "assessment": {
+        "status": "draft_for_review",
+        "assessment_id": null,
+        "version": "0.1.0",
+        "course_code": "SWP-171",
+        "course_slug": "stakeholder-accountability-and-content-monitoring",
+        "title": "Stakeholder Accountability and Content Monitoring",
+        "proposed_pass_percent": 70,
+        "minimum_correct": 11,
+        "source_hash_encoding": "canonical-json-sorted-keys-utf8",
+        "authoring_source_sha256": "e315d5344d0c508f9fdda5d73bfd96946ef02a8f95e333721da3678836385b05",
+        "catalogue_sha256": "d212f7fb43350b41ec78c03efcf30503f76397b0639a6ccf1aded7897db978f0",
+        "modules": [
+          {
+            "order": 1,
+            "title": "Choose definitions and verify delivery evidence",
+            "outcome": "Create an indicator register that distinguishes content requirements from local monitoring.",
+            "teaching_points": [
+              {
+                "id": "SWP-171-M1-T1",
+                "text": "Choose the reporting route."
+              },
+              {
+                "id": "SWP-171-M1-T2",
+                "text": "Calculate cohort completion."
+              },
+              {
+                "id": "SWP-171-M1-T3",
+                "text": "Calculate starts among completers."
+              },
+              {
+                "id": "SWP-171-M1-T4",
+                "text": "Distinguish supplier metrics."
+              },
+              {
+                "id": "SWP-171-M1-T5",
+                "text": "Protect data in a public summary."
+              }
+            ]
+          },
+          {
+            "order": 2,
+            "title": "Design an accessible grievance and response process",
+            "outcome": "Triage a concern, protect the complainant and verify an accountable response.",
+            "teaching_points": [
+              {
+                "id": "SWP-171-M2-T1",
+                "text": "Select a safe contact route."
+              },
+              {
+                "id": "SWP-171-M2-T2",
+                "text": "Route urgent matters."
+              },
+              {
+                "id": "SWP-171-M2-T3",
+                "text": "Protect independence."
+              },
+              {
+                "id": "SWP-171-M2-T4",
+                "text": "Verify closure."
+              },
+              {
+                "id": "SWP-171-M2-T5",
+                "text": "Interpret low volumes."
+              }
+            ]
+          },
+          {
+            "order": 3,
+            "title": "Publish balanced results and correct the record",
+            "outcome": "Produce a bounded public update with traceable data, gaps and corrective commitments.",
+            "teaching_points": [
+              {
+                "id": "SWP-171-M3-T1",
+                "text": "Separate paid and accepted work."
+              },
+              {
+                "id": "SWP-171-M3-T2",
+                "text": "Bound a result."
+              },
+              {
+                "id": "SWP-171-M3-T3",
+                "text": "Respond to an evidence correction."
+              },
+              {
+                "id": "SWP-171-M3-T4",
+                "text": "Include adverse results."
+              },
+              {
+                "id": "SWP-171-M3-T5",
+                "text": "Verify a longer-term effect."
+              }
+            ]
+          }
+        ],
+        "questions": [
+          {
+            "id": "SWP-171-Q01",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 1,
+            "teaching_point_id": "SWP-171-M1-T1",
+            "question": "Which source role should verify a required official Nigerian content submission?",
+            "options": [
+              {
+                "text": "The project social media volunteer alone",
+                "correct": false
+              },
+              {
+                "text": "Any participant who can access the local chart",
+                "correct": false
+              },
+              {
+                "text": "The responsible filer and compliance function using current Board requirements",
+                "correct": true
+              },
+              {
+                "text": "A classroom team preparing practice notes",
+                "correct": false
+              }
+            ],
+            "rationale": "The source, filer and instrument must match the required submission."
+          },
+          {
+            "id": "SWP-171-Q02",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 1,
+            "teaching_point_id": "SWP-171-M1-T2",
+            "question": "What percentage of 40 enrolled eligible learners completed when 30 did so?",
+            "options": [
+              {
+                "text": "30 percent",
+                "correct": false
+              },
+              {
+                "text": "45 percent",
+                "correct": false
+              },
+              {
+                "text": "60 percent",
+                "correct": false
+              },
+              {
+                "text": "75 percent",
+                "correct": true
+              }
+            ],
+            "rationale": "Use 30 completions divided by the specified enrolment denominator."
+          },
+          {
+            "id": "SWP-171-Q03",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 1,
+            "teaching_point_id": "SWP-171-M1-T3",
+            "question": "What is the start proportion among 30 completers if all 18 starts came from that group?",
+            "options": [
+              {
+                "text": "60 percent",
+                "correct": true
+              },
+              {
+                "text": "45 percent",
+                "correct": false
+              },
+              {
+                "text": "18 percent",
+                "correct": false
+              },
+              {
+                "text": "75 percent",
+                "correct": false
+              }
+            ],
+            "rationale": "Use the documented subset and denominator."
+          },
+          {
+            "id": "SWP-171-Q04",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 1,
+            "teaching_point_id": "SWP-171-M1-T4",
+            "question": "Which evidence most directly supports an invoice-paid measure?",
+            "options": [
+              {
+                "text": "An accepted invitation to bid",
+                "correct": false
+              },
+              {
+                "text": "Verified dated payment records for identified invoices under the defined scope",
+                "correct": true
+              },
+              {
+                "text": "A winning offer with no delivery",
+                "correct": false
+              },
+              {
+                "text": "A supplier contact list showing headquarters",
+                "correct": false
+              }
+            ],
+            "rationale": "Payment is a separate event and needs its own evidence."
+          },
+          {
+            "id": "SWP-171-Q05",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 1,
+            "teaching_point_id": "SWP-171-M1-T5",
+            "question": "How should a subgroup be handled if a small count could reveal identities?",
+            "options": [
+              {
+                "text": "Publish case identifiers so readers can verify the result",
+                "correct": false
+              },
+              {
+                "text": "Include every sensitive detail to make the measure precise",
+                "correct": false
+              },
+              {
+                "text": "Apply approved disclosure rules and use safe aggregation or suppression",
+                "correct": true
+              },
+              {
+                "text": "Delete all internal evidence once the report is released",
+                "correct": false
+              }
+            ],
+            "rationale": "Maintain protected evidence and release only proportionate detail."
+          },
+          {
+            "id": "SWP-171-Q06",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 2,
+            "teaching_point_id": "SWP-171-M2-T1",
+            "question": "What should staff establish with the apprentice before sending a routine update?",
+            "options": [
+              {
+                "text": "A public group message with the full complaint",
+                "correct": false
+              },
+              {
+                "text": "An open meeting attended by the person named in the concern",
+                "correct": false
+              },
+              {
+                "text": "A notice pinned to the worksite gate",
+                "correct": false
+              },
+              {
+                "text": "A confidential and usable method that takes the retaliation concern into account",
+                "correct": true
+              }
+            ],
+            "rationale": "Safe contact should reflect the person's situation and applicable safeguards."
+          },
+          {
+            "id": "SWP-171-Q07",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 2,
+            "teaching_point_id": "SWP-171-M2-T2",
+            "question": "How should a possible imminent safety problem be handled?",
+            "options": [
+              {
+                "text": "Use the approved urgent reporting and qualified response procedures",
+                "correct": true
+              },
+              {
+                "text": "Wait for the regular supplier briefing",
+                "correct": false
+              },
+              {
+                "text": "Ask untrained learners to investigate it at the site",
+                "correct": false
+              },
+              {
+                "text": "Convert it into a routine quarterly dashboard comment",
+                "correct": false
+              }
+            ],
+            "rationale": "Urgency and type of concern determine the responsible channel."
+          },
+          {
+            "id": "SWP-171-Q08",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 2,
+            "teaching_point_id": "SWP-171-M2-T3",
+            "question": "Which grievance route fits a concern about the usual supervisor?",
+            "options": [
+              {
+                "text": "Only the named supervisor as the sole receiver",
+                "correct": false
+              },
+              {
+                "text": "The authorised alternative receiver who can act independently",
+                "correct": true
+              },
+              {
+                "text": "A prospective bidder acting as final investigator",
+                "correct": false
+              },
+              {
+                "text": "All members of an unrelated public forum",
+                "correct": false
+              }
+            ],
+            "rationale": "An independent route helps address conflicts and avoid retaliation."
+          },
+          {
+            "id": "SWP-171-Q09",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 2,
+            "teaching_point_id": "SWP-171-M2-T4",
+            "question": "What shows that a forwarded grievance was addressed?",
+            "options": [
+              {
+                "text": "The original message was copied to another inbox",
+                "correct": false
+              },
+              {
+                "text": "A log entry marks it referred and removes the follow-up date",
+                "correct": false
+              },
+              {
+                "text": "Dated evidence of the authorised response, appropriate communication and a route for review",
+                "correct": true
+              },
+              {
+                "text": "The complaint is no longer visible because its records were deleted",
+                "correct": false
+              }
+            ],
+            "rationale": "Follow-up should verify action and communicate a safe disposition."
+          },
+          {
+            "id": "SWP-171-Q10",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 2,
+            "teaching_point_id": "SWP-171-M2-T5",
+            "question": "Why might few complaints fail to show good access?",
+            "options": [
+              {
+                "text": "Low counts automatically mean staff are fully trained",
+                "correct": false
+              },
+              {
+                "text": "Every unresolved matter was necessarily solved",
+                "correct": false
+              },
+              {
+                "text": "No relationship exists between trust and reporting",
+                "correct": false
+              },
+              {
+                "text": "People may lack a safe and usable way to report problems",
+                "correct": true
+              }
+            ],
+            "rationale": "Reporting can be low when people face barriers or fear consequences."
+          },
+          {
+            "id": "SWP-171-Q11",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 3,
+            "teaching_point_id": "SWP-171-M3-T1",
+            "question": "How many suppliers can the update describe as verified paid?",
+            "options": [
+              {
+                "text": "Five",
+                "correct": true
+              },
+              {
+                "text": "Seven",
+                "correct": false
+              },
+              {
+                "text": "Twelve",
+                "correct": false
+              },
+              {
+                "text": "Thirty-five",
+                "correct": false
+              }
+            ],
+            "rationale": "Payment requires its own confirmation independently of service acceptance."
+          },
+          {
+            "id": "SWP-171-Q12",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 3,
+            "teaching_point_id": "SWP-171-M3-T2",
+            "question": "What can be inferred from attendance by 35 enterprises?",
+            "options": [
+              {
+                "text": "Every eligible firm was reached",
+                "correct": false
+              },
+              {
+                "text": "Thirty-five recorded firms attended the specified session",
+                "correct": true
+              },
+              {
+                "text": "Thirty-five contracts will be paid",
+                "correct": false
+              },
+              {
+                "text": "The participation rate is 100 percent across the district",
+                "correct": false
+              }
+            ],
+            "rationale": "A count needs a denominator and suitable coverage before making a broader claim."
+          },
+          {
+            "id": "SWP-171-Q13",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 3,
+            "teaching_point_id": "SWP-171-M3-T3",
+            "question": "What should the report owner do after confirming a previous count was inaccurate?",
+            "options": [
+              {
+                "text": "Replace the file quietly and remove all source records",
+                "correct": false
+              },
+              {
+                "text": "Publish both counts without explanations",
+                "correct": false
+              },
+              {
+                "text": "Keep the prior version and publish a dated correction with the new count and its effect",
+                "correct": true
+              },
+              {
+                "text": "Omit the new result because the first report had been approved",
+                "correct": false
+              }
+            ],
+            "rationale": "Versioned corrections make the evidence traceable."
+          },
+          {
+            "id": "SWP-171-Q14",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 3,
+            "teaching_point_id": "SWP-171-M3-T4",
+            "question": "How should the update handle reports of barriers among outlying firms?",
+            "options": [
+              {
+                "text": "Suppress the issue because some tender applicants succeeded",
+                "correct": false
+              },
+              {
+                "text": "List names publicly to force a response",
+                "correct": false
+              },
+              {
+                "text": "Call the problem solved once a new form is emailed",
+                "correct": false
+              },
+              {
+                "text": "State the concern, the verification plan and the responsible response role",
+                "correct": true
+              }
+            ],
+            "rationale": "Useful accountability records effects that can challenge a positive headline."
+          },
+          {
+            "id": "SWP-171-Q15",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 3,
+            "teaching_point_id": "SWP-171-M3-T5",
+            "question": "Which evidence could support a claim about stronger supplier capability?",
+            "options": [
+              {
+                "text": "Repeated verified delivery or assessment under defined conditions over time",
+                "correct": true
+              },
+              {
+                "text": "One orientation attendance sheet",
+                "correct": false
+              },
+              {
+                "text": "The number of firms added to a messaging channel",
+                "correct": false
+              },
+              {
+                "text": "An unapproved expectation in a project proposal",
+                "correct": false
+              }
+            ],
+            "rationale": "A sustained outcome needs evidence beyond initial participation."
+          }
+        ]
+      }
+    },
+    {
+      "code": "SWP-172",
+      "title": "Nigerian Content Community Plan Practicum",
+      "slug": "nigerian-content-community-plan-practicum",
+      "cover_title": "Nigerian Content\nCommunity Plan Practicum",
+      "school_code": "SNC",
+      "school_name": "School of Social Work Nigerian Content and Community Development Planning",
+      "school_display": "Social Work Nigerian Content\nand Community Development\nPlanning",
+      "estimated_minutes": 180,
+      "audience": "Social work learners, community planners and livelihoods programme staff working near oil and gas value chains.",
+      "study_guidance": "Use fictional Oroko district records. Refer legal, procurement, employment, safety and trust decisions to the responsible authorised functions. Complete each practice exercise before reading the feedback.",
+      "practice_safety_note": "Use fictional Oroko district records. Refer legal, procurement, employment, safety and trust decisions to the responsible authorised functions.",
+      "outcome": "Defend a costed district plan that connects supplier and skills opportunities to community priorities and accountable decisions.",
+      "modules": [
+        {
+          "order": 1,
+          "title": "Frame the charter and check authority",
+          "outcome": "Draft a practicum charter with a bounded issue, decision owners and verifiable participation commitments.",
+          "paragraphs": [
+            "Oroko's fictional planning team wants to help small enterprises and prospective trainees access approved opportunities while protecting fair process. Write a one-page charter defining the decision, expected participants, timing, intended outcomes, risks and authority. Use a defined opportunity rather than a generic promise of jobs. Verify which organisation owns procurement, which provider can confirm supervised placements and which issue belongs with an external authority. [S191] [S194]",
+            "Map the supply and skills pathways. A supplier clinic can improve understanding of tender requirements. A skills clinic can help people identify occupational requirements and support routes. Neither activity creates an award or work start on its own. Describe how each activity might lead to outcomes and which conditions must hold, including genuine employer demand, available capacity and fair access. Keep a separate referral route for any statutory host community trust request. [S195]",
+            "Invite enterprises outside the usual associations, candidates who face cost or accessibility barriers and staff who will deliver the work. Fix safeguards, minimum evidence and a public feedback route before the simulated plan begins. A consultative role should give people meaningful influence and a response while preserving competent decision authority. Use confidential contributions where appropriate. The IJSDS Emohua study can help frame questions about how livelihoods and service access are connected, while the research literature on local content invites a check on real productive capacity and linkages. Identify one hypothesis you could test with the local evidence and one consequence that should trigger a review. Give each hypothesis its own source, qualifying condition and person responsible for checking it. [R156] [R157]"
+          ],
+          "example": "Fictional case: The district wishes to combine supplier assistance and work-readiness support but also receives requests for a trust-funded clinic.",
+          "activity": "Draft a charter with two pathways, authority, participation, a baseline and one safety or access condition.",
+          "feedback": "Separate the statutory trust referral. Assign responsible roles, preserve the official decision channels and use measurable outcomes.",
+          "sources": [
+            "R156",
+            "R157",
+            "S191",
+            "S194",
+            "S195"
+          ]
+        },
+        {
+          "order": 2,
+          "title": "Run a tabletop implementation review",
+          "outcome": "Respond to changes in funds, readiness and access while preserving fair procurement and learner protection.",
+          "paragraphs": [
+            "A tabletop exercise can test behaviour before a real implementation. Give learners a common case file and assign roles in social work, community representation, procurement, training and monitoring. Record the starting budget, scope and approval status. Each role states what it can decide, which source it relies on and how to escalate a disputed issue. Use no real personal or bidder records for the classroom simulation.",
+            "In the fictional case, the pilot budget includes NGN 260,000 for outreach and readiness clinics, NGN 140,000 for travel support, and NGN 100,000 for assessment and follow-up. Confirmed cash is NGN 420,000. The resulting cash gap is NGN 80,000. A host offers classroom use in kind. Keep the contribution separate. A revised plan must preserve mandatory access and safety and receive authorisation rather than relying on an unapproved funding promise.",
+            "The next event concerns genuine supplier participation. An applicant proposes using another firm's equipment certificate. Refer the question to the authorised function and check the applicable equipment and package rules. A skills partner also loses its supervision contact. Pause affected placement activity if required by approved procedure and obtain verified replacement supervision before restarting. Notify people through accessible channels and keep an independent concern route available. [S192] [S193] [S196]",
+            "Make a deviation record containing the evidence, expected effect, interim safeguards, authority, funding consequence and next check. Compare a smaller, authorised scope with delayed delivery or another verified option. Preserve a way to check access for people who would be excluded. Report conditional commitments as conditional and verify which stakeholders can act on any escalation. [S194]"
+          ],
+          "example": "Fictional case: A pilot has NGN 420,000 cash and NGN 500,000 in cash costs. An equipment certificate and supervision arrangement are disputed.",
+          "activity": "Calculate the gap and role-play a decision about scope, authorised verification, safe placements and communication.",
+          "feedback": "Record NGN 80,000 unfunded. Refer the supplier issue, verify replacement supervision and preserve safe access in any revised scope.",
+          "sources": [
+            "S192",
+            "S193",
+            "S194",
+            "S196"
+          ]
+        },
+        {
+          "order": 3,
+          "title": "Defend the plan and hand over monitoring",
+          "outcome": "Present defensible results, an equitable decision and a handover that another team can verify.",
+          "paragraphs": [
+            "Build a portfolio that connects the decision to evidence. Include an authority map, assets and needs, options, supplier readiness, skills-to-work steps, funding and timing, safeguards, an indicator register, a grievance route and dated decision records. Identify where evidence is confirmed, unresolved or fictional. Give each claim a source, period, denominator and owner. Where statutory reporting applies, confirm its current format and recipient with the authorised function. [S191] [S197] [S198]",
+            "In a mock trial, 24 of 40 learners complete training and 12 of those start verified placements. Completion is 60 percent of enrolments and starts are 30 percent of enrolments. An additional four starts are reported informally but lack confirmation. State what the programme knows and what remains under verification. Two outlying groups reported missing the notice. A satisfactory overall figure does not establish those groups could apply or that the programme caused the verified starts.",
+            "Compare continued delivery with improved access, a smaller retest, or deferral while missing conditions are resolved. Report movement through supplier and employment stages separately. Check risks of unfair advantage, short-lived benefits or underrepresentation. Use cross-sectional Nigerian firm research to frame linkage questions rather than forecasting household incomes. Ask affected participants how to test the proposed correction and whether the response reached them. [R155] [R157]",
+            "End with a handover that specifies the officer receiving protected records, who owns the next review, when numbers are reconciled and how stakeholders can request correction. Identify the competent decision-maker for expansion and any prerequisite that must be verified before approval. Preserve the previous report if a value is corrected, and share a dated update in usable formats. [R156]"
+          ],
+          "example": "Fictional case: A pilot enrols 40 people, records 24 completions and 12 confirmed starts. Four more are unconfirmed and outlying groups missed the notice.",
+          "activity": "Write a final brief with rates, coverage limits, corrective action, an ownership decision and handover.",
+          "feedback": "Use 60 percent completion and 30 percent verified starts. Preserve the unresolved counts and assign an accessible notification correction and review.",
+          "sources": [
+            "R155",
+            "R156",
+            "R157",
+            "S191",
+            "S197",
+            "S198"
+          ]
+        }
+      ],
+      "assessment": {
+        "status": "draft_for_review",
+        "assessment_id": null,
+        "version": "0.1.0",
+        "course_code": "SWP-172",
+        "course_slug": "nigerian-content-community-plan-practicum",
+        "title": "Nigerian Content Community Plan Practicum",
+        "proposed_pass_percent": 70,
+        "minimum_correct": 11,
+        "source_hash_encoding": "canonical-json-sorted-keys-utf8",
+        "authoring_source_sha256": "fcd704f81e06973a562de19d4ed69a549d5f1ed92eb2719c3eef3017ef950b42",
+        "catalogue_sha256": "c1f9b83a880507474930f59f2934efe04b850e07060ed0528ddd7b4a2539e3c5",
+        "modules": [
+          {
+            "order": 1,
+            "title": "Frame the charter and check authority",
+            "outcome": "Draft a practicum charter with a bounded issue, decision owners and verifiable participation commitments.",
+            "teaching_points": [
+              {
+                "id": "SWP-172-M1-T1",
+                "text": "Scope the charter."
+              },
+              {
+                "id": "SWP-172-M1-T2",
+                "text": "Identify a distinct decision route."
+              },
+              {
+                "id": "SWP-172-M1-T3",
+                "text": "Define a theory-of-change assumption."
+              },
+              {
+                "id": "SWP-172-M1-T4",
+                "text": "Choose participants beyond the usual network."
+              },
+              {
+                "id": "SWP-172-M1-T5",
+                "text": "Set a review trigger."
+              }
+            ]
+          },
+          {
+            "order": 2,
+            "title": "Run a tabletop implementation review",
+            "outcome": "Respond to changes in funds, readiness and access while preserving fair procurement and learner protection.",
+            "teaching_points": [
+              {
+                "id": "SWP-172-M2-T1",
+                "text": "Reconcile the simulated budget."
+              },
+              {
+                "id": "SWP-172-M2-T2",
+                "text": "Classify in-kind support."
+              },
+              {
+                "id": "SWP-172-M2-T3",
+                "text": "Refer evidence questions."
+              },
+              {
+                "id": "SWP-172-M2-T4",
+                "text": "Verify supervision."
+              },
+              {
+                "id": "SWP-172-M2-T5",
+                "text": "Create a usable deviation entry."
+              }
+            ]
+          },
+          {
+            "order": 3,
+            "title": "Defend the plan and hand over monitoring",
+            "outcome": "Present defensible results, an equitable decision and a handover that another team can verify.",
+            "teaching_points": [
+              {
+                "id": "SWP-172-M3-T1",
+                "text": "Calculate completion accurately."
+              },
+              {
+                "id": "SWP-172-M3-T2",
+                "text": "Report verified starts."
+              },
+              {
+                "id": "SWP-172-M3-T3",
+                "text": "Check a distribution problem."
+              },
+              {
+                "id": "SWP-172-M3-T4",
+                "text": "Trace the decision."
+              },
+              {
+                "id": "SWP-172-M3-T5",
+                "text": "Assign the handover."
+              }
+            ]
+          }
+        ],
+        "questions": [
+          {
+            "id": "SWP-172-Q01",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 1,
+            "teaching_point_id": "SWP-172-M1-T1",
+            "question": "Which statement sets a usable practicum decision?",
+            "options": [
+              {
+                "text": "Guarantee employment and tender awards to everyone in the district",
+                "correct": false
+              },
+              {
+                "text": "Expand every programme before identifying funding and authority",
+                "correct": false
+              },
+              {
+                "text": "Test whether a three-month support pilot improves verified access to defined supplier and placement opportunities",
+                "correct": true
+              },
+              {
+                "text": "Issue statutory approvals through a volunteer meeting",
+                "correct": false
+              }
+            ],
+            "rationale": "A tractable decision supports evidence, approval and follow-up."
+          },
+          {
+            "id": "SWP-172-Q02",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 1,
+            "teaching_point_id": "SWP-172-M1-T2",
+            "question": "How should a request for a trust-funded clinic be handled?",
+            "options": [
+              {
+                "text": "Add it as a tender condition without authority",
+                "correct": false
+              },
+              {
+                "text": "Charge it to the enterprise support budget by default",
+                "correct": false
+              },
+              {
+                "text": "Assign the community trainer unilateral approval",
+                "correct": false
+              },
+              {
+                "text": "Refer through the applicable Petroleum Industry Act trust process",
+                "correct": true
+              }
+            ],
+            "rationale": "Trust decisions belong to the authorised framework."
+          },
+          {
+            "id": "SWP-172-Q03",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 1,
+            "teaching_point_id": "SWP-172-M1-T3",
+            "question": "Which assumption connects a skills clinic to later verified starts?",
+            "options": [
+              {
+                "text": "Employers have suitable confirmed opportunities and can receive qualified applicants",
+                "correct": true
+              },
+              {
+                "text": "The team chooses a widely used report format",
+                "correct": false
+              },
+              {
+                "text": "The clinic is held in a room with the project logo",
+                "correct": false
+              },
+              {
+                "text": "The team issues identical attendance sheets",
+                "correct": false
+              }
+            ],
+            "rationale": "Real opportunities and a usable transition route matter for starts."
+          },
+          {
+            "id": "SWP-172-Q04",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 1,
+            "teaching_point_id": "SWP-172-M1-T4",
+            "question": "Who should be approached if the first advisory group is drawn entirely from one association?",
+            "options": [
+              {
+                "text": "Only the existing association's chair",
+                "correct": false
+              },
+              {
+                "text": "Affected firms and prospective learners who are outside the association or face extra access barriers",
+                "correct": true
+              },
+              {
+                "text": "Only people who already received contracts",
+                "correct": false
+              },
+              {
+                "text": "Nobody because formal membership ensures complete coverage",
+                "correct": false
+              }
+            ],
+            "rationale": "The planning process should hear people whose experience is otherwise missing."
+          },
+          {
+            "id": "SWP-172-Q05",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 1,
+            "teaching_point_id": "SWP-172-M1-T5",
+            "question": "Which trigger can protect participation during the trial?",
+            "options": [
+              {
+                "text": "High turnout automatically overrides all eligibility rules",
+                "correct": false
+              },
+              {
+                "text": "New programme branding requires an immediate award",
+                "correct": false
+              },
+              {
+                "text": "A verified loss of an essential accommodation prompts correction or pause through the approved role",
+                "correct": true
+              },
+              {
+                "text": "An attractive summary substitutes for a service check",
+                "correct": false
+              }
+            ],
+            "rationale": "Define concrete safeguards with authority and accountable responses."
+          },
+          {
+            "id": "SWP-172-Q06",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 2,
+            "teaching_point_id": "SWP-172-M2-T1",
+            "question": "How much cash is still required for the full pilot?",
+            "options": [
+              {
+                "text": "NGN 100,000",
+                "correct": false
+              },
+              {
+                "text": "NGN 140,000",
+                "correct": false
+              },
+              {
+                "text": "NGN 420,000",
+                "correct": false
+              },
+              {
+                "text": "NGN 80,000",
+                "correct": true
+              }
+            ],
+            "rationale": "The gap is NGN 500,000 less NGN 420,000 confirmed cash."
+          },
+          {
+            "id": "SWP-172-Q07",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 2,
+            "teaching_point_id": "SWP-172-M2-T2",
+            "question": "How should donated classroom use be recorded?",
+            "options": [
+              {
+                "text": "As separately verified noncash support with its own scope",
+                "correct": true
+              },
+              {
+                "text": "As cash that can pay fares",
+                "correct": false
+              },
+              {
+                "text": "As an automatic reduction in all cost lines",
+                "correct": false
+              },
+              {
+                "text": "As money received from prospective bidders",
+                "correct": false
+              }
+            ],
+            "rationale": "A noncash contribution cannot be spent on unrelated costs."
+          },
+          {
+            "id": "SWP-172-Q08",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 2,
+            "teaching_point_id": "SWP-172-M2-T3",
+            "question": "What is the appropriate response to another firm's equipment certificate?",
+            "options": [
+              {
+                "text": "Treat a copy as automatically valid for both firms",
+                "correct": false
+              },
+              {
+                "text": "Refer for authorised review of scope and genuine permitted evidence",
+                "correct": true
+              },
+              {
+                "text": "Ask learners to amend the holder's identity",
+                "correct": false
+              },
+              {
+                "text": "Approve it without checking the equipment or tender",
+                "correct": false
+              }
+            ],
+            "rationale": "Identity and scope of certificates require official verification."
+          },
+          {
+            "id": "SWP-172-Q09",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 2,
+            "teaching_point_id": "SWP-172-M2-T4",
+            "question": "What should be established before resuming an affected placement?",
+            "options": [
+              {
+                "text": "A promise that the old schedule will be followed",
+                "correct": false
+              },
+              {
+                "text": "A higher attendance target",
+                "correct": false
+              },
+              {
+                "text": "An authorised and usable supervision arrangement with safe reporting and agreed duties",
+                "correct": true
+              },
+              {
+                "text": "An employer's agreement to print new publicity",
+                "correct": false
+              }
+            ],
+            "rationale": "Protected occupational learning requires verified supervision and practical safeguards."
+          },
+          {
+            "id": "SWP-172-Q10",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 2,
+            "teaching_point_id": "SWP-172-M2-T5",
+            "question": "Which details help the team act on a change?",
+            "options": [
+              {
+                "text": "A generic statement that risks are covered",
+                "correct": false
+              },
+              {
+                "text": "A revised date with no reason or owner",
+                "correct": false
+              },
+              {
+                "text": "Only the team's original optimism",
+                "correct": false
+              },
+              {
+                "text": "The source, impact, response, authority, responsible role and next check",
+                "correct": true
+              }
+            ],
+            "rationale": "Deviation records should connect a decision to evidence and accountability."
+          },
+          {
+            "id": "SWP-172-Q11",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 3,
+            "teaching_point_id": "SWP-172-M3-T1",
+            "question": "What is the completion share among the 40 original enrolments?",
+            "options": [
+              {
+                "text": "60 percent",
+                "correct": true
+              },
+              {
+                "text": "24 percent",
+                "correct": false
+              },
+              {
+                "text": "30 percent",
+                "correct": false
+              },
+              {
+                "text": "50 percent",
+                "correct": false
+              }
+            ],
+            "rationale": "The numerator is 24 while the stated denominator is 40."
+          },
+          {
+            "id": "SWP-172-Q12",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 3,
+            "teaching_point_id": "SWP-172-M3-T2",
+            "question": "How should the four additional reports be handled in the 30 percent verified start rate?",
+            "options": [
+              {
+                "text": "Count all four as verified because training took place",
+                "correct": false
+              },
+              {
+                "text": "Keep them separate as unresolved until authorised evidence confirms them",
+                "correct": true
+              },
+              {
+                "text": "Exclude the four people from the denominator without explanation",
+                "correct": false
+              },
+              {
+                "text": "Classify them as paid workers immediately",
+                "correct": false
+              }
+            ],
+            "rationale": "Unresolved outcomes are not part of the verified numerator."
+          },
+          {
+            "id": "SWP-172-Q13",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 3,
+            "teaching_point_id": "SWP-172-M3-T3",
+            "question": "Which response addresses the missed notice among outlying groups?",
+            "options": [
+              {
+                "text": "Treat an acceptable overall completion rate as proof of universal access",
+                "correct": false
+              },
+              {
+                "text": "Send the same notice only through the original channel",
+                "correct": false
+              },
+              {
+                "text": "Verify the barrier and offer authorised equivalent communication while checking who could act on it",
+                "correct": true
+              },
+              {
+                "text": "Publish details of every household that missed it",
+                "correct": false
+              }
+            ],
+            "rationale": "A distributional problem requires practical local evidence and a corrective channel."
+          },
+          {
+            "id": "SWP-172-Q14",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 3,
+            "teaching_point_id": "SWP-172-M3-T4",
+            "question": "What should another team be able to verify from the portfolio?",
+            "options": [
+              {
+                "text": "Only the presentation's themes and colour palette",
+                "correct": false
+              },
+              {
+                "text": "All identified people without permission",
+                "correct": false
+              },
+              {
+                "text": "A headline and no underlying measure",
+                "correct": false
+              },
+              {
+                "text": "Source, scope, numbers, limitations, decision and responsible follow-up",
+                "correct": true
+              }
+            ],
+            "rationale": "A verifiable portfolio connects the evidence to the choice."
+          },
+          {
+            "id": "SWP-172-Q15",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 3,
+            "teaching_point_id": "SWP-172-M3-T5",
+            "question": "Which handover provides useful accountability?",
+            "options": [
+              {
+                "text": "A named owner and custodian, reconciliation deadline, review date and correction route",
+                "correct": true
+              },
+              {
+                "text": "A suggestion to check again without assigning responsibility",
+                "correct": false
+              },
+              {
+                "text": "Only an unsigned worksheet page",
+                "correct": false
+              },
+              {
+                "text": "An instruction to erase the earlier figures when totals change",
+                "correct": false
+              }
+            ],
+            "rationale": "Handover makes correction, review and participant communication possible."
+          }
+        ]
+      }
+    }
+  ],
+  "evidence_note": "Sources checked 29 November 2026. Use current official Nigerian instruments and approved procedures for practice. Oroko district and its enterprises are fictional."
+}

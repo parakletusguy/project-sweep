@@ -1,0 +1,132 @@
+{
+  "profile": "pdf_slides",
+  "source_package_sha256": "775f49c2b524a0b7e6dd0a7b09c7db79041149683e38b3c4ce977006b26e8b3c",
+  "summary": {
+    "assets": 24,
+    "asset_courses": 6
+  },
+  "files": [
+    {
+      "path": "pdf/SWP-167-nigerian-content-policy-and-social-work-roles-learner-guide.pdf",
+      "pages": 6,
+      "sha256": "be1eb47b1f1d964eb48495cd942b4b6d93b40edf43b9ed2f0f10b6c80d198af4"
+    },
+    {
+      "path": "pdf/SWP-167-nigerian-content-policy-and-social-work-roles-practice-worksheet.pdf",
+      "pages": 3,
+      "sha256": "abbf09878a4fe19ff1d39e735f64d278c269e5bf96f69368fcfd01a3950c9561"
+    },
+    {
+      "path": "pptx/SWP-167-nigerian-content-policy-and-social-work-roles-course-slides.pptx",
+      "pages": null,
+      "sha256": "89d14cb19f55402b40bc772c3578b8be92a4618d8e6164eeaa4048dfbcd52d5a"
+    },
+    {
+      "path": "pdf/SWP-167-nigerian-content-policy-and-social-work-roles-course-slides.pdf",
+      "pages": 17,
+      "sha256": "4d061c6409c4c7a2c2d7309c514e72127e3b7da7516c371ed4f7440038852993"
+    },
+    {
+      "path": "pdf/SWP-168-community-assets-needs-and-development-planning-learner-guide.pdf",
+      "pages": 5,
+      "sha256": "7b3e91fa60ffa123e7bfca259f36329b3825ec9d89b4111458858ff0b37bb295"
+    },
+    {
+      "path": "pdf/SWP-168-community-assets-needs-and-development-planning-practice-worksheet.pdf",
+      "pages": 3,
+      "sha256": "2eaaef162d04cad0c4e8fc2fee51590b3949b278388a17a1b206d03b5dd8ad57"
+    },
+    {
+      "path": "pptx/SWP-168-community-assets-needs-and-development-planning-course-slides.pptx",
+      "pages": null,
+      "sha256": "1f22fc79acdefa7202c363777a79ebb6f4264eab67624a295140420759207959"
+    },
+    {
+      "path": "pdf/SWP-168-community-assets-needs-and-development-planning-course-slides.pdf",
+      "pages": 15,
+      "sha256": "559eb9b9b0db75887733b12d20f64fe56655e0c5d9dfb62345a143117804e8f7"
+    },
+    {
+      "path": "pdf/SWP-169-local-supplier-participation-and-enterprise-readiness-learner-guide.pdf",
+      "pages": 6,
+      "sha256": "e7a570cb943cba3d84c6578df4e3fece1358831d8aff645fe9bdd69688a371c8"
+    },
+    {
+      "path": "pdf/SWP-169-local-supplier-participation-and-enterprise-readiness-practice-worksheet.pdf",
+      "pages": 3,
+      "sha256": "7a414116091853bd7b33e6aaae616cea8069eebff6be6b627e9cda54d46d94ce"
+    },
+    {
+      "path": "pptx/SWP-169-local-supplier-participation-and-enterprise-readiness-course-slides.pptx",
+      "pages": null,
+      "sha256": "0f016a0f835648153d215f5a07ff3ba7bb76b44ddceca3439f1c2a1475041314"
+    },
+    {
+      "path": "pdf/SWP-169-local-supplier-participation-and-enterprise-readiness-course-slides.pdf",
+      "pages": 16,
+      "sha256": "fe24863bb30a03166b99ae55d3f526410664d84f1a5696118a4b961cf1d3b611"
+    },
+    {
+      "path": "pdf/SWP-170-inclusive-skills-employment-and-community-linkages-learner-guide.pdf",
+      "pages": 6,
+      "sha256": "fb4f416ab89bee7e378670a537db8958ffa80c43cd1ce04a4732ad72f2025ae9"
+    },
+    {
+      "path": "pdf/SWP-170-inclusive-skills-employment-and-community-linkages-practice-worksheet.pdf",
+      "pages": 3,
+      "sha256": "fb3b4a6bae7864602acefdf54c4ae9c5ecdb4279f0b8bbdb7035d158a9dc7c13"
+    },
+    {
+      "path": "pptx/SWP-170-inclusive-skills-employment-and-community-linkages-course-slides.pptx",
+      "pages": null,
+      "sha256": "62911007cec217f966bbcaa024b42555d8e1033173b4826b11d942c66eb9021d"
+    },
+    {
+      "path": "pdf/SWP-170-inclusive-skills-employment-and-community-linkages-course-slides.pdf",
+      "pages": 16,
+      "sha256": "e3e9e58e144597de4c5a879e647dc00a98ecd71006699ef2615b2f41a6298a03"
+    },
+    {
+      "path": "pdf/SWP-171-stakeholder-accountability-and-content-monitoring-learner-guide.pdf",
+      "pages": 6,
+      "sha256": "ed6e723bad22aa726d4a01958d1730fd5da288081457d4b347ffeb4120eb925c"
+    },
+    {
+      "path": "pdf/SWP-171-stakeholder-accountability-and-content-monitoring-practice-worksheet.pdf",
+      "pages": 3,
+      "sha256": "826e41d634cfc9b23d5f9cdccb22dcc442a50c4cd75b44ff4710697d30150c30"
+    },
+    {
+      "path": "pptx/SWP-171-stakeholder-accountability-and-content-monitoring-course-slides.pptx",
+      "pages": null,
+      "sha256": "ea1131fcb4d246dbf544c1979d6cb9efe60b6fff451e71aebe4c121ed9156b8e"
+    },
+    {
+      "path": "pdf/SWP-171-stakeholder-accountability-and-content-monitoring-course-slides.pdf",
+      "pages": 17,
+      "sha256": "0969aaf551183f3450558ef27dbb675b6626d2b6c6c8a84f8a08a3d2fbeb36e8"
+    },
+    {
+      "path": "pdf/SWP-172-nigerian-content-community-plan-practicum-learner-guide.pdf",
+      "pages": 7,
+      "sha256": "3e19c19458cbc3775730408c2c7c9e9e022cbedd09e83a0ca8752b15dd999814"
+    },
+    {
+      "path": "pdf/SWP-172-nigerian-content-community-plan-practicum-practice-worksheet.pdf",
+      "pages": 3,
+      "sha256": "db66b479447293eeaf5810b3964a869239e14cbc51f15c8a8ded282a8d834ea3"
+    },
+    {
+      "path": "pptx/SWP-172-nigerian-content-community-plan-practicum-course-slides.pptx",
+      "pages": null,
+      "sha256": "554f58587a0d1829bda7502619814f078bcc07e7b059244d6a795158adca972f"
+    },
+    {
+      "path": "pdf/SWP-172-nigerian-content-community-plan-practicum-course-slides.pdf",
+      "pages": 19,
+      "sha256": "bcb29554af304918b52fbd2b37443fcc585047887c15a96f419f780828a076a7"
+    }
+  ],
+  "video_status": "not_produced",
+  "academic_review": "pending"
+}
