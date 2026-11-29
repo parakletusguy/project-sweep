@@ -24,3 +24,13 @@ Course badges require a verified course pass. The VTS school certificate require
 ## Build
 
 Run `scripts/build_vts_source.py`, `scripts/build_vts_six_course_exam.py` and `scripts/build_vts_media.py`. Use the established `vts-2026-11-29` owner-approved material release workflow after verification. Run Django tests with isolated SQLite. The material archive contains the 24 validated learner files and the README.
+
+## Verified release
+
+Phase 22 was approved and published through the production LMS on 29 November 2026. Both academy domains served the 138-course catalogue and all six VTS pages. The live audit found 688 published resources, verified the 24 new file hashes and confirmed guest download guards for all 24 resources on both domains. All 25 school-level enrolments remained closed. Prior LMS records and CBT bindings matched the baseline.
+
+The six VTS courses are asset-only. Verification covered the LMS and private storage. A provider-side ParaLearn check and a live signed-in learner download journey remain outstanding. The private exam draft is available for academic review and moderation.
+
+The verified source build was pushed to main as `190f238cc0d28747c322ea2b4af0b2b3da6c3b9a`. GitHub Actions could not start because of the account billing lock. [GitHub Actions run](https://github.com/remikeks/project-sweep/actions/runs/46274675971)
+
+[One-page report for Prof. Mina](production_courseware/phase_twenty_two/SWEEP_Phase_22_Report_Prof_Mina.pdf) · [Release record](production_courseware/phase_twenty_two/build_summary.json)
