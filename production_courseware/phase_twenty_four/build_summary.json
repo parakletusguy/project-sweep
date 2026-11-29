@@ -1,0 +1,58 @@
+{
+  "phase": 24,
+  "school_code": "ADI",
+  "live_verified": true,
+  "production_ready": true,
+  "school_courses_before": 3,
+  "school_courses": 8,
+  "retained_courses": [
+    "SWP-010",
+    "SWP-011",
+    "SWP-012"
+  ],
+  "provider_workspace_check": false,
+  "preserved_prior_records_verified": true,
+  "new_courses": 5,
+  "new_modules": 15,
+  "review_mcqs": 75,
+  "prior_question_stems_checked": 1635,
+  "active_courses": 148,
+  "published_resources": 728,
+  "closed_school_enrolments": 25,
+  "published_new_resources": 20,
+  "private_hashes_verified": 20,
+  "public_pages_verified": 149,
+  "guest_download_guards_verified": 20,
+  "published_adi_pages_verified_per_domain": 8,
+  "www_catalogue_resolved_host": "www.sweepacademy.org",
+  "www_course_resolved_hosts": [
+    "www.sweepacademy.org"
+  ],
+  "isolated_tests": 235,
+  "test_seconds": 436.092,
+  "isolated_adi_lms_smoke_passed": true,
+  "protected_courseware_files": 1260,
+  "pdf_pages_reviewed": 130,
+  "slide_pages_reviewed": 84,
+  "native_powerpoint_checked": false,
+  "source_package_sha256": "29d3e81e2a1096a395cfd4e06e3c0f8644b95d73668a494246ca07658da2faf2",
+  "learning_zip_sha256": "e09c7956abde0f167894712ec31ac61ccb06da5cb975304fa9e15e17bd9ae745",
+  "pushed_source_commit": "5c54c623f6d372d1eb990c1d82881e45a0c86c0b",
+  "production_domains": [
+    "sweepacademy.org",
+    "www.sweepacademy.org"
+  ],
+  "delivery": "Production LMS publication.",
+  "github_ci_status": "not_started_account_billing",
+  "github_ci_url": "https://github.com/remikeks/project-sweep/actions/runs/46281248127",
+  "github_ci_annotation": "The job was not started because your account is locked due to a billing issue.",
+  "authoring_progress": {
+    "completed": 114,
+    "planned": 150,
+    "remaining": 36
+  },
+  "assessment_state": "Five new ADI courses are asset-only. Three existing CBT bindings were preserved. The comprehensive exam draft is unbound with human marking and independent moderation.",
+  "credential_state": "ADI credential issuance requires verified academic outcomes and authorised Founder and Head of Learning signatures. Head of Learning name and signature pending.",
+  "verified_on": "2026-11-29T15:56:00.421102+00:00",
+  "report_date": "29 November 2026"
+}
