@@ -1,0 +1,293 @@
+{
+  "school_code": "GPS",
+  "evidence_checked_on": "2026-11-29",
+  "retained_courses": [],
+  "curriculum_scope": "Cross-institutional professional ethics, locally led collaboration, governance and accountable practice.",
+  "courses": [
+    {
+      "course_code": "SWP-149",
+      "title": "Global Social Work Ethics and Professional Standards",
+      "retained": false,
+      "modules": [
+        {
+          "order": 1,
+          "title": "Professional standards and local authority",
+          "outcome": "Distinguish professional benchmarks, local law and institutional authority.",
+          "evidence_sources": [
+            "S167",
+            "S168",
+            "S169"
+          ],
+          "practice_evidence": "Map the four sources of authority and define a safe interim role.",
+          "school_exam_mcq_slots": 2
+        },
+        {
+          "order": 2,
+          "title": "Ethical reasoning in partnership decisions",
+          "outcome": "Apply a documented decision process when partners’ preferences and ethical duties differ.",
+          "evidence_sources": [
+            "S167",
+            "S171",
+            "S172"
+          ],
+          "practice_evidence": "Compare three reporting options and name the authority and review evidence for a decision.",
+          "school_exam_mcq_slots": 3
+        },
+        {
+          "order": 3,
+          "title": "Professional accountability across boundaries",
+          "outcome": "Assign supervision and escalation routes and verify corrective action.",
+          "evidence_sources": [
+            "S167",
+            "S168",
+            "S171",
+            "S172"
+          ],
+          "practice_evidence": "Write an escalation map that assigns interim safeguards, an independent review and closure evidence.",
+          "school_exam_mcq_slots": 2
+        }
+      ]
+    },
+    {
+      "course_code": "SWP-150",
+      "title": "Equitable Partnerships and Localization",
+      "retained": false,
+      "modules": [
+        {
+          "order": 1,
+          "title": "Map decision rights and representation",
+          "outcome": "Identify who can set priorities, allocate resources and review shared decisions.",
+          "evidence_sources": [
+            "S170",
+            "S171"
+          ],
+          "practice_evidence": "Draw a decision matrix and propose one feasible transfer of authority with safeguards.",
+          "school_exam_mcq_slots": 3
+        },
+        {
+          "order": 2,
+          "title": "Finance local leadership fairly",
+          "outcome": "Assess financing, cash flow and allocation of risk in a partnership budget.",
+          "evidence_sources": [
+            "S170",
+            "S171"
+          ],
+          "practice_evidence": "Calculate the Friday gap and propose a financing and risk-sharing response.",
+          "school_exam_mcq_slots": 2
+        },
+        {
+          "order": 3,
+          "title": "Monitor local leadership and reciprocity",
+          "outcome": "Use evidence of exercised authority and feedback to improve a partnership.",
+          "evidence_sources": [
+            "R147",
+            "R148",
+            "S170",
+            "S171",
+            "S172"
+          ],
+          "practice_evidence": "Define two measures of local leadership and a safe route for challenging the record.",
+          "school_exam_mcq_slots": 2
+        }
+      ]
+    },
+    {
+      "course_code": "SWP-151",
+      "title": "Intercultural Practice and Power Accountability",
+      "retained": false,
+      "modules": [
+        {
+          "order": 1,
+          "title": "Practise cultural humility",
+          "outcome": "Identify assumptions, seek local interpretation and adapt a service interaction with the people affected.",
+          "evidence_sources": [
+            "S167",
+            "S168",
+            "S172",
+            "S173"
+          ],
+          "practice_evidence": "Replace the assumption with an observation and design one check with participants.",
+          "school_exam_mcq_slots": 2
+        },
+        {
+          "order": 2,
+          "title": "Design accessible interpreted communication",
+          "outcome": "Arrange language support that protects voice, understanding and confidentiality.",
+          "evidence_sources": [
+            "S167",
+            "S170",
+            "S171",
+            "S172"
+          ],
+          "practice_evidence": "Design a language-support plan that gives the person a private route and verifies understanding.",
+          "school_exam_mcq_slots": 2
+        },
+        {
+          "order": 3,
+          "title": "Make power and accountability visible",
+          "outcome": "Analyse who frames evidence and how people can challenge or correct it.",
+          "evidence_sources": [
+            "R147",
+            "R148",
+            "S167",
+            "S170",
+            "S171",
+            "S172"
+          ],
+          "practice_evidence": "Propose a corrected review process and a documented route for raising further concerns.",
+          "school_exam_mcq_slots": 2
+        }
+      ]
+    },
+    {
+      "course_code": "SWP-152",
+      "title": "Partnership Governance Agreements and Due Diligence",
+      "retained": false,
+      "modules": [
+        {
+          "order": 1,
+          "title": "Conduct reciprocal due diligence",
+          "outcome": "Evaluate partner capacity and unresolved risks with proportionate, documented evidence.",
+          "evidence_sources": [
+            "S170",
+            "S171",
+            "S172"
+          ],
+          "practice_evidence": "Prepare a reciprocal due diligence note and a release condition tied to observable evidence.",
+          "school_exam_mcq_slots": 2
+        },
+        {
+          "order": 2,
+          "title": "Draft an operational partnership agreement",
+          "outcome": "Translate shared purpose into decisions, responsibilities, data controls and review terms.",
+          "evidence_sources": [
+            "S167",
+            "S170",
+            "S171",
+            "S172"
+          ],
+          "practice_evidence": "Draft four operating clauses and test them against a change in venue and reporting.",
+          "school_exam_mcq_slots": 3
+        },
+        {
+          "order": 3,
+          "title": "Manage exceptions, disputes and exit",
+          "outcome": "Use proportionate escalation and transition planning when commitments change or fail.",
+          "evidence_sources": [
+            "S167",
+            "S170",
+            "S171",
+            "S172"
+          ],
+          "practice_evidence": "Design an exit and issue plan with separate routes for service continuity and protection.",
+          "school_exam_mcq_slots": 2
+        }
+      ]
+    },
+    {
+      "course_code": "SWP-153",
+      "title": "Professional Quality Assurance and Continuing Development",
+      "retained": false,
+      "modules": [
+        {
+          "order": 1,
+          "title": "Map standards to observable quality",
+          "outcome": "Define evidence of quality for supervised learning and partnership practice.",
+          "evidence_sources": [
+            "S167",
+            "S168",
+            "S169",
+            "S171",
+            "S172"
+          ],
+          "practice_evidence": "Build a quality matrix with an observable standard, evidence, verifier and follow-up.",
+          "school_exam_mcq_slots": 2
+        },
+        {
+          "order": 2,
+          "title": "Calibrate feedback and improve practice",
+          "outcome": "Use sampled work, independent review and corrective checks to improve consistency.",
+          "evidence_sources": [
+            "S167",
+            "S168",
+            "S171",
+            "S172",
+            "S173"
+          ],
+          "practice_evidence": "Outline an independent review, correction and later check of scoring consistency.",
+          "school_exam_mcq_slots": 2
+        },
+        {
+          "order": 3,
+          "title": "Plan continuing professional development",
+          "outcome": "Tie professional learning to supervision, observed practice and reflective evidence.",
+          "evidence_sources": [
+            "S167",
+            "S168",
+            "S169",
+            "S172",
+            "S173"
+          ],
+          "practice_evidence": "Write a professional development objective, two learning activities and an observable review measure.",
+          "school_exam_mcq_slots": 2
+        }
+      ]
+    },
+    {
+      "course_code": "SWP-154",
+      "title": "Global Partnership Design Practicum",
+      "retained": false,
+      "modules": [
+        {
+          "order": 1,
+          "title": "Co-design a scoped partnership proposal",
+          "outcome": "Write a joint proposal with local decision authority and a credible change pathway.",
+          "evidence_sources": [
+            "S167",
+            "S168",
+            "S170",
+            "S171",
+            "S172"
+          ],
+          "practice_evidence": "Draft a short proposal with an owned change pathway, genuine local decision and testable assumptions.",
+          "school_exam_mcq_slots": 2
+        },
+        {
+          "order": 2,
+          "title": "Verify commitments in a simulated launch",
+          "outcome": "Test governance, reporting, payment and escalation before authorising live activity.",
+          "evidence_sources": [
+            "S168",
+            "S170",
+            "S171",
+            "S172"
+          ],
+          "practice_evidence": "Record the readiness gap, the authorised funding response and a retest with an access criterion.",
+          "school_exam_mcq_slots": 2
+        },
+        {
+          "order": 3,
+          "title": "Evaluate and defend a partnership decision",
+          "outcome": "Use quantitative and qualitative evidence to recommend continuation, revision or pause.",
+          "evidence_sources": [
+            "R148",
+            "S167",
+            "S168",
+            "S170",
+            "S171",
+            "S172"
+          ],
+          "practice_evidence": "Calculate appropriate rates and defend an adapt, continue or pause decision using equity and safety evidence.",
+          "school_exam_mcq_slots": 3
+        }
+      ]
+    }
+  ],
+  "school_exam": {
+    "courses": 6,
+    "items": 48,
+    "marks": 100,
+    "unbound_mcqs": 40,
+    "ready_for_launch": false
+  }
+}

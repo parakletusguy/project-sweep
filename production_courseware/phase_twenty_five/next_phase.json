@@ -1,0 +1,16 @@
+{
+  "phase": 26,
+  "school_code": "SUS",
+  "school_name": "School of Social Work and Environmental Sustainability",
+  "target_courses": 6,
+  "planned_retained_codes": [],
+  "proposed_additions": [
+    "Sustainability Systems and Social Work Practice",
+    "Sustainable Institutions Procurement and Operations",
+    "Circular Economy Waste and Community Wellbeing",
+    "Environmental Education and Behaviour Change",
+    "Sustainability Indicators and Impact Reporting",
+    "Institutional Sustainability Action Practicum"
+  ],
+  "first_step": "Verify the live inventory, existing CBT bindings and current main before assigning course codes."
+}

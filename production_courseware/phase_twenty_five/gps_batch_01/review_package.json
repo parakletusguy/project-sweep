@@ -1,0 +1,3647 @@
+{
+  "version": "0.1.0",
+  "status": "draft_for_review",
+  "evidence_checked_on": "2026-11-29",
+  "review": {
+    "subject_matter": "pending",
+    "Nigerian_practice_and_legal": "pending",
+    "accessibility_and_pilot": "pending",
+    "publication": "not_approved",
+    "paralearn_mixed_exam": "unverified"
+  },
+  "references": [
+    {
+      "id": "S167",
+      "author": "IFSW and IASSW",
+      "year": 2018,
+      "title": "Global Social Work Statement of Ethical Principles",
+      "url": "https://www.ifsw.org/global-social-work-statement-of-ethical-principles/",
+      "use": "Use dignity, participation, self-determination, privacy and professional integrity in joint decisions.",
+      "appraisal": "Global professional principles require contextual application. Verify the relevant legal and professional duties.",
+      "kind": "official_or_contextual_source",
+      "licence": "Open to read at the linked source. Teaching cases and commentary are original.",
+      "checked_on": "2026-11-29",
+      "slide_title": "Global social work ethical principles",
+      "slide_limit": "Check the source scope in the learner guide.",
+      "link_label": "www.ifsw.org"
+    },
+    {
+      "id": "S168",
+      "author": "IFSW and IASSW",
+      "year": 2020,
+      "title": "Global Standards for Social Work Education and Training",
+      "url": "https://www.ifsw.org/global-standards-for-social-work-education-and-training/",
+      "use": "Map governance, curriculum, supervision, resources and learner participation to education quality.",
+      "appraisal": "Education and training benchmarks do not themselves confer accreditation, registration or a practice entitlement.",
+      "kind": "official_or_contextual_source",
+      "licence": "Open to read at the linked source. Teaching cases and commentary are original.",
+      "checked_on": "2026-11-29",
+      "slide_title": "Global social work education standards",
+      "slide_limit": "Check the source scope in the learner guide.",
+      "link_label": "www.ifsw.org"
+    },
+    {
+      "id": "S169",
+      "author": "Federal Republic of Nigeria",
+      "year": 2022,
+      "title": "Nigerian Council for Social Work Establishment Act 2022",
+      "url": "https://static1.squarespace.com/static/63438980e505485cb3299aad/t/63f39a35341b0b524962c540/1676909110848/Nigerian%2BCouncil%2Bfor%2BSocial%2BWork%2BAct%2B2022%2BPublication.pdf",
+      "use": "Distinguish the statutory mandate from a training provider’s internal authority.",
+      "appraisal": "Read the gazetted text and verify current implementation and applicable practice routes with competent Nigerian authorities.",
+      "kind": "official_or_contextual_source",
+      "licence": "Open to read at the linked source. Teaching cases and commentary are original.",
+      "checked_on": "2026-11-29",
+      "slide_title": "Nigerian social work legislation",
+      "slide_limit": "Check the source scope in the learner guide.",
+      "link_label": "static1.squarespace.com"
+    },
+    {
+      "id": "S170",
+      "author": "OECD",
+      "year": 2026,
+      "title": "Practical Guidelines for Supporting Locally Led Development",
+      "url": "https://www.oecd.org/en/publications/practical-guidelines-for-supporting-locally-led-development_eaecf72b-en/full-report.html",
+      "use": "Use co-creation, equitable partnership, local financing and locally led learning to design collaborations.",
+      "appraisal": "Policy guidance and examples support inquiry. No single financing or governance arrangement suits every setting.",
+      "kind": "official_or_contextual_source",
+      "licence": "Open to read at the linked source. Teaching cases and commentary are original.",
+      "checked_on": "2026-11-29",
+      "slide_title": "OECD locally led development guidance",
+      "slide_limit": "Check the source scope in the learner guide.",
+      "link_label": "www.oecd.org"
+    },
+    {
+      "id": "S171",
+      "author": "CHS Alliance Groupe URD and Sphere",
+      "year": 2024,
+      "title": "Core Humanitarian Standard on Quality and Accountability",
+      "url": "https://handbook.corehumanitarianstandard.org/en/chs/2024",
+      "use": "Design feedback, safeguarding, equitable partnerships and accountable organisational responses.",
+      "appraisal": "Humanitarian benchmark. Adapt its commitments to the partnership context and verify applicable duties.",
+      "kind": "official_or_contextual_source",
+      "licence": "Open to read at the linked source. Teaching cases and commentary are original.",
+      "checked_on": "2026-11-29",
+      "slide_title": "Core Humanitarian Standard 2024",
+      "slide_limit": "Check the source scope in the learner guide.",
+      "link_label": "handbook.corehumanitarianstandard.org"
+    },
+    {
+      "id": "S172",
+      "author": "Nigeria Data Protection Commission",
+      "year": 2025,
+      "title": "Nigeria Data Protection Act General Application and Implementation Directive",
+      "url": "https://ndpc.gov.ng/wp-content/uploads/2025/03/NDP-ACT-GAID-2025-MARCH-20TH.pdf",
+      "use": "Identify purpose, minimisation, security and cross-border transfer questions for qualified review.",
+      "appraisal": "Actual legal basis and transfer conditions require qualified determinations for the arrangement.",
+      "kind": "official_or_contextual_source",
+      "licence": "Open to read at the linked source. Teaching cases and commentary are original.",
+      "checked_on": "2026-11-29",
+      "slide_title": "Nigeria data protection guidance",
+      "slide_limit": "Check the source scope in the learner guide.",
+      "link_label": "ndpc.gov.ng"
+    },
+    {
+      "id": "S173",
+      "author": "Social Work England",
+      "year": 2019,
+      "title": "Professional Standards",
+      "url": "https://www.socialworkengland.org.uk/standards/professional-standards/",
+      "use": "Use Standard 4 as an example of reflective professional learning and evidence of practice improvement.",
+      "appraisal": "A regulator’s standards for England. Its requirements must not be represented as mandatory in Nigeria.",
+      "kind": "official_or_contextual_source",
+      "licence": "Open to read at the linked source. Teaching cases and commentary are original.",
+      "checked_on": "2026-11-29",
+      "slide_title": "Professional standards and reflection",
+      "slide_limit": "Check the source scope in the learner guide.",
+      "link_label": "www.socialworkengland.org.uk"
+    },
+    {
+      "id": "R147",
+      "author": "Abimbola",
+      "year": 2019,
+      "title": "The Foreign Gaze Authorship in Academic Global Health",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6830280/",
+      "use": "Examine who controls framing, interpretation, authorship and readership in a collaboration.",
+      "appraisal": "Conceptual commentary in global health. It helps frame questions and does not estimate effects of a proposed reform.",
+      "kind": "open_contextual_research",
+      "licence": "Open to read at the linked source. Teaching cases and commentary are original.",
+      "checked_on": "2026-11-29",
+      "slide_title": "Authorship and intended audience",
+      "slide_limit": "Check the source scope in the learner guide.",
+      "link_label": "pmc.ncbi.nlm.nih.gov"
+    },
+    {
+      "id": "R148",
+      "author": "Hedt-Gauthier et al.",
+      "year": 2019,
+      "title": "Stuck in the Middle Systematic Review of Authorship in Collaborative Health Research in Africa 2014 to 2016",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/6830050/",
+      "use": "Distinguish representation in lead author positions from broader power over questions, decisions and interpretation.",
+      "appraisal": "Review of published health studies from a defined period. Author positions cannot establish contributions or causal effects.",
+      "kind": "peer_reviewed_research",
+      "licence": "Open to read at the linked source. Teaching cases and commentary are original.",
+      "checked_on": "2026-11-29",
+      "slide_title": "Research authorship and local representation",
+      "slide_limit": "Check the source scope in the learner guide.",
+      "link_label": "pmc.ncbi.nlm.nih.gov",
+      "quartile": "BMJ Global Health, SCImago 2025 Q1 in Health Policy. https://www.scimagojr.com/journalsearch.php?clean=0&q=21100898934&tip=sid"
+    }
+  ],
+  "courses": [
+    {
+      "code": "SWP-149",
+      "title": "Global Social Work Ethics and Professional Standards",
+      "slug": "global-social-work-ethics-and-professional-standards",
+      "cover_title": "Global Social Work\nEthics and Professional\nStandards",
+      "school_code": "GPS",
+      "school_name": "School of Global Partnerships, Ethics and Professional Standards",
+      "school_display": "Global Partnerships, Ethics\nand Professional Standards",
+      "estimated_minutes": 180,
+      "audience": "Social work learners, supervisors and programme staff collaborating across institutions and jurisdictions.",
+      "study_guidance": "Use fictional Bay Reach records. Verify professional scope and the appropriate safeguarding, privacy and approval routes with the responsible organisations in actual practice. Complete each case exercise before reading the feedback.",
+      "practice_safety_note": "Use fictional Bay Reach records. Verify professional scope and the appropriate safeguarding, privacy and approval routes with the responsible organisations in actual practice.",
+      "outcome": "Use professional standards and applicable authority to document an ethical decision in a cross-border partnership.",
+      "modules": [
+        {
+          "order": 1,
+          "title": "Professional standards and local authority",
+          "outcome": "Distinguish professional benchmarks, local law and institutional authority.",
+          "paragraphs": [
+            "A cross-border placement agreement can refer to a global ethical statement, national law, a professional regulator and an employer policy. These instruments perform different roles. The IFSW and IASSW statement supplies a common ethical framework. The global education standards describe expectations for training and supervision. Neither document decides who may practise or supervise in a particular jurisdiction. [S167] [S168]",
+            "Start by describing the proposed activity and where it occurs. Identify the participant group, worker, supervisor and institutional decision-maker. For remote work, ask whether the location of the service user or provider creates additional requirements. Locate current authoritative rules and record the provision, applicable role, date checked and any question still open.",
+            "In Nigeria the 2022 establishment Act sets out a professional regulatory mandate. Verify current implementation, registration procedures and scope with competent local authorities before advising anyone about status. A short-course badge can evidence successful course completion. It cannot replace a professional qualification or an authorisation decision. [S169]",
+            "In fictional Bay Reach, a university asks visiting learners to interview families independently because they completed an online module. Separate permission to observe from authority to deliver services. Ask the host to verify supervision arrangements, the learners’ permitted duties and how referrals will be handled. Assign a safe supervised role while uncertain requirements are clarified. [S168]",
+            "Create a short decision record with the activity, jurisdiction, source, responsible role, interim boundary and review date. A supervisor should be able to reproduce each check. If two organisations interpret an agreement differently, identify who can resolve the issue and keep the activity within the verified scope while that review is pending. [S167]"
+          ],
+          "example": "Fictional case: A visiting education partner proposes unsupervised interviews after a short ethics module.",
+          "activity": "Map the four sources of authority and define a safe interim role.",
+          "feedback": "Verify duties with the host and qualified authorities. Record the role, supervision and review date.",
+          "sources": [
+            "S167",
+            "S168",
+            "S169"
+          ]
+        },
+        {
+          "order": 2,
+          "title": "Ethical reasoning in partnership decisions",
+          "outcome": "Apply a documented decision process when partners’ preferences and ethical duties differ.",
+          "paragraphs": [
+            "Describe the decision in language that everyone can check. Separate observed facts, accounts and assumptions. Identify the people likely to benefit or bear harm, particularly those who lack influence in the partnership. Establish whether urgent safety action or qualified advice is needed before wider deliberation. [S167] [S171]",
+            "Compare proportionate options. Ask whether each option respects dignity, meaningful participation, professional role boundaries and privacy. If a partner asks for sensitive records to demonstrate accountability, identify the reporting purpose and consider whether verified aggregate figures would answer it. Establish who can approve the decision and when it must be reviewed. [S167] [S172]",
+            "In Bay Reach, a funder wants personal narratives before releasing money. People previously authorised service contact and have not been asked about publicity. The team can explain the conditions, offer non-identifying evidence and agree whether optional separate permission is practicable. Accepting a service must remain a genuine choice even if the person declines publicity.",
+            "Use a consultation record to distinguish advice from the final decision. Seek supervision, listen to affected people in a usable format and verify mandatory requirements with the responsible function. Keep details limited and protected. Record which options were considered, whose interests were represented and what would cause the decision to change. [S167] [S172]",
+            "At review, ask whether the decision was communicated and applied fairly. Check that people who declined still received the service on the same terms. Give the partnership a safe way to challenge a mistake and identify the person responsible for correcting it. Use repeat incidents to improve the underlying agreement. [S171]"
+          ],
+          "example": "Fictional case: A funder wants identifiable stories. Existing permission only covered service contact.",
+          "activity": "Compare three reporting options and name the authority and review evidence for a decision.",
+          "feedback": "Start with the reporting purpose, test lower-risk alternatives and safeguard voluntary choice.",
+          "sources": [
+            "S167",
+            "S171",
+            "S172"
+          ]
+        },
+        {
+          "order": 3,
+          "title": "Professional accountability across boundaries",
+          "outcome": "Assign supervision and escalation routes and verify corrective action.",
+          "paragraphs": [
+            "An ethical partnership needs a named local supervisor, clear responsibilities and an accessible route for concerns. Identify who can stop a practice activity and who reviews an issue if it involves the usual supervisor. Explain these roles during onboarding and verify that people can use the route independently, including when the ordinary office is closed. [S167] [S168] [S171]",
+            "Distinguish a performance concern, a safeguarding report and a professional or legal question. Each can require different authority and urgency. Record the information received, distinguish what is established and use the appropriate approved pathway. Limit sharing to the people and information needed for the response. [S167] [S172]",
+            "A conflict of interest occurs when another interest could affect, or reasonably appear to affect, someone’s judgement. Disclosure makes the conflict visible. The relevant policy may additionally require someone to step aside, a substitute to decide or a review of past decisions. Record who had authority to agree that measure.",
+            "Bay Reach discovers that the only person assessing an intern’s conduct also commissioned the disputed activity. Use an approved independent receiving route. Protect the learner and service users from unnecessary disclosure, check whether the activity should pause, and preserve the records needed by the appropriate reviewer. [S168] [S171]",
+            "Close a response after verifying implementation and checking the effect on the service. A briefing delivered after a problem is an activity. A safe change in what workers do, confirmed by observation or participant feedback, provides stronger evidence. Record the remaining limitations and how an unresolved concern can be escalated. [S171]"
+          ],
+          "example": "Fictional case: The only named complaints contact is the supervisor involved in a concern.",
+          "activity": "Write an escalation map that assigns interim safeguards, an independent review and closure evidence.",
+          "feedback": "Respect approved reporting roles and confidentiality. Verify corrective action before closing the record.",
+          "sources": [
+            "S167",
+            "S168",
+            "S171",
+            "S172"
+          ]
+        }
+      ],
+      "assessment": {
+        "status": "draft_for_review",
+        "assessment_id": null,
+        "version": "0.1.0",
+        "course_code": "SWP-149",
+        "course_slug": "global-social-work-ethics-and-professional-standards",
+        "title": "Global Social Work Ethics and Professional Standards",
+        "proposed_pass_percent": 70,
+        "minimum_correct": 11,
+        "source_hash_encoding": "canonical-json-sorted-keys-utf8",
+        "authoring_source_sha256": "3d835f48b01dae5779ca931258be67b47253b3b3d498d67f95c6c2de970538ab",
+        "catalogue_sha256": "ee7b2eb02e613fd30f7bf7195dc63a05918562e67bb4131a4e0e8b74baa6e133",
+        "modules": [
+          {
+            "order": 1,
+            "title": "Professional standards and local authority",
+            "outcome": "Distinguish professional benchmarks, local law and institutional authority.",
+            "teaching_points": [
+              {
+                "id": "SWP-149-M1-T1",
+                "text": "Distinguish cited authority."
+              },
+              {
+                "id": "SWP-149-M1-T2",
+                "text": "Check geographical scope."
+              },
+              {
+                "id": "SWP-149-M1-T3",
+                "text": "Preserve supervision boundaries."
+              },
+              {
+                "id": "SWP-149-M1-T4",
+                "text": "Record a reproducible source."
+              },
+              {
+                "id": "SWP-149-M1-T5",
+                "text": "Distinguish education recognition."
+              }
+            ]
+          },
+          {
+            "order": 2,
+            "title": "Ethical reasoning in partnership decisions",
+            "outcome": "Apply a documented decision process when partners’ preferences and ethical duties differ.",
+            "teaching_points": [
+              {
+                "id": "SWP-149-M2-T1",
+                "text": "Frame the ethical choice."
+              },
+              {
+                "id": "SWP-149-M2-T2",
+                "text": "Check separately granted permission."
+              },
+              {
+                "id": "SWP-149-M2-T3",
+                "text": "Choose proportionate evidence."
+              },
+              {
+                "id": "SWP-149-M2-T4",
+                "text": "Record fair participation."
+              },
+              {
+                "id": "SWP-149-M2-T5",
+                "text": "Test implementation."
+              }
+            ]
+          },
+          {
+            "order": 3,
+            "title": "Professional accountability across boundaries",
+            "outcome": "Assign supervision and escalation routes and verify corrective action.",
+            "teaching_points": [
+              {
+                "id": "SWP-149-M3-T1",
+                "text": "Identify an independent route."
+              },
+              {
+                "id": "SWP-149-M3-T2",
+                "text": "Check urgency and authority."
+              },
+              {
+                "id": "SWP-149-M3-T3",
+                "text": "Manage an associated interest."
+              },
+              {
+                "id": "SWP-149-M3-T4",
+                "text": "Define corrective evidence."
+              },
+              {
+                "id": "SWP-149-M3-T5",
+                "text": "Preserve access to review."
+              }
+            ]
+          }
+        ],
+        "questions": [
+          {
+            "id": "SWP-149-Q01",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 1,
+            "teaching_point_id": "SWP-149-M1-T1",
+            "question": "Which source can establish a statutory role in Nigeria?",
+            "options": [
+              {
+                "text": "A partner’s welcome email",
+                "correct": false
+              },
+              {
+                "text": "An international course badge alone",
+                "correct": false
+              },
+              {
+                "text": "Applicable Nigerian law and its verified implementation",
+                "correct": true
+              },
+              {
+                "text": "A generic supervision infographic",
+                "correct": false
+              }
+            ],
+            "rationale": "Local authority requires a relevant legal and regulatory check."
+          },
+          {
+            "id": "SWP-149-Q02",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 1,
+            "teaching_point_id": "SWP-149-M1-T2",
+            "question": "Which question belongs in a remote-practice review?",
+            "options": [
+              {
+                "text": "What colour is the platform logo?",
+                "correct": false
+              },
+              {
+                "text": "How many offices does the partner list?",
+                "correct": false
+              },
+              {
+                "text": "Can one assume a single jurisdiction without review?",
+                "correct": false
+              },
+              {
+                "text": "Which jurisdictions and roles govern this activity?",
+                "correct": true
+              }
+            ],
+            "rationale": "Location and service role can affect authority."
+          },
+          {
+            "id": "SWP-149-Q03",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 1,
+            "teaching_point_id": "SWP-149-M1-T3",
+            "question": "Which interim placement role fits an unverified practice entitlement?",
+            "options": [
+              {
+                "text": "Approved supervised observation within the verified scope",
+                "correct": true
+              },
+              {
+                "text": "Unsupervised case management",
+                "correct": false
+              },
+              {
+                "text": "Independent diagnosis",
+                "correct": false
+              },
+              {
+                "text": "Signing professional determinations for the host",
+                "correct": false
+              }
+            ],
+            "rationale": "Verified supervision limits role drift."
+          },
+          {
+            "id": "SWP-149-Q04",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 1,
+            "teaching_point_id": "SWP-149-M1-T4",
+            "question": "What makes the authority note auditable?",
+            "options": [
+              {
+                "text": "An undated assurance with no source",
+                "correct": false
+              },
+              {
+                "text": "Specific provision, source version, owner and check date",
+                "correct": true
+              },
+              {
+                "text": "A screenshot of an unrelated policy",
+                "correct": false
+              },
+              {
+                "text": "A list of stakeholder names only",
+                "correct": false
+              }
+            ],
+            "rationale": "The next reviewer needs provenance and responsibility."
+          },
+          {
+            "id": "SWP-149-Q05",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 1,
+            "teaching_point_id": "SWP-149-M1-T5",
+            "question": "What can a verified short-course badge establish?",
+            "options": [
+              {
+                "text": "Automatic registration in every jurisdiction",
+                "correct": false
+              },
+              {
+                "text": "Legal authority to supervise any placement",
+                "correct": false
+              },
+              {
+                "text": "Successful completion under the Academy’s assessment rules",
+                "correct": true
+              },
+              {
+                "text": "Institutional accreditation",
+                "correct": false
+              }
+            ],
+            "rationale": "Course completion and professional registration have separate requirements."
+          },
+          {
+            "id": "SWP-149-Q06",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 2,
+            "teaching_point_id": "SWP-149-M2-T1",
+            "question": "What should the team clarify first about the narrative request?",
+            "options": [
+              {
+                "text": "Which photo gets the most attention",
+                "correct": false
+              },
+              {
+                "text": "How to provide names with no review",
+                "correct": false
+              },
+              {
+                "text": "Which partner can write the fastest",
+                "correct": false
+              },
+              {
+                "text": "What purpose the stories serve and who would be affected",
+                "correct": true
+              }
+            ],
+            "rationale": "Purpose and effects make options comparable."
+          },
+          {
+            "id": "SWP-149-Q07",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 2,
+            "teaching_point_id": "SWP-149-M2-T2",
+            "question": "Which permission is relevant to publishing a recognisable narrative?",
+            "options": [
+              {
+                "text": "Specific and properly authorised publicity permission under the applicable procedure",
+                "correct": true
+              },
+              {
+                "text": "A request to receive a service",
+                "correct": false
+              },
+              {
+                "text": "Arrival at a public venue",
+                "correct": false
+              },
+              {
+                "text": "A general partnership introduction",
+                "correct": false
+              }
+            ],
+            "rationale": "Different uses require a valid basis for that purpose."
+          },
+          {
+            "id": "SWP-149-Q08",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 2,
+            "teaching_point_id": "SWP-149-M2-T3",
+            "question": "Which alternative may meet the reporting purpose with less exposure?",
+            "options": [
+              {
+                "text": "The entire client register",
+                "correct": false
+              },
+              {
+                "text": "Verified aggregate results and suitable non-identifying examples",
+                "correct": true
+              },
+              {
+                "text": "Private account details",
+                "correct": false
+              },
+              {
+                "text": "Every resident’s unedited recording",
+                "correct": false
+              }
+            ],
+            "rationale": "Use evidence sized to the decision."
+          },
+          {
+            "id": "SWP-149-Q09",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 2,
+            "teaching_point_id": "SWP-149-M2-T4",
+            "question": "What belongs in the ethical decision log?",
+            "options": [
+              {
+                "text": "Only the funder’s preferred answer",
+                "correct": false
+              },
+              {
+                "text": "Only the meeting’s duration",
+                "correct": false
+              },
+              {
+                "text": "Options, whose views were heard, authority, reasons and review date",
+                "correct": true
+              },
+              {
+                "text": "A final statement with no owner",
+                "correct": false
+              }
+            ],
+            "rationale": "Decision context supports accountability and review."
+          },
+          {
+            "id": "SWP-149-Q10",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 2,
+            "teaching_point_id": "SWP-149-M2-T5",
+            "question": "Which check can reveal whether declining publicity carried a penalty?",
+            "options": [
+              {
+                "text": "Count photographs posted",
+                "correct": false
+              },
+              {
+                "text": "Compare social media reactions",
+                "correct": false
+              },
+              {
+                "text": "Ask only whether the funder liked the report",
+                "correct": false
+              },
+              {
+                "text": "Confirm people who declined retained equivalent service access",
+                "correct": true
+              }
+            ],
+            "rationale": "A result check tests whether choice was meaningful."
+          },
+          {
+            "id": "SWP-149-Q11",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 3,
+            "teaching_point_id": "SWP-149-M3-T1",
+            "question": "Where should an issue about the regular supervisor go?",
+            "options": [
+              {
+                "text": "The applicable independent receiving role with authority to respond",
+                "correct": true
+              },
+              {
+                "text": "Only to the supervisor concerned",
+                "correct": false
+              },
+              {
+                "text": "A public post that identifies the learner",
+                "correct": false
+              },
+              {
+                "text": "Anyone outside the agreement regardless of role",
+                "correct": false
+              }
+            ],
+            "rationale": "An alternative route addresses the conflict."
+          },
+          {
+            "id": "SWP-149-Q12",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 3,
+            "teaching_point_id": "SWP-149-M3-T2",
+            "question": "Which step helps choose a response after an urgent protection report?",
+            "options": [
+              {
+                "text": "Treat everything as a routine annual review",
+                "correct": false
+              },
+              {
+                "text": "Use the approved safeguarding procedure and verify who receives the report",
+                "correct": true
+              },
+              {
+                "text": "Ask untrained learners to investigate",
+                "correct": false
+              },
+              {
+                "text": "Delay recording until after the placement",
+                "correct": false
+              }
+            ],
+            "rationale": "Urgency and scope determine the responsible route."
+          },
+          {
+            "id": "SWP-149-Q13",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 3,
+            "teaching_point_id": "SWP-149-M3-T3",
+            "question": "What may be needed when a decision-maker has a material conflict?",
+            "options": [
+              {
+                "text": "A private assurance from the same person only",
+                "correct": false
+              },
+              {
+                "text": "Automatic deletion of the decision records",
+                "correct": false
+              },
+              {
+                "text": "Disclosure and a verified independent substitute under the policy",
+                "correct": true
+              },
+              {
+                "text": "A requirement to retain the conflict undisclosed",
+                "correct": false
+              }
+            ],
+            "rationale": "An authorised response protects the integrity of the decision."
+          },
+          {
+            "id": "SWP-149-Q14",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 3,
+            "teaching_point_id": "SWP-149-M3-T4",
+            "question": "What demonstrates a supervision change took effect?",
+            "options": [
+              {
+                "text": "The team circulated a revised heading",
+                "correct": false
+              },
+              {
+                "text": "A timetable was discussed without assigning duties",
+                "correct": false
+              },
+              {
+                "text": "No complaints were publicly visible",
+                "correct": false
+              },
+              {
+                "text": "A checked independent route and observed use or reliable feedback",
+                "correct": true
+              }
+            ],
+            "rationale": "An observed change goes beyond an announcement."
+          },
+          {
+            "id": "SWP-149-Q15",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 3,
+            "teaching_point_id": "SWP-149-M3-T5",
+            "question": "Which item should the closing record contain?",
+            "options": [
+              {
+                "text": "The action taken, evidence of effect and applicable review route",
+                "correct": true
+              },
+              {
+                "text": "Only an anonymous vote tally",
+                "correct": false
+              },
+              {
+                "text": "Unrelated client narratives",
+                "correct": false
+              },
+              {
+                "text": "A decision that cannot be explained",
+                "correct": false
+              }
+            ],
+            "rationale": "A traceable record supports scrutiny and follow-up."
+          }
+        ]
+      }
+    },
+    {
+      "code": "SWP-150",
+      "title": "Equitable Partnerships and Localization",
+      "slug": "equitable-partnerships-and-localization",
+      "cover_title": "Equitable Partnerships\nand Localization",
+      "school_code": "GPS",
+      "school_name": "School of Global Partnerships, Ethics and Professional Standards",
+      "school_display": "Global Partnerships, Ethics\nand Professional Standards",
+      "estimated_minutes": 180,
+      "audience": "Social work learners, supervisors and programme staff collaborating across institutions and jurisdictions.",
+      "study_guidance": "Use fictional Bay Reach records. Verify professional scope and the appropriate safeguarding, privacy and approval routes with the responsible organisations in actual practice. Complete each case exercise before reading the feedback.",
+      "practice_safety_note": "Use fictional Bay Reach records. Verify professional scope and the appropriate safeguarding, privacy and approval routes with the responsible organisations in actual practice.",
+      "outcome": "Design a partnership with locally led decisions, realistic financing and reciprocal accountability.",
+      "modules": [
+        {
+          "order": 1,
+          "title": "Map decision rights and representation",
+          "outcome": "Identify who can set priorities, allocate resources and review shared decisions.",
+          "paragraphs": [
+            "Locally led development concerns who defines the problem, controls decisions and resources, and learns from the results. A local institution may implement an external plan while having little influence over it. Map each major decision and identify who proposes, approves, pays, implements and can challenge it. Check how arrangements work in practice. [S170]",
+            "Look beyond geography when assessing representation. A locally registered organisation may lack accountability to certain neighbourhoods or groups. Ask who selected representatives, which people they speak for and how others can safely express a different view. Provide access support, practical notice and feedback on proposals that affect the shared decision. [S170] [S171]",
+            "Choose which decisions genuinely remain open. External funders may have statutory or donor constraints. Name these early, explain what remains negotiable and identify who can change a rigid term. Make time for local participants to develop proposals and keep approval and budget responsibilities visible. Distinguish an advisory role from a decision right.",
+            "In Bay Reach, an international partner chooses all service priorities and asks two local organisations to deliver them. One local group requests authority to select outreach timing and spending within an agreed ceiling. Develop a matrix for the actual decisions and review it with representative groups, funders and implementing partners. [S170]",
+            "Test the matrix against a plausible change request. Can a local team respond to a newly identified access barrier without several remote approvals? Does that authority come with funds and a clear obligation to report back? Agree the smallest change that improves real decision power and verify it in a trial. [S171]"
+          ],
+          "example": "Fictional case: Local partners can deliver outreach but need external permission for every timing change.",
+          "activity": "Draw a decision matrix and propose one feasible transfer of authority with safeguards.",
+          "feedback": "Assign decision rights, resources, representation and a review indicator for the transferred responsibility.",
+          "sources": [
+            "S170",
+            "S171"
+          ]
+        },
+        {
+          "order": 2,
+          "title": "Finance local leadership fairly",
+          "outcome": "Assess financing, cash flow and allocation of risk in a partnership budget.",
+          "paragraphs": [
+            "A partnership budget communicates whose work is valued and who carries the cost of participation. List delivery costs, indirect support, management time, access accommodations and partner learning. Ask whether there is adequate funding for the standards each organisation is expected to meet. Locate decision authority for moving money between lines. [S170] [S171]",
+            "Compare payment timing with when costs fall due. A six-week reimbursement may be possible for one partner and impossible for another. Model confirmed inflows and required spending on a timeline. Check currency assumptions, approvals and delays. Discuss staged advances or an authorised fallback when a cash gap threatens service continuity.",
+            "Risks should be assigned to the people best able to act and supported with adequate resources. If safeguarding standards require training and a protected reporting channel, plan the associated costs and expertise. Verify which controls are essential and which documents duplicate existing checks. Record support obligations alongside each compliance requirement. [S170] [S171]",
+            "In fictional Bay Reach, a local partner has NGN 100,000 available for NGN 180,000 of costs due Friday, while reimbursement is expected in three weeks. The immediate cash gap is NGN 80,000. Ask who can approve an advance, rearrange timing or scale the work safely while honouring commitments to participants and staff.",
+            "Trace the agreement through an actual finance cycle. Check that payment arrived, reporting duties were clear and staff did not subsidise routine operations. Share facts and limitations with both parties. If risk has shifted because payment or staffing changed, review authority for the corrective action and document the result. [S170]"
+          ],
+          "example": "Fictional case: A local partner must pay delivery costs three weeks before expected reimbursement.",
+          "activity": "Calculate the Friday gap and propose a financing and risk-sharing response.",
+          "feedback": "Distinguish timing from total budget. Name the authority and verify whether the response protects continuity.",
+          "sources": [
+            "S170",
+            "S171"
+          ]
+        },
+        {
+          "order": 3,
+          "title": "Monitor local leadership and reciprocity",
+          "outcome": "Use evidence of exercised authority and feedback to improve a partnership.",
+          "paragraphs": [
+            "Choose measures that capture what a partnership intends to change. Count how many decisions local partners can make and how frequently they exercise that authority. Review control of flexible funds, timeliness, access to information and whether people can safely question decisions. Interpret counts alongside examples and participant perspectives. [S170]",
+            "Reciprocal learning expects all partners to change where evidence warrants it. A local organisation may adapt outreach while an international partner changes reporting terms or translation support. Agree whose observations count as evidence and give partners the resources to collect and interpret it together. Check whether feedback can influence future terms. [S170] [S171]",
+            "Authorship provides an example of power with visible consequences. Studies of African health research collaborations have examined how local authors are represented in leadership positions. Authorship position is one indicator and cannot establish who controlled every decision. Ask who defined questions, wrote outputs, received credit and chose the intended audience. [R147] [R148]",
+            "Bay Reach records 12 decisions described as shared. In five, the local organisation had authority and an opportunity to exercise it. The others were requests for feedback after key terms were fixed. Keep these categories visible and ask whether the measurement captures meaningful local choice. Discuss a revised approval process with the people affected.",
+            "Set a review date and document how partners will respond to complaints about the partnership itself. Report results to service users in usable formats. Protect identifiable reporters and keep unresolved comments visible in aggregate. Follow a concern to its response, and revisit the agreement if the parties repeatedly fail to act on shared decisions. [S171] [S172]"
+          ],
+          "example": "Fictional case: Twelve decisions are called shared, yet only five were genuinely open to local authority.",
+          "activity": "Define two measures of local leadership and a safe route for challenging the record.",
+          "feedback": "Keep consultation, authority and exercised influence distinct. Review evidence with partners and report back.",
+          "sources": [
+            "R147",
+            "R148",
+            "S170",
+            "S171",
+            "S172"
+          ]
+        }
+      ],
+      "assessment": {
+        "status": "draft_for_review",
+        "assessment_id": null,
+        "version": "0.1.0",
+        "course_code": "SWP-150",
+        "course_slug": "equitable-partnerships-and-localization",
+        "title": "Equitable Partnerships and Localization",
+        "proposed_pass_percent": 70,
+        "minimum_correct": 11,
+        "source_hash_encoding": "canonical-json-sorted-keys-utf8",
+        "authoring_source_sha256": "1ed5a2c2fce5074e627e2e379111beb4995885823aac8bc5fc0a2f896fd1743f",
+        "catalogue_sha256": "1905c041053f4c788050e0ef7fbd786079e04f84b031a3dc6eea2092f4ce2a95",
+        "modules": [
+          {
+            "order": 1,
+            "title": "Map decision rights and representation",
+            "outcome": "Identify who can set priorities, allocate resources and review shared decisions.",
+            "teaching_points": [
+              {
+                "id": "SWP-150-M1-T1",
+                "text": "Map actual approval."
+              },
+              {
+                "id": "SWP-150-M1-T2",
+                "text": "Check representation."
+              },
+              {
+                "id": "SWP-150-M1-T3",
+                "text": "Declare reserved choices."
+              },
+              {
+                "id": "SWP-150-M1-T4",
+                "text": "Align resources and authority."
+              },
+              {
+                "id": "SWP-150-M1-T5",
+                "text": "Test the decision map."
+              }
+            ]
+          },
+          {
+            "order": 2,
+            "title": "Finance local leadership fairly",
+            "outcome": "Assess financing, cash flow and allocation of risk in a partnership budget.",
+            "teaching_points": [
+              {
+                "id": "SWP-150-M2-T1",
+                "text": "Calculate the timing shortfall."
+              },
+              {
+                "id": "SWP-150-M2-T2",
+                "text": "Recognise indirect costs."
+              },
+              {
+                "id": "SWP-150-M2-T3",
+                "text": "Share responsibility with resources."
+              },
+              {
+                "id": "SWP-150-M2-T4",
+                "text": "Authorise financing changes."
+              },
+              {
+                "id": "SWP-150-M2-T5",
+                "text": "Verify whether payment worked."
+              }
+            ]
+          },
+          {
+            "order": 3,
+            "title": "Monitor local leadership and reciprocity",
+            "outcome": "Use evidence of exercised authority and feedback to improve a partnership.",
+            "teaching_points": [
+              {
+                "id": "SWP-150-M3-T1",
+                "text": "Distinguish consultation and shared authority."
+              },
+              {
+                "id": "SWP-150-M3-T2",
+                "text": "Use credit as one indicator."
+              },
+              {
+                "id": "SWP-150-M3-T3",
+                "text": "Make learning reciprocal."
+              },
+              {
+                "id": "SWP-150-M3-T4",
+                "text": "Protect challenge channels."
+              },
+              {
+                "id": "SWP-150-M3-T5",
+                "text": "Check whether influence persists."
+              }
+            ]
+          }
+        ],
+        "questions": [
+          {
+            "id": "SWP-150-Q01",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 1,
+            "teaching_point_id": "SWP-150-M1-T1",
+            "question": "Which entry shows where power sits over outreach timing?",
+            "options": [
+              {
+                "text": "How many local organisations appear on the cover",
+                "correct": false
+              },
+              {
+                "text": "Who books the meeting room",
+                "correct": false
+              },
+              {
+                "text": "Who proposes, approves, funds and can challenge a timing change",
+                "correct": true
+              },
+              {
+                "text": "The number of pages in the agreement",
+                "correct": false
+              }
+            ],
+            "rationale": "Decision rights describe practical authority."
+          },
+          {
+            "id": "SWP-150-Q02",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 1,
+            "teaching_point_id": "SWP-150-M1-T2",
+            "question": "What should staff verify before accepting one local organisation as the sole voice?",
+            "options": [
+              {
+                "text": "Whether it prints reports in colour",
+                "correct": false
+              },
+              {
+                "text": "How often the donor changes its logo",
+                "correct": false
+              },
+              {
+                "text": "Whether all meetings use the same chairs",
+                "correct": false
+              },
+              {
+                "text": "Who it represents and how other affected groups can contribute",
+                "correct": true
+              }
+            ],
+            "rationale": "Local actors can represent different interests."
+          },
+          {
+            "id": "SWP-150-Q03",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 1,
+            "teaching_point_id": "SWP-150-M1-T3",
+            "question": "When should funders disclose a legally fixed condition?",
+            "options": [
+              {
+                "text": "Before partners invest effort in decisions they cannot change",
+                "correct": true
+              },
+              {
+                "text": "After the final vote",
+                "correct": false
+              },
+              {
+                "text": "Only after objections become public",
+                "correct": false
+              },
+              {
+                "text": "Never during co-design",
+                "correct": false
+              }
+            ],
+            "rationale": "Knowing the constraint supports an informed process."
+          },
+          {
+            "id": "SWP-150-Q04",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 1,
+            "teaching_point_id": "SWP-150-M1-T4",
+            "question": "What makes delegated outreach scheduling usable?",
+            "options": [
+              {
+                "text": "A responsibility with no means to execute it",
+                "correct": false
+              },
+              {
+                "text": "A verified budget and authority to spend within agreed limits",
+                "correct": true
+              },
+              {
+                "text": "Only an invitation to observe",
+                "correct": false
+              },
+              {
+                "text": "A certificate awarded to the team",
+                "correct": false
+              }
+            ],
+            "rationale": "Decision authority needs practical capacity."
+          },
+          {
+            "id": "SWP-150-Q05",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 1,
+            "teaching_point_id": "SWP-150-M1-T5",
+            "question": "What can show that delegated authority worked?",
+            "options": [
+              {
+                "text": "A new title was printed beside a name",
+                "correct": false
+              },
+              {
+                "text": "A draft chart was sent but never used",
+                "correct": false
+              },
+              {
+                "text": "A local team adopted an authorised scheduling change and documented the result",
+                "correct": true
+              },
+              {
+                "text": "The programme produced more logos",
+                "correct": false
+              }
+            ],
+            "rationale": "An exercised decision provides stronger evidence."
+          },
+          {
+            "id": "SWP-150-Q06",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 2,
+            "teaching_point_id": "SWP-150-M2-T1",
+            "question": "What is the gap when NGN 180,000 is due and NGN 100,000 is available?",
+            "options": [
+              {
+                "text": "NGN 180,000",
+                "correct": false
+              },
+              {
+                "text": "NGN 280,000",
+                "correct": false
+              },
+              {
+                "text": "NGN 100,000",
+                "correct": false
+              },
+              {
+                "text": "NGN 80,000",
+                "correct": true
+              }
+            ],
+            "rationale": "Subtract available cash from costs due at the relevant date."
+          },
+          {
+            "id": "SWP-150-Q07",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 2,
+            "teaching_point_id": "SWP-150-M2-T2",
+            "question": "Which item may need an explicit enabling cost line?",
+            "options": [
+              {
+                "text": "Accounting and safeguarding systems needed to support delivery",
+                "correct": true
+              },
+              {
+                "text": "An unrelated personal expense",
+                "correct": false
+              },
+              {
+                "text": "An unexplained donation to a staff account",
+                "correct": false
+              },
+              {
+                "text": "An invented charge with no role",
+                "correct": false
+              }
+            ],
+            "rationale": "Programme duties rely on underlying organisational capacity."
+          },
+          {
+            "id": "SWP-150-Q08",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 2,
+            "teaching_point_id": "SWP-150-M2-T3",
+            "question": "What supports a new safeguarding obligation?",
+            "options": [
+              {
+                "text": "More reporting forms without support",
+                "correct": false
+              },
+              {
+                "text": "Verified training, reporting arrangements and the funding and roles to sustain them",
+                "correct": true
+              },
+              {
+                "text": "A verbal suggestion that staff volunteer extra time",
+                "correct": false
+              },
+              {
+                "text": "Assigning all responsibility to participants",
+                "correct": false
+              }
+            ],
+            "rationale": "Resourced controls make the obligation workable."
+          },
+          {
+            "id": "SWP-150-Q09",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 2,
+            "teaching_point_id": "SWP-150-M2-T4",
+            "question": "Who should approve a different payment schedule?",
+            "options": [
+              {
+                "text": "A volunteer with no delegated role",
+                "correct": false
+              },
+              {
+                "text": "A participant chosen during a focus group",
+                "correct": false
+              },
+              {
+                "text": "The delegated financial authority under the agreed arrangement",
+                "correct": true
+              },
+              {
+                "text": "The trainer writing this exercise",
+                "correct": false
+              }
+            ],
+            "rationale": "Financial commitments require an authorised decision."
+          },
+          {
+            "id": "SWP-150-Q10",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 2,
+            "teaching_point_id": "SWP-150-M2-T5",
+            "question": "Which evidence shows the payment change protected delivery?",
+            "options": [
+              {
+                "text": "A new payment label appeared",
+                "correct": false
+              },
+              {
+                "text": "An unsigned receipt was drafted",
+                "correct": false
+              },
+              {
+                "text": "Only an internal plan proposed an advance",
+                "correct": false
+              },
+              {
+                "text": "Recorded arrival before costs fell due and delivery continued under agreed conditions",
+                "correct": true
+              }
+            ],
+            "rationale": "Both actual payment and its delivery effect matter."
+          },
+          {
+            "id": "SWP-150-Q11",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 3,
+            "teaching_point_id": "SWP-150-M3-T1",
+            "question": "Which subset belongs in a measure of opportunities to exercise local authority?",
+            "options": [
+              {
+                "text": "The five decisions that were genuinely open to local authority",
+                "correct": true
+              },
+              {
+                "text": "All twelve automatically",
+                "correct": false
+              },
+              {
+                "text": "Only meetings that used printed agendas",
+                "correct": false
+              },
+              {
+                "text": "Only decisions announced by the funder",
+                "correct": false
+              }
+            ],
+            "rationale": "The measure must match the definition."
+          },
+          {
+            "id": "SWP-150-Q12",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 3,
+            "teaching_point_id": "SWP-150-M3-T2",
+            "question": "What can authorship positions inform in a partnership review?",
+            "options": [
+              {
+                "text": "A complete ranking of everyone’s influence",
+                "correct": false
+              },
+              {
+                "text": "Questions about recognition and leadership, alongside other decision evidence",
+                "correct": true
+              },
+              {
+                "text": "Proof of a causal effect of the agreement",
+                "correct": false
+              },
+              {
+                "text": "The private preferences of every contributor",
+                "correct": false
+              }
+            ],
+            "rationale": "Indicators need supporting context."
+          },
+          {
+            "id": "SWP-150-Q13",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 3,
+            "teaching_point_id": "SWP-150-M3-T3",
+            "question": "Which action reflects learning by both sides?",
+            "options": [
+              {
+                "text": "Only local staff receive corrective tasks",
+                "correct": false
+              },
+              {
+                "text": "Only external staff interpret the feedback",
+                "correct": false
+              },
+              {
+                "text": "The local team revises outreach while the funder changes a burdensome reporting term",
+                "correct": true
+              },
+              {
+                "text": "No change is recorded after review",
+                "correct": false
+              }
+            ],
+            "rationale": "Evidence can require changes on both sides."
+          },
+          {
+            "id": "SWP-150-Q14",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 3,
+            "teaching_point_id": "SWP-150-M3-T4",
+            "question": "Which feature makes a partnership feedback route credible?",
+            "options": [
+              {
+                "text": "Naming all complainants in a public report",
+                "correct": false
+              },
+              {
+                "text": "Giving the disputed decision-maker automatic control",
+                "correct": false
+              },
+              {
+                "text": "Closing reports unless everybody agrees",
+                "correct": false
+              },
+              {
+                "text": "Safe independent contact and a traceable response deadline",
+                "correct": true
+              }
+            ],
+            "rationale": "People can challenge decisions when the route is safe and accountable."
+          },
+          {
+            "id": "SWP-150-Q15",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 3,
+            "teaching_point_id": "SWP-150-M3-T5",
+            "question": "What should be verified at the next review?",
+            "options": [
+              {
+                "text": "Whether partners exercised the revised approval authority and received feedback",
+                "correct": true
+              },
+              {
+                "text": "Whether a new diagram looks attractive",
+                "correct": false
+              },
+              {
+                "text": "Whether all meeting labels were identical",
+                "correct": false
+              },
+              {
+                "text": "Whether the number of printed reports rose",
+                "correct": false
+              }
+            ],
+            "rationale": "A later review tests the changed practice."
+          }
+        ]
+      }
+    },
+    {
+      "code": "SWP-151",
+      "title": "Intercultural Practice and Power Accountability",
+      "slug": "intercultural-practice-and-power-accountability",
+      "cover_title": "Intercultural Practice\nand Power Accountability",
+      "school_code": "GPS",
+      "school_name": "School of Global Partnerships, Ethics and Professional Standards",
+      "school_display": "Global Partnerships, Ethics\nand Professional Standards",
+      "estimated_minutes": 180,
+      "audience": "Social work learners, supervisors and programme staff collaborating across institutions and jurisdictions.",
+      "study_guidance": "Use fictional Bay Reach records. Verify professional scope and the appropriate safeguarding, privacy and approval routes with the responsible organisations in actual practice. Complete each case exercise before reading the feedback.",
+      "practice_safety_note": "Use fictional Bay Reach records. Verify professional scope and the appropriate safeguarding, privacy and approval routes with the responsible organisations in actual practice.",
+      "outcome": "Use language access, reflective practice and accountable decision-making in intercultural collaboration.",
+      "modules": [
+        {
+          "order": 1,
+          "title": "Practise cultural humility",
+          "outcome": "Identify assumptions, seek local interpretation and adapt a service interaction with the people affected.",
+          "paragraphs": [
+            "Cultural humility starts with inquiry about a person’s experience, preferences and circumstances. Service staff bring their own institutional norms and assumptions. Ask which parts of an encounter feel difficult to use and how people interpret the service. Avoid treating a nationality, language or community label as evidence of individual beliefs. [S167]",
+            "Record a distinction between observation and interpretation. A family declined an appointment is an observation if supported by the record. A claim that the family disrespects the service is an interpretation requiring evidence. Explore timing, language, cost and trust before reaching a judgment. Discuss the possibilities with a supervisor and someone who knows the local context. [S168]",
+            "Notice how professional authority affects dialogue. A coordinator can explain which decisions are open, offer more than one response format and invite people to identify misunderstandings. Agree whether a community liaison can contribute without speaking for the whole group. Keep confidential case information outside general cultural consultation. [S167] [S172]",
+            "In Bay Reach, an overseas team classifies low attendance as lack of interest. Participants say translation arrived late and the appointment conflicted with work. The team records both accounts and asks participants to test a revised schedule and language option. The review checks whether the new arrangement reaches people previously missed.",
+            "Use a reflective record with the assumption, evidence that challenged it, practical change and follow-up date. Ask a peer to question the interpretation and describe what evidence would change it again. Acknowledging uncertainty supports collaboration and lets the team test a response before applying it elsewhere. [S173]"
+          ],
+          "example": "Fictional case: A team attributes low attendance to disinterest, while participants describe timing and language barriers.",
+          "activity": "Replace the assumption with an observation and design one check with participants.",
+          "feedback": "Test schedule and language alternatives. Review with a local partner and the affected participants.",
+          "sources": [
+            "S167",
+            "S168",
+            "S172",
+            "S173"
+          ]
+        },
+        {
+          "order": 2,
+          "title": "Design accessible interpreted communication",
+          "outcome": "Arrange language support that protects voice, understanding and confidentiality.",
+          "paragraphs": [
+            "Ask each participant how they prefer to communicate and whether an interpreter or alternative format is needed. Verify availability, competence, impartiality and confidentiality before relying on a language support provider. Discuss the setting, subject and privacy needs. Use the applicable procedures for sensitive work. [S167] [S171]",
+            "Brief the interpreter on roles and on how to handle clarification. Speak directly to the person, allow time and use short segments. Check whether a different environment would make discussion easier. Check understanding in the participant’s preferred way and confirm key meanings and choices. A session can include appropriate breaks and a private way to raise concerns about the interpretation. [S167]",
+            "Written communication also requires planning. A translation should preserve deadlines, eligibility criteria and who will respond. Ask competent reviewers and representative users to check meaning and readability. Keep version dates and a route for correcting errors. Share only the records the interpreter or reviewer needs through an authorised channel. [S172]",
+            "In fictional Bay Reach, staff ask a relative to interpret a confidential eligibility discussion. The person wants a different option. Find the qualified provision, protect the person’s right to speak privately and agree a safe interim follow-up. Verify the route before asking the person to repeat information they already supplied.",
+            "Afterwards, check whether the person could explain their options and take the next step. Record only the relevant communication support and decisions. If the same problems recur, review funding, scheduling and assessment of language services with local partners and users. Test the revised arrangement across the actual service journey. [S170] [S171]"
+          ],
+          "example": "Fictional case: A person wants confidential interpretation rather than help from an accompanying relative.",
+          "activity": "Design a language-support plan that gives the person a private route and verifies understanding.",
+          "feedback": "Agree preference, competent interpretation, confidentiality and an accessible record of the next step.",
+          "sources": [
+            "S167",
+            "S170",
+            "S171",
+            "S172"
+          ]
+        },
+        {
+          "order": 3,
+          "title": "Make power and accountability visible",
+          "outcome": "Analyse who frames evidence and how people can challenge or correct it.",
+          "paragraphs": [
+            "Power is visible in who chairs meetings, sets categories, selects quotations and signs reports. A partnership can invite community testimony while requiring all findings to use categories chosen elsewhere. Ask who can interpret the data and challenge the final claim. Agree how different perspectives and unresolved interpretations will appear in the record. [S170] [R147]",
+            "Research authorship offers one practical lens. Hedt-Gauthier and colleagues examined author positions in publications about health research in Africa. The comparison raises questions about opportunities for local leadership and recognition. It is specific to published outputs and cannot substitute for reviewing contracts, budget authority, language or participation in the project itself. [R148]",
+            "Agree credit early, and revisit it when work changes. Record who shaped the question, collected information, interpreted findings and prepared outputs. Use the relevant authorship or acknowledgement criteria. Ask participants how summaries should be made available, and check consent or authority before attributing a quote or publishing a contribution. [S167] [S172]",
+            "In Bay Reach, a report describes a joint interpretation meeting as unanimous even though one group raised a significant concern through an alternate channel. Reopen the draft for a reasoned response, validate the translated concern and record any disagreement that remains. Publish an accessible summary only after applicable content and privacy review.",
+            "Check accountability over time. Track who controls access to evidence, which objections received a response and whether commitments were acted on. If staff can only appeal to the partner whose decision they question, add a verified independent route. Confirm that alternative channels and corrections are usable in practice. [S171]"
+          ],
+          "example": "Fictional case: A report calls a meeting unanimous even though a group objected through an alternate language channel.",
+          "activity": "Propose a corrected review process and a documented route for raising further concerns.",
+          "feedback": "Include the omitted input, confirm the translation, record reasoned decisions and retain a safe challenge route.",
+          "sources": [
+            "R147",
+            "R148",
+            "S167",
+            "S170",
+            "S171",
+            "S172"
+          ]
+        }
+      ],
+      "assessment": {
+        "status": "draft_for_review",
+        "assessment_id": null,
+        "version": "0.1.0",
+        "course_code": "SWP-151",
+        "course_slug": "intercultural-practice-and-power-accountability",
+        "title": "Intercultural Practice and Power Accountability",
+        "proposed_pass_percent": 70,
+        "minimum_correct": 11,
+        "source_hash_encoding": "canonical-json-sorted-keys-utf8",
+        "authoring_source_sha256": "271a6da3f73d4f64f6ca1c2acb1b247806981e11370f231fbe1f3e9701eb8f5c",
+        "catalogue_sha256": "6ce2091f125f31b749b52e3c45b686ed4532808f63f5e94173e88afeec66ff99",
+        "modules": [
+          {
+            "order": 1,
+            "title": "Practise cultural humility",
+            "outcome": "Identify assumptions, seek local interpretation and adapt a service interaction with the people affected.",
+            "teaching_points": [
+              {
+                "id": "SWP-151-M1-T1",
+                "text": "Separate observation and interpretation."
+              },
+              {
+                "id": "SWP-151-M1-T2",
+                "text": "Check an access explanation."
+              },
+              {
+                "id": "SWP-151-M1-T3",
+                "text": "Use local consultation appropriately."
+              },
+              {
+                "id": "SWP-151-M1-T4",
+                "text": "Avoid inferring consent."
+              },
+              {
+                "id": "SWP-151-M1-T5",
+                "text": "Reflect on changed practice."
+              }
+            ]
+          },
+          {
+            "order": 2,
+            "title": "Design accessible interpreted communication",
+            "outcome": "Arrange language support that protects voice, understanding and confidentiality.",
+            "teaching_points": [
+              {
+                "id": "SWP-151-M2-T1",
+                "text": "Ask about communication preference."
+              },
+              {
+                "id": "SWP-151-M2-T2",
+                "text": "Check interpreter suitability."
+              },
+              {
+                "id": "SWP-151-M2-T3",
+                "text": "Check understanding respectfully."
+              },
+              {
+                "id": "SWP-151-M2-T4",
+                "text": "Verify document meaning."
+              },
+              {
+                "id": "SWP-151-M2-T5",
+                "text": "Protect intermediary access."
+              }
+            ]
+          },
+          {
+            "order": 3,
+            "title": "Make power and accountability visible",
+            "outcome": "Analyse who frames evidence and how people can challenge or correct it.",
+            "teaching_points": [
+              {
+                "id": "SWP-151-M3-T1",
+                "text": "Locate interpretive authority."
+              },
+              {
+                "id": "SWP-151-M3-T2",
+                "text": "Interpret authorship data cautiously."
+              },
+              {
+                "id": "SWP-151-M3-T3",
+                "text": "Record contributions as they occur."
+              },
+              {
+                "id": "SWP-151-M3-T4",
+                "text": "Preserve unresolved differences."
+              },
+              {
+                "id": "SWP-151-M3-T5",
+                "text": "Supply an independent challenge route."
+              }
+            ]
+          }
+        ],
+        "questions": [
+          {
+            "id": "SWP-151-Q01",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 1,
+            "teaching_point_id": "SWP-151-M1-T1",
+            "question": "Which statement is a verifiable observation?",
+            "options": [
+              {
+                "text": "The participants do not care about services",
+                "correct": false
+              },
+              {
+                "text": "Their culture causes all missed visits",
+                "correct": false
+              },
+              {
+                "text": "Six booked participants did not attend the scheduled sessions",
+                "correct": true
+              },
+              {
+                "text": "They all preferred a different provider",
+                "correct": false
+              }
+            ],
+            "rationale": "Observed attendance alone does not identify motives."
+          },
+          {
+            "id": "SWP-151-Q02",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 1,
+            "teaching_point_id": "SWP-151-M1-T2",
+            "question": "What should staff review before characterising refusal as disengagement?",
+            "options": [
+              {
+                "text": "Only the report’s cover date",
+                "correct": false
+              },
+              {
+                "text": "The country on an ID card alone",
+                "correct": false
+              },
+              {
+                "text": "Only the number of reminders sent",
+                "correct": false
+              },
+              {
+                "text": "The timing, language, travel and stated preferences",
+                "correct": true
+              }
+            ],
+            "rationale": "Practical evidence can reveal barriers staff control."
+          },
+          {
+            "id": "SWP-151-Q03",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 1,
+            "teaching_point_id": "SWP-151-M1-T3",
+            "question": "What should a liaison be asked to do?",
+            "options": [
+              {
+                "text": "Interpret context and help reach participants with distinct views",
+                "correct": true
+              },
+              {
+                "text": "Speak permanently for every member of the group",
+                "correct": false
+              },
+              {
+                "text": "Receive all case records by default",
+                "correct": false
+              },
+              {
+                "text": "Decide each participant’s preference independently",
+                "correct": false
+              }
+            ],
+            "rationale": "Consultation helps surface perspectives and differences."
+          },
+          {
+            "id": "SWP-151-Q04",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 1,
+            "teaching_point_id": "SWP-151-M1-T4",
+            "question": "How should staff interpret silence after an unfamiliar proposal?",
+            "options": [
+              {
+                "text": "Record unanimous consent immediately",
+                "correct": false
+              },
+              {
+                "text": "Check understanding and offer an accessible chance to respond",
+                "correct": true
+              },
+              {
+                "text": "Remove other channels from the meeting",
+                "correct": false
+              },
+              {
+                "text": "Treat silence as formal refusal automatically",
+                "correct": false
+              }
+            ],
+            "rationale": "Silence can have several possible explanations."
+          },
+          {
+            "id": "SWP-151-Q05",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 1,
+            "teaching_point_id": "SWP-151-M1-T5",
+            "question": "Which note shows an accountable learning response?",
+            "options": [
+              {
+                "text": "A statement that every decision was right",
+                "correct": false
+              },
+              {
+                "text": "Only the length of a staff meeting",
+                "correct": false
+              },
+              {
+                "text": "The assumption, participant evidence, revised practice and follow-up date",
+                "correct": true
+              },
+              {
+                "text": "A staff list with no actions",
+                "correct": false
+              }
+            ],
+            "rationale": "Reflection connects learning to an observable change."
+          },
+          {
+            "id": "SWP-151-Q06",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 2,
+            "teaching_point_id": "SWP-151-M2-T1",
+            "question": "Who should guide the choice of language support?",
+            "options": [
+              {
+                "text": "Only the accompanying family member",
+                "correct": false
+              },
+              {
+                "text": "The funder’s communications office",
+                "correct": false
+              },
+              {
+                "text": "The first available visitor",
+                "correct": false
+              },
+              {
+                "text": "The person using the service, with appropriate support",
+                "correct": true
+              }
+            ],
+            "rationale": "The arrangement should reflect the person’s preference and need."
+          },
+          {
+            "id": "SWP-151-Q07",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 2,
+            "teaching_point_id": "SWP-151-M2-T2",
+            "question": "What must be confirmed for a sensitive session?",
+            "options": [
+              {
+                "text": "Competence, impartiality and approved confidentiality arrangements",
+                "correct": true
+              },
+              {
+                "text": "Only the person’s familiarity with the building",
+                "correct": false
+              },
+              {
+                "text": "The colour of the interpreter’s ID cover",
+                "correct": false
+              },
+              {
+                "text": "Only whether an interpreter is inexpensive",
+                "correct": false
+              }
+            ],
+            "rationale": "Suitability depends on task, privacy and competence."
+          },
+          {
+            "id": "SWP-151-Q08",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 2,
+            "teaching_point_id": "SWP-151-M2-T3",
+            "question": "Which approach helps verify that information was usable?",
+            "options": [
+              {
+                "text": "Ask staff to answer on their behalf every time",
+                "correct": false
+              },
+              {
+                "text": "Invite the person to describe their preferred next step in their chosen format",
+                "correct": true
+              },
+              {
+                "text": "Assume the translation was understood without checking",
+                "correct": false
+              },
+              {
+                "text": "Speak more quickly to finish the meeting",
+                "correct": false
+              }
+            ],
+            "rationale": "Understanding can be checked in a format the person uses."
+          },
+          {
+            "id": "SWP-151-Q09",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 2,
+            "teaching_point_id": "SWP-151-M2-T4",
+            "question": "What should reviewers check in a translated appointment letter?",
+            "options": [
+              {
+                "text": "Only the number of lines",
+                "correct": false
+              },
+              {
+                "text": "Whether words look similar in both languages",
+                "correct": false
+              },
+              {
+                "text": "The meaning of its choices, deadlines and contact route",
+                "correct": true
+              },
+              {
+                "text": "Only the title font",
+                "correct": false
+              }
+            ],
+            "rationale": "Accurate meaning enables action."
+          },
+          {
+            "id": "SWP-151-Q10",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 2,
+            "teaching_point_id": "SWP-151-M2-T5",
+            "question": "What should a translator receive to review a notice?",
+            "options": [
+              {
+                "text": "Every service user’s full file",
+                "correct": false
+              },
+              {
+                "text": "An export from the entire support system",
+                "correct": false
+              },
+              {
+                "text": "Records unrelated to the notice",
+                "correct": false
+              },
+              {
+                "text": "The relevant authorised material with unnecessary personal information removed",
+                "correct": true
+              }
+            ],
+            "rationale": "Limit data to the purpose and authorised role."
+          },
+          {
+            "id": "SWP-151-Q11",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 3,
+            "teaching_point_id": "SWP-151-M3-T1",
+            "question": "Which activity demonstrates power over the report’s framing?",
+            "options": [
+              {
+                "text": "Choosing categories and deciding which explanations appear",
+                "correct": true
+              },
+              {
+                "text": "Counting page numbers after publishing",
+                "correct": false
+              },
+              {
+                "text": "Sending an unrelated room booking",
+                "correct": false
+              },
+              {
+                "text": "Listing presentation colours",
+                "correct": false
+              }
+            ],
+            "rationale": "Evidence framing affects which interpretations people can see."
+          },
+          {
+            "id": "SWP-151-Q12",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 3,
+            "teaching_point_id": "SWP-151-M3-T2",
+            "question": "What additional evidence helps assess leadership beyond author position?",
+            "options": [
+              {
+                "text": "Only the name of the last author",
+                "correct": false
+              },
+              {
+                "text": "Who set questions and controlled decisions and resources",
+                "correct": true
+              },
+              {
+                "text": "Only the length of the abstract",
+                "correct": false
+              },
+              {
+                "text": "Only the working group’s letterhead",
+                "correct": false
+              }
+            ],
+            "rationale": "Authorship is one measure of power and recognition."
+          },
+          {
+            "id": "SWP-151-Q13",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 3,
+            "teaching_point_id": "SWP-151-M3-T3",
+            "question": "What supports a fair credit review?",
+            "options": [
+              {
+                "text": "A list ordered by donor contribution alone",
+                "correct": false
+              },
+              {
+                "text": "A requirement that interpreters are never credited",
+                "correct": false
+              },
+              {
+                "text": "A dated record of substantive roles and applicable criteria",
+                "correct": true
+              },
+              {
+                "text": "A table prepared after deleting input records",
+                "correct": false
+              }
+            ],
+            "rationale": "Contribution evidence supports a defensible decision."
+          },
+          {
+            "id": "SWP-151-Q14",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 3,
+            "teaching_point_id": "SWP-151-M3-T4",
+            "question": "How should a significant verified objection be represented?",
+            "options": [
+              {
+                "text": "Describe all partners as unanimous regardless",
+                "correct": false
+              },
+              {
+                "text": "Suppress it because it was translated",
+                "correct": false
+              },
+              {
+                "text": "Publish only the objection without checking it",
+                "correct": false
+              },
+              {
+                "text": "Provide a reasoned response and document any remaining disagreement",
+                "correct": true
+              }
+            ],
+            "rationale": "Accountability requires accurate representation and a response."
+          },
+          {
+            "id": "SWP-151-Q15",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 3,
+            "teaching_point_id": "SWP-151-M3-T5",
+            "question": "Which change helps when a contributor questions the editorial lead’s decision?",
+            "options": [
+              {
+                "text": "An authorised reviewer independent of the contested decision",
+                "correct": true
+              },
+              {
+                "text": "Only approval from the same editorial lead",
+                "correct": false
+              },
+              {
+                "text": "Unrestricted public access to all records",
+                "correct": false
+              },
+              {
+                "text": "Automatic rejection of all challenges",
+                "correct": false
+              }
+            ],
+            "rationale": "Independent review reduces conflicts in appeals."
+          }
+        ]
+      }
+    },
+    {
+      "code": "SWP-152",
+      "title": "Partnership Governance Agreements and Due Diligence",
+      "slug": "partnership-governance-agreements-and-due-diligence",
+      "cover_title": "Partnership Governance\nAgreements and\nDue Diligence",
+      "school_code": "GPS",
+      "school_name": "School of Global Partnerships, Ethics and Professional Standards",
+      "school_display": "Global Partnerships, Ethics\nand Professional Standards",
+      "estimated_minutes": 180,
+      "audience": "Social work learners, supervisors and programme staff collaborating across institutions and jurisdictions.",
+      "study_guidance": "Use fictional Bay Reach records. Verify professional scope and the appropriate safeguarding, privacy and approval routes with the responsible organisations in actual practice. Complete each case exercise before reading the feedback.",
+      "practice_safety_note": "Use fictional Bay Reach records. Verify professional scope and the appropriate safeguarding, privacy and approval routes with the responsible organisations in actual practice.",
+      "outcome": "Document governance, reciprocal due diligence and practical agreement controls for a cross-institutional programme.",
+      "modules": [
+        {
+          "order": 1,
+          "title": "Conduct reciprocal due diligence",
+          "outcome": "Evaluate partner capacity and unresolved risks with proportionate, documented evidence.",
+          "paragraphs": [
+            "Due diligence tests whether a proposed agreement can be delivered safely and as described. Begin with the intended activities. Check each party’s authorisation to act, relevant staff capacity, funding, safe reporting and data arrangements. Limit evidence requests to what the decision requires and explain how the information will be protected. [S170] [S171]",
+            "Make checks reciprocal. An implementing partner can ask a funder to verify the payment schedule, responsibility for changes and access to complaints. A funder can ask how safeguarding reports are received and whether the partner can deliver agreed controls. Consider the support each side can provide to resolve a gap. [S170]",
+            "Use documentary review, clarification and evidence of actual practice. A safeguarding policy describes intended arrangements. A synthetic test of routing and acknowledgement checks whether staff can use it. Record current evidence, its source and limitations. Distinguish verified, provisionally evidenced and unresolved findings, especially for important safety conditions.",
+            "In Bay Reach, a partner proposes starting a pilot without confirming who receives urgent concerns while the named staff member is away. A proportionate decision may permit planning or synthetic rehearsal while withholding live service until the verified route and backup are ready. Specify who confirms the condition and how. Test cover for the actual hours of operation.",
+            "Record ownership and decision points. Include outstanding conditions, deadlines, acceptable proof and what would cause the partnership to pause or decline. Share the findings through approved channels. Review significant changes in staffing, authority, scope or funding, as a satisfied condition can become uncertain when delivery arrangements change. [S171] [S172]"
+          ],
+          "example": "Fictional case: A partner has a policy but cannot show who receives urgent concerns when the lead is away.",
+          "activity": "Prepare a reciprocal due diligence note and a release condition tied to observable evidence.",
+          "feedback": "Permit safe preparation and verify a staffed reporting route and backup before live service.",
+          "sources": [
+            "S170",
+            "S171",
+            "S172"
+          ]
+        },
+        {
+          "order": 2,
+          "title": "Draft an operational partnership agreement",
+          "outcome": "Translate shared purpose into decisions, responsibilities, data controls and review terms.",
+          "paragraphs": [
+            "A partnership agreement should describe purpose, duration, activities and the parties with authority to commit. State which decisions are joint, delegated or reserved, including spending and scope changes. Name who acts if a representative is absent. Add a route for resolving disputes and a procedure for recording agreed changes. [S170] [S171]",
+            "Make support and risk arrangements specific. Define supervision, safeguarding, accessibility and finance roles. Set out how resources are shared and how partners verify delivery. Ask how the agreement will operate between meetings. Include notice, suspension and exit provisions with particular attention to services that participants still need.",
+            "Agree data handling before collecting information. Questions include who determines the purpose, which fields and roles are necessary, what makes sharing lawful, where records are held and whether cross-border transfer conditions apply. Obtain appropriate privacy or legal review for the real arrangement. Use synthetic records in exercises and avoid exchanging full case files for general reporting. [S172]",
+            "In Bay Reach, one partner wants a shared folder containing full client lists to track service starts. The parties map who needs which evidence and consider proportionate aggregates or authorised minimal referrals. They ask the responsible privacy roles to assess any intended transfer and assign the owner of revocation, retention and incident response.",
+            "Test clauses with a scenario, such as a proposed extra venue that changes transport costs and data access. Identify who can say yes, what must be checked and when the change takes effect. Record approval and notify participants of changes affecting their access or choices through suitable channels. [S167] [S171]"
+          ],
+          "example": "Fictional case: A draft agreement specifies goals but gives no financial decision or data-sharing authority.",
+          "activity": "Draft four operating clauses and test them against a change in venue and reporting.",
+          "feedback": "Give decisions to named roles, specify privacy review and consent or authority checks, and document approved change.",
+          "sources": [
+            "S167",
+            "S170",
+            "S171",
+            "S172"
+          ]
+        },
+        {
+          "order": 3,
+          "title": "Manage exceptions, disputes and exit",
+          "outcome": "Use proportionate escalation and transition planning when commitments change or fail.",
+          "paragraphs": [
+            "Specify how exceptions are recognised and handled. A missed payment, absent supervisor and unhandled protection concern require different responses. Use the agreed scope and urgency route. Record the issue, affected services and the current evidence, and verify what can proceed safely while competent roles decide on any necessary action. [S170] [S171]",
+            "Design a dispute route with time frames and independent review where needed. Separate an ordinary disagreement about a budget from a concern that requires prompt protective action. Ensure affected people can report through an accessible route without approaching the party whose conduct is in dispute. Verify receipt and preserve confidentiality. [S167] [S171]",
+            "Prepare an exit plan before it becomes urgent. Identify services that need continuity, the receiving parties, what records can be shared, funding obligations, and how affected participants will be told. Keep records for the correct authorised period and assign access revocation and final handover checks. Seek appropriate advice for legal obligations. [S172]",
+            "In Bay Reach, a partner ends a contract while families are awaiting appointments. The designated coordinator verifies which alternative service can accept, confirms the next contact and discusses options with affected families. The report records pending rather than assuming service continuity because the new address was circulated.",
+            "Review the transition with the people affected and responsible partners. Confirm the receiving service can deliver within scope and that unresolved risks and financial commitments have owners. Record what was learned and how future agreements will reduce recurring gaps. Keep any independent appeal or unresolved safety pathway visible. [S170] [S171]"
+          ],
+          "example": "Fictional case: A contract ends while scheduled appointments and complaints are awaiting follow-up.",
+          "activity": "Design an exit and issue plan with separate routes for service continuity and protection.",
+          "feedback": "Verify the receiving arrangements, preserve safe reporting and record only authorised information.",
+          "sources": [
+            "S167",
+            "S170",
+            "S171",
+            "S172"
+          ]
+        }
+      ],
+      "assessment": {
+        "status": "draft_for_review",
+        "assessment_id": null,
+        "version": "0.1.0",
+        "course_code": "SWP-152",
+        "course_slug": "partnership-governance-agreements-and-due-diligence",
+        "title": "Partnership Governance Agreements and Due Diligence",
+        "proposed_pass_percent": 70,
+        "minimum_correct": 11,
+        "source_hash_encoding": "canonical-json-sorted-keys-utf8",
+        "authoring_source_sha256": "dd3484f8e8bde820519ca5cd172d4a778cefdd79d95c52acdedce1e1d8ac7b6b",
+        "catalogue_sha256": "e4f0d42a780bb6280b94c7ce74515bcdd4413b0420cfb12e0e3e01c6576169c4",
+        "modules": [
+          {
+            "order": 1,
+            "title": "Conduct reciprocal due diligence",
+            "outcome": "Evaluate partner capacity and unresolved risks with proportionate, documented evidence.",
+            "teaching_points": [
+              {
+                "id": "SWP-152-M1-T1",
+                "text": "Scope due diligence to activity."
+              },
+              {
+                "id": "SWP-152-M1-T2",
+                "text": "Verify the funder’s responsibility."
+              },
+              {
+                "id": "SWP-152-M1-T3",
+                "text": "Test an operational route."
+              },
+              {
+                "id": "SWP-152-M1-T4",
+                "text": "Gate live activity on critical conditions."
+              },
+              {
+                "id": "SWP-152-M1-T5",
+                "text": "Define a recheck trigger."
+              }
+            ]
+          },
+          {
+            "order": 2,
+            "title": "Draft an operational partnership agreement",
+            "outcome": "Translate shared purpose into decisions, responsibilities, data controls and review terms.",
+            "teaching_points": [
+              {
+                "id": "SWP-152-M2-T1",
+                "text": "Capture actual decision rights."
+              },
+              {
+                "id": "SWP-152-M2-T2",
+                "text": "Define continuity on exit."
+              },
+              {
+                "id": "SWP-152-M2-T3",
+                "text": "Identify transfer conditions."
+              },
+              {
+                "id": "SWP-152-M2-T4",
+                "text": "Minimise routine reporting."
+              },
+              {
+                "id": "SWP-152-M2-T5",
+                "text": "Control amendments."
+              }
+            ]
+          },
+          {
+            "order": 3,
+            "title": "Manage exceptions, disputes and exit",
+            "outcome": "Use proportionate escalation and transition planning when commitments change or fail.",
+            "teaching_points": [
+              {
+                "id": "SWP-152-M3-T1",
+                "text": "Classify issues by urgency."
+              },
+              {
+                "id": "SWP-152-M3-T2",
+                "text": "Keep a dispute route independent."
+              },
+              {
+                "id": "SWP-152-M3-T3",
+                "text": "Confirm a receiving service."
+              },
+              {
+                "id": "SWP-152-M3-T4",
+                "text": "Control records after exit."
+              },
+              {
+                "id": "SWP-152-M3-T5",
+                "text": "Track unresolved commitments."
+              }
+            ]
+          }
+        ],
+        "questions": [
+          {
+            "id": "SWP-152-Q01",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 1,
+            "teaching_point_id": "SWP-152-M1-T1",
+            "question": "What should drive the documents a partner requests?",
+            "options": [
+              {
+                "text": "Every file the other party owns",
+                "correct": false
+              },
+              {
+                "text": "The number of years the partners have known each other",
+                "correct": false
+              },
+              {
+                "text": "The actual duties and risks in the proposed programme",
+                "correct": true
+              },
+              {
+                "text": "A preference for longer contracts",
+                "correct": false
+              }
+            ],
+            "rationale": "Proportionate evidence supports specific decisions."
+          },
+          {
+            "id": "SWP-152-Q02",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 1,
+            "teaching_point_id": "SWP-152-M1-T2",
+            "question": "Which check makes due diligence reciprocal?",
+            "options": [
+              {
+                "text": "Check only local staff identities",
+                "correct": false
+              },
+              {
+                "text": "Require the smaller partner to take every risk",
+                "correct": false
+              },
+              {
+                "text": "Exclude external commitments from review",
+                "correct": false
+              },
+              {
+                "text": "Confirm the funder’s payment and decision commitments as well as partner delivery capacity",
+                "correct": true
+              }
+            ],
+            "rationale": "Both parties affect whether delivery works."
+          },
+          {
+            "id": "SWP-152-Q03",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 1,
+            "teaching_point_id": "SWP-152-M1-T3",
+            "question": "Which evidence helps verify availability of safeguarding cover?",
+            "options": [
+              {
+                "text": "A synthetic routing check and confirmed backup rota",
+                "correct": true
+              },
+              {
+                "text": "An undated slide about reporting",
+                "correct": false
+              },
+              {
+                "text": "The date the policy was printed",
+                "correct": false
+              },
+              {
+                "text": "A generic meeting invitation",
+                "correct": false
+              }
+            ],
+            "rationale": "A usable route requires evidence of roles and response."
+          },
+          {
+            "id": "SWP-152-Q04",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 1,
+            "teaching_point_id": "SWP-152-M1-T4",
+            "question": "What can proceed while a critical reporting route is unverified?",
+            "options": [
+              {
+                "text": "Unrestricted delivery to vulnerable participants",
+                "correct": false
+              },
+              {
+                "text": "Approved planning or synthetic rehearsal within defined boundaries",
+                "correct": true
+              },
+              {
+                "text": "Full access to identifiable records by every partner",
+                "correct": false
+              },
+              {
+                "text": "Automatic declaration of readiness",
+                "correct": false
+              }
+            ],
+            "rationale": "An interim boundary allows preparation while protecting participants."
+          },
+          {
+            "id": "SWP-152-Q05",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 1,
+            "teaching_point_id": "SWP-152-M1-T5",
+            "question": "Which change should prompt a review of the evidence?",
+            "options": [
+              {
+                "text": "A printer toner cartridge was changed",
+                "correct": false
+              },
+              {
+                "text": "The room was renamed on a map",
+                "correct": false
+              },
+              {
+                "text": "The responsible reporting lead is leaving the programme",
+                "correct": true
+              },
+              {
+                "text": "The logo background changes colour",
+                "correct": false
+              }
+            ],
+            "rationale": "A new responsibility gap can invalidate an earlier check."
+          },
+          {
+            "id": "SWP-152-Q06",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 2,
+            "teaching_point_id": "SWP-152-M2-T1",
+            "question": "Which clause avoids ambiguity when expenses change?",
+            "options": [
+              {
+                "text": "Require everyone to assume approval is automatic",
+                "correct": false
+              },
+              {
+                "text": "List costs without assigning decisions",
+                "correct": false
+              },
+              {
+                "text": "Ask participants to interpret the budget informally",
+                "correct": false
+              },
+              {
+                "text": "Identify the delegated spending authority, limits and approval route",
+                "correct": true
+              }
+            ],
+            "rationale": "A clear delegation links action and authority."
+          },
+          {
+            "id": "SWP-152-Q07",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 2,
+            "teaching_point_id": "SWP-152-M2-T2",
+            "question": "What should be agreed alongside termination provisions?",
+            "options": [
+              {
+                "text": "A safe handover for ongoing service and records",
+                "correct": true
+              },
+              {
+                "text": "Automatic deletion of every service plan regardless of duty",
+                "correct": false
+              },
+              {
+                "text": "An immediate retreat with no receiving role",
+                "correct": false
+              },
+              {
+                "text": "A publicity commitment only",
+                "correct": false
+              }
+            ],
+            "rationale": "Continuity must be considered when delivery ends."
+          },
+          {
+            "id": "SWP-152-Q08",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 2,
+            "teaching_point_id": "SWP-152-M2-T3",
+            "question": "What should partners do before transferring personal records across borders?",
+            "options": [
+              {
+                "text": "Assume a shared service goal authorises every transfer",
+                "correct": false
+              },
+              {
+                "text": "Obtain qualified review of applicable legal basis, transfer conditions and safeguards",
+                "correct": true
+              },
+              {
+                "text": "Send the data first and ask later",
+                "correct": false
+              },
+              {
+                "text": "Give every organisation continuous access by default",
+                "correct": false
+              }
+            ],
+            "rationale": "Transfers require contextual review."
+          },
+          {
+            "id": "SWP-152-Q09",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 2,
+            "teaching_point_id": "SWP-152-M2-T4",
+            "question": "Which option fits an aggregate monitoring purpose?",
+            "options": [
+              {
+                "text": "Share full identifiable records by default",
+                "correct": false
+              },
+              {
+                "text": "Collect unrelated sensitive identifiers",
+                "correct": false
+              },
+              {
+                "text": "Share verified aggregate counts through an approved route where sufficient",
+                "correct": true
+              },
+              {
+                "text": "Invite public comments on cases",
+                "correct": false
+              }
+            ],
+            "rationale": "Evidence can meet the purpose without unnecessary exposure."
+          },
+          {
+            "id": "SWP-152-Q10",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 2,
+            "teaching_point_id": "SWP-152-M2-T5",
+            "question": "What should happen when a material venue change is approved?",
+            "options": [
+              {
+                "text": "Change only the diagram without telling anyone",
+                "correct": false
+              },
+              {
+                "text": "Allow immediate operation before required safeguards are reviewed",
+                "correct": false
+              },
+              {
+                "text": "Use an undated verbal note as sole authority",
+                "correct": false
+              },
+              {
+                "text": "Record who authorised it, evidence checked, start date and participant communication",
+                "correct": true
+              }
+            ],
+            "rationale": "A documented change prevents inconsistent practice."
+          },
+          {
+            "id": "SWP-152-Q11",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 3,
+            "teaching_point_id": "SWP-152-M3-T1",
+            "question": "Which event requires the approved protective route promptly?",
+            "options": [
+              {
+                "text": "A credible urgent safeguarding concern",
+                "correct": true
+              },
+              {
+                "text": "A routine question about invoice formatting",
+                "correct": false
+              },
+              {
+                "text": "A preference for a different meeting date",
+                "correct": false
+              },
+              {
+                "text": "An edit to the logo position",
+                "correct": false
+              }
+            ],
+            "rationale": "Urgency determines an appropriate response route."
+          },
+          {
+            "id": "SWP-152-Q12",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 3,
+            "teaching_point_id": "SWP-152-M3-T2",
+            "question": "What helps when an issue concerns a partner’s normal reviewer?",
+            "options": [
+              {
+                "text": "Only a decision by that reviewer",
+                "correct": false
+              },
+              {
+                "text": "An authorised independent escalation contact",
+                "correct": true
+              },
+              {
+                "text": "Public release of all complaint material",
+                "correct": false
+              },
+              {
+                "text": "Automatic approval of every disputed action",
+                "correct": false
+              }
+            ],
+            "rationale": "An independent route reduces the conflict."
+          },
+          {
+            "id": "SWP-152-Q13",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 3,
+            "teaching_point_id": "SWP-152-M3-T3",
+            "question": "What supports reporting continuity during exit?",
+            "options": [
+              {
+                "text": "A general address was circulated",
+                "correct": false
+              },
+              {
+                "text": "The contract was closed in accounting",
+                "correct": false
+              },
+              {
+                "text": "The alternative accepts the service request and names a usable next step",
+                "correct": true
+              },
+              {
+                "text": "The old provider removed its logo",
+                "correct": false
+              }
+            ],
+            "rationale": "Continuity requires a verified practical handover."
+          },
+          {
+            "id": "SWP-152-Q14",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 3,
+            "teaching_point_id": "SWP-152-M3-T4",
+            "question": "Which responsibility belongs in the transition plan?",
+            "options": [
+              {
+                "text": "Give continuing access to every former collaborator",
+                "correct": false
+              },
+              {
+                "text": "Publish all records to make them easy to find",
+                "correct": false
+              },
+              {
+                "text": "Remove all accountability logs regardless of obligations",
+                "correct": false
+              },
+              {
+                "text": "Revoke access and apply verified retention and sharing requirements",
+                "correct": true
+              }
+            ],
+            "rationale": "Record access and retention must follow the authorised process."
+          },
+          {
+            "id": "SWP-152-Q15",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 3,
+            "teaching_point_id": "SWP-152-M3-T5",
+            "question": "How should a pending appointment be logged after a contract ends?",
+            "options": [
+              {
+                "text": "As pending with an owner and verification date until the outcome is known",
+                "correct": true
+              },
+              {
+                "text": "Completed automatically at contract closure",
+                "correct": false
+              },
+              {
+                "text": "Removed from all reports",
+                "correct": false
+              },
+              {
+                "text": "Classified as declined without asking",
+                "correct": false
+              }
+            ],
+            "rationale": "An honest status supports safe follow-up."
+          }
+        ]
+      }
+    },
+    {
+      "code": "SWP-153",
+      "title": "Professional Quality Assurance and Continuing Development",
+      "slug": "professional-quality-assurance-and-continuing-development",
+      "cover_title": "Professional Quality\nAssurance and\nContinuing Development",
+      "school_code": "GPS",
+      "school_name": "School of Global Partnerships, Ethics and Professional Standards",
+      "school_display": "Global Partnerships, Ethics\nand Professional Standards",
+      "estimated_minutes": 180,
+      "audience": "Social work learners, supervisors and programme staff collaborating across institutions and jurisdictions.",
+      "study_guidance": "Use fictional Bay Reach records. Verify professional scope and the appropriate safeguarding, privacy and approval routes with the responsible organisations in actual practice. Complete each case exercise before reading the feedback.",
+      "practice_safety_note": "Use fictional Bay Reach records. Verify professional scope and the appropriate safeguarding, privacy and approval routes with the responsible organisations in actual practice.",
+      "outcome": "Design an evidence-based quality review and an observable professional development plan.",
+      "modules": [
+        {
+          "order": 1,
+          "title": "Map standards to observable quality",
+          "outcome": "Define evidence of quality for supervised learning and partnership practice.",
+          "paragraphs": [
+            "Quality assurance begins by choosing the standard, its scope and the purpose of assessment. The IFSW and IASSW education standards address issues including learning outcomes, governance and practice learning. Translate the relevant standard into an observable criterion, identify the assessor and state which procedures govern the activity. [S168]",
+            "Use more than one type of evidence. A syllabus shows planned content. Supervision records may show discussions took place. A structured observation or portfolio can show whether practice meets criteria. Learner and participant feedback can identify access gaps overlooked by the programme. Check consent, appropriate access and the limits of each record. [S167] [S172]",
+            "Choose criteria before reviewing results. For example, a simulated handover might require clear role boundaries, minimum necessary information and confirmation of the receiving role. Give learners an accessible version of the standard and the expected evidence. Define how equivalent demonstration formats will be accepted without changing the competence under review. [S168]",
+            "At Bay Reach, a course completion report relies on the number of participants who attended an international placement orientation. The partnership identifies a privacy and referral criterion and designs an observed task. It checks that supervisors can provide consistent feedback and that learners have a fair opportunity to demonstrate the same competence.",
+            "Review findings with programme staff and learners. Record the source, scope and uncertainty of the evidence and do not make claims about professional registration from an internal education review. Assign a clear action, owner and date to check improvement. Include an appropriate route to resolve disagreements over evidence or criteria. [S169] [S171]"
+          ],
+          "example": "Fictional case: A placement provider treats orientation attendance as proof of safe referral practice.",
+          "activity": "Build a quality matrix with an observable standard, evidence, verifier and follow-up.",
+          "feedback": "Use an observed referral task and separate participation evidence from demonstrated performance.",
+          "sources": [
+            "S167",
+            "S168",
+            "S169",
+            "S171",
+            "S172"
+          ]
+        },
+        {
+          "order": 2,
+          "title": "Calibrate feedback and improve practice",
+          "outcome": "Use sampled work, independent review and corrective checks to improve consistency.",
+          "paragraphs": [
+            "Quality improvement requires an agreed baseline, a defined change and evidence of what happened. Choose a bounded issue and identify the people affected. Use qualitative feedback and operational measures to understand why it recurs. Assign a responsible role and agree a date to examine whether the change reached the intended practice. [S168] [S171]",
+            "Define how reviewers select evidence. A sample can cover a mix of teams, settings and borderline cases. Compare assessments against the same criteria and common examples. Record the original findings, disagreements and the rationale for any adjustment. Use independent review when a contested decision or conflict requires it. [S168]",
+            "In Bay Reach, two supervisors disagree about whether a handover that omits an action owner is satisfactory. The programme reviews the agreed rubric and sample work with a moderator. It decides how to apply that criterion consistently and briefs assessors. Recheck a later sample to see whether decisions improved, and offer a fair review route.",
+            "Track completed actions and outcomes. A briefing delivered to every supervisor is an output. Improved consistency on comparable work is an outcome. If reviews still disagree, verify the rubric, conditions of observation and sample mix. Document any unresolved differences and decide what level of confidence is appropriate. [S168] [S173]",
+            "Feedback from participants can reveal problems that an assessment file misses. Ask about the accessibility of observations, feedback and appeals. Protect information when reporting patterns and avoid sharing identifiable examples unnecessarily. Use the findings to refine procedures, check changes again and report reasons to the people affected. [S167] [S172]"
+          ],
+          "example": "Fictional case: Two supervisors give different ratings when a handover has no action owner.",
+          "activity": "Outline an independent review, correction and later check of scoring consistency.",
+          "feedback": "Use common criteria and sample work. Preserve reasons and check whether later decisions become more consistent.",
+          "sources": [
+            "S167",
+            "S168",
+            "S171",
+            "S172",
+            "S173"
+          ]
+        },
+        {
+          "order": 3,
+          "title": "Plan continuing professional development",
+          "outcome": "Tie professional learning to supervision, observed practice and reflective evidence.",
+          "paragraphs": [
+            "Continuing professional development starts with a real gap or question. A supervisor can help examine an observed practice issue, an emerging service requirement or feedback from people affected. Describe what the practitioner wants to do differently and why. Check the applicable professional and employer requirements before setting a formal plan. [S168] [S169]",
+            "Choose a learning activity matched to the gap. A person who needs to improve intercultural handovers might review guidance, rehearse with a peer and observe a supervisor. Set a date to demonstrate a change under suitable conditions. Record the expected evidence and who will review it. [S167] [S173]",
+            "Use reflective discussion to test judgements and assumptions. Social Work England’s Standard 4 provides a comparative example of linking development to reflection and practice quality. Its registration requirements apply in its own jurisdiction. An Academy learner should verify any professional requirements relevant to the setting and scope of their own role. [S173]",
+            "At fictional Bay Reach, several learners attend a workshop on accessible communication, but follow-up shows that they still skip acknowledgement of the service user’s next step. The supervisor chooses a targeted observation and private feedback. The learners repeat the task in a comparable scenario and reflect on whether the recipient can act.",
+            "Review impact and limitations. An observed improvement may show the learner can apply the technique in a simulation. For sustained use, review appropriate workplace evidence and user feedback, within role and permission. Document the next objective and date. Keep the portfolio relevant and avoid including identifying records that are unnecessary to show competence. [S168] [S172]"
+          ],
+          "example": "Fictional case: Workshop participants still omit confirmation of a service user’s next step.",
+          "activity": "Write a professional development objective, two learning activities and an observable review measure.",
+          "feedback": "Link rehearsal and peer feedback to a comparable observed task and a dated follow-up.",
+          "sources": [
+            "S167",
+            "S168",
+            "S169",
+            "S172",
+            "S173"
+          ]
+        }
+      ],
+      "assessment": {
+        "status": "draft_for_review",
+        "assessment_id": null,
+        "version": "0.1.0",
+        "course_code": "SWP-153",
+        "course_slug": "professional-quality-assurance-and-continuing-development",
+        "title": "Professional Quality Assurance and Continuing Development",
+        "proposed_pass_percent": 70,
+        "minimum_correct": 11,
+        "source_hash_encoding": "canonical-json-sorted-keys-utf8",
+        "authoring_source_sha256": "66ca8062a1f8ef7e3ccddf6ab874180572caa9fc44efb850643d279ba8ea7010",
+        "catalogue_sha256": "5a72ecbdfe73ce078f99941ee766b73455634b6b2c29f65be13b1a2840a619d8",
+        "modules": [
+          {
+            "order": 1,
+            "title": "Map standards to observable quality",
+            "outcome": "Define evidence of quality for supervised learning and partnership practice.",
+            "teaching_points": [
+              {
+                "id": "SWP-153-M1-T1",
+                "text": "Translate expectations to observation."
+              },
+              {
+                "id": "SWP-153-M1-T2",
+                "text": "Distinguish orientation and competence."
+              },
+              {
+                "id": "SWP-153-M1-T3",
+                "text": "Include accessible demonstration."
+              },
+              {
+                "id": "SWP-153-M1-T4",
+                "text": "Use multiple evidence sources."
+              },
+              {
+                "id": "SWP-153-M1-T5",
+                "text": "Assign specific follow-up."
+              }
+            ]
+          },
+          {
+            "order": 2,
+            "title": "Calibrate feedback and improve practice",
+            "outcome": "Use sampled work, independent review and corrective checks to improve consistency.",
+            "teaching_points": [
+              {
+                "id": "SWP-153-M2-T1",
+                "text": "Set a quality baseline."
+              },
+              {
+                "id": "SWP-153-M2-T2",
+                "text": "Use shared anchors."
+              },
+              {
+                "id": "SWP-153-M2-T3",
+                "text": "Record score changes."
+              },
+              {
+                "id": "SWP-153-M2-T4",
+                "text": "Distinguish briefing and effect."
+              },
+              {
+                "id": "SWP-153-M2-T5",
+                "text": "Protect people in assurance reports."
+              }
+            ]
+          },
+          {
+            "order": 3,
+            "title": "Plan continuing professional development",
+            "outcome": "Tie professional learning to supervision, observed practice and reflective evidence.",
+            "teaching_points": [
+              {
+                "id": "SWP-153-M3-T1",
+                "text": "Choose a specific learning gap."
+              },
+              {
+                "id": "SWP-153-M3-T2",
+                "text": "Choose aligned practice."
+              },
+              {
+                "id": "SWP-153-M3-T3",
+                "text": "Use foreign standards appropriately."
+              },
+              {
+                "id": "SWP-153-M3-T4",
+                "text": "Document observed progress."
+              },
+              {
+                "id": "SWP-153-M3-T5",
+                "text": "Protect information in reflection."
+              }
+            ]
+          }
+        ],
+        "questions": [
+          {
+            "id": "SWP-153-Q01",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 1,
+            "teaching_point_id": "SWP-153-M1-T1",
+            "question": "Which criterion can a supervisor check directly?",
+            "options": [
+              {
+                "text": "A learner has excellent character without further evidence",
+                "correct": false
+              },
+              {
+                "text": "The course looks international",
+                "correct": false
+              },
+              {
+                "text": "A learner sends only authorised referral details and checks receiving responsibility",
+                "correct": true
+              },
+              {
+                "text": "All participants appreciate quality",
+                "correct": false
+              }
+            ],
+            "rationale": "Observable actions support comparable judgement."
+          },
+          {
+            "id": "SWP-153-Q02",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 1,
+            "teaching_point_id": "SWP-153-M1-T2",
+            "question": "What does an orientation attendance record directly establish?",
+            "options": [
+              {
+                "text": "Demonstrated safe referral performance",
+                "correct": false
+              },
+              {
+                "text": "Authority to practise independently",
+                "correct": false
+              },
+              {
+                "text": "National accreditation",
+                "correct": false
+              },
+              {
+                "text": "Recorded participation in the orientation",
+                "correct": true
+              }
+            ],
+            "rationale": "An attendance record supports a bounded claim."
+          },
+          {
+            "id": "SWP-153-Q03",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 1,
+            "teaching_point_id": "SWP-153-M1-T3",
+            "question": "Which option preserves a handover competency?",
+            "options": [
+              {
+                "text": "An approved accessible format with the same accuracy and confirmation criteria",
+                "correct": true
+              },
+              {
+                "text": "Remove referral verification from the standard",
+                "correct": false
+              },
+              {
+                "text": "Award full marks for requesting access",
+                "correct": false
+              },
+              {
+                "text": "Require everyone to use an inaccessible format",
+                "correct": false
+              }
+            ],
+            "rationale": "The format can change while the performance expectations remain."
+          },
+          {
+            "id": "SWP-153-Q04",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 1,
+            "teaching_point_id": "SWP-153-M1-T4",
+            "question": "Which combination helps judge a supervised practice standard?",
+            "options": [
+              {
+                "text": "Only the programme advert",
+                "correct": false
+              },
+              {
+                "text": "Task observation, applicable rubric and learner feedback",
+                "correct": true
+              },
+              {
+                "text": "Only names on the staff badge list",
+                "correct": false
+              },
+              {
+                "text": "Only the date of the final report",
+                "correct": false
+              }
+            ],
+            "rationale": "Different sources test practice and access from different perspectives."
+          },
+          {
+            "id": "SWP-153-Q05",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 1,
+            "teaching_point_id": "SWP-153-M1-T5",
+            "question": "What should a review recommendation include?",
+            "options": [
+              {
+                "text": "A broad instruction to improve quality someday",
+                "correct": false
+              },
+              {
+                "text": "Only a score without explanation",
+                "correct": false
+              },
+              {
+                "text": "A corrective action, owner, evidence of success and review date",
+                "correct": true
+              },
+              {
+                "text": "An unverified statement of accreditation",
+                "correct": false
+              }
+            ],
+            "rationale": "An accountable action can be checked later."
+          },
+          {
+            "id": "SWP-153-Q06",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 2,
+            "teaching_point_id": "SWP-153-M2-T1",
+            "question": "What should the review team know before changing the scoring guidance?",
+            "options": [
+              {
+                "text": "Only that one assessor is senior",
+                "correct": false
+              },
+              {
+                "text": "The preferred final rate before review",
+                "correct": false
+              },
+              {
+                "text": "The number of unrelated courses",
+                "correct": false
+              },
+              {
+                "text": "Current evidence of disagreement under the agreed criteria",
+                "correct": true
+              }
+            ],
+            "rationale": "The baseline helps interpret change."
+          },
+          {
+            "id": "SWP-153-Q07",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 2,
+            "teaching_point_id": "SWP-153-M2-T2",
+            "question": "What should moderators compare when scores differ?",
+            "options": [
+              {
+                "text": "The rubric, common examples and the evidence observed",
+                "correct": true
+              },
+              {
+                "text": "Only the reviewers’ preferences",
+                "correct": false
+              },
+              {
+                "text": "The number of pages submitted",
+                "correct": false
+              },
+              {
+                "text": "The assessor with the highest attendance",
+                "correct": false
+              }
+            ],
+            "rationale": "Anchors relate judgments to shared criteria."
+          },
+          {
+            "id": "SWP-153-Q08",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 2,
+            "teaching_point_id": "SWP-153-M2-T3",
+            "question": "What should be retained after moderation?",
+            "options": [
+              {
+                "text": "Only the replacement score",
+                "correct": false
+              },
+              {
+                "text": "Original scores, changed scores, reasons and the responsible reviewer",
+                "correct": true
+              },
+              {
+                "text": "No evidence of disagreement",
+                "correct": false
+              },
+              {
+                "text": "An unofficial summary with no date",
+                "correct": false
+              }
+            ],
+            "rationale": "An audit trail supports independent review."
+          },
+          {
+            "id": "SWP-153-Q09",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 2,
+            "teaching_point_id": "SWP-153-M2-T4",
+            "question": "Which measure checks whether a briefing improved consistency?",
+            "options": [
+              {
+                "text": "Number of staff invited to the briefing",
+                "correct": false
+              },
+              {
+                "text": "The length of the presentation",
+                "correct": false
+              },
+              {
+                "text": "Agreement on comparable later samples using the same rubric",
+                "correct": true
+              },
+              {
+                "text": "Printer output before the briefing",
+                "correct": false
+              }
+            ],
+            "rationale": "Later scoring patterns can show whether practice changed."
+          },
+          {
+            "id": "SWP-153-Q10",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 2,
+            "teaching_point_id": "SWP-153-M2-T5",
+            "question": "How should examples from sensitive files be used in shared reports?",
+            "options": [
+              {
+                "text": "Include full files for convenience",
+                "correct": false
+              },
+              {
+                "text": "Publish names alongside contested ratings",
+                "correct": false
+              },
+              {
+                "text": "Allow unrestricted case access",
+                "correct": false
+              },
+              {
+                "text": "Use appropriate authorisation and avoid unnecessary identifying details",
+                "correct": true
+              }
+            ],
+            "rationale": "Quality review still requires privacy protection."
+          },
+          {
+            "id": "SWP-153-Q11",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 3,
+            "teaching_point_id": "SWP-153-M3-T1",
+            "question": "Which objective addresses the observed omission?",
+            "options": [
+              {
+                "text": "Verify understanding and ownership of the next step in an observed accessible handover",
+                "correct": true
+              },
+              {
+                "text": "Attend any course available",
+                "correct": false
+              },
+              {
+                "text": "Collect more attendance certificates",
+                "correct": false
+              },
+              {
+                "text": "Finish a slide deck on a different topic",
+                "correct": false
+              }
+            ],
+            "rationale": "Effective development targets a demonstrated practice need."
+          },
+          {
+            "id": "SWP-153-Q12",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 3,
+            "teaching_point_id": "SWP-153-M3-T2",
+            "question": "What learning activity best addresses the handover gap?",
+            "options": [
+              {
+                "text": "Read an unrelated budget",
+                "correct": false
+              },
+              {
+                "text": "Rehearse a comparable handover with peer feedback against the criterion",
+                "correct": true
+              },
+              {
+                "text": "Review a photo of the room",
+                "correct": false
+              },
+              {
+                "text": "Repeat the same attendance survey",
+                "correct": false
+              }
+            ],
+            "rationale": "Practice should match the intended performance."
+          },
+          {
+            "id": "SWP-153-Q13",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 3,
+            "teaching_point_id": "SWP-153-M3-T3",
+            "question": "How can a Nigerian team use the England example?",
+            "options": [
+              {
+                "text": "As binding registration rules for every Nigerian worker",
+                "correct": false
+              },
+              {
+                "text": "As automatic authority for cross-border practice",
+                "correct": false
+              },
+              {
+                "text": "As a comparison for reflection while verifying applicable local duties",
+                "correct": true
+              },
+              {
+                "text": "As a substitute for workplace policy",
+                "correct": false
+              }
+            ],
+            "rationale": "Regulatory scope depends on jurisdiction."
+          },
+          {
+            "id": "SWP-153-Q14",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 3,
+            "teaching_point_id": "SWP-153-M3-T4",
+            "question": "What shows learning transferred to a second simulation?",
+            "options": [
+              {
+                "text": "The learner opens the workshop email",
+                "correct": false
+              },
+              {
+                "text": "The facilitator adds a new logo",
+                "correct": false
+              },
+              {
+                "text": "The training provider issues a schedule",
+                "correct": false
+              },
+              {
+                "text": "The learner confirms the receiving action and understanding under comparable conditions",
+                "correct": true
+              }
+            ],
+            "rationale": "Application should be observed in performance."
+          },
+          {
+            "id": "SWP-153-Q15",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 3,
+            "teaching_point_id": "SWP-153-M3-T5",
+            "question": "Which entry is normally sufficient in a learning portfolio?",
+            "options": [
+              {
+                "text": "De-identified reflection, criterion, observed action and next review",
+                "correct": true
+              },
+              {
+                "text": "A complete client file with no authorised purpose",
+                "correct": false
+              },
+              {
+                "text": "A list of colleagues’ private contact details",
+                "correct": false
+              },
+              {
+                "text": "An unprotected incident register",
+                "correct": false
+              }
+            ],
+            "rationale": "A portfolio can evidence learning with limited information."
+          }
+        ]
+      }
+    },
+    {
+      "code": "SWP-154",
+      "title": "Global Partnership Design Practicum",
+      "slug": "global-partnership-design-practicum",
+      "cover_title": "Global Partnership\nDesign Practicum",
+      "school_code": "GPS",
+      "school_name": "School of Global Partnerships, Ethics and Professional Standards",
+      "school_display": "Global Partnerships, Ethics\nand Professional Standards",
+      "estimated_minutes": 180,
+      "audience": "Social work learners, supervisors and programme staff collaborating across institutions and jurisdictions.",
+      "study_guidance": "Use fictional Bay Reach records. Verify professional scope and the appropriate safeguarding, privacy and approval routes with the responsible organisations in actual practice. Complete each case exercise before reading the feedback.",
+      "practice_safety_note": "Use fictional Bay Reach records. Verify professional scope and the appropriate safeguarding, privacy and approval routes with the responsible organisations in actual practice.",
+      "outcome": "Co-design, test and defend a global partnership proposal with evidence of equity, safety and readiness.",
+      "modules": [
+        {
+          "order": 1,
+          "title": "Co-design a scoped partnership proposal",
+          "outcome": "Write a joint proposal with local decision authority and a credible change pathway.",
+          "paragraphs": [
+            "Begin with an issue defined with people affected by the partnership. Identify who has first-hand evidence and whose views could be overlooked. Agree the decisions they can influence. Ask each partner to state what it can contribute and which requirements it cannot change before negotiating the scope. [S167] [S170]",
+            "Write a short change pathway. For example, if a referral service is designed with community input and a locally authorised coordinator can change appointment arrangements, then more people may reach a verified receiving service. State assumptions about funding, accessibility, supervision and uptake. Assign somebody to check each critical link.",
+            "In Bay Reach, two organisations propose a joint advice pilot. Community representatives want a weekend access option and verify that an external partner’s timetable excludes some residents. The parties agree a bounded test, define a local decision ceiling and name a joint review group with a protected route for dissent. [S170] [S171]",
+            "Specify outcomes and alternatives before launch. Contrast indicators such as offers recorded, visits verified and usefulness reported by service users. Establish a feasible commitment for review and set criteria for pausing the activity when essential protections are unverified. Provide an accessible draft that lets stakeholders respond before approval.",
+            "Use the proposal to negotiate evidence, roles and commitments. Map which partners accept specific tasks and how authority, funds and data responsibilities support them. Ask who will respond to concerns and communicate reasons when priorities change. Protect personal records in exercises and verify actual legal and regulatory requirements before working with people. [S168] [S172]"
+          ],
+          "example": "Fictional case: Local representatives identify a scheduling barrier that the original proposal omitted.",
+          "activity": "Draft a short proposal with an owned change pathway, genuine local decision and testable assumptions.",
+          "feedback": "Co-design a bounded pilot. Attach decision authority, resources and a way to verify benefits.",
+          "sources": [
+            "S167",
+            "S168",
+            "S170",
+            "S171",
+            "S172"
+          ]
+        },
+        {
+          "order": 2,
+          "title": "Verify commitments in a simulated launch",
+          "outcome": "Test governance, reporting, payment and escalation before authorising live activity.",
+          "paragraphs": [
+            "A simulated launch checks whether a proposal works in ordinary and exceptional conditions. Agree the readiness criteria, including verified authority, partner support, safeguarding, accessibility and data handling. Use synthetic records and route a sample case through the actual approved roles without involving real participants. [S168] [S171] [S172]",
+            "Test one operational change. A new venue may create transport costs, shift staffing and affect information sharing. Verify who can approve the change and how quickly, and whether local authority extends to the needed expenditure. Check the instructions given to participants and make any corrections before relying on the revised route. [S170]",
+            "Test a concerning issue independently of programme staff who may be affected by it. Use fictional facts to check acknowledgement and handover. Verify the backup person, confidentiality and the action that triggers suspension. A short drill can reveal a gap in coverage even when documents state that a channel exists. [S171]",
+            "In Bay Reach, the team rehearses opening day and discovers a local coordinator can approve outreach but cannot pay for agreed interpretation until reimbursement. It records the payment mismatch and agrees a documented funding arrangement. A second simulation tests both the financial timing and the actual availability of accessible communication.",
+            "Log the result by criterion with evidence, corrective owner and retest date. A passed rehearsal does not establish that the service will work in every live case. Keep critical requirements as release conditions and agree how higher-risk changes will be reviewed. Notify responsible roles of unresolved tasks and confirm that agreed fixes have been verified. [S168] [S171]"
+          ],
+          "example": "Fictional case: A simulated launch discovers that the local coordinator cannot fund agreed interpretation on time.",
+          "activity": "Record the readiness gap, the authorised funding response and a retest with an access criterion.",
+          "feedback": "Verify authority and timing together. Keep the live route pending until interpretation can be provided.",
+          "sources": [
+            "S168",
+            "S170",
+            "S171",
+            "S172"
+          ]
+        },
+        {
+          "order": 3,
+          "title": "Evaluate and defend a partnership decision",
+          "outcome": "Use quantitative and qualitative evidence to recommend continuation, revision or pause.",
+          "paragraphs": [
+            "Start from the agreed criteria and keep the unit of analysis clear. A referral accepted by the receiving provider is different from a service visit. A participant might visit without being able to use the service. Report each measure with dates, denominator, missing data and the evidence supporting it. [S170] [S171]",
+            "In fictional Bay Reach, 30 participants requested help, 24 had accepted referrals and 18 were verified to have used the service. Acceptance was 80 percent of requests. Verified use among accepted referrals was 75 percent. Three accepted cases had unknown outcomes. Keep the unknowns in the original group. Ask whose access barriers might explain missing results.",
+            "Include evidence of decision-making, funding and local interpretation. Ask which partner could act when a barrier became apparent, and whether the required funds arrived on time. Invite participants, local partners and external staff to examine different explanations. Look for evidence that challenges the apparent improvement before proposing an expanded scope. [S170] [R148]",
+            "Draft a decision memo with a clear action, reasons, limits, responsible roles and follow-up date. If an unresolved safeguard makes delivery unsafe, pause that route and verify alternatives. If a well-supported adjustment worked in a limited pilot, define the conditions for repeating it. Give partners and affected people an accessible account of the decision. [S171]",
+            "Protect reporting records and negotiate a proportionate plan for future evidence use. Recognise learning through observed competence and verified course completion. A school certificate requires completion of all six courses and the verified final exam with human marking, independent moderation and authorised signatures. Document commitments the partners will revisit after the decision. [S167] [S168] [S172]"
+          ],
+          "example": "Fictional case: An evaluation describes accepted referrals as service use and omits three unknown outcomes.",
+          "activity": "Calculate appropriate rates and defend an adapt, continue or pause decision using equity and safety evidence.",
+          "feedback": "Correct denominators and unknowns, explain limits and assign the actions needed before expansion.",
+          "sources": [
+            "R148",
+            "S167",
+            "S168",
+            "S170",
+            "S171",
+            "S172"
+          ]
+        }
+      ],
+      "assessment": {
+        "status": "draft_for_review",
+        "assessment_id": null,
+        "version": "0.1.0",
+        "course_code": "SWP-154",
+        "course_slug": "global-partnership-design-practicum",
+        "title": "Global Partnership Design Practicum",
+        "proposed_pass_percent": 70,
+        "minimum_correct": 11,
+        "source_hash_encoding": "canonical-json-sorted-keys-utf8",
+        "authoring_source_sha256": "e251c13bef4403b1b7a318f0fc6c1274a31a6ef15a3e3dd4c36a9b7e6496a2c9",
+        "catalogue_sha256": "04a1ff580d921dbe9cb3087d0a55558dfde145a63d5e94d8b2d6a484007ac06f",
+        "modules": [
+          {
+            "order": 1,
+            "title": "Co-design a scoped partnership proposal",
+            "outcome": "Write a joint proposal with local decision authority and a credible change pathway.",
+            "teaching_points": [
+              {
+                "id": "SWP-154-M1-T1",
+                "text": "Define the problem with affected people."
+              },
+              {
+                "id": "SWP-154-M1-T2",
+                "text": "Identify a critical pathway assumption."
+              },
+              {
+                "id": "SWP-154-M1-T3",
+                "text": "Assign genuine decision authority."
+              },
+              {
+                "id": "SWP-154-M1-T4",
+                "text": "Agree pause criteria."
+              },
+              {
+                "id": "SWP-154-M1-T5",
+                "text": "Distinguish outputs from outcomes."
+              }
+            ]
+          },
+          {
+            "order": 2,
+            "title": "Verify commitments in a simulated launch",
+            "outcome": "Test governance, reporting, payment and escalation before authorising live activity.",
+            "teaching_points": [
+              {
+                "id": "SWP-154-M2-T1",
+                "text": "Select a safe rehearsal record."
+              },
+              {
+                "id": "SWP-154-M2-T2",
+                "text": "Verify an operating amendment."
+              },
+              {
+                "id": "SWP-154-M2-T3",
+                "text": "Test the alternate reporting route."
+              },
+              {
+                "id": "SWP-154-M2-T4",
+                "text": "Resolve the funding timing gap."
+              },
+              {
+                "id": "SWP-154-M2-T5",
+                "text": "Track corrected readiness."
+              }
+            ]
+          },
+          {
+            "order": 3,
+            "title": "Evaluate and defend a partnership decision",
+            "outcome": "Use quantitative and qualitative evidence to recommend continuation, revision or pause.",
+            "teaching_points": [
+              {
+                "id": "SWP-154-M3-T1",
+                "text": "Calculate the acceptance measure."
+              },
+              {
+                "id": "SWP-154-M3-T2",
+                "text": "Use the proper denominator for verified use."
+              },
+              {
+                "id": "SWP-154-M3-T3",
+                "text": "Preserve unknown status."
+              },
+              {
+                "id": "SWP-154-M3-T4",
+                "text": "Test an equity conclusion."
+              },
+              {
+                "id": "SWP-154-M3-T5",
+                "text": "Name the review condition."
+              }
+            ]
+          }
+        ],
+        "questions": [
+          {
+            "id": "SWP-154-Q01",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 1,
+            "teaching_point_id": "SWP-154-M1-T1",
+            "question": "Which starting point supports a locally led proposal?",
+            "options": [
+              {
+                "text": "Use only the external organisation’s preferred activity",
+                "correct": false
+              },
+              {
+                "text": "Assume attendance alone establishes priorities",
+                "correct": false
+              },
+              {
+                "text": "Ask affected users and local partners to verify the service barrier and desired change",
+                "correct": true
+              },
+              {
+                "text": "Select the design after the budget is already fixed",
+                "correct": false
+              }
+            ],
+            "rationale": "Local inquiry grounds the purpose."
+          },
+          {
+            "id": "SWP-154-Q02",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 1,
+            "teaching_point_id": "SWP-154-M1-T2",
+            "question": "What must be true for a new weekend option to improve access?",
+            "options": [
+              {
+                "text": "The programme issues more posters",
+                "correct": false
+              },
+              {
+                "text": "Every organisation adopts identical branding",
+                "correct": false
+              },
+              {
+                "text": "Staff schedule fewer planning meetings",
+                "correct": false
+              },
+              {
+                "text": "The verified receiving service can operate at the agreed time",
+                "correct": true
+              }
+            ],
+            "rationale": "A pathway depends on the actual service being available."
+          },
+          {
+            "id": "SWP-154-Q03",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 1,
+            "teaching_point_id": "SWP-154-M1-T3",
+            "question": "Which role can represent a meaningful local decision right?",
+            "options": [
+              {
+                "text": "Local partners can choose an approved schedule within a resourced limit",
+                "correct": true
+              },
+              {
+                "text": "Local participants can attend a briefing after decisions close",
+                "correct": false
+              },
+              {
+                "text": "A partner can observe unrelated planning only",
+                "correct": false
+              },
+              {
+                "text": "Residents can view an inaccessible final notice",
+                "correct": false
+              }
+            ],
+            "rationale": "Authority lets partners influence delivery."
+          },
+          {
+            "id": "SWP-154-Q04",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 1,
+            "teaching_point_id": "SWP-154-M1-T4",
+            "question": "Which condition should be addressed before live services proceed?",
+            "options": [
+              {
+                "text": "The cover uses an old version of the logo",
+                "correct": false
+              },
+              {
+                "text": "A critical safeguarding or qualified supervision route is unverified",
+                "correct": true
+              },
+              {
+                "text": "A facilitator prefers different stationery",
+                "correct": false
+              },
+              {
+                "text": "A meeting includes several languages",
+                "correct": false
+              }
+            ],
+            "rationale": "Critical safeguards affect readiness."
+          },
+          {
+            "id": "SWP-154-Q05",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 1,
+            "teaching_point_id": "SWP-154-M1-T5",
+            "question": "What indicates more than an invitation being sent?",
+            "options": [
+              {
+                "text": "The invitation appears in the sender’s folder",
+                "correct": false
+              },
+              {
+                "text": "Copies of an advert were printed",
+                "correct": false
+              },
+              {
+                "text": "Participants verified that they received the intended service through an accessible route",
+                "correct": true
+              },
+              {
+                "text": "A plan assigns a proposed mailing date",
+                "correct": false
+              }
+            ],
+            "rationale": "A service outcome reflects what actually happened."
+          },
+          {
+            "id": "SWP-154-Q06",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 2,
+            "teaching_point_id": "SWP-154-M2-T1",
+            "question": "Which record should trainees use to test the whole route?",
+            "options": [
+              {
+                "text": "A copied identifiable file used without authority",
+                "correct": false
+              },
+              {
+                "text": "All database records for the current month",
+                "correct": false
+              },
+              {
+                "text": "Unverified contacts from a real report",
+                "correct": false
+              },
+              {
+                "text": "A synthetic case with realistic evidence requirements",
+                "correct": true
+              }
+            ],
+            "rationale": "A synthetic record enables testing without risking exposure."
+          },
+          {
+            "id": "SWP-154-Q07",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 2,
+            "teaching_point_id": "SWP-154-M2-T2",
+            "question": "What should be checked when a pilot moves venues?",
+            "options": [
+              {
+                "text": "Who approves the move, affected costs, accessibility and safe communication",
+                "correct": true
+              },
+              {
+                "text": "Only whether the meeting title changed",
+                "correct": false
+              },
+              {
+                "text": "How many people liked last year’s venue",
+                "correct": false
+              },
+              {
+                "text": "Whether the old plan can be reused without review",
+                "correct": false
+              }
+            ],
+            "rationale": "The change can affect obligations and access."
+          },
+          {
+            "id": "SWP-154-Q08",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 2,
+            "teaching_point_id": "SWP-154-M2-T3",
+            "question": "What can confirm urgent concerns can be handled when the lead is absent?",
+            "options": [
+              {
+                "text": "An undated contact list alone",
+                "correct": false
+              },
+              {
+                "text": "A simulated report acknowledged by the authorised backup with a clear next action",
+                "correct": true
+              },
+              {
+                "text": "A closed practice file with no reviewer",
+                "correct": false
+              },
+              {
+                "text": "A personal assurance from someone outside the process",
+                "correct": false
+              }
+            ],
+            "rationale": "Observed routing tests whether cover works."
+          },
+          {
+            "id": "SWP-154-Q09",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 2,
+            "teaching_point_id": "SWP-154-M2-T4",
+            "question": "Which evidence supports clearing the interpretation condition?",
+            "options": [
+              {
+                "text": "A non-binding expression of support",
+                "correct": false
+              },
+              {
+                "text": "An unsigned budget line with no payment date",
+                "correct": false
+              },
+              {
+                "text": "Verified approval and funds available when the interpreting service needs payment",
+                "correct": true
+              },
+              {
+                "text": "A request to rely on unpaid staff without checking suitability",
+                "correct": false
+              }
+            ],
+            "rationale": "Actual availability matters for an agreed access measure."
+          },
+          {
+            "id": "SWP-154-Q10",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 2,
+            "teaching_point_id": "SWP-154-M2-T5",
+            "question": "What should an exception log record after a fix?",
+            "options": [
+              {
+                "text": "Only a green label with no explanation",
+                "correct": false
+              },
+              {
+                "text": "A new assumption without an owner",
+                "correct": false
+              },
+              {
+                "text": "All sensitive records in a public folder",
+                "correct": false
+              },
+              {
+                "text": "The evidence, owner and dated retest result",
+                "correct": true
+              }
+            ],
+            "rationale": "Retesting provides evidence that the gap was addressed."
+          },
+          {
+            "id": "SWP-154-Q11",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 3,
+            "teaching_point_id": "SWP-154-M3-T1",
+            "question": "What is the acceptance rate among 30 requests and 24 accepted referrals?",
+            "options": [
+              {
+                "text": "80 percent",
+                "correct": true
+              },
+              {
+                "text": "75 percent",
+                "correct": false
+              },
+              {
+                "text": "60 percent",
+                "correct": false
+              },
+              {
+                "text": "125 percent",
+                "correct": false
+              }
+            ],
+            "rationale": "Divide accepted referrals by all requests."
+          },
+          {
+            "id": "SWP-154-Q12",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 3,
+            "teaching_point_id": "SWP-154-M3-T2",
+            "question": "What is verified use among 24 accepted referrals if 18 used the service?",
+            "options": [
+              {
+                "text": "60 percent",
+                "correct": false
+              },
+              {
+                "text": "75 percent",
+                "correct": true
+              },
+              {
+                "text": "80 percent",
+                "correct": false
+              },
+              {
+                "text": "42 percent",
+                "correct": false
+              }
+            ],
+            "rationale": "The question asks for the rate among accepted referrals."
+          },
+          {
+            "id": "SWP-154-Q13",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 3,
+            "teaching_point_id": "SWP-154-M3-T3",
+            "question": "How should three unknown outcomes appear?",
+            "options": [
+              {
+                "text": "Count them as verified use",
+                "correct": false
+              },
+              {
+                "text": "Treat them as completed by the referral decision",
+                "correct": false
+              },
+              {
+                "text": "Record them as unknown within the accepted group",
+                "correct": true
+              },
+              {
+                "text": "Remove them without explanation",
+                "correct": false
+              }
+            ],
+            "rationale": "Unknown outcomes should remain visible."
+          },
+          {
+            "id": "SWP-154-Q14",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 3,
+            "teaching_point_id": "SWP-154-M3-T4",
+            "question": "Which evidence adds meaning to the totals?",
+            "options": [
+              {
+                "text": "Only the supplier’s licence graphic",
+                "correct": false
+              },
+              {
+                "text": "A count of slides prepared",
+                "correct": false
+              },
+              {
+                "text": "A report that assumes all missing cases consented",
+                "correct": false
+              },
+              {
+                "text": "Accounts of who exercised decisions and encountered access or funding barriers",
+                "correct": true
+              }
+            ],
+            "rationale": "Experience and decision records help interpret rates."
+          },
+          {
+            "id": "SWP-154-Q15",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 3,
+            "teaching_point_id": "SWP-154-M3-T5",
+            "question": "What belongs in a credible continuation decision?",
+            "options": [
+              {
+                "text": "An action, rationale, accountable owner and evidence and date for review",
+                "correct": true
+              },
+              {
+                "text": "A promise of guaranteed expansion",
+                "correct": false
+              },
+              {
+                "text": "A report with no owner or limits",
+                "correct": false
+              },
+              {
+                "text": "An unchanged plan despite unverified safety arrangements",
+                "correct": false
+              }
+            ],
+            "rationale": "Conditional decisions need a clear accountable follow-up."
+          }
+        ]
+      }
+    }
+  ],
+  "evidence_note": "Sources checked 29 November 2026. International frameworks are practice benchmarks. Confirm applicable local law and professional authority. All Bay Reach cases are fictional."
+}

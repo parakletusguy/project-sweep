@@ -1,0 +1,132 @@
+{
+  "profile": "pdf_slides",
+  "source_package_sha256": "542b5c80bbf5ff1ea405cebf3ca7193101127b213a58b4144decad8e11c80146",
+  "summary": {
+    "assets": 24,
+    "asset_courses": 6
+  },
+  "files": [
+    {
+      "path": "pdf/SWP-149-global-social-work-ethics-and-professional-standards-learner-guide.pdf",
+      "pages": 6,
+      "sha256": "ba7c9e0d055a0143ada529e0af4c7c07e12c93387609cd1af81ae3cef2b9900f"
+    },
+    {
+      "path": "pdf/SWP-149-global-social-work-ethics-and-professional-standards-practice-worksheet.pdf",
+      "pages": 3,
+      "sha256": "42d9b385863ab7871efb82bbc229b9e2ec0031df0dfa53e9bd09969b83f3990c"
+    },
+    {
+      "path": "pptx/SWP-149-global-social-work-ethics-and-professional-standards-course-slides.pptx",
+      "pages": null,
+      "sha256": "21b7f8858f5206b68931869dde7b5a163905ddbe76876917f5a8719d3787f423"
+    },
+    {
+      "path": "pdf/SWP-149-global-social-work-ethics-and-professional-standards-course-slides.pdf",
+      "pages": 16,
+      "sha256": "5673bb2ae84be9509259ca7e1813b3b59966c3b20d3664617fd2524b16e8e9bb"
+    },
+    {
+      "path": "pdf/SWP-150-equitable-partnerships-and-localization-learner-guide.pdf",
+      "pages": 6,
+      "sha256": "089456d0f2b9b768698c9259d1a312bfb2fb61b5b657128425699641c89f3c13"
+    },
+    {
+      "path": "pdf/SWP-150-equitable-partnerships-and-localization-practice-worksheet.pdf",
+      "pages": 3,
+      "sha256": "6232e585ddb64dc3752934d5f2c296781ce92cb03618e22a3d8c3c7f7c61f304"
+    },
+    {
+      "path": "pptx/SWP-150-equitable-partnerships-and-localization-course-slides.pptx",
+      "pages": null,
+      "sha256": "3a6f8f11638c076bb2e229c886198268dcce9958e92ef574a2ee7c3ed964e67b"
+    },
+    {
+      "path": "pdf/SWP-150-equitable-partnerships-and-localization-course-slides.pdf",
+      "pages": 16,
+      "sha256": "c74f717b912a32f3a94ade7d190f8dc0e9fb73cad19908f3db3c3e3acd452b19"
+    },
+    {
+      "path": "pdf/SWP-151-intercultural-practice-and-power-accountability-learner-guide.pdf",
+      "pages": 6,
+      "sha256": "62dc24fbe5a8f8a3bace558c36f70ec0b239f63d73a92a193b76d71643966219"
+    },
+    {
+      "path": "pdf/SWP-151-intercultural-practice-and-power-accountability-practice-worksheet.pdf",
+      "pages": 3,
+      "sha256": "4af2bf333854c8cb03aec71fe8debb853cd07a89e50353faa7816abdfc1c70ef"
+    },
+    {
+      "path": "pptx/SWP-151-intercultural-practice-and-power-accountability-course-slides.pptx",
+      "pages": null,
+      "sha256": "5286555f6846c9f3cd7c7d33a349ec321d8be41eb2800490ad59124697662f03"
+    },
+    {
+      "path": "pdf/SWP-151-intercultural-practice-and-power-accountability-course-slides.pdf",
+      "pages": 17,
+      "sha256": "9f72e8ff3a920bc3b5babd86acd8f8e66e0a994d9ce917a18e13ed8ffc05f4f7"
+    },
+    {
+      "path": "pdf/SWP-152-partnership-governance-agreements-and-due-diligence-learner-guide.pdf",
+      "pages": 5,
+      "sha256": "0312d4dd58f335b7c93332653496c9c2720cc1b96b196b278d4c90efbed0e729"
+    },
+    {
+      "path": "pdf/SWP-152-partnership-governance-agreements-and-due-diligence-practice-worksheet.pdf",
+      "pages": 3,
+      "sha256": "150b8fcd8885d3ba6c521043424eed7122efe5639273c9d9c35d7b0051ad6493"
+    },
+    {
+      "path": "pptx/SWP-152-partnership-governance-agreements-and-due-diligence-course-slides.pptx",
+      "pages": null,
+      "sha256": "eea64c4cf53639b7f71d99d819e9a1c06c689b57c5da95aa5771d106d5b6c8ee"
+    },
+    {
+      "path": "pdf/SWP-152-partnership-governance-agreements-and-due-diligence-course-slides.pdf",
+      "pages": 15,
+      "sha256": "6c9f229f576c343164ba8154a3310e8256bbcae4cf082631e623f474481119f4"
+    },
+    {
+      "path": "pdf/SWP-153-professional-quality-assurance-and-continuing-development-learner-guide.pdf",
+      "pages": 6,
+      "sha256": "5f89e53820fb63e11b0873f27a7ecc1d50c1d754579e2459410b4da49d777d82"
+    },
+    {
+      "path": "pdf/SWP-153-professional-quality-assurance-and-continuing-development-practice-worksheet.pdf",
+      "pages": 3,
+      "sha256": "73cf96fb29881946b879ddde385200d22ad3b2b83a730e11bd868152548f5834"
+    },
+    {
+      "path": "pptx/SWP-153-professional-quality-assurance-and-continuing-development-course-slides.pptx",
+      "pages": null,
+      "sha256": "cb60283d1f22354ee4b7433a6a31c53a2a41f8607b6d9b80b05838f3920a9f4d"
+    },
+    {
+      "path": "pdf/SWP-153-professional-quality-assurance-and-continuing-development-course-slides.pdf",
+      "pages": 16,
+      "sha256": "b2782a97f08fe184016546d0cb943c34d8a27c3f5d2273a270d81b81420e5a7e"
+    },
+    {
+      "path": "pdf/SWP-154-global-partnership-design-practicum-learner-guide.pdf",
+      "pages": 6,
+      "sha256": "0bca9144f91bf6822e8bb5d0e7408962fe2c52f713ce81d93e32327f54deebc6"
+    },
+    {
+      "path": "pdf/SWP-154-global-partnership-design-practicum-practice-worksheet.pdf",
+      "pages": 3,
+      "sha256": "f1fb18e9afe69bf5768da0d0c58e79a213fb8580382c35991338231bd482b537"
+    },
+    {
+      "path": "pptx/SWP-154-global-partnership-design-practicum-course-slides.pptx",
+      "pages": null,
+      "sha256": "c4ec8d0502a29f823d67991ff9c8fcec4b9b212094966ebe57b7f2e5179e8343"
+    },
+    {
+      "path": "pdf/SWP-154-global-partnership-design-practicum-course-slides.pdf",
+      "pages": 16,
+      "sha256": "a37cd77b6612b577e4887775908d91bfdb34d6669f47bb4d295bf162980c31c6"
+    }
+  ],
+  "video_status": "not_produced",
+  "academic_review": "pending"
+}
