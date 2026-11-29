@@ -1,0 +1,16 @@
+{
+  "phase": 20,
+  "school_code": "FGR",
+  "school_name": "School of Fundraising, Grants and Resource Mobilization",
+  "target_courses": 6,
+  "planned_retained_codes": [],
+  "proposed_additions": [
+    "Ethical Fundraising and Resource Strategy",
+    "Donor Research and Relationship Stewardship",
+    "Grant Proposals Theory of Change and Budgets",
+    "Grant Compliance Reporting and Controls",
+    "Digital Fundraising and Responsible Storytelling",
+    "Resource Mobilization Proposal Practicum"
+  ],
+  "first_step": "Confirm the live inventory and select the additions against the approved target and current evidence."
+}

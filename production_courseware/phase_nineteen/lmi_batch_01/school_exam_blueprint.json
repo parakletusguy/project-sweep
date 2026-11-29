@@ -1,0 +1,725 @@
+{
+  "status": "draft_for_review",
+  "school_code": "LMI",
+  "curriculum_version": "LMI-proposed-eight-course-0.1.0",
+  "provider": "ParaLearn CBT",
+  "provider_assessment_id": null,
+  "provider_contract_verified": false,
+  "required_courses": [
+    "SWP-033",
+    "SWP-116",
+    "SWP-117",
+    "SWP-118",
+    "SWP-119",
+    "SWP-120",
+    "SWP-121",
+    "SWP-122"
+  ],
+  "programme_target_course_count": 8,
+  "draft_catalogue_complete": true,
+  "curriculum_complete": false,
+  "remaining_curriculum_titles": [],
+  "retained_course_domains": {
+    "SWP-033": "Leadership Supervision and Programme Management"
+  },
+  "scope_note": "Five MCQ slots per course. Six short answers collectively cover all eight courses. Both essays span all eight.",
+  "proposed_duration_minutes": 210,
+  "duration_status": "Proposed timing for learner and accessibility piloting.",
+  "marking_policy": {
+    "proposed_pass_percent": 70,
+    "moderation_required": true,
+    "ai_only_finalisation": false,
+    "rubric_rule": "Record human criterion scores, reasons, rubric version and the independent moderator.",
+    "appeals": "Retain responses, criteria, reasons, moderation and dated appeal and amendment outcomes."
+  },
+  "certification": {
+    "authorised": false,
+    "requirements": [
+      "Complete every approved course and pass the final verified mixed ParaLearn exam.",
+      "Human marking and independent moderation for written responses.",
+      "Authorised signatures from the Head of Learning and Founder Prof. Mina Ogbanga."
+    ]
+  },
+  "items": [
+    {
+      "id": "LMI8-SWP-033-MCQ-01",
+      "type": "MCQ",
+      "marks": 1,
+      "course_codes": [
+        "SWP-033"
+      ],
+      "question_binding": null
+    },
+    {
+      "id": "LMI8-SWP-033-MCQ-02",
+      "type": "MCQ",
+      "marks": 1,
+      "course_codes": [
+        "SWP-033"
+      ],
+      "question_binding": null
+    },
+    {
+      "id": "LMI8-SWP-033-MCQ-03",
+      "type": "MCQ",
+      "marks": 1,
+      "course_codes": [
+        "SWP-033"
+      ],
+      "question_binding": null
+    },
+    {
+      "id": "LMI8-SWP-033-MCQ-04",
+      "type": "MCQ",
+      "marks": 1,
+      "course_codes": [
+        "SWP-033"
+      ],
+      "question_binding": null
+    },
+    {
+      "id": "LMI8-SWP-033-MCQ-05",
+      "type": "MCQ",
+      "marks": 1,
+      "course_codes": [
+        "SWP-033"
+      ],
+      "question_binding": null
+    },
+    {
+      "id": "LMI8-SWP-116-MCQ-01",
+      "type": "MCQ",
+      "marks": 1,
+      "course_codes": [
+        "SWP-116"
+      ],
+      "question_binding": null
+    },
+    {
+      "id": "LMI8-SWP-116-MCQ-02",
+      "type": "MCQ",
+      "marks": 1,
+      "course_codes": [
+        "SWP-116"
+      ],
+      "question_binding": null
+    },
+    {
+      "id": "LMI8-SWP-116-MCQ-03",
+      "type": "MCQ",
+      "marks": 1,
+      "course_codes": [
+        "SWP-116"
+      ],
+      "question_binding": null
+    },
+    {
+      "id": "LMI8-SWP-116-MCQ-04",
+      "type": "MCQ",
+      "marks": 1,
+      "course_codes": [
+        "SWP-116"
+      ],
+      "question_binding": null
+    },
+    {
+      "id": "LMI8-SWP-116-MCQ-05",
+      "type": "MCQ",
+      "marks": 1,
+      "course_codes": [
+        "SWP-116"
+      ],
+      "question_binding": null
+    },
+    {
+      "id": "LMI8-SWP-117-MCQ-01",
+      "type": "MCQ",
+      "marks": 1,
+      "course_codes": [
+        "SWP-117"
+      ],
+      "question_binding": null
+    },
+    {
+      "id": "LMI8-SWP-117-MCQ-02",
+      "type": "MCQ",
+      "marks": 1,
+      "course_codes": [
+        "SWP-117"
+      ],
+      "question_binding": null
+    },
+    {
+      "id": "LMI8-SWP-117-MCQ-03",
+      "type": "MCQ",
+      "marks": 1,
+      "course_codes": [
+        "SWP-117"
+      ],
+      "question_binding": null
+    },
+    {
+      "id": "LMI8-SWP-117-MCQ-04",
+      "type": "MCQ",
+      "marks": 1,
+      "course_codes": [
+        "SWP-117"
+      ],
+      "question_binding": null
+    },
+    {
+      "id": "LMI8-SWP-117-MCQ-05",
+      "type": "MCQ",
+      "marks": 1,
+      "course_codes": [
+        "SWP-117"
+      ],
+      "question_binding": null
+    },
+    {
+      "id": "LMI8-SWP-118-MCQ-01",
+      "type": "MCQ",
+      "marks": 1,
+      "course_codes": [
+        "SWP-118"
+      ],
+      "question_binding": null
+    },
+    {
+      "id": "LMI8-SWP-118-MCQ-02",
+      "type": "MCQ",
+      "marks": 1,
+      "course_codes": [
+        "SWP-118"
+      ],
+      "question_binding": null
+    },
+    {
+      "id": "LMI8-SWP-118-MCQ-03",
+      "type": "MCQ",
+      "marks": 1,
+      "course_codes": [
+        "SWP-118"
+      ],
+      "question_binding": null
+    },
+    {
+      "id": "LMI8-SWP-118-MCQ-04",
+      "type": "MCQ",
+      "marks": 1,
+      "course_codes": [
+        "SWP-118"
+      ],
+      "question_binding": null
+    },
+    {
+      "id": "LMI8-SWP-118-MCQ-05",
+      "type": "MCQ",
+      "marks": 1,
+      "course_codes": [
+        "SWP-118"
+      ],
+      "question_binding": null
+    },
+    {
+      "id": "LMI8-SWP-119-MCQ-01",
+      "type": "MCQ",
+      "marks": 1,
+      "course_codes": [
+        "SWP-119"
+      ],
+      "question_binding": null
+    },
+    {
+      "id": "LMI8-SWP-119-MCQ-02",
+      "type": "MCQ",
+      "marks": 1,
+      "course_codes": [
+        "SWP-119"
+      ],
+      "question_binding": null
+    },
+    {
+      "id": "LMI8-SWP-119-MCQ-03",
+      "type": "MCQ",
+      "marks": 1,
+      "course_codes": [
+        "SWP-119"
+      ],
+      "question_binding": null
+    },
+    {
+      "id": "LMI8-SWP-119-MCQ-04",
+      "type": "MCQ",
+      "marks": 1,
+      "course_codes": [
+        "SWP-119"
+      ],
+      "question_binding": null
+    },
+    {
+      "id": "LMI8-SWP-119-MCQ-05",
+      "type": "MCQ",
+      "marks": 1,
+      "course_codes": [
+        "SWP-119"
+      ],
+      "question_binding": null
+    },
+    {
+      "id": "LMI8-SWP-120-MCQ-01",
+      "type": "MCQ",
+      "marks": 1,
+      "course_codes": [
+        "SWP-120"
+      ],
+      "question_binding": null
+    },
+    {
+      "id": "LMI8-SWP-120-MCQ-02",
+      "type": "MCQ",
+      "marks": 1,
+      "course_codes": [
+        "SWP-120"
+      ],
+      "question_binding": null
+    },
+    {
+      "id": "LMI8-SWP-120-MCQ-03",
+      "type": "MCQ",
+      "marks": 1,
+      "course_codes": [
+        "SWP-120"
+      ],
+      "question_binding": null
+    },
+    {
+      "id": "LMI8-SWP-120-MCQ-04",
+      "type": "MCQ",
+      "marks": 1,
+      "course_codes": [
+        "SWP-120"
+      ],
+      "question_binding": null
+    },
+    {
+      "id": "LMI8-SWP-120-MCQ-05",
+      "type": "MCQ",
+      "marks": 1,
+      "course_codes": [
+        "SWP-120"
+      ],
+      "question_binding": null
+    },
+    {
+      "id": "LMI8-SWP-121-MCQ-01",
+      "type": "MCQ",
+      "marks": 1,
+      "course_codes": [
+        "SWP-121"
+      ],
+      "question_binding": null
+    },
+    {
+      "id": "LMI8-SWP-121-MCQ-02",
+      "type": "MCQ",
+      "marks": 1,
+      "course_codes": [
+        "SWP-121"
+      ],
+      "question_binding": null
+    },
+    {
+      "id": "LMI8-SWP-121-MCQ-03",
+      "type": "MCQ",
+      "marks": 1,
+      "course_codes": [
+        "SWP-121"
+      ],
+      "question_binding": null
+    },
+    {
+      "id": "LMI8-SWP-121-MCQ-04",
+      "type": "MCQ",
+      "marks": 1,
+      "course_codes": [
+        "SWP-121"
+      ],
+      "question_binding": null
+    },
+    {
+      "id": "LMI8-SWP-121-MCQ-05",
+      "type": "MCQ",
+      "marks": 1,
+      "course_codes": [
+        "SWP-121"
+      ],
+      "question_binding": null
+    },
+    {
+      "id": "LMI8-SWP-122-MCQ-01",
+      "type": "MCQ",
+      "marks": 1,
+      "course_codes": [
+        "SWP-122"
+      ],
+      "question_binding": null
+    },
+    {
+      "id": "LMI8-SWP-122-MCQ-02",
+      "type": "MCQ",
+      "marks": 1,
+      "course_codes": [
+        "SWP-122"
+      ],
+      "question_binding": null
+    },
+    {
+      "id": "LMI8-SWP-122-MCQ-03",
+      "type": "MCQ",
+      "marks": 1,
+      "course_codes": [
+        "SWP-122"
+      ],
+      "question_binding": null
+    },
+    {
+      "id": "LMI8-SWP-122-MCQ-04",
+      "type": "MCQ",
+      "marks": 1,
+      "course_codes": [
+        "SWP-122"
+      ],
+      "question_binding": null
+    },
+    {
+      "id": "LMI8-SWP-122-MCQ-05",
+      "type": "MCQ",
+      "marks": 1,
+      "course_codes": [
+        "SWP-122"
+      ],
+      "question_binding": null
+    },
+    {
+      "id": "LMI8-SA-01",
+      "type": "SHORT_ANSWER",
+      "marks": 5,
+      "course_codes": [
+        "SWP-033",
+        "SWP-117"
+      ],
+      "prompt": "Late-shift workers repeatedly skip supervision as demand increases. Give five steps a programme lead should take to restore safe team practice.",
+      "model_answer": "Test demand and coverage, provide protected supervision, clarify referral roles, offer safe escalation and assign a verification date.",
+      "human_marking_required": true,
+      "rubric": [
+        {
+          "criterion": "Workload evidence",
+          "marks": 1,
+          "scoring": "0 missing or unsound. 1 accurate reasoning applied to the case."
+        },
+        {
+          "criterion": "Protected supervision",
+          "marks": 1,
+          "scoring": "0 missing or unsound. 1 accurate reasoning applied to the case."
+        },
+        {
+          "criterion": "Role clarity",
+          "marks": 1,
+          "scoring": "0 missing or unsound. 1 accurate reasoning applied to the case."
+        },
+        {
+          "criterion": "Escalation",
+          "marks": 1,
+          "scoring": "0 missing or unsound. 1 accurate reasoning applied to the case."
+        },
+        {
+          "criterion": "Review",
+          "marks": 1,
+          "scoring": "0 missing or unsound. 1 accurate reasoning applied to the case."
+        }
+      ]
+    },
+    {
+      "id": "LMI8-SA-02",
+      "type": "SHORT_ANSWER",
+      "marks": 5,
+      "course_codes": [
+        "SWP-116"
+      ],
+      "prompt": "Two service options compete for one interpreter. One option has an untested confidential booking route. Give five elements of the strategy decision.",
+      "model_answer": "Define the mission outcome, assess exclusion, compare capacity and full costs, treat privacy as a prerequisite and set an authorised review.",
+      "human_marking_required": true,
+      "rubric": [
+        {
+          "criterion": "Outcome",
+          "marks": 1,
+          "scoring": "0 missing or unsound. 1 accurate reasoning applied to the case."
+        },
+        {
+          "criterion": "Equity",
+          "marks": 1,
+          "scoring": "0 missing or unsound. 1 accurate reasoning applied to the case."
+        },
+        {
+          "criterion": "Capacity and cost",
+          "marks": 1,
+          "scoring": "0 missing or unsound. 1 accurate reasoning applied to the case."
+        },
+        {
+          "criterion": "Safeguard",
+          "marks": 1,
+          "scoring": "0 missing or unsound. 1 accurate reasoning applied to the case."
+        },
+        {
+          "criterion": "Decision and review",
+          "marks": 1,
+          "scoring": "0 missing or unsound. 1 accurate reasoning applied to the case."
+        }
+      ]
+    },
+    {
+      "id": "LMI8-SA-03",
+      "type": "SHORT_ANSWER",
+      "marks": 5,
+      "course_codes": [
+        "SWP-118"
+      ],
+      "prompt": "Unrestricted cash is NGN 120,000. Unrestricted commitments due this week are NGN 150,000 and a receipt arrives next week. There is a separate restricted transport grant. Describe the gap and give four control or response steps.",
+      "model_answer": "Report a NGN 30,000 timing gap, verify usable balances and dates, respect funding restrictions, escalate for an authorised service and cash plan, and review subsequent reconciliation.",
+      "human_marking_required": true,
+      "rubric": [
+        {
+          "criterion": "Correct gap",
+          "marks": 1,
+          "scoring": "0 missing or unsound. 1 accurate reasoning applied to the case."
+        },
+        {
+          "criterion": "Verification",
+          "marks": 1,
+          "scoring": "0 missing or unsound. 1 accurate reasoning applied to the case."
+        },
+        {
+          "criterion": "Restrictions",
+          "marks": 1,
+          "scoring": "0 missing or unsound. 1 accurate reasoning applied to the case."
+        },
+        {
+          "criterion": "Authorised response",
+          "marks": 1,
+          "scoring": "0 missing or unsound. 1 accurate reasoning applied to the case."
+        },
+        {
+          "criterion": "Reconciliation",
+          "marks": 1,
+          "scoring": "0 missing or unsound. 1 accurate reasoning applied to the case."
+        }
+      ]
+    },
+    {
+      "id": "LMI8-SA-04",
+      "type": "SHORT_ANSWER",
+      "marks": 5,
+      "course_codes": [
+        "SWP-119"
+      ],
+      "prompt": "A trustee has a direct interest in a supplier, and the proposed contract exceeds management\u2019s delegation. Specify five actions required for a defensible decision.",
+      "model_answer": "Declare the interest, apply the approved conflict process, check voting and quorum, route the proposal to the authorised body and record the evidence and decision.",
+      "human_marking_required": true,
+      "rubric": [
+        {
+          "criterion": "Declaration",
+          "marks": 1,
+          "scoring": "0 missing or unsound. 1 accurate reasoning applied to the case."
+        },
+        {
+          "criterion": "Conflict management",
+          "marks": 1,
+          "scoring": "0 missing or unsound. 1 accurate reasoning applied to the case."
+        },
+        {
+          "criterion": "Quorum",
+          "marks": 1,
+          "scoring": "0 missing or unsound. 1 accurate reasoning applied to the case."
+        },
+        {
+          "criterion": "Authority",
+          "marks": 1,
+          "scoring": "0 missing or unsound. 1 accurate reasoning applied to the case."
+        },
+        {
+          "criterion": "Records",
+          "marks": 1,
+          "scoring": "0 missing or unsound. 1 accurate reasoning applied to the case."
+        }
+      ]
+    },
+    {
+      "id": "LMI8-SA-05",
+      "type": "SHORT_ANSWER",
+      "marks": 5,
+      "course_codes": [
+        "SWP-120"
+      ],
+      "prompt": "A one-week procedure improves acknowledgement but increases next-shift backlog. Give five elements of the next improvement cycle.",
+      "model_answer": "Clarify the prediction, compare process and outcome, investigate shifted burden, adapt and test within safe limits, and assign a review trigger and owner.",
+      "human_marking_required": true,
+      "rubric": [
+        {
+          "criterion": "Prediction",
+          "marks": 1,
+          "scoring": "0 missing or unsound. 1 accurate reasoning applied to the case."
+        },
+        {
+          "criterion": "Two distinct measures",
+          "marks": 1,
+          "scoring": "0 missing or unsound. 1 accurate reasoning applied to the case."
+        },
+        {
+          "criterion": "Balancing measure",
+          "marks": 1,
+          "scoring": "0 missing or unsound. 1 accurate reasoning applied to the case."
+        },
+        {
+          "criterion": "Adapted test",
+          "marks": 1,
+          "scoring": "0 missing or unsound. 1 accurate reasoning applied to the case."
+        },
+        {
+          "criterion": "Review and authority",
+          "marks": 1,
+          "scoring": "0 missing or unsound. 1 accurate reasoning applied to the case."
+        }
+      ]
+    },
+    {
+      "id": "LMI8-SA-06",
+      "type": "SHORT_ANSWER",
+      "marks": 5,
+      "course_codes": [
+        "SWP-121",
+        "SWP-122"
+      ],
+      "prompt": "A community partner exits in a month and the proposed successor has offered a contact number only. Give five safeguards for a verified continuity decision.",
+      "model_answer": "Confirm authority and delivery capacity, agree responsibilities and resources, protect information, test an urgent referral and retain an authorised fallback and review.",
+      "human_marking_required": true,
+      "rubric": [
+        {
+          "criterion": "Authority and capacity",
+          "marks": 1,
+          "scoring": "0 missing or unsound. 1 accurate reasoning applied to the case."
+        },
+        {
+          "criterion": "Agreement",
+          "marks": 1,
+          "scoring": "0 missing or unsound. 1 accurate reasoning applied to the case."
+        },
+        {
+          "criterion": "Safe transfer",
+          "marks": 1,
+          "scoring": "0 missing or unsound. 1 accurate reasoning applied to the case."
+        },
+        {
+          "criterion": "Test",
+          "marks": 1,
+          "scoring": "0 missing or unsound. 1 accurate reasoning applied to the case."
+        },
+        {
+          "criterion": "Fallback and follow-up",
+          "marks": 1,
+          "scoring": "0 missing or unsound. 1 accurate reasoning applied to the case."
+        }
+      ]
+    },
+    {
+      "id": "LMI8-ESSAY-01",
+      "type": "ESSAY",
+      "marks": 15,
+      "course_codes": [
+        "SWP-033",
+        "SWP-116",
+        "SWP-117",
+        "SWP-118",
+        "SWP-119",
+        "SWP-120",
+        "SWP-121",
+        "SWP-122"
+      ],
+      "prompt": "Aro Bridge has uncertain unrestricted cash, overloaded staff and an exiting referral partner. Trustees want to expand service hours. Apply all eight LMI courses to defend a phased decision and clear conditions for expansion.",
+      "model_answer": "Show reflective supervision and role clarity. Define the strategic choice and equity. Address workload and competence. Calculate feasible cash and controls. Route decisions and conflicts correctly. Specify readiness and tests. Verify partner mandate, capacity and continuity. Integrate measures, fallback and handover in a defensible plan.",
+      "human_marking_required": true,
+      "rubric": [
+        {
+          "criterion": "Accountable leadership and strategy (033 and 116)",
+          "marks": 3,
+          "scoring": "0 missing or unsafe. 1 limited relevant point. 2 sound reasoning with a gap. 3 coherent applied reasoning with a verifiable action."
+        },
+        {
+          "criterion": "Work design, supervision and change testing (117 and 120)",
+          "marks": 3,
+          "scoring": "0 missing or unsafe. 1 limited relevant point. 2 sound reasoning with a gap. 3 coherent applied reasoning with a verifiable action."
+        },
+        {
+          "criterion": "Financial controls, lawful governance and oversight (118 and 119)",
+          "marks": 3,
+          "scoring": "0 missing or unsafe. 1 limited relevant point. 2 sound reasoning with a gap. 3 coherent applied reasoning with a verifiable action."
+        },
+        {
+          "criterion": "Equitable partnership and verified transition (121)",
+          "marks": 3,
+          "scoring": "0 missing or unsafe. 1 limited relevant point. 2 sound reasoning with a gap. 3 coherent applied reasoning with a verifiable action."
+        },
+        {
+          "criterion": "Integrated and defensible institutional improvement plan (122)",
+          "marks": 3,
+          "scoring": "0 missing or unsafe. 1 limited relevant point. 2 sound reasoning with a gap. 3 coherent applied reasoning with a verifiable action."
+        }
+      ]
+    },
+    {
+      "id": "LMI8-ESSAY-02",
+      "type": "ESSAY",
+      "marks": 15,
+      "course_codes": [
+        "SWP-033",
+        "SWP-116",
+        "SWP-117",
+        "SWP-118",
+        "SWP-119",
+        "SWP-120",
+        "SWP-121",
+        "SWP-122"
+      ],
+      "prompt": "An expansion report treats acknowledgement as completed advice. The next shift reports overload, an approval conflict has emerged, and a successor\u2019s capacity is unverified. Use all eight LMI courses to critique the report and design a corrective plan.",
+      "model_answer": "Re-establish the service aim and examine supervision. Review strategic trade-offs and access. Restore worker safeguards and capacity. Verify finance and payment evidence. Manage the conflict through authorised governance. Redesign tests and balancing measures. Confirm partner roles and protections. Make a reviewable adopt, adapt or pause decision and plan the handover.",
+      "human_marking_required": true,
+      "rubric": [
+        {
+          "criterion": "Accountable leadership and strategy (033 and 116)",
+          "marks": 3,
+          "scoring": "0 missing or unsafe. 1 limited relevant point. 2 sound reasoning with a gap. 3 coherent applied reasoning with a verifiable action."
+        },
+        {
+          "criterion": "Work design, supervision and change testing (117 and 120)",
+          "marks": 3,
+          "scoring": "0 missing or unsafe. 1 limited relevant point. 2 sound reasoning with a gap. 3 coherent applied reasoning with a verifiable action."
+        },
+        {
+          "criterion": "Financial controls, lawful governance and oversight (118 and 119)",
+          "marks": 3,
+          "scoring": "0 missing or unsafe. 1 limited relevant point. 2 sound reasoning with a gap. 3 coherent applied reasoning with a verifiable action."
+        },
+        {
+          "criterion": "Equitable partnership and verified transition (121)",
+          "marks": 3,
+          "scoring": "0 missing or unsafe. 1 limited relevant point. 2 sound reasoning with a gap. 3 coherent applied reasoning with a verifiable action."
+        },
+        {
+          "criterion": "Integrated and defensible institutional improvement plan (122)",
+          "marks": 3,
+          "scoring": "0 missing or unsafe. 1 limited relevant point. 2 sound reasoning with a gap. 3 coherent applied reasoning with a verifiable action."
+        }
+      ]
+    }
+  ]
+}

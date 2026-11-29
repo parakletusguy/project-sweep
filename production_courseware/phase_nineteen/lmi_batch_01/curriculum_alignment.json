@@ -1,0 +1,306 @@
+{
+  "school_code": "LMI",
+  "target": 8,
+  "evidence_checked_on": "2026-11-29",
+  "retained_courses": [
+    {
+      "code": "SWP-033",
+      "title": "Leadership Supervision and Programme Management",
+      "slug": "leadership-supervision-and-programme-management",
+      "modules": [
+        "Leadership governance and role clarity",
+        "Reflective supervision and team support",
+        "Programme management and learning"
+      ],
+      "assets": 8,
+      "existing_cbt": true
+    }
+  ],
+  "retained_cbt_verification": {
+    "course_code": "SWP-033",
+    "live_binding_matches_archived_provider_record": true,
+    "historical_provider_qa_questions": 15,
+    "historical_provider_result_status": "SUBMITTED",
+    "current_provider_workspace_read": false
+  },
+  "depth": "Applied short courses with common synthetic service scenarios and a simulated practicum. Benchmarks guide topic coverage.",
+  "comparators": [
+    {
+      "name": "University of Michigan School of Social Work, Management and Leadership",
+      "url": "https://ssw.umich.edu/academic-programs/msw/pathways/management-and-leadership",
+      "fit": "Organisational leadership, resource use and responsible management in human services."
+    },
+    {
+      "name": "Boston University School of Social Work, Macro Social Work Practice",
+      "url": "https://www.bu.edu/academics/ssw/programs/macro-social-work-practice/",
+      "fit": "Strategic planning, supervision, budgeting, administration, coalition building and evaluation."
+    },
+    {
+      "name": "Professional and research source register",
+      "source_ids": [
+        "S109",
+        "S110",
+        "S111",
+        "S112",
+        "S113",
+        "S114",
+        "S115",
+        "R108",
+        "R109",
+        "R110",
+        "R111"
+      ],
+      "fit": "Workforce risks, accountability, internal controls, local partnerships, implementation readiness and improvement."
+    }
+  ],
+  "course_map": [
+    {
+      "course_code": "SWP-116",
+      "title": "Strategy and Organizational Development",
+      "outcome": "Diagnose a service organisation, choose a strategic priority and translate it into an accountable plan.",
+      "modules": [
+        {
+          "title": "Diagnose the organisation and its context",
+          "sources": [
+            "R110",
+            "R111",
+            "S113",
+            "S115"
+          ]
+        },
+        {
+          "title": "Set strategic priorities and make trade-offs",
+          "sources": [
+            "R111",
+            "S110",
+            "S113",
+            "S115"
+          ]
+        },
+        {
+          "title": "Translate strategy into accountable delivery",
+          "sources": [
+            "R108",
+            "R111",
+            "S110",
+            "S113",
+            "S114",
+            "S115"
+          ]
+        }
+      ]
+    },
+    {
+      "course_code": "SWP-117",
+      "title": "Human Resources, Team Development and Wellbeing",
+      "outcome": "Plan a fair workforce, support reflective teams and test a work-level wellbeing improvement.",
+      "modules": [
+        {
+          "title": "Plan staffing and fair recruitment",
+          "sources": [
+            "R110",
+            "S109",
+            "S115"
+          ]
+        },
+        {
+          "title": "Develop teams and support safe supervision",
+          "sources": [
+            "R111",
+            "S109",
+            "S115"
+          ]
+        },
+        {
+          "title": "Test work-level wellbeing improvements",
+          "sources": [
+            "R109",
+            "S109",
+            "S114",
+            "S115"
+          ]
+        }
+      ]
+    },
+    {
+      "course_code": "SWP-118",
+      "title": "Financial Management and Internal Controls",
+      "outcome": "Build a cost and cash plan, investigate variances and design proportionate internal controls.",
+      "modules": [
+        {
+          "title": "Build a budget and cash forecast",
+          "sources": [
+            "S110",
+            "S111",
+            "S113"
+          ]
+        },
+        {
+          "title": "Design and test internal controls",
+          "sources": [
+            "S110",
+            "S111",
+            "S115"
+          ]
+        },
+        {
+          "title": "Interpret variances and govern corrections",
+          "sources": [
+            "S110",
+            "S111",
+            "S113",
+            "S115"
+          ]
+        }
+      ]
+    },
+    {
+      "course_code": "SWP-119",
+      "title": "Governance, Boards and Institutional Accountability",
+      "outcome": "Differentiate governance and operations, document lawful authority and monitor institutional accountability.",
+      "modules": [
+        {
+          "title": "Map governance authority and delegation",
+          "sources": [
+            "S110",
+            "S111",
+            "S113",
+            "S115"
+          ]
+        },
+        {
+          "title": "Handle conflicts, risk and safeguards",
+          "sources": [
+            "S110",
+            "S111",
+            "S115"
+          ]
+        },
+        {
+          "title": "Build transparent institutional reporting",
+          "sources": [
+            "S110",
+            "S111",
+            "S113",
+            "S115"
+          ]
+        }
+      ]
+    },
+    {
+      "course_code": "SWP-120",
+      "title": "Change Management and Quality Improvement",
+      "outcome": "Assess organisational readiness, test a process change and decide what to adapt or sustain.",
+      "modules": [
+        {
+          "title": "Assess readiness and plan the change",
+          "sources": [
+            "R108",
+            "R111",
+            "S110",
+            "S114",
+            "S115"
+          ]
+        },
+        {
+          "title": "Run a small test and interpret the data",
+          "sources": [
+            "R111",
+            "S113",
+            "S114"
+          ]
+        },
+        {
+          "title": "Sustain gains and support adaptation",
+          "sources": [
+            "R111",
+            "S109",
+            "S110",
+            "S113",
+            "S114",
+            "S115"
+          ]
+        }
+      ]
+    },
+    {
+      "course_code": "SWP-121",
+      "title": "Partnership and Programme Portfolio Management",
+      "outcome": "Design equitable partner agreements, use portfolio evidence and plan a verified transition.",
+      "modules": [
+        {
+          "title": "Design an equitable partnership",
+          "sources": [
+            "S110",
+            "S112",
+            "S113",
+            "S115"
+          ]
+        },
+        {
+          "title": "Review the programme portfolio",
+          "sources": [
+            "S110",
+            "S112",
+            "S113",
+            "S115"
+          ]
+        },
+        {
+          "title": "Manage partner risks and transitions",
+          "sources": [
+            "R111",
+            "S110",
+            "S112",
+            "S113",
+            "S115"
+          ]
+        }
+      ]
+    },
+    {
+      "course_code": "SWP-122",
+      "title": "Institutional Development Practicum",
+      "outcome": "Diagnose a fictional institution, defend a controlled improvement plan and evaluate its handover.",
+      "modules": [
+        {
+          "title": "Diagnose a service under pressure",
+          "sources": [
+            "R111",
+            "S109",
+            "S110",
+            "S112",
+            "S113",
+            "S115"
+          ]
+        },
+        {
+          "title": "Defend a phased improvement proposal",
+          "sources": [
+            "R108",
+            "R111",
+            "S109",
+            "S110",
+            "S112",
+            "S113",
+            "S114",
+            "S115"
+          ]
+        },
+        {
+          "title": "Review performance and oversee handover",
+          "sources": [
+            "R111",
+            "S109",
+            "S110",
+            "S112",
+            "S113",
+            "S114",
+            "S115"
+          ]
+        }
+      ]
+    }
+  ],
+  "assessment": "Forty unbound multiple-choice slots, six short answers and two integrated essays across the eight-course draft."
+}
