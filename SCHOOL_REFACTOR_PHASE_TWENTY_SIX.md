@@ -24,3 +24,15 @@ Course badges follow verified course completion. The SUS school certificate requ
 ## Build
 
 Run `scripts/build_sus_source.py`, `scripts/build_sus_six_course_exam.py` with its local private written-items input, and `scripts/build_sus_media.py`. Run the Django test suite with isolated SQLite. The established LMS workflow uses `sus-2026-11-29`. [Phase 27 checkpoint for Social Work and the SDGs](production_courseware/phase_twenty_six/next_phase.json)
+
+## Verified release
+
+Phase 26 was approved and published through the production LMS on 29 November 2026. Both Academy domains served the 160-course catalogue and all six SUS pages. The production audit counted 776 published resources and verified all 24 new file checksums and guest download guards. Existing Academy course records and all 34 CBT bindings matched the live baseline. All 25 school-level enrolment settings remain closed.
+
+The local build passed 235 isolated Django tests and the SUS release smoke test. Visual review covered 147 PDF pages, including 95 slides. The editable PowerPoints passed structural checks. The slide PDFs were exported through LibreOffice.
+
+The six new courses are asset-only. Live verification covered the LMS, private storage and guest access. Signed-in learner downloads, the ParaLearn workspace and native PowerPoint rendering remain unverified. The comprehensive exam remains a private draft for academic review and moderation.
+
+The verified source build was pushed to main as `3a1b476cdd70e2e28c40be8b896d2d9adf6a142c`. GitHub Actions could not start because of the account billing lock. [GitHub Actions run](https://github.com/remikeks/project-sweep/actions/runs/46288171938)
+
+[One-page report for Prof. Mina](production_courseware/phase_twenty_six/SWEEP_Phase_26_Report_Prof_Mina.pdf) · [Release record](production_courseware/phase_twenty_six/build_summary.json)
