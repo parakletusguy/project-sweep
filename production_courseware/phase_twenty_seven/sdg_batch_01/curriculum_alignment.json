@@ -1,0 +1,287 @@
+{
+  "school_code": "SDG",
+  "evidence_checked_on": "2026-11-29",
+  "retained_courses": [],
+  "curriculum_scope": "SDG target mapping, local planning, inclusion, indicator integrity, policy coherence and an integrated action practicum.",
+  "courses": [
+    {
+      "course_code": "SWP-161",
+      "title": "SDG Architecture Targets and Social Work Roles",
+      "retained": false,
+      "modules": [
+        {
+          "order": 1,
+          "title": "Read a goal, target and indicator together",
+          "outcome": "Distinguish global commitments, official measures and suitable evidence of local progress.",
+          "evidence_sources": [
+            "S182",
+            "S183",
+            "S185",
+            "S186"
+          ],
+          "practice_evidence": "Trace Goal 1, Target 1.3 and Indicator 1.3.1. Rewrite the local claim and give the owner and evidence needed for official coverage.",
+          "school_exam_mcq_slots": 2
+        },
+        {
+          "order": 2,
+          "title": "Map interactions and test assumptions",
+          "outcome": "Identify an SDG synergy and a trade-off and propose evidence that could test each one.",
+          "evidence_sources": [
+            "R152",
+            "S182",
+            "S183"
+          ],
+          "practice_evidence": "Draw two outcome links. Mark a projected benefit, a possible burden, the affected groups and one measurement that could disconfirm each link.",
+          "school_exam_mcq_slots": 3
+        },
+        {
+          "order": 3,
+          "title": "Design a role and accountability map",
+          "outcome": "Allocate participation, referral, data and review tasks without promising matters outside the role.",
+          "evidence_sources": [
+            "R154",
+            "S183",
+            "S184",
+            "S185"
+          ],
+          "practice_evidence": "Write four responsibility rows for referral, eligibility, accessibility feedback and public reporting. Include a challenge route.",
+          "school_exam_mcq_slots": 2
+        }
+      ]
+    },
+    {
+      "course_code": "SWP-162",
+      "title": "Localizing the SDGs through Community Planning",
+      "retained": false,
+      "modules": [
+        {
+          "order": 1,
+          "title": "Build a local situation analysis",
+          "outcome": "Frame a local planning decision using evidence, community assets and service barriers.",
+          "evidence_sources": [
+            "R153",
+            "S182",
+            "S184",
+            "S185"
+          ],
+          "practice_evidence": "Write a problem statement, one strength in the community and two ways to verify barriers. State who can act and whose experience may be missing.",
+          "school_exam_mcq_slots": 3
+        },
+        {
+          "order": 2,
+          "title": "Choose priorities through inclusive deliberation",
+          "outcome": "Use a transparent decision matrix that documents equity, feasibility and dissent.",
+          "evidence_sources": [
+            "R153",
+            "R154",
+            "S183",
+            "S184"
+          ],
+          "practice_evidence": "Compare three options against four criteria. State which requirement rules out an option and how to invite dissent safely.",
+          "school_exam_mcq_slots": 2
+        },
+        {
+          "order": 3,
+          "title": "Write an implementable local SDG plan",
+          "outcome": "Specify outputs, costs, accountable delivery and milestones for a locally owned SDG action.",
+          "evidence_sources": [
+            "R153",
+            "S182",
+            "S184",
+            "S189"
+          ],
+          "practice_evidence": "Produce a delivery row with owner, timing, funded costs, dependency, output, outcome, access check and review date.",
+          "school_exam_mcq_slots": 2
+        }
+      ]
+    },
+    {
+      "course_code": "SWP-163",
+      "title": "Poverty Inequality Gender and Inclusion across SDGs",
+      "retained": false,
+      "modules": [
+        {
+          "order": 1,
+          "title": "Distinguish income poverty and overlapping deprivation",
+          "outcome": "Use a small deprivation table to compare people, indicators and limitations.",
+          "evidence_sources": [
+            "S182",
+            "S183",
+            "S187"
+          ],
+          "practice_evidence": "Compute the exercise rate and draft a two-sentence note explaining its limits and one follow-up question.",
+          "school_exam_mcq_slots": 2
+        },
+        {
+          "order": 2,
+          "title": "Measure exclusion and gendered access",
+          "outcome": "Use a disaggregated service comparison and choose a safe way to investigate its drivers.",
+          "evidence_sources": [
+            "R153",
+            "S182",
+            "S183"
+          ],
+          "practice_evidence": "Compute both rates and the gap. Choose a safe enquiry method and a balancing measure for a flexible appointment pilot.",
+          "school_exam_mcq_slots": 2
+        },
+        {
+          "order": 3,
+          "title": "Respond to barriers with a rights-based service design",
+          "outcome": "Co-design an access change and a review process with people facing overlapping barriers.",
+          "evidence_sources": [
+            "R154",
+            "S182",
+            "S183",
+            "S186"
+          ],
+          "practice_evidence": "Design one broadly useful change, one targeted accommodation, an approved escalation route and two checks of equitable access.",
+          "school_exam_mcq_slots": 2
+        }
+      ]
+    },
+    {
+      "course_code": "SWP-164",
+      "title": "SDG Indicators Data and Accountability",
+      "retained": false,
+      "modules": [
+        {
+          "order": 1,
+          "title": "Specify an indicator with its metadata",
+          "outcome": "Define a calculation, scope and data source and distinguish a local proxy from an official SDG indicator.",
+          "evidence_sources": [
+            "S185",
+            "S186",
+            "S188"
+          ],
+          "practice_evidence": "Create a register entry for timely completion, compute the rate and explain why it must be labelled a programme measure.",
+          "school_exam_mcq_slots": 2
+        },
+        {
+          "order": 2,
+          "title": "Assess data quality, missingness and comparison",
+          "outcome": "Reconcile incomplete records and explain which comparisons remain defensible.",
+          "evidence_sources": [
+            "R152",
+            "S187",
+            "S188"
+          ],
+          "practice_evidence": "Calculate complete-case performance and the range for all eligible records. Name one follow-up and one source of bias.",
+          "school_exam_mcq_slots": 3
+        },
+        {
+          "order": 3,
+          "title": "Publish a reviewable result with a response route",
+          "outcome": "Build a small public accountability report with traceable values, limitations and corrective actions.",
+          "evidence_sources": [
+            "S183",
+            "S184",
+            "S185",
+            "S186",
+            "S188"
+          ],
+          "practice_evidence": "Write a four-sentence public note with results, limits, one corrective action and a named role for follow-up.",
+          "school_exam_mcq_slots": 2
+        }
+      ]
+    },
+    {
+      "course_code": "SWP-165",
+      "title": "SDG Partnerships Financing and Policy Coherence",
+      "retained": false,
+      "modules": [
+        {
+          "order": 1,
+          "title": "Define partnership roles and decision rights",
+          "outcome": "Build a partnership responsibility map with community influence and an enforceable review process.",
+          "evidence_sources": [
+            "R153",
+            "S182",
+            "S190"
+          ],
+          "practice_evidence": "Write a responsibility map and draft clauses for shared decisions, data purpose and review after an access concern.",
+          "school_exam_mcq_slots": 2
+        },
+        {
+          "order": 2,
+          "title": "Cost an intervention and verify funding commitments",
+          "outcome": "Build a cost and financing table showing cash, partner contributions and remaining exposure.",
+          "evidence_sources": [
+            "S185",
+            "S189",
+            "S190"
+          ],
+          "practice_evidence": "Calculate confirmed funding and exposure. Propose one acceptable response to the gap while preserving required access.",
+          "school_exam_mcq_slots": 2
+        },
+        {
+          "order": 3,
+          "title": "Assess policy interactions and agree an escalation path",
+          "outcome": "Compare cross-sector effects and turn a policy conflict into a documented coordination decision.",
+          "evidence_sources": [
+            "R152",
+            "S182",
+            "S186",
+            "S190"
+          ],
+          "practice_evidence": "Compare digital-only and hybrid options, identify a burden transferred to residents, then specify review authority and success evidence.",
+          "school_exam_mcq_slots": 2
+        }
+      ]
+    },
+    {
+      "course_code": "SWP-166",
+      "title": "Integrated SDG Action Plan Practicum",
+      "retained": false,
+      "modules": [
+        {
+          "order": 1,
+          "title": "Frame a joint decision and theory of change",
+          "outcome": "Write a charter with target links, affected groups, scope and a testable theory of change.",
+          "evidence_sources": [
+            "R153",
+            "S182",
+            "S183",
+            "S186"
+          ],
+          "practice_evidence": "Draft a charter with two target links, baseline, participating groups, a causal chain and one condition that could invalidate it.",
+          "school_exam_mcq_slots": 2
+        },
+        {
+          "order": 2,
+          "title": "Run a tabletop implementation and equity review",
+          "outcome": "Respond to a simulated constraint using documented authority, costs and service protections.",
+          "evidence_sources": [
+            "R152",
+            "R154",
+            "S184",
+            "S189",
+            "S190"
+          ],
+          "practice_evidence": "Write a deviation record, calculate the practical consequence of the funding change and state how to preserve service access.",
+          "school_exam_mcq_slots": 2
+        },
+        {
+          "order": 3,
+          "title": "Defend and hand over an integrated action plan",
+          "outcome": "Present a portfolio that links evidence, recommendation, safeguards and ongoing ownership.",
+          "evidence_sources": [
+            "R153",
+            "S182",
+            "S183",
+            "S184",
+            "S186"
+          ],
+          "practice_evidence": "Prepare a brief with the calculation, full decision rule, adaptation, evidence to check, handover owner and feedback route.",
+          "school_exam_mcq_slots": 3
+        }
+      ]
+    }
+  ],
+  "school_exam": {
+    "courses": 6,
+    "items": 48,
+    "marks": 100,
+    "unbound_mcqs": 40,
+    "ready_for_launch": false
+  }
+}

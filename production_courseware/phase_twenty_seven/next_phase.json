@@ -1,0 +1,16 @@
+{
+  "phase": 28,
+  "school_code": "SNC",
+  "school_name": "School of Social Work Nigerian Content and Community Development Planning",
+  "target_courses": 6,
+  "planned_retained_codes": [],
+  "proposed_additions": [
+    "Nigerian Content Policy and Social Work Roles",
+    "Community Assets Needs and Development Planning",
+    "Local Supplier Participation and Enterprise Readiness",
+    "Inclusive Skills Employment and Community Linkages",
+    "Stakeholder Accountability and Content Monitoring",
+    "Nigerian Content Community Plan Practicum"
+  ],
+  "first_step": "Verify the live inventory, existing CBT bindings and current main before assigning course codes."
+}

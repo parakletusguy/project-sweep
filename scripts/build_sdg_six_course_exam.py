@@ -1,0 +1,120 @@
+"""Build the SDG coverage map and private ParaLearn blueprint."""
+
+import json
+from pathlib import Path
+import sys
+
+
+ROOT = Path(__file__).resolve().parents[1]
+sys.path.insert(0, str(ROOT))
+from schools.exam_blueprints import validate_blueprint
+
+BATCH = ROOT / 'production_courseware/phase_twenty_seven/sdg_batch_01'
+PRIVATE = ROOT / 'production_courseware/private/phase-twenty-seven'
+COVERAGE = {
+    'SWP-161': (2, 3, 2), 'SWP-162': (3, 2, 2), 'SWP-163': (2, 2, 2),
+    'SWP-164': (2, 3, 2), 'SWP-165': (2, 2, 2), 'SWP-166': (2, 2, 3),
+}
+
+
+def read(path):
+    return json.loads(path.read_text(encoding='utf-8'))
+
+
+def write(path, value):
+    path.write_text(json.dumps(value, indent=2, ensure_ascii=False) + '\n', encoding='utf-8')
+
+
+def course_map(package):
+    courses = []
+    for course in package['courses']:
+        courses.append(dict(
+            course_code=course['code'], title=course['title'], retained=False,
+            modules=[dict(
+                order=module['order'], title=module['title'], outcome=module['outcome'],
+                evidence_sources=module['sources'], practice_evidence=module['activity'],
+                school_exam_mcq_slots=slots,
+            ) for module, slots in zip(course['modules'], COVERAGE[course['code']], strict=True)],
+        ))
+    return courses
+
+
+def blueprint(courses, written):
+    codes = [course['course_code'] for course in courses]
+    items = []
+    for course in courses:
+        code = course['course_code']
+        for module in course['modules']:
+            order = module['order']
+            for slot in range(1, module['school_exam_mcq_slots'] + 1):
+                items.append(dict(
+                    id=f'SDG6-{code}-M{order}-MCQ-{slot:02}', type='MCQ', marks=1,
+                    course_codes=[code], module_order=order, module_title=module['title'], question_binding=None,
+                ))
+    for index, (domains, prompt, model, criteria) in enumerate(written['short'], 1):
+        items.append(dict(
+            id=f'SDG6-SA-{index:02}', type='SHORT_ANSWER', marks=5, course_codes=domains,
+            prompt=prompt, model_answer=model, human_marking_required=True,
+            rubric=[dict(criterion=criterion, marks=1,
+                         scoring='0 missing or incorrect. 1 correct and applied to the case.') for criterion in criteria],
+        ))
+    for index, (prompt, model) in enumerate(written['essays'], 1):
+        weights = [3, 3, 2, 3, 2, 2]
+        rubric = [
+            dict(criterion=criterion, marks=marks, scoring=(
+                '0 missing or unsafe. 1 relevant but partial. 2 reasonable response. 3 well justified and verifiable.'
+                if marks == 3 else '0 missing or unsafe. 1 relevant but partial. 2 sound and applied.'
+            ))
+            for criterion, marks in zip(written['criteria'], weights, strict=True)
+        ]
+        items.append(dict(
+            id=f'SDG6-ESSAY-{index:02}', type='ESSAY', marks=15, course_codes=codes,
+            prompt=prompt, model_answer=model, rubric=rubric, human_marking_required=True,
+        ))
+    return dict(
+        status='draft_for_review', school_code='SDG', curriculum_version='SDG-proposed-six-course-0.1.0',
+        provider='ParaLearn CBT', provider_assessment_id=None, provider_contract_verified=False,
+        required_courses=codes, programme_target_course_count=6, retained_course_domains=[],
+        draft_catalogue_complete=True, curriculum_complete=False, remaining_curriculum_titles=[],
+        scope_note='Six or seven unbound MCQ slots per course. One short answer per course. Both essays integrate all six courses.',
+        proposed_duration_minutes=210, duration_status='Proposed pending accessibility and timing pilot.',
+        marking_policy=dict(
+            proposed_pass_percent=70, moderation_required=True, ai_only_finalisation=False,
+            rubric_rule='Human markers record criterion scores and reasons. An independent moderator checks anchors, borderline decisions and disagreements.',
+            appeals='Retain the evidence, marks, rubric version, moderation, reasons and dated appeal decisions in the approved system.',
+        ),
+        certification=dict(authorised=False, requirements=[
+            'Complete all six courses and pass the verified comprehensive ParaLearn exam.',
+            'Human marking and independent moderation for written responses.',
+            'Authorised signatures from Founder Prof. Mina Ogbanga and the Head of Learning. Head of Learning name and signature are pending.',
+        ]),
+        items=items,
+    )
+
+
+def main():
+    package = read(BATCH / 'review_package.json')
+    courses = course_map(package)
+    assert [c['course_code'] for c in courses if not c['retained']] == [f'SWP-{n:03}' for n in range(161, 167)]
+    exam = blueprint(courses, read(PRIVATE / 'written_items.json'))
+    validation = validate_blueprint(exam)
+    assert {code for i in exam['items'] if i['type'] == 'SHORT_ANSWER' for code in i['course_codes']} == set(exam['required_courses'])
+    write(PRIVATE / 'school_exam_blueprint.json', exam)
+    specification = {key: value for key, value in exam.items() if key != 'items'}
+    specification['sections'] = [
+        {'type': 'MCQ', 'items': 40, 'marks_each': 1, 'marks': 40},
+        {'type': 'SHORT_ANSWER', 'items': 6, 'marks_each': 5, 'marks': 30},
+        {'type': 'ESSAY', 'items': 2, 'marks_each': 15, 'marks': 30},
+    ]
+    write(BATCH / 'school_exam_specification.json', specification)
+    write(BATCH / 'curriculum_alignment.json', dict(
+        school_code='SDG', evidence_checked_on=package['evidence_checked_on'],
+        retained_courses=[],
+        curriculum_scope='SDG target mapping, local planning, inclusion, indicator integrity, policy coherence and an integrated action practicum.',
+        courses=courses, school_exam=validation,
+    ))
+    print(validation)
+
+
+if __name__ == '__main__':
+    main()

@@ -1,0 +1,3669 @@
+{
+  "version": "0.1.0",
+  "status": "draft_for_review",
+  "evidence_checked_on": "2026-11-29",
+  "review": {
+    "subject_matter": "pending",
+    "Nigerian_practice_and_legal": "pending",
+    "accessibility_and_pilot": "pending",
+    "publication": "not_approved",
+    "paralearn_mixed_exam": "unverified"
+  },
+  "references": [
+    {
+      "id": "S182",
+      "author": "UN General Assembly",
+      "year": 2015,
+      "title": "Transforming Our World: The 2030 Agenda for Sustainable Development",
+      "url": "https://sdgs.un.org/2030agenda",
+      "use": "Read goal and target language, review arrangements and the commitment to leave no one behind.",
+      "appraisal": "Global commitments require contextual implementation and do not establish local authority or programme effects.",
+      "kind": "official_or_contextual_source",
+      "checked_on": "2026-11-29",
+      "slide_title": "The 2030 Agenda",
+      "link_label": "sdgs.un.org",
+      "slide_limit": "See the learner guide for the method and limits.",
+      "licence": "Free to read at source. Teaching cases and commentary are original."
+    },
+    {
+      "id": "S183",
+      "author": "IFSW",
+      "year": 2020,
+      "title": "Social Work and the United Nations Sustainable Development Goals",
+      "url": "https://www.ifsw.org/social-work-and-the-united-nations-sustainable-development-goals-sdgs/",
+      "use": "Connect rights, participation, equity and social work action across levels.",
+      "appraisal": "International professional policy. Apply local scope, supervision and referral rules separately.",
+      "kind": "official_or_contextual_source",
+      "checked_on": "2026-11-29",
+      "slide_title": "IFSW policy on social work and the SDGs",
+      "link_label": "www.ifsw.org",
+      "slide_limit": "See the learner guide for the method and limits.",
+      "licence": "Free to read at source. Teaching cases and commentary are original."
+    },
+    {
+      "id": "S184",
+      "author": "UN DESA",
+      "year": 2026,
+      "title": "Global Guiding Elements for Voluntary Local Reviews: Takoradi Workshop",
+      "url": "https://sdgs.un.org/sites/default/files/2026-03/02_Global_Guiding_Elements_for_VLRs_DESA.pdf",
+      "use": "Plan a subnational review with stakeholder engagement, indicators and a follow-up process.",
+      "appraisal": "Voluntary guiding elements. Local powers, data and budget arrangements govern implementation.",
+      "kind": "official_or_contextual_source",
+      "checked_on": "2026-11-29",
+      "slide_title": "Voluntary Local Review guidance",
+      "link_label": "sdgs.un.org",
+      "slide_limit": "See the learner guide for the method and limits.",
+      "licence": "Free to read at source. Teaching cases and commentary are original."
+    },
+    {
+      "id": "S185",
+      "author": "Federal Republic of Nigeria",
+      "year": 2025,
+      "title": "Nigeria's 2025 Voluntary National Review: Main Messages",
+      "url": "https://hlpf.un.org/sites/default/files/vnrs/2025/HLPF%202025%20Nigeria%20Main%20Messages.pdf",
+      "use": "Discuss how Nigeria describes its progress, priorities, data and implementation constraints.",
+      "appraisal": "National self-report to the HLPF. Check underlying sources before making claims for a specific district or service.",
+      "kind": "official_or_contextual_source",
+      "checked_on": "2026-11-29",
+      "slide_title": "Nigeria's 2025 VNR main messages",
+      "link_label": "hlpf.un.org",
+      "slide_limit": "See the learner guide for the method and limits.",
+      "licence": "Free to read at source. Teaching cases and commentary are original."
+    },
+    {
+      "id": "S186",
+      "author": "UN Statistics Division",
+      "year": 2026,
+      "title": "Global Indicator Framework for the Sustainable Development Goals",
+      "url": "https://unstats.un.org/sdgs/indicators/indicators-list/online",
+      "use": "Check exact indicator codes, wording and measurement metadata.",
+      "appraisal": "A local measure labelled with a target code does not automatically satisfy the global indicator definition.",
+      "kind": "official_or_contextual_source",
+      "checked_on": "2026-11-29",
+      "slide_title": "Official global SDG indicator framework",
+      "link_label": "unstats.un.org",
+      "slide_limit": "See the learner guide for the method and limits.",
+      "licence": "Free to read at source. Teaching cases and commentary are original."
+    },
+    {
+      "id": "S187",
+      "author": "Nigeria National Bureau of Statistics and partners",
+      "year": 2022,
+      "title": "Nigeria Multidimensional Poverty Index",
+      "url": "https://www.undp.org/nigeria/publications/nigeria-multidimensional-poverty-index-2022",
+      "use": "Compare overlapping deprivations and geographic variation and examine household-level definitions.",
+      "appraisal": "A dated survey measure. Its sample, dimensions, weights and cutoffs constrain interpretation and local transfer.",
+      "kind": "official_or_contextual_source",
+      "checked_on": "2026-11-29",
+      "slide_title": "Nigeria Multidimensional Poverty Index",
+      "link_label": "www.undp.org",
+      "slide_limit": "See the learner guide for the method and limits.",
+      "licence": "Free to read at source. Teaching cases and commentary are original."
+    },
+    {
+      "id": "S188",
+      "author": "UN Statistics Division",
+      "year": 2026,
+      "title": "The Sustainable Development Goals Report 2026: Note to the Reader",
+      "url": "https://unstats.un.org/sdgs/report/2026/note-to-reader/",
+      "use": "Examine how available data, time lags and aggregation affect comparisons.",
+      "appraisal": "Technical explanation for the global report. Neither global averages nor missing data estimate local service gaps.",
+      "kind": "official_or_contextual_source",
+      "checked_on": "2026-11-29",
+      "slide_title": "UN SDG reporting methodology",
+      "link_label": "unstats.un.org",
+      "slide_limit": "See the learner guide for the method and limits.",
+      "licence": "Free to read at source. Teaching cases and commentary are original."
+    },
+    {
+      "id": "S189",
+      "author": "UN General Assembly",
+      "year": 2025,
+      "title": "Sevilla Commitment, A/RES/79/323",
+      "url": "https://mandates.un.org/mandate/A/RES/79/323",
+      "use": "Read financing commitments, domestic resources, alignment, transparency and accountability.",
+      "appraisal": "Multilateral commitments. A local proposal still needs domestic authority, approvals and identified funding.",
+      "kind": "official_or_contextual_source",
+      "checked_on": "2026-11-29",
+      "slide_title": "Sevilla Commitment on financing",
+      "link_label": "mandates.un.org",
+      "slide_limit": "See the learner guide for the method and limits.",
+      "licence": "Free to read at source. Teaching cases and commentary are original."
+    },
+    {
+      "id": "S190",
+      "author": "OECD",
+      "year": 2019,
+      "title": "Recommendation of the Council on Policy Coherence for Sustainable Development",
+      "url": "https://legalinstruments.oecd.org/en/instruments/oecd-legal-0381",
+      "use": "Check coordination, policy interactions, consultation and review.",
+      "appraisal": "Recommendation used as a benchmark. It does not allocate authority to a Nigerian district or organisation.",
+      "kind": "official_or_contextual_source",
+      "checked_on": "2026-11-29",
+      "slide_title": "OECD policy coherence recommendation",
+      "link_label": "legalinstruments.oecd.org",
+      "slide_limit": "See the learner guide for the method and limits.",
+      "licence": "Free to read at source. Teaching cases and commentary are original."
+    },
+    {
+      "id": "R152",
+      "author": "Pradhan et al.",
+      "year": 2017,
+      "title": "A Systematic Study of Sustainable Development Goal (SDG) Interactions",
+      "url": "https://doi.org/10.1002/2017EF000632",
+      "use": "Use cross-country indicator correlations to ask where synergies and trade-offs warrant local inquiry.",
+      "appraisal": "Correlations reflect observed series and coverage. They do not demonstrate a causal mechanism in a local programme.",
+      "kind": "peer_reviewed_research",
+      "checked_on": "2026-11-29",
+      "slide_title": "Empirical study of SDG interactions",
+      "link_label": "doi.org",
+      "slide_limit": "See the learner guide for the method and limits.",
+      "licence": "Open access at the publisher.",
+      "quartile": "Earth's Future, SCImago 2025 Q1 in Earth and Planetary Sciences (miscellaneous). https://www.scimagojr.com/journalsearch.php?q=21100403190&tip=sid"
+    },
+    {
+      "id": "R153",
+      "author": "Mguni et al.",
+      "year": 2025,
+      "title": "Scaling Deep at the Margins: Coproduction of Nature-Based Solutions as Decolonial Research Praxis in Cape Town",
+      "url": "https://www.nature.com/articles/s42949-024-00190-9",
+      "use": "Use a Cape Town case to examine community knowledge, power and the conditions for co-production.",
+      "appraisal": "Context-specific research. It supports questions about how participation works without estimating a Nigerian effect size.",
+      "kind": "peer_reviewed_research",
+      "checked_on": "2026-11-29",
+      "slide_title": "Cape Town co-production study",
+      "link_label": "www.nature.com",
+      "slide_limit": "See the learner guide for the method and limits.",
+      "licence": "Open access at the publisher.",
+      "quartile": "npj Urban Sustainability, SCImago 2025 Q1 in Environmental Engineering. https://www.scimagojr.com/journalsearch.php?clean=0&q=21101192674&tip=sid"
+    },
+    {
+      "id": "R154",
+      "author": "Ortuka and Ogbanga",
+      "year": 2026,
+      "title": "Sustainable Waste Management Practices and Student Engagement",
+      "url": "https://www.ijsds.org/api/pdf/bcda0823-25a2-4ae6-9343-ce4061dd87ae.pdf",
+      "use": "Use the IJSDS campus review as Nigerian context for inclusive participation and implementation conditions.",
+      "appraisal": "Desktop review with sparse local primary evidence. It does not show causality or represent other populations.",
+      "kind": "peer_reviewed_research",
+      "checked_on": "2026-11-29",
+      "slide_title": "IJSDS review of campus participation",
+      "link_label": "www.ijsds.org",
+      "slide_limit": "See the learner guide for the method and limits.",
+      "licence": "Free to read at source. Teaching cases and commentary are original."
+    }
+  ],
+  "courses": [
+    {
+      "code": "SWP-161",
+      "title": "SDG Architecture Targets and Social Work Roles",
+      "slug": "sdg-architecture-targets-and-social-work-roles",
+      "cover_title": "SDG Architecture, Targets\nand Social Work Roles",
+      "school_code": "SDG",
+      "school_name": "School of Social Work and the SDGs",
+      "school_display": "Social Work and the SDGs",
+      "estimated_minutes": 180,
+      "audience": "Social work learners, community practitioners and programme staff connecting local decisions with the SDGs.",
+      "study_guidance": "Use fictional Irewa District data. Confirm approval, referral and data protection routes before collecting information or making commitments in practice. Complete each practice exercise before reading the feedback.",
+      "practice_safety_note": "Use fictional Irewa District data. Confirm approval, referral and data protection routes before collecting information or making commitments in practice.",
+      "outcome": "Translate an SDG target into a bounded social work contribution with a clear evidence and accountability route.",
+      "modules": [
+        {
+          "order": 1,
+          "title": "Read a goal, target and indicator together",
+          "outcome": "Distinguish global commitments, official measures and suitable evidence of local progress.",
+          "paragraphs": [
+            "A goal names a broad result. A target defines the intended change more specifically. An indicator supplies a defined way to observe progress under a stated method. Begin with the 2030 Agenda text, open the current indicator framework and read the metadata for any proposed indicator. Verify the reporting population, unit, authority and reference period before deciding what evidence to collect. [S182] [S186]",
+            "For example, Goal 1 concerns poverty. Target 1.3 addresses nationally appropriate social protection systems and measures, including floors. Indicator 1.3.1 concerns the proportion of the population covered by social protection floors or systems, with specified distinctions. Irewa District can track eligible referrals that complete an application, but application completion does not estimate population coverage. Label it as a programme measure linked to Target 1.3. The official coverage indicator requires data and methods matched to its definition. [S186]",
+            "The national review is a separate layer. Nigeria's 2025 Voluntary National Review gives national priorities and identifies implementation constraints. A district team can use it to find national context and ask what needs local verification. It still needs service records or suitable local data to describe current district access. Keep the item's definition, geographic scale and reference date next to each figure. [S185]",
+            "Separate a social work contribution from the full target. Practitioners might identify access barriers, support people with referrals, facilitate user input and share de-identified service trends through approved channels. The responsible authority sets eligibility and manages coverage. Keep a record of who can make each decision, what changed, and when the contribution will be reviewed. IFSW frames this work in terms of social justice, human rights and participation. [S183]"
+          ],
+          "example": "Fictional case: A district desk reports 30 completed benefit applications and calls the figure local SDG 1.3.1 coverage.",
+          "activity": "Trace Goal 1, Target 1.3 and Indicator 1.3.1. Rewrite the local claim and give the owner and evidence needed for official coverage.",
+          "feedback": "Keep applications as a bounded programme count. Official population coverage needs the defined population and coverage records.",
+          "sources": [
+            "S182",
+            "S183",
+            "S185",
+            "S186"
+          ]
+        },
+        {
+          "order": 2,
+          "title": "Map interactions and test assumptions",
+          "outcome": "Identify an SDG synergy and a trade-off and propose evidence that could test each one.",
+          "paragraphs": [
+            "The 2030 Agenda treats the goals as integrated. A decision in one service can improve or impede outcomes in another. Start with a specific action, define the affected population and identify the mechanism linking that action to two or more results. Draw arrows with a direction, a timeframe and a short reason. Identify who gains, who could bear a new cost and whether the changes can occur at different speeds. [S182]",
+            "Irewa considers moving an application desk into a market health outreach site. A shared location could reduce repeat travel for caregivers and connect people with referrals. The move might also make the service harder for evening workers if its hours shorten, or compromise confidentiality in a crowded space. Identify which effects are expected and which are merely possible. Ask people who previously used the desk, current outreach staff, and groups that could not access either site.",
+            "Pradhan and colleagues compared indicator series to characterise patterns of positive and negative association across SDGs. This supplies a way to ask where interactions matter. It cannot establish that the district desk will cause better coverage or that every pair of indicators behaves alike at every scale. The team needs operational data and accounts from affected users. Use complementary measures of service access, confidentiality and referral completion, with strong protections for identifiable records. [R152]",
+            "For each proposed decision, name the partner able to change the underlying condition. Agree a short reversible trial when uncertainty is material and the authority permits it. During review, compare intended and adverse effects, record which assumptions changed and identify what evidence would justify modifying the plan. Connect community feedback to a decision owner and publish a plain-language account of the next step where permitted. [S183]"
+          ],
+          "example": "Fictional case: A shared outreach site may reduce repeat travel but close earlier and provide less privacy.",
+          "activity": "Draw two outcome links. Mark a projected benefit, a possible burden, the affected groups and one measurement that could disconfirm each link.",
+          "feedback": "Specify the action, pathway, group and timeframe. Compare access hours and wait or travel burden, and verify privacy conditions.",
+          "sources": [
+            "R152",
+            "S182",
+            "S183"
+          ]
+        },
+        {
+          "order": 3,
+          "title": "Design a role and accountability map",
+          "outcome": "Allocate participation, referral, data and review tasks without promising matters outside the role.",
+          "paragraphs": [
+            "A shared goal brings different bodies together without merging their powers. Start a responsibility map with the action, owner, contributors, people who must be heard and people who need the result. Distinguish who can make a decision from who is affected, who verifies evidence and who holds a contract or clinical duty. IFSW's SDG policy supports advocacy and connections across community, institutional and policy settings. It does not give a practitioner authority to approve benefits or reallocations. [S183]",
+            "Irewa's social workers can record referral barriers and request a review with the benefits office. The eligibility team retains decision authority. A community advisory group can test whether outreach is usable and identify people missed by digital channels. A planning unit can compare evidence across services and set a review calendar with the relevant budget authority. Make these roles clear to participants before seeking information.",
+            "Build a handoff record with the purpose, minimum information, receiving role, due date and escalation route. Agree what happens if approval is delayed or an affected resident disputes the interpretation of their account. Use existing safe referral and complaint channels and protect personal information. A recommendation put forward at a meeting does not change policy until the responsible authority acts under the proper process.",
+            "Voluntary local review guidance provides an organising structure for evidence, inclusion and follow-up. Nigeria's VNR can orient teams to national priorities without claiming that a local plan is an official report. The IJSDS campus review prompts questions about whether consultation changes decisions and whether staff and resources support implementation. Keep individual accounts out of public summaries unless the appropriate permissions and purpose are established. [S184] [S185] [R154]"
+          ],
+          "example": "Fictional case: A community desk proposes changes to benefit eligibility and tells residents the decision has already been made.",
+          "activity": "Write four responsibility rows for referral, eligibility, accessibility feedback and public reporting. Include a challenge route.",
+          "feedback": "Assign eligibility to the proper authority. Give affected people an accessible opportunity to influence the process and receive a response.",
+          "sources": [
+            "R154",
+            "S183",
+            "S184",
+            "S185"
+          ]
+        }
+      ],
+      "assessment": {
+        "status": "draft_for_review",
+        "assessment_id": null,
+        "version": "0.1.0",
+        "course_code": "SWP-161",
+        "course_slug": "sdg-architecture-targets-and-social-work-roles",
+        "title": "SDG Architecture Targets and Social Work Roles",
+        "proposed_pass_percent": 70,
+        "minimum_correct": 11,
+        "source_hash_encoding": "canonical-json-sorted-keys-utf8",
+        "authoring_source_sha256": "032816f8f5affdb1b0004033e38c402f9ed105f2627195fd6fb47b59273c7d3c",
+        "catalogue_sha256": "213e4dec3a2010d0ff783b6efc90d6bc3f035bf078cc76bd1981406b70224dfe",
+        "modules": [
+          {
+            "order": 1,
+            "title": "Read a goal, target and indicator together",
+            "outcome": "Distinguish global commitments, official measures and suitable evidence of local progress.",
+            "teaching_points": [
+              {
+                "id": "SWP-161-M1-T1",
+                "text": "Distinguish an SDG target."
+              },
+              {
+                "id": "SWP-161-M1-T2",
+                "text": "Recognise an official indicator."
+              },
+              {
+                "id": "SWP-161-M1-T3",
+                "text": "Label a local contribution."
+              },
+              {
+                "id": "SWP-161-M1-T4",
+                "text": "Apply national reporting at the right level."
+              },
+              {
+                "id": "SWP-161-M1-T5",
+                "text": "Respect decision authority."
+              }
+            ]
+          },
+          {
+            "order": 2,
+            "title": "Map interactions and test assumptions",
+            "outcome": "Identify an SDG synergy and a trade-off and propose evidence that could test each one.",
+            "teaching_points": [
+              {
+                "id": "SWP-161-M2-T1",
+                "text": "Identify an interaction mechanism."
+              },
+              {
+                "id": "SWP-161-M2-T2",
+                "text": "Detect a trade-off."
+              },
+              {
+                "id": "SWP-161-M2-T3",
+                "text": "Interpret correlation carefully."
+              },
+              {
+                "id": "SWP-161-M2-T4",
+                "text": "Test a confidentiality concern."
+              },
+              {
+                "id": "SWP-161-M2-T5",
+                "text": "Define a reversible test."
+              }
+            ]
+          },
+          {
+            "order": 3,
+            "title": "Design a role and accountability map",
+            "outcome": "Allocate participation, referral, data and review tasks without promising matters outside the role.",
+            "teaching_points": [
+              {
+                "id": "SWP-161-M3-T1",
+                "text": "Separate decision and contribution."
+              },
+              {
+                "id": "SWP-161-M3-T2",
+                "text": "Make participant influence visible."
+              },
+              {
+                "id": "SWP-161-M3-T3",
+                "text": "Specify a handoff."
+              },
+              {
+                "id": "SWP-161-M3-T4",
+                "text": "Use a local review appropriately."
+              },
+              {
+                "id": "SWP-161-M3-T5",
+                "text": "Appraise a participation source."
+              }
+            ]
+          }
+        ],
+        "questions": [
+          {
+            "id": "SWP-161-Q01",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 1,
+            "teaching_point_id": "SWP-161-M1-T1",
+            "question": "Which entry represents intended policy change at the target level?",
+            "options": [
+              {
+                "text": "A percentage calculated from a particular population series",
+                "correct": false
+              },
+              {
+                "text": "An office's count of supported application submissions",
+                "correct": false
+              },
+              {
+                "text": "A commitment to implement social protection systems and advance coverage",
+                "correct": true
+              },
+              {
+                "text": "The title of the district's monitoring file",
+                "correct": false
+              }
+            ],
+            "rationale": "The target expresses what should change, while measures describe how progress is observed."
+          },
+          {
+            "id": "SWP-161-Q02",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 1,
+            "teaching_point_id": "SWP-161-M1-T2",
+            "question": "What must be checked before reporting a value as Indicator 1.3.1?",
+            "options": [
+              {
+                "text": "Whether any associated office recorded a referral",
+                "correct": false
+              },
+              {
+                "text": "Whether the sample display uses the Goal 1 colour",
+                "correct": false
+              },
+              {
+                "text": "Whether a presentation cites the conclusions of any national report",
+                "correct": false
+              },
+              {
+                "text": "Applicable coverage definition, population, disaggregation, reference period and source",
+                "correct": true
+              }
+            ],
+            "rationale": "A valid global-indicator value depends on its prescribed measurement basis."
+          },
+          {
+            "id": "SWP-161-Q03",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 1,
+            "teaching_point_id": "SWP-161-M1-T3",
+            "question": "How should the district describe 30 supported applications completed in July?",
+            "options": [
+              {
+                "text": "A July programme output linked to Target 1.3",
+                "correct": true
+              },
+              {
+                "text": "Verified national coverage of the social protection system",
+                "correct": false
+              },
+              {
+                "text": "A 30-point increase in district-wide benefit receipt",
+                "correct": false
+              },
+              {
+                "text": "A count of residents raised out of poverty",
+                "correct": false
+              }
+            ],
+            "rationale": "The record describes an output in a specified service and month."
+          },
+          {
+            "id": "SWP-161-Q04",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 1,
+            "teaching_point_id": "SWP-161-M1-T4",
+            "question": "What should a learner do after reading Nigeria's VNR about a coverage gap?",
+            "options": [
+              {
+                "text": "Treat the national result as a direct measure for every ward",
+                "correct": false
+              },
+              {
+                "text": "Use it as national context and seek suitable current district data",
+                "correct": true
+              },
+              {
+                "text": "Treat a district referral tally as validation for the national figure",
+                "correct": false
+              },
+              {
+                "text": "Copy the national result into next year's local baseline without checking dates",
+                "correct": false
+              }
+            ],
+            "rationale": "National reporting and local service evidence have distinct coverage."
+          },
+          {
+            "id": "SWP-161-Q05",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 1,
+            "teaching_point_id": "SWP-161-M1-T5",
+            "question": "Which action best fits a social work contribution on application barriers?",
+            "options": [
+              {
+                "text": "Promise unconditional approval to applicants",
+                "correct": false
+              },
+              {
+                "text": "Change eligibility without the authority that decides it",
+                "correct": false
+              },
+              {
+                "text": "Document access barriers with users and take proposed changes to the responsible agency",
+                "correct": true
+              },
+              {
+                "text": "Publish the names of people denied benefits as a coverage measure",
+                "correct": false
+              }
+            ],
+            "rationale": "Practitioners can support access and advocate while respecting decision authority."
+          },
+          {
+            "id": "SWP-161-Q06",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 2,
+            "teaching_point_id": "SWP-161-M2-T1",
+            "question": "Which link offers a testable explanation of a possible synergy?",
+            "options": [
+              {
+                "text": "An SDG sticker establishes simultaneous improvement in all services",
+                "correct": false
+              },
+              {
+                "text": "Two goals share the same report date and therefore have equal effects",
+                "correct": false
+              },
+              {
+                "text": "A higher national average shows every local partnership is working",
+                "correct": false
+              },
+              {
+                "text": "Co-location reduces repeat journeys and may improve completion of referrals requiring both desks",
+                "correct": true
+              }
+            ],
+            "rationale": "A mechanism traces an action through changed conditions to a measurable result."
+          },
+          {
+            "id": "SWP-161-Q07",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 2,
+            "teaching_point_id": "SWP-161-M2-T2",
+            "question": "Which observation could show a harm despite lower average travel time?",
+            "options": [
+              {
+                "text": "Evening workers complete fewer referrals after the desk closes earlier",
+                "correct": true
+              },
+              {
+                "text": "The team has a longer meeting agenda",
+                "correct": false
+              },
+              {
+                "text": "More staff receive copies of the plan",
+                "correct": false
+              },
+              {
+                "text": "The building gains familiar signage",
+                "correct": false
+              }
+            ],
+            "rationale": "Averages can improve while a group experiences less access."
+          },
+          {
+            "id": "SWP-161-Q08",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 2,
+            "teaching_point_id": "SWP-161-M2-T3",
+            "question": "What can a cross-country SDG correlation establish by itself?",
+            "options": [
+              {
+                "text": "The effect of moving the Irewa desk",
+                "correct": false
+              },
+              {
+                "text": "An association in the examined series that can inform further questions",
+                "correct": true
+              },
+              {
+                "text": "A universal explanation for a local outcome",
+                "correct": false
+              },
+              {
+                "text": "Which partner has legal authority over the move",
+                "correct": false
+              }
+            ],
+            "rationale": "Correlation does not identify the local causal pathway."
+          },
+          {
+            "id": "SWP-161-Q09",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 2,
+            "teaching_point_id": "SWP-161-M2-T4",
+            "question": "Which check gives useful evidence with minimal disclosure?",
+            "options": [
+              {
+                "text": "Post names and appointment reasons for public cross-checking",
+                "correct": false
+              },
+              {
+                "text": "Count only the posters available in the waiting room",
+                "correct": false
+              },
+              {
+                "text": "Assess whether consultations can be held privately and collect anonymous access feedback",
+                "correct": true
+              },
+              {
+                "text": "Treat a manager's assurance as a complete audit",
+                "correct": false
+              }
+            ],
+            "rationale": "Direct observations and proportionate feedback can test the condition without exposing records."
+          },
+          {
+            "id": "SWP-161-Q10",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 2,
+            "teaching_point_id": "SWP-161-M2-T5",
+            "question": "What should be fixed before trialling the co-location decision?",
+            "options": [
+              {
+                "text": "A commitment to expand across the district irrespective of evidence",
+                "correct": false
+              },
+              {
+                "text": "An outcome statement with no timeframe or checking role",
+                "correct": false
+              },
+              {
+                "text": "An agreement to record only improvements",
+                "correct": false
+              },
+              {
+                "text": "Scope, service safeguards, responsible owner, measures and a review date",
+                "correct": true
+              }
+            ],
+            "rationale": "A bounded pilot makes adaptation and accountability possible."
+          },
+          {
+            "id": "SWP-161-Q11",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 3,
+            "teaching_point_id": "SWP-161-M3-T1",
+            "question": "Which role would normally verify an actual eligibility change in the fictional case?",
+            "options": [
+              {
+                "text": "The agency authorised to determine benefit eligibility",
+                "correct": true
+              },
+              {
+                "text": "The group that produced posters for application day",
+                "correct": false
+              },
+              {
+                "text": "The person who collected fictional workshop surveys",
+                "correct": false
+              },
+              {
+                "text": "The contributor who proposed a new office timetable",
+                "correct": false
+              }
+            ],
+            "rationale": "Decision authority should match the rule and the responsible institution."
+          },
+          {
+            "id": "SWP-161-Q12",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 3,
+            "teaching_point_id": "SWP-161-M3-T2",
+            "question": "How can the advisory group show that it influenced outreach?",
+            "options": [
+              {
+                "text": "Count meetings without keeping any decision or response",
+                "correct": false
+              },
+              {
+                "text": "Record suggestions, decision responses and a review date shared with affected people",
+                "correct": true
+              },
+              {
+                "text": "Publish the participant list as proof of approval",
+                "correct": false
+              },
+              {
+                "text": "Invite users only after the change has been made permanent",
+                "correct": false
+              }
+            ],
+            "rationale": "A decision trail shows what happened to input."
+          },
+          {
+            "id": "SWP-161-Q13",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 3,
+            "teaching_point_id": "SWP-161-M3-T3",
+            "question": "What belongs in a referral handoff entry?",
+            "options": [
+              {
+                "text": "Detailed household information with no named purpose",
+                "correct": false
+              },
+              {
+                "text": "Only the sender's preferred outcome",
+                "correct": false
+              },
+              {
+                "text": "Purpose, minimum necessary information, receiving role, due date and escalation route",
+                "correct": true
+              },
+              {
+                "text": "An undated message to all partners with no recipient",
+                "correct": false
+              }
+            ],
+            "rationale": "An actionable handoff identifies responsibility and protects information."
+          },
+          {
+            "id": "SWP-161-Q14",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 3,
+            "teaching_point_id": "SWP-161-M3-T4",
+            "question": "What is a suitable use of voluntary local review guidance?",
+            "options": [
+              {
+                "text": "Claim the district has submitted a national review",
+                "correct": false
+              },
+              {
+                "text": "Transfer district budget authority to report contributors",
+                "correct": false
+              },
+              {
+                "text": "Replace all service records with the global indicator list",
+                "correct": false
+              },
+              {
+                "text": "Organise evidence and participation for a locally accountable review",
+                "correct": true
+              }
+            ],
+            "rationale": "The guidance can structure local learning and follow-up."
+          },
+          {
+            "id": "SWP-161-Q15",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 3,
+            "teaching_point_id": "SWP-161-M3-T5",
+            "question": "What lesson can the Nigerian campus synthesis support in Irewa?",
+            "options": [
+              {
+                "text": "Check whether resources and decision influence make participation meaningful locally",
+                "correct": true
+              },
+              {
+                "text": "Promise a fixed outcome for all district services",
+                "correct": false
+              },
+              {
+                "text": "Use the campus results as an estimate of district poverty",
+                "correct": false
+              },
+              {
+                "text": "Assume an invitation establishes equitable participation",
+                "correct": false
+              }
+            ],
+            "rationale": "A contextual study supports inquiry and requires local verification."
+          }
+        ]
+      }
+    },
+    {
+      "code": "SWP-162",
+      "title": "Localizing the SDGs through Community Planning",
+      "slug": "localizing-the-sdgs-through-community-planning",
+      "cover_title": "Localizing the SDGs\nthrough Community\nPlanning",
+      "school_code": "SDG",
+      "school_name": "School of Social Work and the SDGs",
+      "school_display": "Social Work and the SDGs",
+      "estimated_minutes": 180,
+      "audience": "Social work learners, community practitioners and programme staff connecting local decisions with the SDGs.",
+      "study_guidance": "Use fictional Irewa District data. Confirm approval, referral and data protection routes before collecting information or making commitments in practice. Complete each practice exercise before reading the feedback.",
+      "practice_safety_note": "Use fictional Irewa District data. Confirm approval, referral and data protection routes before collecting information or making commitments in practice.",
+      "outcome": "Turn a community-defined priority into a local plan with lawful ownership, a budget and a public review.",
+      "modules": [
+        {
+          "order": 1,
+          "title": "Build a local situation analysis",
+          "outcome": "Frame a local planning decision using evidence, community assets and service barriers.",
+          "paragraphs": [
+            "Localization starts when people and institutions interpret a broad SDG commitment in terms of a decision they can influence. Define the place, timeframe, population and institutional owner before collecting evidence. A flood-prone route to a service desk is a concrete access problem. A promise to improve all 17 goals offers little guidance about what the team can decide. Voluntary Local Review guidance connects analysis, stakeholder engagement and follow-up. [S184]",
+            "Gather complementary evidence. Irewa has a ward map, a monthly travel report, outreach records and accounts from residents. The map shows official service locations. It does not show whether paths are passable, queues are manageable or phone services work in the local language. Make a separate inventory of physical assets, trusted community networks, provider capacity and formal responsibilities. Verify what each group can actually supply during the planned period.",
+            "Hold a walkthrough or use an accessible alternative to hear people excluded from ordinary meetings. Ask about trips abandoned, informal help, costs and difficulties experienced during different hours. Record the sample limits and avoid putting names or sensitive routes into public summaries. The Cape Town co-production study supports examining power and local knowledge when designing participatory work. Its findings help formulate questions rather than predicting a result for Irewa. [R153]",
+            "Decide whether an issue can be addressed by a district service, whether another authority must act, or whether more evidence is needed. Separate barriers that users report from observations that confirm them. Share a short problem statement with the groups concerned and invite corrections before ranking options. Link the stated problem to a relevant target with a documented rationale, and retain national context separately from local evidence. [S182] [S185]"
+          ],
+          "example": "Fictional case: A ward map shows a clinic near the river. Residents report that the route is impassable after ordinary rainfall.",
+          "activity": "Write a problem statement, one strength in the community and two ways to verify barriers. State who can act and whose experience may be missing.",
+          "feedback": "Combine records with user experience, specify limits and refer route changes to the responsible authority.",
+          "sources": [
+            "R153",
+            "S182",
+            "S184",
+            "S185"
+          ]
+        },
+        {
+          "order": 2,
+          "title": "Choose priorities through inclusive deliberation",
+          "outcome": "Use a transparent decision matrix that documents equity, feasibility and dissent.",
+          "paragraphs": [
+            "Agree selection criteria before asking people to rank proposals. Irewa can compare magnitude, urgency, equity, feasibility, cost and the consequences of delay. Explain how each criterion will be scored and by whom. Show which criteria function as constraints, such as a safe accessible entrance, and which differentiate feasible options. A high aggregate score cannot make an option meet a mandatory protection or approval condition. [S184]",
+            "Consider widening weekend hours, moving one clinic outreach session and helping people arrange accessible transport. Collect estimated cost, capacity and expected access improvement for each option. Ask the responsible office to confirm which actions it can approve. Keep uncertainties visible. A facility may be able to extend hours but lack authorised staffing for a particular task. A short pilot can test demand if staffing and safety checks pass.",
+            "Representation shapes the result. Invite affected residents early, use locally accessible formats, provide a safe route to submit concerns and agree how to reach groups missing from the first meeting. A resident caring for others may be unable to attend a long session. A short interview or a written route to input can let them influence the choice. Cape Town research on co-production illustrates why merely inviting people does not guarantee a shared decision. [R153]",
+            "Use a scoring table and a short narrative. Document whose evidence shaped each score and any absent views or unresolved disagreement. Recheck rankings if changing a plausible cost or equity assumption changes the choice. A multi-option decision may use a supported outreach pilot and a referral to the route authority as separate actions. Return the decision and reasons to participants, with a date and route for challenging errors. [S183] [R154]"
+          ],
+          "example": "Fictional case: The most popular option uses an inaccessible entrance. Another option costs more but meets the access condition.",
+          "activity": "Compare three options against four criteria. State which requirement rules out an option and how to invite dissent safely.",
+          "feedback": "Keep access as a condition. Explain feasibility, evidential uncertainty, consultation and feedback.",
+          "sources": [
+            "R153",
+            "R154",
+            "S183",
+            "S184"
+          ]
+        },
+        {
+          "order": 3,
+          "title": "Write an implementable local SDG plan",
+          "outcome": "Specify outputs, costs, accountable delivery and milestones for a locally owned SDG action.",
+          "paragraphs": [
+            "Convert the preferred option into a one-page delivery plan. State the issue and baseline, intended result, selected activity, authority, timing, cost, staff effort, risks and a review date. A plan without an accountable owner can describe aspirations but cannot show who responds when implementation stalls. Use the voluntary local review structure to connect the delivery record to the next evidence review. [S184]",
+            "Irewa proposes a three-month clinic outreach trial. The outcome is an increase in completed eligible referrals from two wards, with evening access protected. A scheduled staffed session is an output. A completed referral is a service outcome if the receiving agency verifies it. Check changes in waiting time, accessibility and unsuccessful trips so a higher completion count does not hide burdens transferred to staff or residents.",
+            "Write the budget beside the milestones. Estimate travel support, venue, interpretation and staff time, then identify who can approve each cost and whether the funding is confirmed. Record where the plan depends on a decision outside the team. The Sevilla Commitment can inform a discussion of financing and alignment, while actual spending still rests on approved local processes. [S189]",
+            "Give each partner one reporting task and establish definitions before delivery. Ask the affected resident group to assess whether the service met the stated access condition through a safe feedback route. Share an update at the agreed date with progress, limitations, corrective actions and the owner of each unresolved issue. Trace the local plan to a relevant SDG target without inflating its scale. Document which results require further testing before assigning effects to the project or proposing expansion. [S182] [R153]"
+          ],
+          "example": "Fictional case: A proposed clinic trial lacks confirmed funds for interpretation and reports only the number of opening sessions.",
+          "activity": "Produce a delivery row with owner, timing, funded costs, dependency, output, outcome, access check and review date.",
+          "feedback": "Record outstanding funding honestly. Separate sessions delivered from completed referrals, and test the access condition.",
+          "sources": [
+            "R153",
+            "S182",
+            "S184",
+            "S189"
+          ]
+        }
+      ],
+      "assessment": {
+        "status": "draft_for_review",
+        "assessment_id": null,
+        "version": "0.1.0",
+        "course_code": "SWP-162",
+        "course_slug": "localizing-the-sdgs-through-community-planning",
+        "title": "Localizing the SDGs through Community Planning",
+        "proposed_pass_percent": 70,
+        "minimum_correct": 11,
+        "source_hash_encoding": "canonical-json-sorted-keys-utf8",
+        "authoring_source_sha256": "f28f1ee5374772cbff64409bf6b63f71b46aad9ff92d6880b8cfd0967dfcddec",
+        "catalogue_sha256": "398ae5e8053b97b9c0c59918fda36f09b88aeabd25c17b16b371091a87b8d95d",
+        "modules": [
+          {
+            "order": 1,
+            "title": "Build a local situation analysis",
+            "outcome": "Frame a local planning decision using evidence, community assets and service barriers.",
+            "teaching_points": [
+              {
+                "id": "SWP-162-M1-T1",
+                "text": "Frame a local decision."
+              },
+              {
+                "id": "SWP-162-M1-T2",
+                "text": "Verify a map's limitations."
+              },
+              {
+                "id": "SWP-162-M1-T3",
+                "text": "Identify a community asset."
+              },
+              {
+                "id": "SWP-162-M1-T4",
+                "text": "Gather evidence inclusively."
+              },
+              {
+                "id": "SWP-162-M1-T5",
+                "text": "Separate local and national data."
+              }
+            ]
+          },
+          {
+            "order": 2,
+            "title": "Choose priorities through inclusive deliberation",
+            "outcome": "Use a transparent decision matrix that documents equity, feasibility and dissent.",
+            "teaching_points": [
+              {
+                "id": "SWP-162-M2-T1",
+                "text": "Set criteria before ranking."
+              },
+              {
+                "id": "SWP-162-M2-T2",
+                "text": "Apply a mandatory safeguard."
+              },
+              {
+                "id": "SWP-162-M2-T3",
+                "text": "Test a decision's sensitivity."
+              },
+              {
+                "id": "SWP-162-M2-T4",
+                "text": "Include dissent."
+              },
+              {
+                "id": "SWP-162-M2-T5",
+                "text": "Communicate the outcome."
+              }
+            ]
+          },
+          {
+            "order": 3,
+            "title": "Write an implementable local SDG plan",
+            "outcome": "Specify outputs, costs, accountable delivery and milestones for a locally owned SDG action.",
+            "teaching_points": [
+              {
+                "id": "SWP-162-M3-T1",
+                "text": "Assign an outcome measure."
+              },
+              {
+                "id": "SWP-162-M3-T2",
+                "text": "Budget for access."
+              },
+              {
+                "id": "SWP-162-M3-T3",
+                "text": "Record a milestone dependency."
+              },
+              {
+                "id": "SWP-162-M3-T4",
+                "text": "Monitor a balancing measure."
+              },
+              {
+                "id": "SWP-162-M3-T5",
+                "text": "Plan public follow-up."
+              }
+            ]
+          }
+        ],
+        "questions": [
+          {
+            "id": "SWP-162-Q01",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 1,
+            "teaching_point_id": "SWP-162-M1-T1",
+            "question": "Which brief provides a useful starting point for localization?",
+            "options": [
+              {
+                "text": "Improve all national development outcomes this month",
+                "correct": false
+              },
+              {
+                "text": "Assign every public meeting to Goal 17 by default",
+                "correct": false
+              },
+              {
+                "text": "Review access to the river clinic from two wards during the rainy season",
+                "correct": true
+              },
+              {
+                "text": "Update the institutional logo before agreeing an access measure",
+                "correct": false
+              }
+            ],
+            "rationale": "A bounded service problem identifies where decisions and evidence matter."
+          },
+          {
+            "id": "SWP-162-Q02",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 1,
+            "teaching_point_id": "SWP-162-M1-T2",
+            "question": "Which evidence can test whether a mapped clinic is reachable?",
+            "options": [
+              {
+                "text": "The colour key in the national map",
+                "correct": false
+              },
+              {
+                "text": "The clinic's founding date",
+                "correct": false
+              },
+              {
+                "text": "The number of locations drawn in a nearby district",
+                "correct": false
+              },
+              {
+                "text": "Dated route observations and travel accounts from people who use different access modes",
+                "correct": true
+              }
+            ],
+            "rationale": "Mapped distance alone does not show usable access."
+          },
+          {
+            "id": "SWP-162-Q03",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 1,
+            "teaching_point_id": "SWP-162-M1-T3",
+            "question": "Which asset may support the plan after its availability is checked?",
+            "options": [
+              {
+                "text": "A trusted residents' network that can share accessible outreach information",
+                "correct": true
+              },
+              {
+                "text": "An unverified promise from a vendor to fund the entire plan",
+                "correct": false
+              },
+              {
+                "text": "A condition in the global indicator definition",
+                "correct": false
+              },
+              {
+                "text": "The national poverty rate as a staffing assignment",
+                "correct": false
+              }
+            ],
+            "rationale": "An asset can contribute a practical capacity within its own role."
+          },
+          {
+            "id": "SWP-162-Q04",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 1,
+            "teaching_point_id": "SWP-162-M1-T4",
+            "question": "How might organisers hear residents who cannot attend the walkthrough?",
+            "options": [
+              {
+                "text": "Treat a meeting invitation as participation by everyone",
+                "correct": false
+              },
+              {
+                "text": "Offer accessible route descriptions and safe alternative input before priorities are set",
+                "correct": true
+              },
+              {
+                "text": "Record names and addresses in the public summary",
+                "correct": false
+              },
+              {
+                "text": "Ask only the people whose route is already easy to use",
+                "correct": false
+              }
+            ],
+            "rationale": "Multiple ways to participate improve coverage and protect privacy."
+          },
+          {
+            "id": "SWP-162-Q05",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 1,
+            "teaching_point_id": "SWP-162-M1-T5",
+            "question": "How can the national VNR inform this clinic review?",
+            "options": [
+              {
+                "text": "Copy the reported national trend as the clinic's current result",
+                "correct": false
+              },
+              {
+                "text": "Estimate route failure from the national population count",
+                "correct": false
+              },
+              {
+                "text": "Use it to frame national priorities and verify local access through suitable evidence",
+                "correct": true
+              },
+              {
+                "text": "Use the report to approve a district contractor",
+                "correct": false
+              }
+            ],
+            "rationale": "National context and local observations answer different questions."
+          },
+          {
+            "id": "SWP-162-Q06",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 2,
+            "teaching_point_id": "SWP-162-M2-T1",
+            "question": "Why should the group agree scoring rules before seeing final rankings?",
+            "options": [
+              {
+                "text": "It guarantees that all participants prefer the same choice",
+                "correct": false
+              },
+              {
+                "text": "It removes the need to check authority or budget",
+                "correct": false
+              },
+              {
+                "text": "It turns all preferences into mandatory requirements",
+                "correct": false
+              },
+              {
+                "text": "It gives participants a transparent basis for comparing alternatives and reasons",
+                "correct": true
+              }
+            ],
+            "rationale": "An agreed comparison method can be applied consistently."
+          },
+          {
+            "id": "SWP-162-Q07",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 2,
+            "teaching_point_id": "SWP-162-M2-T2",
+            "question": "How should an option that fails an agreed access condition be treated?",
+            "options": [
+              {
+                "text": "Address the failure or exclude the option from selection while the condition remains unmet",
+                "correct": true
+              },
+              {
+                "text": "Approve it automatically if its average score is high",
+                "correct": false
+              },
+              {
+                "text": "Classify the access condition as satisfied because most voters can enter",
+                "correct": false
+              },
+              {
+                "text": "Keep it unchanged and adjust the published score",
+                "correct": false
+              }
+            ],
+            "rationale": "A mandatory condition needs evidence of compliance."
+          },
+          {
+            "id": "SWP-162-Q08",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 2,
+            "teaching_point_id": "SWP-162-M2-T3",
+            "question": "What should the team check if transport costs may be higher than first estimated?",
+            "options": [
+              {
+                "text": "Whether the option can gain points from an unrelated poster design",
+                "correct": false
+              },
+              {
+                "text": "Whether plausible changed costs alter feasibility or the ranking",
+                "correct": true
+              },
+              {
+                "text": "Whether older figures can be relabelled as current estimates",
+                "correct": false
+              },
+              {
+                "text": "Whether meeting attendance justifies omitting transport costs",
+                "correct": false
+              }
+            ],
+            "rationale": "Reasonable variations can show where a decision is fragile."
+          },
+          {
+            "id": "SWP-162-Q09",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 2,
+            "teaching_point_id": "SWP-162-M2-T4",
+            "question": "Which approach supports useful disagreement in priority setting?",
+            "options": [
+              {
+                "text": "Record dissent only when everyone agrees with it",
+                "correct": false
+              },
+              {
+                "text": "Make comments public in a form that identifies vulnerable contributors",
+                "correct": false
+              },
+              {
+                "text": "Allow protected input before selection and explain differing views in the decision record",
+                "correct": true
+              },
+              {
+                "text": "Treat one partner's preference as consensus for all groups",
+                "correct": false
+              }
+            ],
+            "rationale": "Dissent can improve a decision when people can contribute safely."
+          },
+          {
+            "id": "SWP-162-Q10",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 2,
+            "teaching_point_id": "SWP-162-M2-T5",
+            "question": "What does a useful response to participants include?",
+            "options": [
+              {
+                "text": "Only the final aggregate score with no explanation",
+                "correct": false
+              },
+              {
+                "text": "A preferred option and an unrelated national statistic",
+                "correct": false
+              },
+              {
+                "text": "A list of future meetings with no decision recorded",
+                "correct": false
+              },
+              {
+                "text": "The choice, evidence, reasons, responsible role and correction route",
+                "correct": true
+              }
+            ],
+            "rationale": "A response makes the decision and the follow-up accountable."
+          },
+          {
+            "id": "SWP-162-Q11",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 3,
+            "teaching_point_id": "SWP-162-M3-T1",
+            "question": "Which result measures service change beyond holding a session?",
+            "options": [
+              {
+                "text": "The number of eligible referrals completed and confirmed by the receiving service",
+                "correct": true
+              },
+              {
+                "text": "The number of chairs moved into the meeting room",
+                "correct": false
+              },
+              {
+                "text": "The number of planned invitations",
+                "correct": false
+              },
+              {
+                "text": "The count of talks the team budgeted",
+                "correct": false
+              }
+            ],
+            "rationale": "Confirmed referral completion is evidence of subsequent service use."
+          },
+          {
+            "id": "SWP-162-Q12",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 3,
+            "teaching_point_id": "SWP-162-M3-T2",
+            "question": "How should interpretation be treated if it is required but funding is unconfirmed?",
+            "options": [
+              {
+                "text": "List interpretation as secured because it appears in a wish list",
+                "correct": false
+              },
+              {
+                "text": "Record the cost and approval dependency before committing to delivery",
+                "correct": true
+              },
+              {
+                "text": "Assume all residents can use the majority language",
+                "correct": false
+              },
+              {
+                "text": "Leave interpretation out of the cost estimate",
+                "correct": false
+              }
+            ],
+            "rationale": "A plan must make required access resources visible and verify funding."
+          },
+          {
+            "id": "SWP-162-Q13",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 3,
+            "teaching_point_id": "SWP-162-M3-T3",
+            "question": "What should the plan say when staffing requires approval from another office?",
+            "options": [
+              {
+                "text": "State that staff are assigned as soon as a stakeholder proposes their names",
+                "correct": false
+              },
+              {
+                "text": "Set an opening date and omit discussion of authorisation",
+                "correct": false
+              },
+              {
+                "text": "Name the deciding office, deadline and fallback if approval is delayed",
+                "correct": true
+              },
+              {
+                "text": "Classify staffing approval as evidence of outcome improvement",
+                "correct": false
+              }
+            ],
+            "rationale": "A named dependency supports realistic sequencing and a response to delay."
+          },
+          {
+            "id": "SWP-162-Q14",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 3,
+            "teaching_point_id": "SWP-162-M3-T4",
+            "question": "What additional measure checks whether outreach has reduced evening access?",
+            "options": [
+              {
+                "text": "The number of shared file folders the project creates",
+                "correct": false
+              },
+              {
+                "text": "The total attendance at all daytime meetings only",
+                "correct": false
+              },
+              {
+                "text": "The average text length of the outreach notices",
+                "correct": false
+              },
+              {
+                "text": "Verified service availability and successful access during relevant evening periods",
+                "correct": true
+              }
+            ],
+            "rationale": "Time-specific evidence detects shifts in access."
+          },
+          {
+            "id": "SWP-162-Q15",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 3,
+            "teaching_point_id": "SWP-162-M3-T5",
+            "question": "What should the next local progress update record if the pilot is delayed?",
+            "options": [
+              {
+                "text": "The delay, its cause, unresolved dependency, next action and responsible role",
+                "correct": true
+              },
+              {
+                "text": "Only the intended outcome as if the pilot had occurred",
+                "correct": false
+              },
+              {
+                "text": "The originally planned date without discussing changes",
+                "correct": false
+              },
+              {
+                "text": "An unverified claim of district-wide benefits",
+                "correct": false
+              }
+            ],
+            "rationale": "Clear follow-up distinguishes progress from plans."
+          }
+        ]
+      }
+    },
+    {
+      "code": "SWP-163",
+      "title": "Poverty Inequality Gender and Inclusion across SDGs",
+      "slug": "poverty-inequality-gender-and-inclusion-across-sdgs",
+      "cover_title": "Poverty, Inequality,\nGender and Inclusion\nacross SDGs",
+      "school_code": "SDG",
+      "school_name": "School of Social Work and the SDGs",
+      "school_display": "Social Work and the SDGs",
+      "estimated_minutes": 180,
+      "audience": "Social work learners, community practitioners and programme staff connecting local decisions with the SDGs.",
+      "study_guidance": "Use fictional Irewa District data. Confirm approval, referral and data protection routes before collecting information or making commitments in practice. Complete each practice exercise before reading the feedback.",
+      "practice_safety_note": "Use fictional Irewa District data. Confirm approval, referral and data protection routes before collecting information or making commitments in practice.",
+      "outcome": "Identify intersecting deprivations and propose an equitable and measurable access improvement.",
+      "modules": [
+        {
+          "order": 1,
+          "title": "Distinguish income poverty and overlapping deprivation",
+          "outcome": "Use a small deprivation table to compare people, indicators and limitations.",
+          "paragraphs": [
+            "Income-based poverty measures concern resources at a defined threshold. Multidimensional approaches examine joint deprivations across explicitly chosen dimensions, indicators, weights and cutoffs. One household may experience a lack of safe sanitation, interrupted schooling and long health travel even when its income crosses one threshold. An assumed score for Irewa cannot stand in for an official statistic. Nigeria's MPI provides a national example of documented measurement choices. [S187]",
+            "Use a fictional exercise in which households are assessed on three equally weighted dimensions. An exercise cutoff of at least two deprivations is chosen for comparison. Of 12 assessed households, four record two deprivations and two record all three. Six meet the learning exercise threshold, or half of those assessed. Record who was assessed and which observations were missing. The exercise estimates no district rate unless its sampling design, data and people match that claim.",
+            "Binary flags support a conversation about overlaps, but flatten variation within a category. Ask about barriers, their intensity, seasonality, service costs and what residents say would help. Compare how different equally explained thresholds change which issues the team prioritises. Keep the purpose separate from individual eligibility judgements. If a referral is requested, apply the responsible scheme's criteria and approved procedures. [S183]",
+            "Write an evidence note to connect deprivation patterns to one practical service decision. If repeated transport costs and long waits coincide, coordinate with the appropriate agencies and investigate whether changes are feasible. Separate priorities supported by evidence from descriptive patterns that need more enquiry. Use the 2030 Agenda's inclusion commitment to ask who is missing from a survey or service record before presenting a conclusion. [S182]"
+          ],
+          "example": "Fictional case: Six of 12 convenience-sampled households meet a classroom cutoff of two out of three deprivations.",
+          "activity": "Compute the exercise rate and draft a two-sentence note explaining its limits and one follow-up question.",
+          "feedback": "Report 50 percent of assessed households under the stated classroom method. Examine who was missed and verify an actionable barrier.",
+          "sources": [
+            "S182",
+            "S183",
+            "S187"
+          ]
+        },
+        {
+          "order": 2,
+          "title": "Measure exclusion and gendered access",
+          "outcome": "Use a disaggregated service comparison and choose a safe way to investigate its drivers.",
+          "paragraphs": [
+            "A local service can show higher average performance while a group remains underserved. Specify the pathway from awareness through application, decision and use. At each stage ask who can enter, how much time and money is required, what documents are needed and which accommodations are available. The 2030 Agenda connects gender equality, reduced inequalities and access, while IFSW places participation and dignity within social work practice. [S182] [S183]",
+            "Irewa compares appointment completion among people offered two clinic schedules. In a fictional sample, 48 of 60 people reporting flexible work complete an appointment. Among people with heavy unpaid caring duties, 21 of 35 complete one. The rates are 80 and 60 percent. Document who was invited, who disclosed a caring constraint and whether the categories overlap. The 20 percentage-point gap prompts investigation. It does not identify a cause, and the people with caring duties should not be presumed to share the same gender or circumstances.",
+            "Ask people how the process works for them. Use a voluntary and accessible feedback channel, collecting only details necessary for the purpose. If a tabulation would identify someone through a combination of traits or a very small cell, follow the approved disclosure policy before release. Protect private responses and offer a safe option for people whose households, supervisors or service providers could see a public statement.",
+            "Compare a weekend option and a flexible appointment window. Test whether one option reduces the access gap without increasing waiting for another group or depending on unsupported staff time. Keep a correction route open in case the classification misrepresents someone's experience. The Cape Town case highlights the importance of how partners invite participation and handle power over interpretation. [R153]"
+          ],
+          "example": "Fictional case: Appointment completion is 48 of 60 for one group and 21 of 35 for people reporting substantial unpaid caring duties.",
+          "activity": "Compute both rates and the gap. Choose a safe enquiry method and a balancing measure for a flexible appointment pilot.",
+          "feedback": "Report 80 percent, 60 percent and a 20-point gap. Keep categories and disclosure limits clear and check waiting for both groups.",
+          "sources": [
+            "R153",
+            "S182",
+            "S183"
+          ]
+        },
+        {
+          "order": 3,
+          "title": "Respond to barriers with a rights-based service design",
+          "outcome": "Co-design an access change and a review process with people facing overlapping barriers.",
+          "paragraphs": [
+            "Translate a documented access barrier into a change under identifiable authority. A universal design step can help most users. A targeted accommodation addresses circumstances that a common design still misses. At Irewa, clearer instructions and a plain-language appointment notice can improve broad access. An accessible interpretation service or an alternative verification process may need a responsible agency to approve or deliver it. Consult affected people before choosing. [S183]",
+            "Avoid asking residents to prove hardship publicly. Use meaningful consent where required and accessible, confidential routes for preference and feedback. Identify exactly what would change in the user journey, which steps can be observed without retaining personal details, and what supervisor or agency resolves a referral. If the local role lacks legal or professional authority, flag the issue for the appropriate route and restrict promises to what can be delivered.",
+            "Create a test with a baseline, service definition and a measure of participation by the group most likely to be missed. Use comparable check periods and protect small groups in any report. The IJSDS review of campus engagement offers a relevant planning question about whether infrastructure and decision support accompany participation. An inclusion plan depends on verifying local experience, so the team should investigate the proposed service rather than assume that campus findings transfer. [R154]",
+            "Protect a fallback while testing the change. Ask a community advisory group to confirm whether the chosen participation route works, whether feedback is responded to and whether people who decline still receive the same service. If access worsens or an accommodation is absent, use an agreed review and correction process. Connect the practical change to the relevant SDG target and describe the result within the unit and population measured. [S182] [S186]"
+          ],
+          "example": "Fictional case: A simpler appointment form still excludes residents who need a communication adjustment or have no internet access.",
+          "activity": "Design one broadly useful change, one targeted accommodation, an approved escalation route and two checks of equitable access.",
+          "feedback": "Combine accessible standard delivery with verified accommodations and a fallback. Check successful service use, not just the provision of a form.",
+          "sources": [
+            "R154",
+            "S182",
+            "S183",
+            "S186"
+          ]
+        }
+      ],
+      "assessment": {
+        "status": "draft_for_review",
+        "assessment_id": null,
+        "version": "0.1.0",
+        "course_code": "SWP-163",
+        "course_slug": "poverty-inequality-gender-and-inclusion-across-sdgs",
+        "title": "Poverty Inequality Gender and Inclusion across SDGs",
+        "proposed_pass_percent": 70,
+        "minimum_correct": 11,
+        "source_hash_encoding": "canonical-json-sorted-keys-utf8",
+        "authoring_source_sha256": "392bd776262792a6f823819ad57854babb1119befcc529bc83d7c8f6bdc83209",
+        "catalogue_sha256": "6434998814308f96525b86f66b6a3902652a54f73de5bd00e3b1131787500c4c",
+        "modules": [
+          {
+            "order": 1,
+            "title": "Distinguish income poverty and overlapping deprivation",
+            "outcome": "Use a small deprivation table to compare people, indicators and limitations.",
+            "teaching_points": [
+              {
+                "id": "SWP-163-M1-T1",
+                "text": "Distinguish two poverty concepts."
+              },
+              {
+                "id": "SWP-163-M1-T2",
+                "text": "Calculate the exercise rate."
+              },
+              {
+                "id": "SWP-163-M1-T3",
+                "text": "Disclose the threshold."
+              },
+              {
+                "id": "SWP-163-M1-T4",
+                "text": "Identify selection limits."
+              },
+              {
+                "id": "SWP-163-M1-T5",
+                "text": "Connect findings to practical action."
+              }
+            ]
+          },
+          {
+            "order": 2,
+            "title": "Measure exclusion and gendered access",
+            "outcome": "Use a disaggregated service comparison and choose a safe way to investigate its drivers.",
+            "teaching_points": [
+              {
+                "id": "SWP-163-M2-T1",
+                "text": "Calculate a subgroup gap."
+              },
+              {
+                "id": "SWP-163-M2-T2",
+                "text": "Check category construction."
+              },
+              {
+                "id": "SWP-163-M2-T3",
+                "text": "Avoid a causal leap."
+              },
+              {
+                "id": "SWP-163-M2-T4",
+                "text": "Protect a small cell."
+              },
+              {
+                "id": "SWP-163-M2-T5",
+                "text": "Check a balancing outcome."
+              }
+            ]
+          },
+          {
+            "order": 3,
+            "title": "Respond to barriers with a rights-based service design",
+            "outcome": "Co-design an access change and a review process with people facing overlapping barriers.",
+            "teaching_points": [
+              {
+                "id": "SWP-163-M3-T1",
+                "text": "Distinguish broad design and accommodation."
+              },
+              {
+                "id": "SWP-163-M3-T2",
+                "text": "Offer meaningful alternatives."
+              },
+              {
+                "id": "SWP-163-M3-T3",
+                "text": "Handle a referral constraint."
+              },
+              {
+                "id": "SWP-163-M3-T4",
+                "text": "Review who benefited."
+              },
+              {
+                "id": "SWP-163-M3-T5",
+                "text": "Keep a correction pathway."
+              }
+            ]
+          }
+        ],
+        "questions": [
+          {
+            "id": "SWP-163-Q01",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 1,
+            "teaching_point_id": "SWP-163-M1-T1",
+            "question": "What can a joint deprivation profile add to a household income measure?",
+            "options": [
+              {
+                "text": "An automatically representative poverty rate for the country",
+                "correct": false
+              },
+              {
+                "text": "A legal decision about eligibility for every benefit",
+                "correct": false
+              },
+              {
+                "text": "Evidence that several non-income shortfalls occur together for the assessed household",
+                "correct": true
+              },
+              {
+                "text": "A substitute for reading the survey definition",
+                "correct": false
+              }
+            ],
+            "rationale": "The profile adds information on overlapping deprivations under a specified method."
+          },
+          {
+            "id": "SWP-163-Q02",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 1,
+            "teaching_point_id": "SWP-163-M1-T2",
+            "question": "What proportion meets the chosen cutoff when six of 12 assessed households qualify?",
+            "options": [
+              {
+                "text": "33 percent of the assessed households",
+                "correct": false
+              },
+              {
+                "text": "75 percent of the assessed households",
+                "correct": false
+              },
+              {
+                "text": "50 percent of all district residents",
+                "correct": false
+              },
+              {
+                "text": "50 percent of the assessed households",
+                "correct": true
+              }
+            ],
+            "rationale": "Use the measurement population that produced the numerator and denominator."
+          },
+          {
+            "id": "SWP-163-Q03",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 1,
+            "teaching_point_id": "SWP-163-M1-T3",
+            "question": "Why record that two of three equally weighted dimensions were required?",
+            "options": [
+              {
+                "text": "It helps another learner reproduce the count and see how results depend on the rule",
+                "correct": true
+              },
+              {
+                "text": "It proves that the district follows the official national measure",
+                "correct": false
+              },
+              {
+                "text": "It removes any need to document missing observations",
+                "correct": false
+              },
+              {
+                "text": "It can replace the service authority's eligibility rule",
+                "correct": false
+              }
+            ],
+            "rationale": "Weights and cutoffs determine who is counted in the example."
+          },
+          {
+            "id": "SWP-163-Q04",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 1,
+            "teaching_point_id": "SWP-163-M1-T4",
+            "question": "What prevents the convenience sample from estimating district prevalence on its own?",
+            "options": [
+              {
+                "text": "The exercise lists more than one deprivation",
+                "correct": false
+              },
+              {
+                "text": "Households lacked a defensible design representing the district population",
+                "correct": true
+              },
+              {
+                "text": "All counts are expressed as whole households",
+                "correct": false
+              },
+              {
+                "text": "There are two measures used to understand poverty",
+                "correct": false
+              }
+            ],
+            "rationale": "Groups easy to reach can differ from those missing."
+          },
+          {
+            "id": "SWP-163-Q05",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 1,
+            "teaching_point_id": "SWP-163-M1-T5",
+            "question": "What is an appropriate use of repeated reports of inaccessible transport?",
+            "options": [
+              {
+                "text": "Declare everyone who reported it officially eligible for all schemes",
+                "correct": false
+              },
+              {
+                "text": "Exclude observations about transport from access decisions",
+                "correct": false
+              },
+              {
+                "text": "Investigate the barrier and take a service adjustment proposal to the responsible function",
+                "correct": true
+              },
+              {
+                "text": "Publish addresses so residents can check each other's reports",
+                "correct": false
+              }
+            ],
+            "rationale": "A local pattern supports inquiry and a bounded service response."
+          },
+          {
+            "id": "SWP-163-Q06",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 2,
+            "teaching_point_id": "SWP-163-M2-T1",
+            "question": "How far apart are completion rates of 48 of 60 and 21 of 35?",
+            "options": [
+              {
+                "text": "13 percentage points",
+                "correct": false
+              },
+              {
+                "text": "27 percentage points",
+                "correct": false
+              },
+              {
+                "text": "40 percentage points",
+                "correct": false
+              },
+              {
+                "text": "20 percentage points",
+                "correct": true
+              }
+            ],
+            "rationale": "Rates of 80 and 60 percent differ by 20 percentage points."
+          },
+          {
+            "id": "SWP-163-Q07",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 2,
+            "teaching_point_id": "SWP-163-M2-T2",
+            "question": "Which question helps interpret the flexible-work and caring categories?",
+            "options": [
+              {
+                "text": "Can one person meet both definitions and how were memberships recorded?",
+                "correct": true
+              },
+              {
+                "text": "Did the attendance spreadsheet use plain backgrounds?",
+                "correct": false
+              },
+              {
+                "text": "Is the total larger than last year's marketing budget?",
+                "correct": false
+              },
+              {
+                "text": "Can the groups be assumed to represent gender identity?",
+                "correct": false
+              }
+            ],
+            "rationale": "The classification determines who contributed to each rate."
+          },
+          {
+            "id": "SWP-163-Q08",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 2,
+            "teaching_point_id": "SWP-163-M2-T3",
+            "question": "What do the observed rates support on their own?",
+            "options": [
+              {
+                "text": "Proof that caring duties caused all missed appointments",
+                "correct": false
+              },
+              {
+                "text": "A service difference in this sample and a reason to investigate barriers",
+                "correct": true
+              },
+              {
+                "text": "A diagnosis of motivation for each applicant",
+                "correct": false
+              },
+              {
+                "text": "A requirement to change every clinic's policy regardless of context",
+                "correct": false
+              }
+            ],
+            "rationale": "A descriptive gap can guide investigation without establishing causation."
+          },
+          {
+            "id": "SWP-163-Q09",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 2,
+            "teaching_point_id": "SWP-163-M2-T4",
+            "question": "What should the team do if a subgroup table could identify one respondent?",
+            "options": [
+              {
+                "text": "Publish the names for transparency",
+                "correct": false
+              },
+              {
+                "text": "Add sensitive details to explain why the cell is small",
+                "correct": false
+              },
+              {
+                "text": "Apply the approved disclosure rule and limit or combine public detail appropriately",
+                "correct": true
+              },
+              {
+                "text": "Omit all protections because the data are about inclusion",
+                "correct": false
+              }
+            ],
+            "rationale": "Data detail must be proportionate and prevent identification."
+          },
+          {
+            "id": "SWP-163-Q10",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 2,
+            "teaching_point_id": "SWP-163-M2-T5",
+            "question": "What should be monitored alongside the gap during a scheduling trial?",
+            "options": [
+              {
+                "text": "Only how many invitations were printed",
+                "correct": false
+              },
+              {
+                "text": "The headline rate without denominators or service details",
+                "correct": false
+              },
+              {
+                "text": "The attendance of the project advisory team",
+                "correct": false
+              },
+              {
+                "text": "Waiting times and accessibility under both existing and trial arrangements",
+                "correct": true
+              }
+            ],
+            "rationale": "A balancing measure checks whether benefits shift burdens elsewhere."
+          },
+          {
+            "id": "SWP-163-Q11",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 3,
+            "teaching_point_id": "SWP-163-M3-T1",
+            "question": "Which pair combines a general access improvement with a targeted support?",
+            "options": [
+              {
+                "text": "Plain-language appointment notices and arranged interpretation for people who need it",
+                "correct": true
+              },
+              {
+                "text": "Two notice colours using the same dense wording",
+                "correct": false
+              },
+              {
+                "text": "An identical online-only form and removal of telephone access",
+                "correct": false
+              },
+              {
+                "text": "A public waitlist and a mandatory public hardship statement",
+                "correct": false
+              }
+            ],
+            "rationale": "General usability and tailored support resolve different barriers."
+          },
+          {
+            "id": "SWP-163-Q12",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 3,
+            "teaching_point_id": "SWP-163-M3-T2",
+            "question": "Which design helps residents who cannot use an online form?",
+            "options": [
+              {
+                "text": "Ask all applicants to borrow a device without checking barriers",
+                "correct": false
+              },
+              {
+                "text": "Provide an equivalent approved phone or in-person route with appropriate support",
+                "correct": true
+              },
+              {
+                "text": "Reject requests made in a different format",
+                "correct": false
+              },
+              {
+                "text": "Post completed forms on a noticeboard to assist others",
+                "correct": false
+              }
+            ],
+            "rationale": "A usable alternative protects access without unnecessary exposure."
+          },
+          {
+            "id": "SWP-163-Q13",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 3,
+            "teaching_point_id": "SWP-163-M3-T3",
+            "question": "What should a practitioner do if they cannot approve a proposed accommodation?",
+            "options": [
+              {
+                "text": "Promise an authorisation outside their role",
+                "correct": false
+              },
+              {
+                "text": "Treat the resident's request as withdrawn",
+                "correct": false
+              },
+              {
+                "text": "Record the request and raise it through the responsible authority with an interim route if available",
+                "correct": true
+              },
+              {
+                "text": "Announce the change irrespective of the agency's decision",
+                "correct": false
+              }
+            ],
+            "rationale": "Bounded commitment preserves accurate information and access."
+          },
+          {
+            "id": "SWP-163-Q14",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 3,
+            "teaching_point_id": "SWP-163-M3-T4",
+            "question": "What shows that a new route may be reaching previously missed people?",
+            "options": [
+              {
+                "text": "The form was redesigned using the stated colour palette",
+                "correct": false
+              },
+              {
+                "text": "The implementation group scheduled monthly meetings",
+                "correct": false
+              },
+              {
+                "text": "More copies of a leaflet were distributed elsewhere",
+                "correct": false
+              },
+              {
+                "text": "Verified successful use with appropriate denominators and protected subgroup feedback",
+                "correct": true
+              }
+            ],
+            "rationale": "Use evidence that reflects the experience of people affected."
+          },
+          {
+            "id": "SWP-163-Q15",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 3,
+            "teaching_point_id": "SWP-163-M3-T5",
+            "question": "What should happen when a pilot makes an access barrier worse?",
+            "options": [
+              {
+                "text": "Use the agreed fallback or pause rule, investigate with affected users and assign a corrective review",
+                "correct": true
+              },
+              {
+                "text": "Wait until the final report to contact users",
+                "correct": false
+              },
+              {
+                "text": "Remove the access condition from the records",
+                "correct": false
+              },
+              {
+                "text": "Continue until the project wins a sustainability award",
+                "correct": false
+              }
+            ],
+            "rationale": "The correction pathway preserves service and makes responsibility clear."
+          }
+        ]
+      }
+    },
+    {
+      "code": "SWP-164",
+      "title": "SDG Indicators Data and Accountability",
+      "slug": "sdg-indicators-data-and-accountability",
+      "cover_title": "SDG Indicators, Data\nand Accountability",
+      "school_code": "SDG",
+      "school_name": "School of Social Work and the SDGs",
+      "school_display": "Social Work and the SDGs",
+      "estimated_minutes": 180,
+      "audience": "Social work learners, community practitioners and programme staff connecting local decisions with the SDGs.",
+      "study_guidance": "Use fictional Irewa District data. Confirm approval, referral and data protection routes before collecting information or making commitments in practice. Complete each practice exercise before reading the feedback.",
+      "practice_safety_note": "Use fictional Irewa District data. Confirm approval, referral and data protection routes before collecting information or making commitments in practice.",
+      "outcome": "Produce an auditable local indicator and report results, data gaps and accountability commitments clearly.",
+      "modules": [
+        {
+          "order": 1,
+          "title": "Specify an indicator with its metadata",
+          "outcome": "Define a calculation, scope and data source and distinguish a local proxy from an official SDG indicator.",
+          "paragraphs": [
+            "An indicator register connects a decision to evidence. Record the indicator name, policy target, exact definition, calculation, numerator, denominator, eligible population, unit, data source, reference period, disaggregation, responsible owner and verification procedure. A local service measure may give managers more useful feedback than a global indicator. Use a label that accurately describes which type of measure was calculated. [S186]",
+            "At Irewa, define timely referral completion as an eligible referral completed within 30 days and confirmed by the receiving service. Include only referrals whose 30-day window has ended before the report closes. List duplicates and transfers under an agreed counting rule. If 42 of 70 eligible observed referrals are confirmed, the observed rate is 60 percent for the defined intake period. A sign-in register for an outreach session cannot substantiate referral completion.",
+            "An official indicator may use age, geography, definitions and a reporting period different from those in the service measure. Read the metadata before using its title, and record a deliberate mapping to a target where the local measure is only related. The UN report's technical note explains that country coverage and data lags affect global reporting. Apply the same discipline when reading figures cited by Nigeria's VNR or comparing district records. [S185] [S188]",
+            "For each field assign a source owner and a date for verifying the definition. Preserve a dated version when an eligibility cutoff or collection window changes. Compare values with the same method, or report the effect of change and explain the limit. Check that necessary data may be collected through the approved process, and work with aggregate results whenever the decision can be made without individual detail."
+          ],
+          "example": "Fictional case: Irewa has 42 confirmed completions among 70 eligible referrals with a full observation window.",
+          "activity": "Create a register entry for timely completion, compute the rate and explain why it must be labelled a programme measure.",
+          "feedback": "Use 60 percent, the eligible intake period and receiving-service confirmation. Record the target link without inventing global indicator compliance.",
+          "sources": [
+            "S185",
+            "S186",
+            "S188"
+          ]
+        },
+        {
+          "order": 2,
+          "title": "Assess data quality, missingness and comparison",
+          "outcome": "Reconcile incomplete records and explain which comparisons remain defensible.",
+          "paragraphs": [
+            "Separate source capture, classification and calculation. A collection log can omit people who never reach the service. A coding table can record one visit twice or classify attempts as outcomes. Check internal consistency, explain which entries were corrected and preserve the previous version. Examine whether missingness relates to service barriers, staff changes or connectivity before interpreting a trend. [S188]",
+            "In the Irewa training example, 100 people qualify under a documented definition. The receiving service confirms 54 completions and 26 non-completions. Twenty outcomes remain unknown. Among the 80 verified records, 67.5 percent completed. Among all 100 eligible cases, the defensible completion range is 54 to 74 percent if the only remaining uncertainty concerns the 20 outcomes. Report the open cases and describe how they will be reconciled. Treating them all as zeros underestimates possible completion and treating them all as successes inflates confirmed performance.",
+            "For subgroup comparisons use comparable definitions and dates, and protect any identifiable results under approved processes. If a sample fails to reach shift workers or people facing communication barriers, describe the coverage gap before assuming the average applies to them. National survey measures have documented sample designs. Compare results to local administrative records with explicit differences in unit, coverage and period. [S187]",
+            "Look for a competing explanation when data series move together. Pradhan and colleagues show how indicator associations can help investigate interactions. Local changes in staff, holidays and outreach availability can influence two measures at once. Ask for a verification check against the original records and explain what additional evidence could support a stronger causal claim. Choose a test suited to the decision and available safe, proportionate data. [R152]"
+          ],
+          "example": "Fictional case: Twenty of 100 eligible outcomes are unknown. Fifty-four completions and 26 non-completions have records.",
+          "activity": "Calculate complete-case performance and the range for all eligible records. Name one follow-up and one source of bias.",
+          "feedback": "Use 67.5 percent among verified outcomes and 54–74 percent for all eligible cases under the assumptions. Check reasons for missing data.",
+          "sources": [
+            "R152",
+            "S187",
+            "S188"
+          ]
+        },
+        {
+          "order": 3,
+          "title": "Publish a reviewable result with a response route",
+          "outcome": "Build a small public accountability report with traceable values, limitations and corrective actions.",
+          "paragraphs": [
+            "A local report should tell readers what decision the data inform and where the evidence comes from. Show the rate and underlying counts, explain the baseline and comparison period and say whether the indicator is official or local. Report adverse and distributional effects alongside improvement. State which groups were not reached and what action the report owner will take. A documented measure lets reviewers reproduce the figures. [S184] [S186]",
+            "Irewa records 50 completions among 80 matured referrals in an earlier period and 64 of 80 in a recent period. These are 62.5 and 80 percent, a 17.5 percentage-point increase. During the recent period a facility added two sessions and outcome reporting improved. State the observed change without assigning the full difference to either action. Acknowledge if the sample or inclusion rules changed and present comparable data where available.",
+            "Use a public correction and response mechanism. Agree a responsible role, accessible channels, a timeframe and a method for taking corrections back to source records. Retain the original record and provide a dated update if a figure changes. Publish only information safe for the audience. Private case files and unnecessary identifiers do not belong in a public accountability report. Invite community representatives to challenge conclusions and confirm that responses reach users. [S183]",
+            "Connect actions to the next planning and budget review. Summarise what has been confirmed, what still needs verification and how the decision may change. The national review and global technical note model documenting context and evidence limitations. A local table should use a traceable scale and date suited to the people and service under review. [S185] [S188]"
+          ],
+          "example": "Fictional case: Completion rose from 50 of 80 to 64 of 80 while clinic capacity and confirmation practices both changed.",
+          "activity": "Write a four-sentence public note with results, limits, one corrective action and a named role for follow-up.",
+          "feedback": "Report 62.5 and 80 percent with counts. Disclose both concurrent changes, protect identities and provide a route to review errors.",
+          "sources": [
+            "S183",
+            "S184",
+            "S185",
+            "S186",
+            "S188"
+          ]
+        }
+      ],
+      "assessment": {
+        "status": "draft_for_review",
+        "assessment_id": null,
+        "version": "0.1.0",
+        "course_code": "SWP-164",
+        "course_slug": "sdg-indicators-data-and-accountability",
+        "title": "SDG Indicators Data and Accountability",
+        "proposed_pass_percent": 70,
+        "minimum_correct": 11,
+        "source_hash_encoding": "canonical-json-sorted-keys-utf8",
+        "authoring_source_sha256": "a9ab1787a2bba30786de6628aff5c39a2bac7eaf64bd814d1811589e42ecc69d",
+        "catalogue_sha256": "1165b5c8da806120a2c06dca8fdbe6513b03fb277edf16d2254bb14ccf85b54e",
+        "modules": [
+          {
+            "order": 1,
+            "title": "Specify an indicator with its metadata",
+            "outcome": "Define a calculation, scope and data source and distinguish a local proxy from an official SDG indicator.",
+            "teaching_points": [
+              {
+                "id": "SWP-164-M1-T1",
+                "text": "Define a consistent denominator."
+              },
+              {
+                "id": "SWP-164-M1-T2",
+                "text": "Calculate the observed rate."
+              },
+              {
+                "id": "SWP-164-M1-T3",
+                "text": "Choose verification evidence."
+              },
+              {
+                "id": "SWP-164-M1-T4",
+                "text": "Identify a proxy."
+              },
+              {
+                "id": "SWP-164-M1-T5",
+                "text": "Preserve definition history."
+              }
+            ]
+          },
+          {
+            "order": 2,
+            "title": "Assess data quality, missingness and comparison",
+            "outcome": "Reconcile incomplete records and explain which comparisons remain defensible.",
+            "teaching_points": [
+              {
+                "id": "SWP-164-M2-T1",
+                "text": "Reconcile a missing-data count."
+              },
+              {
+                "id": "SWP-164-M2-T2",
+                "text": "Compute a complete-case result."
+              },
+              {
+                "id": "SWP-164-M2-T3",
+                "text": "Bound an unknown outcome."
+              },
+              {
+                "id": "SWP-164-M2-T4",
+                "text": "Investigate missingness."
+              },
+              {
+                "id": "SWP-164-M2-T5",
+                "text": "Avoid inferring causation from parallel trends."
+              }
+            ]
+          },
+          {
+            "order": 3,
+            "title": "Publish a reviewable result with a response route",
+            "outcome": "Build a small public accountability report with traceable values, limitations and corrective actions.",
+            "teaching_points": [
+              {
+                "id": "SWP-164-M3-T1",
+                "text": "Calculate a time-period difference."
+              },
+              {
+                "id": "SWP-164-M3-T2",
+                "text": "Describe a limitation fairly."
+              },
+              {
+                "id": "SWP-164-M3-T3",
+                "text": "Choose public evidence."
+              },
+              {
+                "id": "SWP-164-M3-T4",
+                "text": "Correct a reported value."
+              },
+              {
+                "id": "SWP-164-M3-T5",
+                "text": "Close the accountability cycle."
+              }
+            ]
+          }
+        ],
+        "questions": [
+          {
+            "id": "SWP-164-Q01",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 1,
+            "teaching_point_id": "SWP-164-M1-T1",
+            "question": "Who belongs in this timely-completion rate?",
+            "options": [
+              {
+                "text": "Every district resident who might ever need an appointment",
+                "correct": false
+              },
+              {
+                "text": "Only referrals known to have completed",
+                "correct": false
+              },
+              {
+                "text": "Eligible referrals with a complete 30-day window at report cut-off",
+                "correct": true
+              },
+              {
+                "text": "All visits to any service regardless of dates",
+                "correct": false
+              }
+            ],
+            "rationale": "A defined opportunity window makes the rate comparable."
+          },
+          {
+            "id": "SWP-164-Q02",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 1,
+            "teaching_point_id": "SWP-164-M1-T2",
+            "question": "What result is supported by 42 completed referrals from 70 eligible observations?",
+            "options": [
+              {
+                "text": "42 percent",
+                "correct": false
+              },
+              {
+                "text": "70 percent",
+                "correct": false
+              },
+              {
+                "text": "67 percent",
+                "correct": false
+              },
+              {
+                "text": "60 percent",
+                "correct": true
+              }
+            ],
+            "rationale": "Divide confirmed completions by the eligible observed referrals."
+          },
+          {
+            "id": "SWP-164-Q03",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 1,
+            "teaching_point_id": "SWP-164-M1-T3",
+            "question": "Which evidence best supports the completion numerator?",
+            "options": [
+              {
+                "text": "A dated confirmation from the receiving agency linked to an eligible referral",
+                "correct": true
+              },
+              {
+                "text": "The number of leaflets distributed at the intake desk",
+                "correct": false
+              },
+              {
+                "text": "A future appointment request without any confirmation",
+                "correct": false
+              },
+              {
+                "text": "A projection based only on last year's average travel time",
+                "correct": false
+              }
+            ],
+            "rationale": "Completion requires direct evidence of the defined service event."
+          },
+          {
+            "id": "SWP-164-Q04",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 1,
+            "teaching_point_id": "SWP-164-M1-T4",
+            "question": "How should an internal service rate be described if its method differs from official SDG metadata?",
+            "options": [
+              {
+                "text": "As the global indicator with no qualification",
+                "correct": false
+              },
+              {
+                "text": "As a specified programme measure linked to a target",
+                "correct": true
+              },
+              {
+                "text": "As an approved national statistic because the topic matches",
+                "correct": false
+              },
+              {
+                "text": "As an automatic measure of progress across all targets",
+                "correct": false
+              }
+            ],
+            "rationale": "The label should reflect the observed method and reporting level."
+          },
+          {
+            "id": "SWP-164-Q05",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 1,
+            "teaching_point_id": "SWP-164-M1-T5",
+            "question": "What should happen if the timely completion window changes from 30 to 45 days?",
+            "options": [
+              {
+                "text": "Silently blend both windows into one trend line",
+                "correct": false
+              },
+              {
+                "text": "Rename the measure and delete all previous evidence",
+                "correct": false
+              },
+              {
+                "text": "Date the method change and show a comparable series when possible",
+                "correct": true
+              },
+              {
+                "text": "Assume the two windows produce the same completions",
+                "correct": false
+              }
+            ],
+            "rationale": "Versioned definitions help reviewers interpret trends correctly."
+          },
+          {
+            "id": "SWP-164-Q06",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 2,
+            "teaching_point_id": "SWP-164-M2-T1",
+            "question": "How many records are verified when 54 outcomes were positive and 26 negative?",
+            "options": [
+              {
+                "text": "54",
+                "correct": false
+              },
+              {
+                "text": "74",
+                "correct": false
+              },
+              {
+                "text": "100",
+                "correct": false
+              },
+              {
+                "text": "80",
+                "correct": true
+              }
+            ],
+            "rationale": "The verified set includes both known outcomes."
+          },
+          {
+            "id": "SWP-164-Q07",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 2,
+            "teaching_point_id": "SWP-164-M2-T2",
+            "question": "What is the completion rate among Irewa's 80 verified records?",
+            "options": [
+              {
+                "text": "67.5 percent",
+                "correct": true
+              },
+              {
+                "text": "54 percent",
+                "correct": false
+              },
+              {
+                "text": "74 percent",
+                "correct": false
+              },
+              {
+                "text": "80 percent",
+                "correct": false
+              }
+            ],
+            "rationale": "There are 54 positive outcomes in 80 known records."
+          },
+          {
+            "id": "SWP-164-Q08",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 2,
+            "teaching_point_id": "SWP-164-M2-T3",
+            "question": "What is the possible overall completion range if only 20 unresolved outcomes can change the result?",
+            "options": [
+              {
+                "text": "54 to 80 percent",
+                "correct": false
+              },
+              {
+                "text": "54 to 74 percent",
+                "correct": true
+              },
+              {
+                "text": "67.5 to 100 percent",
+                "correct": false
+              },
+              {
+                "text": "26 to 46 percent",
+                "correct": false
+              }
+            ],
+            "rationale": "The lower bound counts confirmed successes and the upper bound assumes every unresolved case completed."
+          },
+          {
+            "id": "SWP-164-Q09",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 2,
+            "teaching_point_id": "SWP-164-M2-T4",
+            "question": "Which pattern suggests outcome records could be missing selectively?",
+            "options": [
+              {
+                "text": "Each closed file contains the same field names",
+                "correct": false
+              },
+              {
+                "text": "A second reviewer used the same approved formula",
+                "correct": false
+              },
+              {
+                "text": "Most unresolved confirmations come from people using a particular access route",
+                "correct": true
+              },
+              {
+                "text": "The dashboard font was updated mid-period",
+                "correct": false
+              }
+            ],
+            "rationale": "Concentration in one group or route could affect representativeness of verified results."
+          },
+          {
+            "id": "SWP-164-Q10",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 2,
+            "teaching_point_id": "SWP-164-M2-T5",
+            "question": "What can explain two rates rising after a new outreach schedule besides the schedule itself?",
+            "options": [
+              {
+                "text": "The fact that both rows end with a percent sign",
+                "correct": false
+              },
+              {
+                "text": "The existence of an approved date format",
+                "correct": false
+              },
+              {
+                "text": "The report being published on a Monday",
+                "correct": false
+              },
+              {
+                "text": "A shared change such as easier seasonal travel or more staff",
+                "correct": true
+              }
+            ],
+            "rationale": "Shared influences can produce correlated results without proving the intervention effect."
+          },
+          {
+            "id": "SWP-164-Q11",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 3,
+            "teaching_point_id": "SWP-164-M3-T1",
+            "question": "How large is the change from 50 of 80 to 64 of 80 completions?",
+            "options": [
+              {
+                "text": "17.5 percentage points",
+                "correct": true
+              },
+              {
+                "text": "14 percentage points",
+                "correct": false
+              },
+              {
+                "text": "27.5 percentage points",
+                "correct": false
+              },
+              {
+                "text": "12.5 percentage points",
+                "correct": false
+              }
+            ],
+            "rationale": "The two rates are 62.5 and 80 percent."
+          },
+          {
+            "id": "SWP-164-Q12",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 3,
+            "teaching_point_id": "SWP-164-M3-T2",
+            "question": "What qualification fits a comparison when clinic hours and confirmation practices both changed?",
+            "options": [
+              {
+                "text": "All increase must be attributed to the revised hours",
+                "correct": false
+              },
+              {
+                "text": "The observed difference cannot be assigned to one change from these data alone",
+                "correct": true
+              },
+              {
+                "text": "Any apparent change must be a recording error",
+                "correct": false
+              },
+              {
+                "text": "The national VNR supplies the missing causal estimate",
+                "correct": false
+              }
+            ],
+            "rationale": "Concurrent changes can alter outcomes and capture."
+          },
+          {
+            "id": "SWP-164-Q13",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 3,
+            "teaching_point_id": "SWP-164-M3-T3",
+            "question": "What can safely substantiate the report where individual details are unnecessary?",
+            "options": [
+              {
+                "text": "A list of all applicant names and contact details",
+                "correct": false
+              },
+              {
+                "text": "A copy of private case notes without review",
+                "correct": false
+              },
+              {
+                "text": "Aggregate counts with scope, method, dates and a correction contact",
+                "correct": true
+              },
+              {
+                "text": "Only a chart image with no method or evidence",
+                "correct": false
+              }
+            ],
+            "rationale": "Traceable aggregate reporting can support review while controlling disclosure."
+          },
+          {
+            "id": "SWP-164-Q14",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 3,
+            "teaching_point_id": "SWP-164-M3-T4",
+            "question": "How should the office handle a confirmed calculation error after release?",
+            "options": [
+              {
+                "text": "Erase the old record without leaving a correction",
+                "correct": false
+              },
+              {
+                "text": "Correct the chart only for internal staff",
+                "correct": false
+              },
+              {
+                "text": "Ignore the error if it reduces a favourable result",
+                "correct": false
+              },
+              {
+                "text": "Retain the original, publish a dated correction, explain the effect and update the source calculation",
+                "correct": true
+              }
+            ],
+            "rationale": "Versioned corrections preserve accountability and evidence."
+          },
+          {
+            "id": "SWP-164-Q15",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 3,
+            "teaching_point_id": "SWP-164-M3-T5",
+            "question": "What turns a finding into a reviewable action?",
+            "options": [
+              {
+                "text": "A named owner, due date, evidence to check and a response channel",
+                "correct": true
+              },
+              {
+                "text": "A verbal commitment with no person or timeline",
+                "correct": false
+              },
+              {
+                "text": "A coloured status badge and no data source",
+                "correct": false
+              },
+              {
+                "text": "A national goal number with no local decision",
+                "correct": false
+              }
+            ],
+            "rationale": "Actions need a responsible role and a way for affected people to follow up."
+          }
+        ]
+      }
+    },
+    {
+      "code": "SWP-165",
+      "title": "SDG Partnerships Financing and Policy Coherence",
+      "slug": "sdg-partnerships-financing-and-policy-coherence",
+      "cover_title": "SDG Partnerships,\nFinancing and\nPolicy Coherence",
+      "school_code": "SDG",
+      "school_name": "School of Social Work and the SDGs",
+      "school_display": "Social Work and the SDGs",
+      "estimated_minutes": 180,
+      "audience": "Social work learners, community practitioners and programme staff connecting local decisions with the SDGs.",
+      "study_guidance": "Use fictional Irewa District data. Confirm approval, referral and data protection routes before collecting information or making commitments in practice. Complete each practice exercise before reading the feedback.",
+      "practice_safety_note": "Use fictional Irewa District data. Confirm approval, referral and data protection routes before collecting information or making commitments in practice.",
+      "outcome": "Review an SDG partnership and financing proposal for implementation authority, affordability and cross-policy effects.",
+      "modules": [
+        {
+          "order": 1,
+          "title": "Define partnership roles and decision rights",
+          "outcome": "Build a partnership responsibility map with community influence and an enforceable review process.",
+          "paragraphs": [
+            "Goal 17 and the 2030 Agenda identify cooperation, finance, data and policy support as means for sustainable development. The practical question is which capability each partner contributes and who can decide about its use. Identify the party accountable for delivery, the people whose access changes, the institution approving funds and the partners who verify results. Set out how they make decisions together while respecting the legal or delegated responsibility of each body. [S182]",
+            "Irewa proposes a shared outreach service. A district team can arrange permitted sessions, a clinic can confirm which referrals it can accept, an association can help shape notice and access routes, and a funder may cover eligible costs. Verify those commitments against documents and staff capacity. A partner that can convene a meeting cannot automatically commit public money, approve data sharing or determine eligibility for someone else's service.",
+            "Write a short agreement covering purpose, contributions, representation, decisions, conflict-of-interest handling, privacy, complaints, reporting, review and exit conditions. Provide a clear basis for community representatives to propose changes, report problems and get a response. The Cape Town case research supports examining how community knowledge and power shape joint work. Use its experience to ask whether Irewa residents can influence the actual operating decision. [R153]",
+            "Use a worked decision log for a dispute about opening hours. Compare evening and daytime arrangements, note provider obligations, explain whose evidence was heard and record any access safeguard. If the parties disagree on commitments, refer the issue to the authorised decision-makers and maintain an agreed fallback where possible. Coherence guidance can help frame coordination, while each party's own authority and accountability remain relevant. [S190]"
+          ],
+          "example": "Fictional case: A partner offers staff for an outreach programme but has not authorised data sharing or evening service.",
+          "activity": "Write a responsibility map and draft clauses for shared decisions, data purpose and review after an access concern.",
+          "feedback": "Verify actual commitments. Provide community input and a responsible fallback or escalation route for unapproved actions.",
+          "sources": [
+            "R153",
+            "S182",
+            "S190"
+          ]
+        },
+        {
+          "order": 2,
+          "title": "Cost an intervention and verify funding commitments",
+          "outcome": "Build a cost and financing table showing cash, partner contributions and remaining exposure.",
+          "paragraphs": [
+            "Cost the activities that make an SDG action possible. List startup and recurring costs, relevant staff time, access supports, monitoring and any approved contingency. State the period and unit. Separate authorised cash from verified in-kind support and provisional pledges. Keep a source and responsible approval role for each number. The Sevilla Commitment provides an international financing framework, while local organisations remain responsible for spending and approvals. [S189]",
+            "Irewa's fictional three-month plan needs NGN 240,000 for outreach staff, NGN 120,000 for transport support, NGN 60,000 for interpretation and NGN 30,000 for evaluation. The cash total is NGN 450,000. Confirmed cash is NGN 320,000. A prospective donor mentions an additional NGN 100,000 without issuing an approval. The confirmed cash gap is NGN 130,000. A partner also confirms room use valued at NGN 40,000 in kind. Keep that separate because donated space does not pay for transport or interpretation.",
+            "Check funding restrictions, payment timing, procurement safeguards, reporting and obligations after a grant ends. A promised payment after the third month may not cover staffing in the first month unless an authorised bridge is available. Record uncertainties such as transport rates or number of service days and check how materially they affect the delivery plan.",
+            "If the funding gap remains, compare a smaller safe scope, staged delivery and additional authorised funding. Preserve access and required safeguards when reducing scope. Record which services the budget supports and when the responsible authority will approve a change. Share a summary of priorities, funded actions and review dates with affected partners. Nigeria's VNR helps frame domestic delivery constraints without supplying the local budget. [S185] [S190]"
+          ],
+          "example": "Fictional case: The pilot needs NGN 450,000 cash and has NGN 320,000 confirmed, a provisional pledge and a room contribution.",
+          "activity": "Calculate confirmed funding and exposure. Propose one acceptable response to the gap while preserving required access.",
+          "feedback": "Report the NGN 130,000 confirmed gap. Keep provisional and in-kind amounts separate, and require approval or a smaller safe scope.",
+          "sources": [
+            "S185",
+            "S189",
+            "S190"
+          ]
+        },
+        {
+          "order": 3,
+          "title": "Assess policy interactions and agree an escalation path",
+          "outcome": "Compare cross-sector effects and turn a policy conflict into a documented coordination decision.",
+          "paragraphs": [
+            "Policy coherence examines how decisions in different sectors, institutions or time periods affect sustainable development. An initiative can support one target while obstructing a service tied to another. Name the relevant objectives, policies and authorities. Compare likely effects within the jurisdiction and beyond it, including who bears costs and whether effects are immediate or delayed. The OECD Recommendation gives a governance benchmark for coordination and monitoring. [S190]",
+            "Irewa considers using a strictly digital benefit application route to reduce administration. That could save staff time and improve tracking, yet place a higher burden on applicants without devices, connectivity or accessible formats. A hybrid route may protect access but require additional staffing and safe records transfer. Compare options against both the service objective and the access obligation. Identify where contributions cross institutional budgets or shift costs to households.",
+            "Expect uncertainty about results. Use Pradhan and colleagues' assessment of indicator associations to motivate questions about synergies and trade-offs. Statistical associations cannot substitute for examining decision authority or actual local effects. Identify a baseline, stakeholder evidence and a monitor for unintended harm. A review of complaint volume should consider whether residents can make a complaint easily and safely. [R152]",
+            "Ask the responsible institutions to agree a decision owner, dependencies, evidence and a date for reconsideration. Record a dispute or referral where policies conflict and verify who can resolve it. A registry entry for an SDG indicator on policy coherence helps define the reporting concept, while a district dispute log is a local accountability tool. Share reasons and corrective actions in an accessible summary that protects personal information. [S182] [S186]"
+          ],
+          "example": "Fictional case: A digital-only rule may reduce processing time and increase exclusion for users with poor connectivity.",
+          "activity": "Compare digital-only and hybrid options, identify a burden transferred to residents, then specify review authority and success evidence.",
+          "feedback": "Use processing time and access measures together. Keep an approved alternative available and name who can change the rule.",
+          "sources": [
+            "R152",
+            "S182",
+            "S186",
+            "S190"
+          ]
+        }
+      ],
+      "assessment": {
+        "status": "draft_for_review",
+        "assessment_id": null,
+        "version": "0.1.0",
+        "course_code": "SWP-165",
+        "course_slug": "sdg-partnerships-financing-and-policy-coherence",
+        "title": "SDG Partnerships Financing and Policy Coherence",
+        "proposed_pass_percent": 70,
+        "minimum_correct": 11,
+        "source_hash_encoding": "canonical-json-sorted-keys-utf8",
+        "authoring_source_sha256": "cfad44d32841e758737134d878af7ddce1fa5bf981df43b9ee217e2c9210a620",
+        "catalogue_sha256": "0093df2165011ea160900e82aa306491710d3b9ad71de021780a04de5412854f",
+        "modules": [
+          {
+            "order": 1,
+            "title": "Define partnership roles and decision rights",
+            "outcome": "Build a partnership responsibility map with community influence and an enforceable review process.",
+            "teaching_points": [
+              {
+                "id": "SWP-165-M1-T1",
+                "text": "Verify a partner commitment."
+              },
+              {
+                "id": "SWP-165-M1-T2",
+                "text": "Distinguish different powers."
+              },
+              {
+                "id": "SWP-165-M1-T3",
+                "text": "Give participation a decision route."
+              },
+              {
+                "id": "SWP-165-M1-T4",
+                "text": "Resolve an operating disagreement."
+              },
+              {
+                "id": "SWP-165-M1-T5",
+                "text": "Define the purpose of data sharing."
+              }
+            ]
+          },
+          {
+            "order": 2,
+            "title": "Cost an intervention and verify funding commitments",
+            "outcome": "Build a cost and financing table showing cash, partner contributions and remaining exposure.",
+            "teaching_points": [
+              {
+                "id": "SWP-165-M2-T1",
+                "text": "Calculate cash need."
+              },
+              {
+                "id": "SWP-165-M2-T2",
+                "text": "Calculate the confirmed cash gap."
+              },
+              {
+                "id": "SWP-165-M2-T3",
+                "text": "Represent an in-kind contribution."
+              },
+              {
+                "id": "SWP-165-M2-T4",
+                "text": "Check a timing risk."
+              },
+              {
+                "id": "SWP-165-M2-T5",
+                "text": "Adapt without losing safeguards."
+              }
+            ]
+          },
+          {
+            "order": 3,
+            "title": "Assess policy interactions and agree an escalation path",
+            "outcome": "Compare cross-sector effects and turn a policy conflict into a documented coordination decision.",
+            "teaching_points": [
+              {
+                "id": "SWP-165-M3-T1",
+                "text": "Recognise a coherence problem."
+              },
+              {
+                "id": "SWP-165-M3-T2",
+                "text": "Track a transferred burden."
+              },
+              {
+                "id": "SWP-165-M3-T3",
+                "text": "Monitor complaints carefully."
+              },
+              {
+                "id": "SWP-165-M3-T4",
+                "text": "Allocate decision authority."
+              },
+              {
+                "id": "SWP-165-M3-T5",
+                "text": "Verify policy change beyond announcement."
+              }
+            ]
+          }
+        ],
+        "questions": [
+          {
+            "id": "SWP-165-Q01",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 1,
+            "teaching_point_id": "SWP-165-M1-T1",
+            "question": "Which record supports counting a partner's staff in the operating plan?",
+            "options": [
+              {
+                "text": "A verbal expression of interest from an unrelated volunteer",
+                "correct": false
+              },
+              {
+                "text": "The team has used that partner's logo before",
+                "correct": false
+              },
+              {
+                "text": "An approved commitment tied to named roles, hours and the partner's authority",
+                "correct": true
+              },
+              {
+                "text": "A copy of the district's previous year's plan",
+                "correct": false
+              }
+            ],
+            "rationale": "A role only contributes deliverable capacity once the responsible party confirms it."
+          },
+          {
+            "id": "SWP-165-Q02",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 1,
+            "teaching_point_id": "SWP-165-M1-T2",
+            "question": "What follows from a community organisation agreeing to convene a meeting?",
+            "options": [
+              {
+                "text": "It can approve public funds for every project partner",
+                "correct": false
+              },
+              {
+                "text": "It may automatically share private client records",
+                "correct": false
+              },
+              {
+                "text": "It determines eligibility for the district benefit scheme",
+                "correct": false
+              },
+              {
+                "text": "It can carry out the agreed convening role within its authority",
+                "correct": true
+              }
+            ],
+            "rationale": "Each responsibility must match the verified scope."
+          },
+          {
+            "id": "SWP-165-Q03",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 1,
+            "teaching_point_id": "SWP-165-M1-T3",
+            "question": "Which agreement provision gives residents practical influence?",
+            "options": [
+              {
+                "text": "An accessible way to submit changes and obtain a dated decision response",
+                "correct": true
+              },
+              {
+                "text": "A public invitation once all operational decisions are final",
+                "correct": false
+              },
+              {
+                "text": "A role limited to choosing meeting refreshments",
+                "correct": false
+              },
+              {
+                "text": "Mandatory attendance as a condition for every benefit",
+                "correct": false
+              }
+            ],
+            "rationale": "Influence involves a safe route to make proposals and see the response."
+          },
+          {
+            "id": "SWP-165-Q04",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 1,
+            "teaching_point_id": "SWP-165-M1-T4",
+            "question": "What should the team document about contested evening hours?",
+            "options": [
+              {
+                "text": "Only who spoke first",
+                "correct": false
+              },
+              {
+                "text": "Options, people affected, evidence, decision authority and fallback arrangements",
+                "correct": true
+              },
+              {
+                "text": "The chosen time with no basis or owner",
+                "correct": false
+              },
+              {
+                "text": "An unofficial promise to operate regardless of staffing",
+                "correct": false
+              }
+            ],
+            "rationale": "A decision log should show how trade-offs and authority were considered."
+          },
+          {
+            "id": "SWP-165-Q05",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 1,
+            "teaching_point_id": "SWP-165-M1-T5",
+            "question": "Which first check belongs before a partner receives referral information?",
+            "options": [
+              {
+                "text": "Send all information because the organisations share a goal",
+                "correct": false
+              },
+              {
+                "text": "Allow the recipient to set any purpose after receiving it",
+                "correct": false
+              },
+              {
+                "text": "Verify the purpose, minimum fields, authorisation and recipient responsibilities",
+                "correct": true
+              },
+              {
+                "text": "Publish the records to make access equally available",
+                "correct": false
+              }
+            ],
+            "rationale": "Shared work still requires a defined and authorised data process."
+          },
+          {
+            "id": "SWP-165-Q06",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 2,
+            "teaching_point_id": "SWP-165-M2-T1",
+            "question": "What is the cash requirement for four cost lines of NGN 240,000, 120,000, 60,000 and 30,000?",
+            "options": [
+              {
+                "text": "NGN 420,000",
+                "correct": false
+              },
+              {
+                "text": "NGN 490,000",
+                "correct": false
+              },
+              {
+                "text": "NGN 320,000",
+                "correct": false
+              },
+              {
+                "text": "NGN 450,000",
+                "correct": true
+              }
+            ],
+            "rationale": "Add the four cash lines without including the separately donated space."
+          },
+          {
+            "id": "SWP-165-Q07",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 2,
+            "teaching_point_id": "SWP-165-M2-T2",
+            "question": "How large is the gap when NGN 320,000 is confirmed against NGN 450,000 required?",
+            "options": [
+              {
+                "text": "NGN 130,000",
+                "correct": true
+              },
+              {
+                "text": "NGN 30,000",
+                "correct": false
+              },
+              {
+                "text": "NGN 90,000",
+                "correct": false
+              },
+              {
+                "text": "NGN 170,000",
+                "correct": false
+              }
+            ],
+            "rationale": "The unapproved pledge and donated space cannot be counted as confirmed cash."
+          },
+          {
+            "id": "SWP-165-Q08",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 2,
+            "teaching_point_id": "SWP-165-M2-T3",
+            "question": "How should the room contribution appear in the budget?",
+            "options": [
+              {
+                "text": "As cash received for transport expenses",
+                "correct": false
+              },
+              {
+                "text": "As verified noncash support separate from funding available to pay bills",
+                "correct": true
+              },
+              {
+                "text": "As proof of the donor's unapproved pledge",
+                "correct": false
+              },
+              {
+                "text": "As a reason to remove access costs",
+                "correct": false
+              }
+            ],
+            "rationale": "In-kind support can contribute value without providing cash for other lines."
+          },
+          {
+            "id": "SWP-165-Q09",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 2,
+            "teaching_point_id": "SWP-165-M2-T4",
+            "question": "What problem may remain if a payment arrives after the programme's final month?",
+            "options": [
+              {
+                "text": "The funding amount automatically doubles",
+                "correct": false
+              },
+              {
+                "text": "All purchase approvals become unnecessary",
+                "correct": false
+              },
+              {
+                "text": "The programme may lack authorised funds to pay costs when they fall due",
+                "correct": true
+              },
+              {
+                "text": "Results become unmeasurable irrespective of documentation",
+                "correct": false
+              }
+            ],
+            "rationale": "Cash availability needs to align with due dates and approvals."
+          },
+          {
+            "id": "SWP-165-Q10",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 2,
+            "teaching_point_id": "SWP-165-M2-T5",
+            "question": "What is a suitable choice when confirmed funding stays below the full cost?",
+            "options": [
+              {
+                "text": "Proceed at full size assuming the pledge will arrive",
+                "correct": false
+              },
+              {
+                "text": "Cut interpretation even where service access depends on it",
+                "correct": false
+              },
+              {
+                "text": "Report all planned spending as confirmed",
+                "correct": false
+              },
+              {
+                "text": "Agree an authorised smaller scope that still funds mandatory safeguards",
+                "correct": true
+              }
+            ],
+            "rationale": "Delivery scope should match verified resources and service obligations."
+          },
+          {
+            "id": "SWP-165-Q11",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 3,
+            "teaching_point_id": "SWP-165-M3-T1",
+            "question": "Which situation demonstrates competing policy effects?",
+            "options": [
+              {
+                "text": "A digital-only route reduces office processing time while limiting access to benefits",
+                "correct": true
+              },
+              {
+                "text": "Two teams use identical typefaces in a report",
+                "correct": false
+              },
+              {
+                "text": "One provider updates a phone number on a poster",
+                "correct": false
+              },
+              {
+                "text": "The district publishes the same decision in two formats",
+                "correct": false
+              }
+            ],
+            "rationale": "A coherence problem arises when one policy changes outcomes addressed by another."
+          },
+          {
+            "id": "SWP-165-Q12",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 3,
+            "teaching_point_id": "SWP-165-M3-T2",
+            "question": "What should an options comparison record when residents pay more to apply digitally?",
+            "options": [
+              {
+                "text": "Only the budget savings for the office",
+                "correct": false
+              },
+              {
+                "text": "Who incurs the extra cost and how it affects service use",
+                "correct": true
+              },
+              {
+                "text": "The number of letters in the service title",
+                "correct": false
+              },
+              {
+                "text": "Whether the app icon is more recognisable",
+                "correct": false
+              }
+            ],
+            "rationale": "Coherence analysis considers costs and benefits across groups."
+          },
+          {
+            "id": "SWP-165-Q13",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 3,
+            "teaching_point_id": "SWP-165-M3-T3",
+            "question": "What does a low complaint count require before concluding access is good?",
+            "options": [
+              {
+                "text": "Assume that nobody experienced a barrier",
+                "correct": false
+              },
+              {
+                "text": "Stop measuring other access outcomes",
+                "correct": false
+              },
+              {
+                "text": "Check whether different groups can find and safely use the complaint route",
+                "correct": true
+              },
+              {
+                "text": "Treat the complaint count as the number of approved applications",
+                "correct": false
+              }
+            ],
+            "rationale": "Low reporting may reflect limited access to the reporting process."
+          },
+          {
+            "id": "SWP-165-Q14",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 3,
+            "teaching_point_id": "SWP-165-M3-T4",
+            "question": "Who should resolve a conflict between a digital rule and service access obligations?",
+            "options": [
+              {
+                "text": "The person who designed the interface alone",
+                "correct": false
+              },
+              {
+                "text": "An unauthorised vendor representing all users",
+                "correct": false
+              },
+              {
+                "text": "The analyst who entered the final figures without a mandate",
+                "correct": false
+              },
+              {
+                "text": "The responsible policy and service authorities with an agreed escalation and evidence trail",
+                "correct": true
+              }
+            ],
+            "rationale": "Conflicting rules require a verified decision route."
+          },
+          {
+            "id": "SWP-165-Q15",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 3,
+            "teaching_point_id": "SWP-165-M3-T5",
+            "question": "Which evidence shows the hybrid decision reached practice?",
+            "options": [
+              {
+                "text": "An accessible alternative works in agreed periods and users can complete applications through it",
+                "correct": true
+              },
+              {
+                "text": "The decision was included in a private email subject line",
+                "correct": false
+              },
+              {
+                "text": "The plan was discussed at a large meeting",
+                "correct": false
+              },
+              {
+                "text": "One report says the policy is inclusive without service evidence",
+                "correct": false
+              }
+            ],
+            "rationale": "Implementation and use are observable effects of the decision."
+          }
+        ]
+      }
+    },
+    {
+      "code": "SWP-166",
+      "title": "Integrated SDG Action Plan Practicum",
+      "slug": "integrated-sdg-action-plan-practicum",
+      "cover_title": "Integrated SDG\nAction Plan Practicum",
+      "school_code": "SDG",
+      "school_name": "School of Social Work and the SDGs",
+      "school_display": "Social Work and the SDGs",
+      "estimated_minutes": 180,
+      "audience": "Social work learners, community practitioners and programme staff connecting local decisions with the SDGs.",
+      "study_guidance": "Use fictional Irewa District data. Confirm approval, referral and data protection routes before collecting information or making commitments in practice. Complete each practice exercise before reading the feedback.",
+      "practice_safety_note": "Use fictional Irewa District data. Confirm approval, referral and data protection routes before collecting information or making commitments in practice.",
+      "outcome": "Defend a locally owned, measurable SDG action plan using a costed delivery and accountability portfolio.",
+      "modules": [
+        {
+          "order": 1,
+          "title": "Frame a joint decision and theory of change",
+          "outcome": "Write a charter with target links, affected groups, scope and a testable theory of change.",
+          "paragraphs": [
+            "The practicum asks how Irewa can improve successful clinic referrals and access to social protection for households in two wards. State the defined decision, population, dates and decision authority. Keep a charter to one page with supporting records. Name the relevant SDG targets after reading their exact texts. Use local measures for the trial and document how they relate to the targets. An approved referral action does not represent delivery of an entire global target. [S182] [S186]",
+            "Create a simple theory of change. Outreach and supported applications are activities. Sessions held and eligible referrals accepted by the desk are outputs. Timely completion and reduced repeat trips are outcomes. State the conditions likely to connect those levels, such as provider capacity, safe interpretation and affordable travel. Ask affected groups whether the proposed steps match their experience, including people not represented at the most recent meeting.",
+            "The options might include a longer weekly session and two smaller sessions in different locations. Compare cost, part-time staffing and likely effects on care workloads or travel. Include meaningful participation in the choice. Mguni and colleagues' Cape Town study is useful for discussing whose knowledge shapes a co-produced intervention. Use local records and residents' input to appraise the options in Irewa. [R153]",
+            "Agree baseline measures, minimum safeguards and a review before committing to action. Name one result that would challenge the theory of change, such as more referrals logged with no increase in receiving-service confirmations. Give each assumption an owner and a verification method. The IFSW policy frames social work responsibilities in terms of participation, equity and accountability within appropriate authority. [S183]"
+          ],
+          "example": "Fictional case: Two wards want easier referral access, but the proposed plan lists only meeting attendance and has no named decision authority.",
+          "activity": "Draft a charter with two target links, baseline, participating groups, a causal chain and one condition that could invalidate it.",
+          "feedback": "Keep local evidence distinct from global claims. Assign decision ownership, a safeguard and a testable operating assumption.",
+          "sources": [
+            "R153",
+            "S182",
+            "S183",
+            "S186"
+          ]
+        },
+        {
+          "order": 2,
+          "title": "Run a tabletop implementation and equity review",
+          "outcome": "Respond to a simulated constraint using documented authority, costs and service protections.",
+          "paragraphs": [
+            "A tabletop exercise tests decisions against new information without changing a live service. Assign the roles of district sponsor, referral provider, resident representative, data steward and budget officer. Review the trial scope and the authorised budget before introducing a challenge. Each role should state what it can decide, which facts it needs and where responsibilities are shared. [S184] [S190]",
+            "In the Irewa case, an evening interpreter becomes unavailable and transport costs rise. Meanwhile, digital-only intake is proposed to save staff time. Record whether the first events are confirmed and how they affect groups. A cheaper digital route may exclude households without connectivity or accessible forms. Preserve the specified access safeguard and bring changed costs and obligations to the authorised decision-makers. Compare a temporary alternative, a smaller service or a short delay.",
+            "Prepare a deviation log. Include the event, date, supporting evidence, affected service, interim protection, finance impact, decision owner and deadline. Document who was consulted and what could justify restarting a changed service. Keep verified cash distinct from prospective funding. Where the project depends on an agency outside the team, record a referral and check whether the authority accepted it. [S189]",
+            "Observe the simulated meeting for use of evidence and treatment of absent voices. Compare the preferred response with at least one feasible alternative. Identify any measure that should change because the programme changes scope or hours. The revised plan should provide usable access routes, maintain data protections and explain the new decision to affected residents. Research on interactions between goals provides a prompt to look for unintended effects after the response. [R152] [R154]"
+          ],
+          "example": "Fictional case: The interpreter is unavailable. Transport rises from NGN 120,000 to NGN 150,000 against a fixed budget, and a partner proposes digital-only intake.",
+          "activity": "Write a deviation record, calculate the practical consequence of the funding change and state how to preserve service access.",
+          "feedback": "Record the NGN 30,000 increase. Preserve agreed access conditions, assign approved interim action and verify staffing and feedback.",
+          "sources": [
+            "R152",
+            "R154",
+            "S184",
+            "S189",
+            "S190"
+          ]
+        },
+        {
+          "order": 3,
+          "title": "Defend and hand over an integrated action plan",
+          "outcome": "Present a portfolio that links evidence, recommendation, safeguards and ongoing ownership.",
+          "paragraphs": [
+            "The final portfolio should allow another reviewer to trace the plan from problem to decision. Include a target map, situation analysis, participant feedback and response, options, cost and funding table, policy interaction notes, indicator definitions, limitations, deviations and dated decisions. Separate fictional classroom data from evidence used in a real decision. Every headline claim should point to its source and scope. [S184] [S186]",
+            "In a mock trial, verified completed referrals rise from 36 of 60 to 42 of 60 while two users lose access after evening interpretation is withdrawn. The rates are 60 and 70 percent, a 10 percentage-point difference. The pilot's rule requires a positive completion change and zero verified access interruptions linked to the trial. Referral completion improved. The access failure must be corrected and retested before the continuation rule can be met.",
+            "Prepare a concise decision brief. Compare correcting the access barrier, a narrower retest and restoration of the earlier arrangement. For each option record expected results, resource requirements, responsible role and evidence. Report absolute numbers, scope, any missing information and uncertainties. Do not treat participant satisfaction or an aggregate trend as evidence that all groups benefited. The 2030 Agenda and the IFSW policy require attention to people overlooked by average results. [S182] [S183]",
+            "Conclude with a handover. Identify who receives the evidence, owns the next check, decides on further delivery and reports progress back to participants. Retain sensitive records under the approved process. Discuss how the approach might transfer to a different ward and which conditions would need a separate check, using the Cape Town evidence as a prompt for context and power rather than a prediction. [R153]"
+          ],
+          "example": "Fictional case: Referrals improve from 36 of 60 to 42 of 60, while two users experience an access failure covered by the pilot rule.",
+          "activity": "Prepare a brief with the calculation, full decision rule, adaptation, evidence to check, handover owner and feedback route.",
+          "feedback": "Use the observed 10-point gain and the unmet access condition together. Assign corrective action and an authorised review date.",
+          "sources": [
+            "R153",
+            "S182",
+            "S183",
+            "S184",
+            "S186"
+          ]
+        }
+      ],
+      "assessment": {
+        "status": "draft_for_review",
+        "assessment_id": null,
+        "version": "0.1.0",
+        "course_code": "SWP-166",
+        "course_slug": "integrated-sdg-action-plan-practicum",
+        "title": "Integrated SDG Action Plan Practicum",
+        "proposed_pass_percent": 70,
+        "minimum_correct": 11,
+        "source_hash_encoding": "canonical-json-sorted-keys-utf8",
+        "authoring_source_sha256": "c4226f86338fe4ae28aa3b6c439e77fddf3392e8d7f9567697042d780c24fb24",
+        "catalogue_sha256": "fa6d088a8177d0452c21fd3636cba3fc8928977350a09731b38c899c33c6ddac",
+        "modules": [
+          {
+            "order": 1,
+            "title": "Frame a joint decision and theory of change",
+            "outcome": "Write a charter with target links, affected groups, scope and a testable theory of change.",
+            "teaching_points": [
+              {
+                "id": "SWP-166-M1-T1",
+                "text": "Link an action to a target."
+              },
+              {
+                "id": "SWP-166-M1-T2",
+                "text": "Identify an output."
+              },
+              {
+                "id": "SWP-166-M1-T3",
+                "text": "Name a testable assumption."
+              },
+              {
+                "id": "SWP-166-M1-T4",
+                "text": "Test the proposed mechanism."
+              },
+              {
+                "id": "SWP-166-M1-T5",
+                "text": "Respect local authority."
+              }
+            ]
+          },
+          {
+            "order": 2,
+            "title": "Run a tabletop implementation and equity review",
+            "outcome": "Respond to a simulated constraint using documented authority, costs and service protections.",
+            "teaching_points": [
+              {
+                "id": "SWP-166-M2-T1",
+                "text": "Use a simulation appropriately."
+              },
+              {
+                "id": "SWP-166-M2-T2",
+                "text": "Record a deviation."
+              },
+              {
+                "id": "SWP-166-M2-T3",
+                "text": "Compare options for access."
+              },
+              {
+                "id": "SWP-166-M2-T4",
+                "text": "Treat possible finance as uncertain."
+              },
+              {
+                "id": "SWP-166-M2-T5",
+                "text": "Verify a revised arrangement."
+              }
+            ]
+          },
+          {
+            "order": 3,
+            "title": "Defend and hand over an integrated action plan",
+            "outcome": "Present a portfolio that links evidence, recommendation, safeguards and ongoing ownership.",
+            "teaching_points": [
+              {
+                "id": "SWP-166-M3-T1",
+                "text": "Calculate the headline change."
+              },
+              {
+                "id": "SWP-166-M3-T2",
+                "text": "Apply the entire continuation rule."
+              },
+              {
+                "id": "SWP-166-M3-T3",
+                "text": "Compare a corrective option."
+              },
+              {
+                "id": "SWP-166-M3-T4",
+                "text": "Make evidence traceable."
+              },
+              {
+                "id": "SWP-166-M3-T5",
+                "text": "Assign continuing oversight."
+              }
+            ]
+          }
+        ],
+        "questions": [
+          {
+            "id": "SWP-166-Q01",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 1,
+            "teaching_point_id": "SWP-166-M1-T1",
+            "question": "Which mapping connects an activity to a relevant target with appropriate scope?",
+            "options": [
+              {
+                "text": "Report any activity attended by a social worker as achieving the target",
+                "correct": false
+              },
+              {
+                "text": "Assign every line of the charter to all 17 goals",
+                "correct": false
+              },
+              {
+                "text": "Describe how a verified referral change contributes to access under the relevant target",
+                "correct": true
+              },
+              {
+                "text": "Use a goal icon in place of evidence and authority",
+                "correct": false
+              }
+            ],
+            "rationale": "A target link needs a bounded contribution and evidence."
+          },
+          {
+            "id": "SWP-166-Q02",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 1,
+            "teaching_point_id": "SWP-166-M1-T2",
+            "question": "Which recorded result is an immediate output of the planned outreach?",
+            "options": [
+              {
+                "text": "A sustained reduction in failed clinic referrals",
+                "correct": false
+              },
+              {
+                "text": "A durable decline in district poverty",
+                "correct": false
+              },
+              {
+                "text": "Improved long-term health for every participant",
+                "correct": false
+              },
+              {
+                "text": "Four staffed sessions delivered in the agreed wards",
+                "correct": true
+              }
+            ],
+            "rationale": "An output is a direct product of the delivered activity."
+          },
+          {
+            "id": "SWP-166-Q03",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 1,
+            "teaching_point_id": "SWP-166-M1-T3",
+            "question": "Which assumption connects supported applications to completed referrals?",
+            "options": [
+              {
+                "text": "Receiving services have capacity to confirm and act on referrals within the period",
+                "correct": true
+              },
+              {
+                "text": "The team can design an appealing logo",
+                "correct": false
+              },
+              {
+                "text": "The country profile uses a suitable heading",
+                "correct": false
+              },
+              {
+                "text": "All targets can use the same indicator without revision",
+                "correct": false
+              }
+            ],
+            "rationale": "Provider capacity affects whether a recorded referral becomes a completed service event."
+          },
+          {
+            "id": "SWP-166-Q04",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 1,
+            "teaching_point_id": "SWP-166-M1-T4",
+            "question": "Which pattern challenges the expected link between intake and successful referral use?",
+            "options": [
+              {
+                "text": "The charter is revised to improve plain-language wording",
+                "correct": false
+              },
+              {
+                "text": "Intake rises while receiving-service confirmations stay flat",
+                "correct": true
+              },
+              {
+                "text": "The advisory group adds a review date",
+                "correct": false
+              },
+              {
+                "text": "An extra consent check is documented before the trial",
+                "correct": false
+              }
+            ],
+            "rationale": "The pattern shows activity can rise without the intended result."
+          },
+          {
+            "id": "SWP-166-Q05",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 1,
+            "teaching_point_id": "SWP-166-M1-T5",
+            "question": "Where should final approval for a new authorised intake arrangement be assigned?",
+            "options": [
+              {
+                "text": "To whoever first cited the SDG target",
+                "correct": false
+              },
+              {
+                "text": "To the author of the most popular presentation",
+                "correct": false
+              },
+              {
+                "text": "To the responsible institution, with affected users and partners contributing evidence",
+                "correct": true
+              },
+              {
+                "text": "To the funder automatically, regardless of the service mandate",
+                "correct": false
+              }
+            ],
+            "rationale": "Authority for delivery is distinct from consultation and financing."
+          },
+          {
+            "id": "SWP-166-Q06",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 2,
+            "teaching_point_id": "SWP-166-M2-T1",
+            "question": "What does a tabletop trial allow learners to test?",
+            "options": [
+              {
+                "text": "Unapproved real benefit eligibility for local residents",
+                "correct": false
+              },
+              {
+                "text": "Actual transfers of partner money",
+                "correct": false
+              },
+              {
+                "text": "Unrestricted sharing of household data",
+                "correct": false
+              },
+              {
+                "text": "Decisions, roles and responses to a fictional change without altering real provision",
+                "correct": true
+              }
+            ],
+            "rationale": "A simulation rehearses decision-making within a safe learning scope."
+          },
+          {
+            "id": "SWP-166-Q07",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 2,
+            "teaching_point_id": "SWP-166-M2-T2",
+            "question": "Which record helps the team evaluate the interpreter issue?",
+            "options": [
+              {
+                "text": "Confirmed event, service impact, interim protection, owner and next review date",
+                "correct": true
+              },
+              {
+                "text": "An unsigned complaint with no evidence or recipient",
+                "correct": false
+              },
+              {
+                "text": "An unchanged timeline with the event removed",
+                "correct": false
+              },
+              {
+                "text": "A new programme slogan attached to the cost sheet",
+                "correct": false
+              }
+            ],
+            "rationale": "A deviation log connects new evidence to response and accountability."
+          },
+          {
+            "id": "SWP-166-Q08",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 2,
+            "teaching_point_id": "SWP-166-M2-T3",
+            "question": "What should be checked before accepting digital-only intake as a substitute?",
+            "options": [
+              {
+                "text": "Whether the new format uses the institution's preferred colours",
+                "correct": false
+              },
+              {
+                "text": "Whether all affected groups have a usable route and whether approval and safeguards are met",
+                "correct": true
+              },
+              {
+                "text": "Whether the cost is lower regardless of access",
+                "correct": false
+              },
+              {
+                "text": "Whether complaints can be excluded from the review",
+                "correct": false
+              }
+            ],
+            "rationale": "An alternative must protect the required service and be within authority."
+          },
+          {
+            "id": "SWP-166-Q09",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 2,
+            "teaching_point_id": "SWP-166-M2-T4",
+            "question": "How should an unconfirmed grant be used when deciding whether to keep evening service?",
+            "options": [
+              {
+                "text": "Spend it immediately because it has been mentioned",
+                "correct": false
+              },
+              {
+                "text": "Count it as settled on the original budget date",
+                "correct": false
+              },
+              {
+                "text": "Record it as contingent and base commitments on verified funding or an authorised alternative",
+                "correct": true
+              },
+              {
+                "text": "Exclude required interpretation costs to balance the sheet",
+                "correct": false
+              }
+            ],
+            "rationale": "Unconfirmed funding does not supply spending authority or cash."
+          },
+          {
+            "id": "SWP-166-Q10",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 2,
+            "teaching_point_id": "SWP-166-M2-T5",
+            "question": "What check should precede implementing changed session hours?",
+            "options": [
+              {
+                "text": "Assume a written timetable resolves every operating issue",
+                "correct": false
+              },
+              {
+                "text": "Rely on the proposal author's private assurance alone",
+                "correct": false
+              },
+              {
+                "text": "Publish the outcome before agreeing how to measure it",
+                "correct": false
+              },
+              {
+                "text": "Confirm approval, staffing and practical usability under realistic conditions",
+                "correct": true
+              }
+            ],
+            "rationale": "A workable adjustment requires authority and evidence in actual service conditions."
+          },
+          {
+            "id": "SWP-166-Q11",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 3,
+            "teaching_point_id": "SWP-166-M3-T1",
+            "question": "What is the completion-rate improvement from 36 of 60 to 42 of 60?",
+            "options": [
+              {
+                "text": "10 percentage points",
+                "correct": true
+              },
+              {
+                "text": "6 percentage points",
+                "correct": false
+              },
+              {
+                "text": "16.7 percentage points",
+                "correct": false
+              },
+              {
+                "text": "70 percentage points",
+                "correct": false
+              }
+            ],
+            "rationale": "The rates are 60 and 70 percent, a difference of 10 points."
+          },
+          {
+            "id": "SWP-166-Q12",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 3,
+            "teaching_point_id": "SWP-166-M3-T2",
+            "question": "What does this simulated trial justify under its stated decision rule?",
+            "options": [
+              {
+                "text": "Expand automatically because the average improved",
+                "correct": false
+              },
+              {
+                "text": "Correct and retest because the improvement is accompanied by a verified access failure",
+                "correct": true
+              },
+              {
+                "text": "Exclude unsupported users from the reporting boundary",
+                "correct": false
+              },
+              {
+                "text": "Retain the plan unchanged until complaints become more common",
+                "correct": false
+              }
+            ],
+            "rationale": "The positive result does not satisfy the separate service condition."
+          },
+          {
+            "id": "SWP-166-Q13",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 3,
+            "teaching_point_id": "SWP-166-M3-T3",
+            "question": "Which option can directly address the observed problem?",
+            "options": [
+              {
+                "text": "Print the existing instructions in more colours",
+                "correct": false
+              },
+              {
+                "text": "Remove the balancing measure and repeat the dashboard",
+                "correct": false
+              },
+              {
+                "text": "Restore verified evening interpretation and retest use and completion within an approved scope",
+                "correct": true
+              },
+              {
+                "text": "Assume a high headline rate makes a correction unnecessary",
+                "correct": false
+              }
+            ],
+            "rationale": "A relevant correction targets the failed access condition."
+          },
+          {
+            "id": "SWP-166-Q14",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 3,
+            "teaching_point_id": "SWP-166-M3-T4",
+            "question": "What should an independent reviewer be able to reproduce from the portfolio?",
+            "options": [
+              {
+                "text": "Only the list of authors on the first page",
+                "correct": false
+              },
+              {
+                "text": "Only the general topic of each chart",
+                "correct": false
+              },
+              {
+                "text": "The prepared conclusion without any supporting inputs",
+                "correct": false
+              },
+              {
+                "text": "Each claim's source, unit, period, calculation and limitation",
+                "correct": true
+              }
+            ],
+            "rationale": "A reviewable portfolio connects assertions to underlying evidence."
+          },
+          {
+            "id": "SWP-166-Q15",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 3,
+            "teaching_point_id": "SWP-166-M3-T5",
+            "question": "What belongs in a useful handover note?",
+            "options": [
+              {
+                "text": "A named evidence custodian, decision owner, review date and accessible feedback route",
+                "correct": true
+              },
+              {
+                "text": "A promise to revisit the issue eventually",
+                "correct": false
+              },
+              {
+                "text": "The guest list and the colour code for the dashboard",
+                "correct": false
+              },
+              {
+                "text": "A conclusion with no recipient or next action",
+                "correct": false
+              }
+            ],
+            "rationale": "Handover maintains responsibility after the practicum closes."
+          }
+        ]
+      }
+    }
+  ],
+  "evidence_note": "Sources checked 29 November 2026. Irewa District and its data are fictional. Use global frameworks as benchmarks and verify local authority and data definitions."
+}
