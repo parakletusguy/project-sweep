@@ -1,0 +1,225 @@
+{
+  "school_code": "AHR",
+  "target": 8,
+  "checked_on": "2026-11-29",
+  "retained_courses": [
+    {
+      "code": "SWP-022",
+      "title": "Foundations of Forensic Social Work",
+      "slug": "foundations-of-forensic-social-work",
+      "modules": [
+        "Practice contexts",
+        "Assessment and intervention",
+        "Ethics and boundaries"
+      ],
+      "assets": 8,
+      "existing_cbt": true
+    },
+    {
+      "code": "SWP-023",
+      "title": "Diversion Programs & Restorative Justice",
+      "slug": "diversion-programs-and-restorative-justice",
+      "modules": [
+        "Alternatives to incarceration",
+        "Restorative justice principles",
+        "Case coordination"
+      ],
+      "assets": 8,
+      "existing_cbt": true
+    },
+    {
+      "code": "SWP-024",
+      "title": "Reentry Planning & Community Reintegration",
+      "slug": "reentry-planning-and-community-reintegration",
+      "modules": [
+        "Reentry needs",
+        "Planning before release",
+        "Community follow-up"
+      ],
+      "assets": 8,
+      "existing_cbt": true
+    },
+    {
+      "code": "SWP-029",
+      "title": "Legislative Advocacy & Coalition Building",
+      "slug": "legislative-advocacy-and-coalition-building",
+      "modules": [
+        "Legislative landscape",
+        "Advocacy strategy",
+        "Campaign delivery"
+      ],
+      "assets": 8,
+      "existing_cbt": true
+    }
+  ],
+  "comparators": [
+    {
+      "name": "University of Michigan School of Social Work, Policy and Political Social Work",
+      "url": "https://ssw.umich.edu/academic-programs/msw/pathways/policy-and-political-social-work",
+      "fit": "Rights, policy authority, equity, advocacy and applied practice."
+    },
+    {
+      "name": "Boston University School of Social Work, Macro Social Work Practice",
+      "url": "https://www.bu.edu/academics/ssw/programs/macro-social-work-practice/",
+      "fit": "Community organising, coalition action, policy advocacy and field-based learning."
+    }
+  ],
+  "course_map": [
+    {
+      "course_code": "SWP-129",
+      "title": "Human Rights Instruments and Local Legal Literacy",
+      "outcome": "Interpret rights sources, identify an appropriate duty-bearer and communicate accurate legal information.",
+      "modules": [
+        {
+          "title": "Distinguish international, regional and domestic sources",
+          "sources": [
+            "S124",
+            "S125",
+            "S126",
+            "S128"
+          ]
+        },
+        {
+          "title": "Map the rights concern and response routes",
+          "sources": [
+            "S126",
+            "S127",
+            "S128",
+            "S130",
+            "S131"
+          ]
+        },
+        {
+          "title": "Facilitate accessible rights education",
+          "sources": [
+            "S126",
+            "S128",
+            "S129",
+            "S130",
+            "S131"
+          ]
+        }
+      ]
+    },
+    {
+      "course_code": "SWP-130",
+      "title": "Legal Aid Referral Documentation and Access to Justice",
+      "outcome": "Triage an access issue, build a minimum referral record and verify a safe handoff.",
+      "modules": [
+        {
+          "title": "Triage urgency, objectives and access barriers",
+          "sources": [
+            "S126",
+            "S127",
+            "S128",
+            "S129",
+            "S130",
+            "S131"
+          ]
+        },
+        {
+          "title": "Document facts and share only what is needed",
+          "sources": [
+            "S127",
+            "S129",
+            "S130"
+          ]
+        },
+        {
+          "title": "Confirm the handoff and learn from barriers",
+          "sources": [
+            "R115",
+            "S127",
+            "S128",
+            "S129",
+            "S130",
+            "S131"
+          ]
+        }
+      ]
+    },
+    {
+      "course_code": "SWP-131",
+      "title": "Rights-Based Campaign Design and Community Organizing",
+      "outcome": "Design a participatory campaign with a lawful decision route, protective measures and verifiable outcomes.",
+      "modules": [
+        {
+          "title": "Define the change with affected groups",
+          "sources": [
+            "R115",
+            "R117",
+            "S128",
+            "S129",
+            "S130",
+            "S131"
+          ]
+        },
+        {
+          "title": "Build a coalition and select proportionate actions",
+          "sources": [
+            "R115",
+            "S125",
+            "S126",
+            "S129",
+            "S130"
+          ]
+        },
+        {
+          "title": "Measure response and protect campaign feedback",
+          "sources": [
+            "R115",
+            "R116",
+            "S129",
+            "S130",
+            "S131"
+          ]
+        }
+      ]
+    },
+    {
+      "course_code": "SWP-132",
+      "title": "Strategic Advocacy and Accountability Practicum",
+      "outcome": "Prepare and defend a simulated advocacy decision with safe referrals, evidence and implementation checks.",
+      "modules": [
+        {
+          "title": "Diagnose barriers and prepare the case",
+          "sources": [
+            "R117",
+            "S125",
+            "S126",
+            "S127",
+            "S128",
+            "S129",
+            "S130",
+            "S131"
+          ]
+        },
+        {
+          "title": "Present options and negotiate a decision",
+          "sources": [
+            "R115",
+            "S126",
+            "S127",
+            "S128",
+            "S129",
+            "S130"
+          ]
+        },
+        {
+          "title": "Verify implementation and close the accountability loop",
+          "sources": [
+            "R115",
+            "R116",
+            "S126",
+            "S127",
+            "S128",
+            "S129",
+            "S130",
+            "S131"
+          ]
+        }
+      ]
+    }
+  ],
+  "assessment": "Forty unbound multiple-choice slots, six short answers and two integrated essays cover the eight courses."
+}

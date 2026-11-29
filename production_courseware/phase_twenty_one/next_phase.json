@@ -1,0 +1,16 @@
+{
+  "phase": 22,
+  "school_code": "VTS",
+  "school_name": "School of Vocational and Technical Skills for Livelihoods",
+  "target_courses": 6,
+  "planned_retained_codes": [],
+  "proposed_additions": [
+    "Livelihood Assessment and Vocational Pathway Planning",
+    "Foundational Digital and Workplace Skills",
+    "Green Skills and Sustainable Livelihood Pathways",
+    "Occupational Safety Rights and Inclusive Workplaces",
+    "Apprenticeship Employer Partnerships and Placement",
+    "Vocational Pathway Portfolio and Practice Assessment"
+  ],
+  "first_step": "Verify live inventory and existing CBT bindings before building additions."
+}

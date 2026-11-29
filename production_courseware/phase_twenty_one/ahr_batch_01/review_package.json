@@ -1,0 +1,2532 @@
+{
+  "version": "0.1.0",
+  "status": "draft_for_review",
+  "evidence_checked_on": "2026-11-29",
+  "review": {
+    "subject_matter": "pending",
+    "Nigerian_practice_and_legal": "pending",
+    "accessibility_and_pilot": "pending",
+    "publication": "not_approved",
+    "owner_material_release_authorised": true,
+    "paralearn_mixed_exam": "unverified"
+  },
+  "references": [
+    {
+      "id": "S124",
+      "author": "United Nations",
+      "year": 1948,
+      "title": "Universal Declaration of Human Rights",
+      "url": "https://www.un.org/en/about-us/universal-declaration-of-human-rights",
+      "use": "Introduce dignity, equality and the distinction between a declaration and a treaty.",
+      "appraisal": "A universal declaration. Check the specific applicable instrument and remedy in the relevant jurisdiction.",
+      "kind": "official_or_contextual_source",
+      "licence": "Linked source with original classroom cases and interpretation.",
+      "checked_on": "2026-11-29",
+      "slide_title": "Universal rights principles",
+      "slide_limit": "Check the source scope and local application.",
+      "link_label": "www.un.org"
+    },
+    {
+      "id": "S125",
+      "author": "African Commission on Human and Peoples’ Rights",
+      "year": 1981,
+      "title": "African Charter on Human and Peoples’ Rights",
+      "url": "https://achpr.au.int/en/charter/african-charter-human-and-peoples-rights/",
+      "use": "Read the regional instrument alongside relevant domestic sources.",
+      "appraisal": "Official regional instrument. Domestic enforcement and regional admissibility involve distinct rules.",
+      "kind": "official_or_contextual_source",
+      "licence": "Linked source with original classroom cases and interpretation.",
+      "checked_on": "2026-11-29",
+      "slide_title": "African Charter rights",
+      "slide_limit": "Check the source scope and local application.",
+      "link_label": "achpr.au.int"
+    },
+    {
+      "id": "S126",
+      "author": "National Human Rights Commission of Nigeria",
+      "year": 2026,
+      "title": "NHRC Mandate",
+      "url": "https://www.nhrc.gov.ng/about/nhrc-mandate.html",
+      "use": "Identify Chapter IV rights and distinguish the Commission’s role from legal representation.",
+      "appraisal": "Current public mandate page accessed in 2026. Consult the current Constitution, legislation and authorised local advisers.",
+      "kind": "official_or_contextual_source",
+      "licence": "Linked source with original classroom cases and interpretation.",
+      "checked_on": "2026-11-29",
+      "slide_title": "Nigerian rights and NHRC mandate",
+      "slide_limit": "Check the source scope and local application.",
+      "link_label": "www.nhrc.gov.ng"
+    },
+    {
+      "id": "S127",
+      "author": "Federal Republic of Nigeria",
+      "year": 2011,
+      "title": "Legal Aid Act, 2011",
+      "url": "https://archive.gazettes.africa/archive/ng/2011/ng-government-gazette-dated-2011-06-15-no-66.pdf",
+      "use": "Explain the statutory Legal Aid Council remit and verify scope and eligibility before referral.",
+      "appraisal": "Gazetted primary text. Check current law, practical availability and individual eligibility with qualified partners.",
+      "kind": "official_or_contextual_source",
+      "licence": "Linked source with original classroom cases and interpretation.",
+      "checked_on": "2026-11-29",
+      "slide_title": "Legal Aid Council statutory remit",
+      "slide_limit": "Check the source scope and local application.",
+      "link_label": "archive.gazettes.africa"
+    },
+    {
+      "id": "S128",
+      "author": "United Nations",
+      "year": 2006,
+      "title": "Convention on the Rights of Persons with Disabilities, Article 13",
+      "url": "https://www.un.org/development/desa/disabilities/convention-on-the-rights-of-persons-with-disabilities/article-13-access-to-justice.html",
+      "use": "Apply equal access and procedural and age-appropriate accommodation principles.",
+      "appraisal": "Treaty provision on justice access. Ask about individual needs and verify the applicable local procedure.",
+      "kind": "official_or_contextual_source",
+      "licence": "Linked source with original classroom cases and interpretation.",
+      "checked_on": "2026-11-29",
+      "slide_title": "Equal access to justice",
+      "slide_limit": "Check the source scope and local application.",
+      "link_label": "www.un.org"
+    },
+    {
+      "id": "S129",
+      "author": "Nigeria Data Protection Commission",
+      "year": 2025,
+      "title": "Nigeria Data Protection Act General Application and Implementation Directive 2025",
+      "url": "https://ndpc.gov.ng/wp-content/uploads/2025/07/NDP-ACT-GAID-2025-MARCH-20TH.pdf",
+      "use": "Review purpose, access, disclosure and governance of protected information.",
+      "appraisal": "Official implementation directive. The controller determines applicable processing basis and safeguards.",
+      "kind": "official_or_contextual_source",
+      "licence": "Linked source with original classroom cases and interpretation.",
+      "checked_on": "2026-11-29",
+      "slide_title": "Nigerian data protection practice",
+      "slide_limit": "Check the source scope and local application.",
+      "link_label": "ndpc.gov.ng"
+    },
+    {
+      "id": "S130",
+      "author": "United Nations Development Programme",
+      "year": 2026,
+      "title": "People-centred justice and security programming guide",
+      "url": "https://rolhr.undp.org/people-centred-justice-security/part-a/",
+      "use": "Map community legal empowerment, safe participation and provider coordination.",
+      "appraisal": "Living guidance accessed in 2026. Local capacity, role and procedure require independent verification.",
+      "kind": "official_or_contextual_source",
+      "licence": "Linked source with original classroom cases and interpretation.",
+      "checked_on": "2026-11-29",
+      "slide_title": "People-centred justice programming",
+      "slide_limit": "Check the source scope and local application.",
+      "link_label": "rolhr.undp.org"
+    },
+    {
+      "id": "S131",
+      "author": "HiiL",
+      "year": 2025,
+      "title": "Justice Needs and Satisfaction in Nigeria 2025",
+      "url": "https://www.hiil.org/wp-content/uploads/2025/06/HiiL-Nigeria-JNS-2025-report_web.pdf",
+      "use": "Consider how justice journeys and access barriers change over time.",
+      "appraisal": "Longitudinal survey research. Use as contextual evidence and examine sample, attrition and local fit.",
+      "kind": "official_or_contextual_source",
+      "licence": "Linked source with original classroom cases and interpretation.",
+      "checked_on": "2026-11-29",
+      "slide_title": "Nigeria justice journeys",
+      "slide_limit": "Check the source scope and local application.",
+      "link_label": "www.hiil.org"
+    },
+    {
+      "id": "R115",
+      "author": "Hugh Waddington and colleagues",
+      "year": 2019,
+      "title": "Citizen engagement in public services in low- and middle-income countries",
+      "url": "https://doi.org/10.1002/cl2.1025",
+      "use": "Assess when feedback, participation and cooperation with providers might improve service delivery.",
+      "appraisal": "Open mixed-methods systematic review. Context, collective capacity and provider cooperation affect results.",
+      "kind": "peer_reviewed_research",
+      "licence": "Linked source with original classroom cases and interpretation.",
+      "checked_on": "2026-11-29",
+      "slide_title": "Citizen engagement and service delivery",
+      "slide_limit": "Check the source scope and local application.",
+      "link_label": "doi.org",
+      "quartile": "SJR 2025 Q1 Social Sciences (miscellaneous), https://www.scimagojr.com/journalsearch.php?q=21100936623&tip=sid"
+    },
+    {
+      "id": "R116",
+      "author": "Nathan Fiala and Patrick Premand",
+      "year": 2026,
+      "title": "Community monitoring and social accountability in development projects: Experimental evidence from Uganda",
+      "url": "https://doi.org/10.1016/j.jdeveco.2025.103537",
+      "use": "Discuss verification and comparative evaluation in a community monitoring intervention.",
+      "appraisal": "Open randomised study of a specific Ugandan programme. Use the design to frame local testing and avoid extrapolating effects.",
+      "kind": "peer_reviewed_research",
+      "licence": "Linked source with original classroom cases and interpretation.",
+      "checked_on": "2026-11-29",
+      "slide_title": "Community monitoring field experiment",
+      "slide_limit": "Check the source scope and local application.",
+      "link_label": "doi.org",
+      "quartile": "SJR 2025 Q1 Development, https://www.scimagojr.com/journalsearch.php?q=14834&tip=sid"
+    },
+    {
+      "id": "R117",
+      "author": "Raymond Iheanyichukwu Mbata",
+      "year": 2026,
+      "title": "Compounding Vulnerabilities: An Architectural Study of the Socio-Spatial, Economic, and Environmental Characteristics of Marginalized Waterfront Communities in Port Harcourt, Nigeria, and Its Implications for Social Work and Development Practice",
+      "url": "https://www.ijsds.org/papers",
+      "use": "Frame local questions on intersecting access barriers.",
+      "appraisal": "IJSDS contextual study of three waterfront communities, DOI 10.67007/ijsds-2026-v2_i2_002. Verify barriers in the proposed setting.",
+      "kind": "official_or_contextual_source",
+      "licence": "Linked source with original classroom cases and interpretation.",
+      "checked_on": "2026-11-29",
+      "slide_title": "Waterfront communities and access",
+      "slide_limit": "Check the source scope and local application.",
+      "link_label": "www.ijsds.org"
+    }
+  ],
+  "courses": [
+    {
+      "code": "SWP-129",
+      "title": "Human Rights Instruments and Local Legal Literacy",
+      "slug": "human-rights-instruments-and-local-legal-literacy",
+      "cover_title": "Human Rights\nInstruments and\nLocal Legal Literacy",
+      "school_code": "AHR",
+      "school_name": "School of Advocacy, Human Rights and Legal Literacy",
+      "school_display": "Advocacy, Human Rights\nand Legal Literacy",
+      "estimated_minutes": 180,
+      "audience": "Social work learners and practitioners developing rights literacy, referral and community advocacy skills.",
+      "study_guidance": "Work from the fictional Keta Reach service cases. In practice verify current law and referral routes with qualified local partners. Seek legal advice for individual cases. Complete the activity before comparing your reasoning with the feedback.",
+      "practice_safety_note": "Work from the fictional Keta Reach service cases. In practice verify current law and referral routes with qualified local partners. Seek legal advice for individual cases.",
+      "outcome": "Interpret rights sources, identify an appropriate duty-bearer and communicate accurate legal information.",
+      "modules": [
+        {
+          "order": 1,
+          "title": "Distinguish international, regional and domestic sources",
+          "outcome": "Classify rights instruments and verify the authority relevant to a local issue.",
+          "paragraphs": [
+            "Begin with the distinction between a human rights principle and a particular legal route. The Universal Declaration articulates a shared standard grounded in dignity and equality. A treaty can establish commitments for States Parties. Domestic constitutions and statutes provide rules and procedures applicable within a jurisdiction. These categories can inform each other and still have distinct legal effects. [S124] [S125] [S126]",
+            "The African Charter includes individual and peoples’ rights. Nigeria gives the Charter domestic effect through its ratification and enforcement legislation. For a classroom comparison, locate the Charter text and Nigeria’s Chapter IV rights, then identify what a lawyer would need to verify about the domestic rule and forum. The title of an international instrument cannot settle a specific remedy or procedure. [S125] [S126]",
+            "Use Article 13 of the Convention on the Rights of Persons with Disabilities to recognise barriers to meaningful participation in justice. Separate the international standard from the applicable local process for requesting a specific accommodation. Ask a person what they need and check which official or professional can confirm arrangements. [S128]",
+            "Record source, issuing body, provision, date, jurisdiction and what the wording actually supports. If notes conflict, find the current official source and ask a qualified adviser about amendments, interpretation and applicability. An online summary can help orient learners, while an outdated screenshot does not establish the current rule.",
+            "In fictional Keta Reach, a resident cannot complete a rights complaint without interpretation. Draft a statement of the concern and two source-backed verification questions. Record the known access barrier and avoid predicting the result. A qualified adviser or the receiving body can confirm the proper request and any urgent procedural issue. [S126] [S128]"
+          ],
+          "example": "Fictional case: A poster treats a universal declaration and a Nigerian procedure notice as interchangeable.",
+          "activity": "Classify both and write a question that checks the actual local procedure.",
+          "feedback": "Identify the declaration as a rights standard and verify the operative local source, forum and procedure.",
+          "sources": [
+            "S124",
+            "S125",
+            "S126",
+            "S128"
+          ]
+        },
+        {
+          "order": 2,
+          "title": "Map the rights concern and response routes",
+          "outcome": "Identify who can act and distinguish administrative, complaint and legal routes.",
+          "paragraphs": [
+            "Start with the person’s goal and immediate constraints. A household may want a written reason for a service refusal, a safe interim option or legal advice about a time-sensitive decision. Record the facts currently known, the source of each claim, the agency involved and the outcome requested. Identify immediate safeguarding or support needs through appropriate local protocols before a longer advocacy process. [S126] [S130]",
+            "Map duty and authority. A service manager can often clarify an operational decision within their delegation. A regulator or complaints body may consider matters within its mandate. The National Human Rights Commission has human rights functions and complaint procedures. The Legal Aid Council has a distinct legal aid remit with applicable scope and eligibility. Verify each route and avoid promising acceptance. [S126] [S127]",
+            "Separate alleged facts from findings. A refusal described by a resident is important evidence of their experience. Confirming policy, timing and reasons requires other evidence and may still leave dispute. Do not let a classroom rights label pre-empt legal advice. Keep the case record factual and explain uncertainty with care.",
+            "Follow a referral sequence. Check urgency, service scope, any relevant filing or review deadline, communication preferences and who can receive information. A complaint or informal discussion may have no effect on a court or statutory deadline. Ask a qualified adviser promptly where timing or parallel procedures may matter. [S127] [S130]",
+            "Community education can explain these routes with a neutral map and an accessible glossary. Offer alternatives to internet-only information and ask people to describe the choice in their own words. HiiL’s longitudinal work shows that justice problems and pathways evolve. Verify whether the route remained useful after referral. [S131] [S128]"
+          ],
+          "example": "Fictional case: A resident wants written reasons and asks whether a rights complaint extends an appeal deadline.",
+          "activity": "Map an operational inquiry, a rights complaint option and a prompt legal referral.",
+          "feedback": "Record the desired outcome, verify authority and refer the deadline question promptly to a qualified adviser.",
+          "sources": [
+            "S126",
+            "S127",
+            "S128",
+            "S130",
+            "S131"
+          ]
+        },
+        {
+          "order": 3,
+          "title": "Facilitate accessible rights education",
+          "outcome": "Prepare a local literacy session that protects privacy and checks understanding.",
+          "paragraphs": [
+            "A legal literacy session gives people structured information they can use. Choose one practical purpose such as recognising where to ask about a public service refusal. Work from verified sources and prepare plain-language steps, options and referral information. State the limits of group advice and provide a private route for individual questions. [S126] [S130]",
+            "Consult affected groups about format, language, timing and safeguarding. An accessible session may need local interpretation, readable large text, neutral examples or a telephone alternative. Ask about preferences without demanding sensitive details. Include people with disabilities and those who cannot reach a formal meeting. [S128]",
+            "Use a synthetic scenario to teach distinctions. Give learners a fictional notice, an agency description and a reporting route. Ask which facts they know, what they need to verify and who can help. Avoid inviting real legal allegations or identifiable facts in a public training setting. Protect records and explain any limits to confidentiality. [S129]",
+            "Apply teach-back by asking someone to explain, in their own words, their next action and where they would find help. A check of understanding assesses the clarity of teaching and the suitability of the information. If common mistakes appear, revise the materials and test again. Participation counts alone cannot show usable understanding.",
+            "Give materials a date and a review owner because routes can change. Track points that require updates and verify corrections with the relevant authority or qualified partners. Record aggregate participation and feedback. Include a safe way to signal when an option was inaccessible and use that information to improve the next session. [S130] [S131]"
+          ],
+          "example": "Fictional case: Participants can name two rights after a session but cannot explain how to get help without posting case details.",
+          "activity": "Draft a teach-back question and a private referral option, then specify when to check the handout.",
+          "feedback": "Ask people to describe a safe next action, offer a verified private channel and assign a dated review.",
+          "sources": [
+            "S126",
+            "S128",
+            "S129",
+            "S130",
+            "S131"
+          ]
+        }
+      ],
+      "assessment": {
+        "status": "draft_for_review",
+        "assessment_id": null,
+        "version": "0.1.0",
+        "course_code": "SWP-129",
+        "course_slug": "human-rights-instruments-and-local-legal-literacy",
+        "title": "Human Rights Instruments and Local Legal Literacy",
+        "proposed_pass_percent": 70,
+        "minimum_correct": 11,
+        "source_hash_encoding": "canonical-json-sorted-keys-utf8",
+        "authoring_source_sha256": "d2a82a6f9c783300b0cdec737413502ede871b35a199ba6face73faec42c6297",
+        "catalogue_sha256": "fd5f07d4a45623008dc8a80dd08bf804d53904e671211d2d07674d258ef5586a",
+        "modules": [
+          {
+            "order": 1,
+            "title": "Distinguish international, regional and domestic sources",
+            "outcome": "Classify rights instruments and verify the authority relevant to a local issue.",
+            "teaching_points": [
+              {
+                "id": "SWP-129-M1-T1",
+                "text": "Classify sources."
+              },
+              {
+                "id": "SWP-129-M1-T2",
+                "text": "Check domestic application."
+              },
+              {
+                "id": "SWP-129-M1-T3",
+                "text": "Use accommodation principles."
+              },
+              {
+                "id": "SWP-129-M1-T4",
+                "text": "Identify primary authority."
+              },
+              {
+                "id": "SWP-129-M1-T5",
+                "text": "Avoid remedy predictions."
+              }
+            ]
+          },
+          {
+            "order": 2,
+            "title": "Map the rights concern and response routes",
+            "outcome": "Identify who can act and distinguish administrative, complaint and legal routes.",
+            "teaching_points": [
+              {
+                "id": "SWP-129-M2-T1",
+                "text": "Begin with the person’s goal."
+              },
+              {
+                "id": "SWP-129-M2-T2",
+                "text": "Distinguish institutional roles."
+              },
+              {
+                "id": "SWP-129-M2-T3",
+                "text": "Attribute information."
+              },
+              {
+                "id": "SWP-129-M2-T4",
+                "text": "Preserve timing."
+              },
+              {
+                "id": "SWP-129-M2-T5",
+                "text": "Check receipt and use."
+              }
+            ]
+          },
+          {
+            "order": 3,
+            "title": "Facilitate accessible rights education",
+            "outcome": "Prepare a local literacy session that protects privacy and checks understanding.",
+            "teaching_points": [
+              {
+                "id": "SWP-129-M3-T1",
+                "text": "Choose a practical objective."
+              },
+              {
+                "id": "SWP-129-M3-T2",
+                "text": "Support access."
+              },
+              {
+                "id": "SWP-129-M3-T3",
+                "text": "Use synthetic cases."
+              },
+              {
+                "id": "SWP-129-M3-T4",
+                "text": "Test understanding."
+              },
+              {
+                "id": "SWP-129-M3-T5",
+                "text": "Maintain accuracy."
+              }
+            ]
+          }
+        ],
+        "questions": [
+          {
+            "id": "SWP-129-Q01",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 1,
+            "teaching_point_id": "SWP-129-M1-T1",
+            "question": "Which description fits the Universal Declaration?",
+            "options": [
+              {
+                "text": "A Nigerian court filing form",
+                "correct": false
+              },
+              {
+                "text": "A state legal aid eligibility rule",
+                "correct": false
+              },
+              {
+                "text": "A declaration setting out shared human rights standards",
+                "correct": true
+              },
+              {
+                "text": "A case-specific legal opinion",
+                "correct": false
+              }
+            ],
+            "rationale": "Its principles are distinct from specific domestic procedures."
+          },
+          {
+            "id": "SWP-129-Q02",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 1,
+            "teaching_point_id": "SWP-129-M1-T2",
+            "question": "What should a worker verify before using Charter language to explain a local remedy?",
+            "options": [
+              {
+                "text": "The number of countries in the region alone",
+                "correct": false
+              },
+              {
+                "text": "The age of the poster",
+                "correct": false
+              },
+              {
+                "text": "Only the name of the treaty",
+                "correct": false
+              },
+              {
+                "text": "The relevant domestic law and applicable route",
+                "correct": true
+              }
+            ],
+            "rationale": "Local enforcement involves distinct law and procedure."
+          },
+          {
+            "id": "SWP-129-Q03",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 1,
+            "teaching_point_id": "SWP-129-M1-T3",
+            "question": "What should the first conversation about an interpreter establish?",
+            "options": [
+              {
+                "text": "The person’s communication preference and the applicable request route",
+                "correct": true
+              },
+              {
+                "text": "That every person needs the same arrangement",
+                "correct": false
+              },
+              {
+                "text": "That family members must always interpret",
+                "correct": false
+              },
+              {
+                "text": "That the person should wait for the hearing to ask",
+                "correct": false
+              }
+            ],
+            "rationale": "Accessible participation requires an individualised and verified response."
+          },
+          {
+            "id": "SWP-129-Q04",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 1,
+            "teaching_point_id": "SWP-129-M1-T4",
+            "question": "How should a worker resolve a conflict between an official current procedure and an undated leaflet?",
+            "options": [
+              {
+                "text": "Use the shorter document",
+                "correct": false
+              },
+              {
+                "text": "Verify the official text and refer unresolved interpretation to qualified advice",
+                "correct": true
+              },
+              {
+                "text": "Combine the procedures without review",
+                "correct": false
+              },
+              {
+                "text": "Assume the leaflet amended the rule",
+                "correct": false
+              }
+            ],
+            "rationale": "Authority and current scope matter."
+          },
+          {
+            "id": "SWP-129-Q05",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 1,
+            "teaching_point_id": "SWP-129-M1-T5",
+            "question": "What is appropriate when a resident asks if an official complaint will succeed?",
+            "options": [
+              {
+                "text": "Guarantee a favourable decision",
+                "correct": false
+              },
+              {
+                "text": "Promise a particular award before review",
+                "correct": false
+              },
+              {
+                "text": "Explain the route and connect them to qualified advice about their case",
+                "correct": true
+              },
+              {
+                "text": "Treat their question as proof of a violation",
+                "correct": false
+              }
+            ],
+            "rationale": "Information and referral can support choice without predicting the outcome."
+          },
+          {
+            "id": "SWP-129-Q06",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 2,
+            "teaching_point_id": "SWP-129-M2-T1",
+            "question": "Which question helps choose a response to a service refusal?",
+            "options": [
+              {
+                "text": "Which leaflet is most colourful?",
+                "correct": false
+              },
+              {
+                "text": "Which route produces the most publicity?",
+                "correct": false
+              },
+              {
+                "text": "Who can promise a win immediately?",
+                "correct": false
+              },
+              {
+                "text": "What change does the person want and when is it needed?",
+                "correct": true
+              }
+            ],
+            "rationale": "The desired change and urgency guide the route."
+          },
+          {
+            "id": "SWP-129-Q07",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 2,
+            "teaching_point_id": "SWP-129-M2-T2",
+            "question": "Which function should be checked with a legal aid provider?",
+            "options": [
+              {
+                "text": "Eligibility and scope for legal assistance",
+                "correct": true
+              },
+              {
+                "text": "Automatic enforcement of every service decision",
+                "correct": false
+              },
+              {
+                "text": "Permanent supervision of all agencies",
+                "correct": false
+              },
+              {
+                "text": "Approval of the campaign slogan",
+                "correct": false
+              }
+            ],
+            "rationale": "Legal aid has a defined remit and criteria."
+          },
+          {
+            "id": "SWP-129-Q08",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 2,
+            "teaching_point_id": "SWP-129-M2-T3",
+            "question": "How should a disputed description of an event enter a referral note?",
+            "options": [
+              {
+                "text": "As a final adjudicated finding",
+                "correct": false
+              },
+              {
+                "text": "As a dated account attributed to its source",
+                "correct": true
+              },
+              {
+                "text": "As an anonymous quote merged with every other account",
+                "correct": false
+              },
+              {
+                "text": "As excluded simply because it is disputed",
+                "correct": false
+              }
+            ],
+            "rationale": "Source attribution keeps the note accurate."
+          },
+          {
+            "id": "SWP-129-Q09",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 2,
+            "teaching_point_id": "SWP-129-M2-T4",
+            "question": "What should a worker do when an administrative complaint and legal deadline may coincide?",
+            "options": [
+              {
+                "text": "Assume the complaint suspends all legal deadlines",
+                "correct": false
+              },
+              {
+                "text": "Wait for the complaint outcome before asking",
+                "correct": false
+              },
+              {
+                "text": "Seek timely qualified advice and verify both routes",
+                "correct": true
+              },
+              {
+                "text": "Destroy the notice after sending it",
+                "correct": false
+              }
+            ],
+            "rationale": "Different routes may have separate timelines."
+          },
+          {
+            "id": "SWP-129-Q10",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 2,
+            "teaching_point_id": "SWP-129-M2-T5",
+            "question": "Which follow-up shows whether information reached a useful route?",
+            "options": [
+              {
+                "text": "Count printed leaflets",
+                "correct": false
+              },
+              {
+                "text": "Ask only whether a referral message was sent",
+                "correct": false
+              },
+              {
+                "text": "Assume all contacts obtained advice",
+                "correct": false
+              },
+              {
+                "text": "Confirm the person could contact the appropriate service and received a next step",
+                "correct": true
+              }
+            ],
+            "rationale": "Receipt and action are distinct from sending information."
+          },
+          {
+            "id": "SWP-129-Q11",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 3,
+            "teaching_point_id": "SWP-129-M3-T1",
+            "question": "Which objective fits a local rights literacy session?",
+            "options": [
+              {
+                "text": "Participants identify a verified next step for a fictional service refusal",
+                "correct": true
+              },
+              {
+                "text": "Participants settle every real dispute during the workshop",
+                "correct": false
+              },
+              {
+                "text": "Participants publicly disclose case records",
+                "correct": false
+              },
+              {
+                "text": "Participants memorise an undated contact list",
+                "correct": false
+              }
+            ],
+            "rationale": "Practical learning links information to a safe action."
+          },
+          {
+            "id": "SWP-129-Q12",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 3,
+            "teaching_point_id": "SWP-129-M3-T2",
+            "question": "What can help people who cannot attend an online-only workshop?",
+            "options": [
+              {
+                "text": "Requiring a video upload",
+                "correct": false
+              },
+              {
+                "text": "An appropriate alternative format or supported channel",
+                "correct": true
+              },
+              {
+                "text": "Sending the same inaccessible link twice",
+                "correct": false
+              },
+              {
+                "text": "Excluding all questions from that group",
+                "correct": false
+              }
+            ],
+            "rationale": "Alternatives help people participate."
+          },
+          {
+            "id": "SWP-129-Q13",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 3,
+            "teaching_point_id": "SWP-129-M3-T3",
+            "question": "Why use a fictional notice in group training?",
+            "options": [
+              {
+                "text": "It proves the law applies to all cases",
+                "correct": false
+              },
+              {
+                "text": "It replaces the need to verify any source",
+                "correct": false
+              },
+              {
+                "text": "It teaches the process while reducing exposure of real case information",
+                "correct": true
+              },
+              {
+                "text": "It authorises disclosure of real records",
+                "correct": false
+              }
+            ],
+            "rationale": "Fictional cases permit learning without unnecessary disclosure."
+          },
+          {
+            "id": "SWP-129-Q14",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 3,
+            "teaching_point_id": "SWP-129-M3-T4",
+            "question": "Which prompt best uses teach-back?",
+            "options": [
+              {
+                "text": "Do you agree the session was excellent?",
+                "correct": false
+              },
+              {
+                "text": "Can you repeat only the title?",
+                "correct": false
+              },
+              {
+                "text": "Will you volunteer your case publicly?",
+                "correct": false
+              },
+              {
+                "text": "How would you safely check the next step in this example?",
+                "correct": true
+              }
+            ],
+            "rationale": "The learner explains an action rather than affirming the trainer."
+          },
+          {
+            "id": "SWP-129-Q15",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 3,
+            "teaching_point_id": "SWP-129-M3-T5",
+            "question": "What makes a referral handout easier to keep current?",
+            "options": [
+              {
+                "text": "A source check date and named review owner",
+                "correct": true
+              },
+              {
+                "text": "An unmarked download copied indefinitely",
+                "correct": false
+              },
+              {
+                "text": "A fixed statement that procedures never change",
+                "correct": false
+              },
+              {
+                "text": "A contact list with no jurisdiction",
+                "correct": false
+              }
+            ],
+            "rationale": "Ownership and dates support regular verification."
+          }
+        ]
+      }
+    },
+    {
+      "code": "SWP-130",
+      "title": "Legal Aid Referral Documentation and Access to Justice",
+      "slug": "legal-aid-referral-documentation-and-access-to-justice",
+      "cover_title": "Legal Aid Referral\nDocumentation and\nAccess to Justice",
+      "school_code": "AHR",
+      "school_name": "School of Advocacy, Human Rights and Legal Literacy",
+      "school_display": "Advocacy, Human Rights\nand Legal Literacy",
+      "estimated_minutes": 180,
+      "audience": "Social work learners and practitioners developing rights literacy, referral and community advocacy skills.",
+      "study_guidance": "Work from the fictional Keta Reach service cases. In practice verify current law and referral routes with qualified local partners. Seek legal advice for individual cases. Complete the activity before comparing your reasoning with the feedback.",
+      "practice_safety_note": "Work from the fictional Keta Reach service cases. In practice verify current law and referral routes with qualified local partners. Seek legal advice for individual cases.",
+      "outcome": "Triage an access issue, build a minimum referral record and verify a safe handoff.",
+      "modules": [
+        {
+          "order": 1,
+          "title": "Triage urgency, objectives and access barriers",
+          "outcome": "Conduct a first conversation that identifies urgent issues without offering legal advice.",
+          "paragraphs": [
+            "A first conversation should make it possible for the person to describe their goal in privacy. Explain the worker’s role, what will be recorded and relevant confidentiality limits. Ask which channels are safe and accessible. A shared device can make a detailed callback or text unsafe even when the person has a phone. Distinguish agreement to speak from agreement to transfer information. [S129] [S130]",
+            "Check immediate safety, important dates and practical needs. An imminent hearing, release, eviction notice or service interruption can require prompt escalation to the appropriate professional or protection channel. Record the actual date reported and how it was obtained. Ask a qualified adviser about deadlines. A social worker should avoid calculating time limits or promising a remedy from a general reference. [S127]",
+            "Consider barriers likely to affect the next step. Discuss interpretation, disability access, travel, documentation, confidentiality and costs with the person. The national HiiL study describes varied justice journeys and is useful for framing such questions. Its observations do not establish which barrier applies in a particular case. [S131] [S128]",
+            "Create a referral directory with date checked, geography, mandate, contact channel, eligibility verification and alternative. Legal aid and a human rights complaint serve different purposes. A trained community paralegal or clinic may help people navigate information and services within applicable roles. Verify actual provider scope and capacity. [S126] [S127] [S130]",
+            "Use a triage note with the issue as reported, desired help, urgency, access needs, proposed route and responsible role. Include a safe fallback and an agreed check-in time. Keep only relevant information and avoid collecting case data in a public setting. Document decisions or exceptions under approved procedures. [S129]"
+          ],
+          "example": "Fictional case: A resident has a notice for next week and can only receive calls privately at certain times.",
+          "activity": "Write a triage note covering time, confidentiality, assistance and follow-up.",
+          "feedback": "Record the date, safe contact window and prompt qualified referral. Agree on a fallback.",
+          "sources": [
+            "S126",
+            "S127",
+            "S128",
+            "S129",
+            "S130",
+            "S131"
+          ]
+        },
+        {
+          "order": 2,
+          "title": "Document facts and share only what is needed",
+          "outcome": "Prepare a dated, attributed referral record with appropriate information controls.",
+          "paragraphs": [
+            "A referral record helps the receiving service assess its role and arrange the next action. It should contain an identifier used under approved procedures, the goal, necessary dates, immediate needs and relevant information about access. Include how to contact the person safely. Obtain and record applicable authority and decisions before sharing details. [S129] [S130]",
+            "Separate three kinds of content. An observed fact might be that a worker saw a notice dated Tuesday. A reported account attributes what someone said. A professional assessment explains why a referral is proposed within the worker’s role. A receiving adviser can then judge which parts need confirmation. Avoid converting a report of discrimination into a legal finding.",
+            "Include an attachment only when it is needed and sharing is authorised. An entire case file can contain information about other people, unrelated health details and outdated allegations. Minimise fields, document the recipient and verify that the transfer channel is approved. Avoid sending case documents to a personal group chat or activity log. [S129]",
+            "Consider circumstances that affect confidentiality, such as safeguarding or other applicable duties. Explain foreseeable limits to the person early and seek prompt supervision when obligations conflict. Record the decision and use the designated process. Generalised classroom exercises do not require real cases or actual disclosures. [S129] [S130]",
+            "Work through a draft with another learner and check factual language, assumptions and dates. Ask whether the recipient can act and whether any field can be omitted. If a key item is unavailable, identify it as unknown and agree who can verify it. Protect later corrections and preserve an appropriate record of what changed. [S127] [S129]"
+          ],
+          "example": "Fictional case: A staff member wants to include complete unrelated case notes in a first referral sent to a broad team mailbox.",
+          "activity": "Choose minimum fields, identify an unverified claim and propose a protected route.",
+          "feedback": "Include goal, dates, necessary facts and safe contact only. Attribute reports and verify the authorised recipient.",
+          "sources": [
+            "S127",
+            "S129",
+            "S130"
+          ]
+        },
+        {
+          "order": 3,
+          "title": "Confirm the handoff and learn from barriers",
+          "outcome": "Track referral stages and address unresolved access without disclosing case details.",
+          "paragraphs": [
+            "Differentiate referrals sent, acknowledged, accepted and resulting in actual service. Acknowledgement signals receipt. Acceptance means the provider agreed to consider or handle the issue within its role. Only evidence of the relevant contact or support establishes service receipt. Define each stage so reports and practice use the same meaning. [S130]",
+            "With appropriate permission and procedures, confirm receipt and who owns the next step. Give the person an accessible explanation of what to expect and when to check again. Avoid promises that another organisation cannot meet. If the provider lacks capacity or access, use the agreed fallback. Keep choices and current consent in view. [S127] [S128]",
+            "Use a simple register with stage, due date, protected identifier and owner. Review overdue cases without exposing sensitive details to an unnecessary audience. A count of unresolved referrals can help improve a route, while sharing a rare case or small cell could identify a person. Confirm governance and publication safeguards. [S129]",
+            "Review which barriers persist. An example of 20 referrals sent, 16 acknowledged and 10 receiving advice would produce a 50 percent documented service rate among sent referrals, subject to the defined window and unknowns. Check whether missing follow-up or delayed measurement changes the interpretation. Include alternative explanations such as capacity and accessibility. [S131]",
+            "Discuss findings with providers and affected people through proportionate, safe methods. Ask who never reached the service and why. Assign actions and a review date, and confirm whether any change improved actual access. Community monitoring evidence cautions that feedback becomes useful when staff and decision makers can act on it. [R115] [S130]"
+          ],
+          "example": "Fictional case: Twenty referrals were sent, 16 acknowledged and ten received advice during the review window.",
+          "activity": "Report all three stages and propose one follow-up and one system improvement to test.",
+          "feedback": "Use 10 of 20 for documented service and investigate the unresolved stages privately before changing the route.",
+          "sources": [
+            "R115",
+            "S127",
+            "S128",
+            "S129",
+            "S130",
+            "S131"
+          ]
+        }
+      ],
+      "assessment": {
+        "status": "draft_for_review",
+        "assessment_id": null,
+        "version": "0.1.0",
+        "course_code": "SWP-130",
+        "course_slug": "legal-aid-referral-documentation-and-access-to-justice",
+        "title": "Legal Aid Referral Documentation and Access to Justice",
+        "proposed_pass_percent": 70,
+        "minimum_correct": 11,
+        "source_hash_encoding": "canonical-json-sorted-keys-utf8",
+        "authoring_source_sha256": "8f402e606f21320f7d7b46260b0fb7bd02d0bcc2fea9f373ee064efde095b04e",
+        "catalogue_sha256": "baca9730a27cbe6ba3ebd7927280ab81d41820ac3788bd2dd641a3fdf4cf3461",
+        "modules": [
+          {
+            "order": 1,
+            "title": "Triage urgency, objectives and access barriers",
+            "outcome": "Conduct a first conversation that identifies urgent issues without offering legal advice.",
+            "teaching_points": [
+              {
+                "id": "SWP-130-M1-T1",
+                "text": "Ask for safe contact."
+              },
+              {
+                "id": "SWP-130-M1-T2",
+                "text": "Check time facts."
+              },
+              {
+                "id": "SWP-130-M1-T3",
+                "text": "Match the route."
+              },
+              {
+                "id": "SWP-130-M1-T4",
+                "text": "Check local access."
+              },
+              {
+                "id": "SWP-130-M1-T5",
+                "text": "Plan a safe next step."
+              }
+            ]
+          },
+          {
+            "order": 2,
+            "title": "Document facts and share only what is needed",
+            "outcome": "Prepare a dated, attributed referral record with appropriate information controls.",
+            "teaching_points": [
+              {
+                "id": "SWP-130-M2-T1",
+                "text": "Separate observations and accounts."
+              },
+              {
+                "id": "SWP-130-M2-T2",
+                "text": "Use minimum necessary details."
+              },
+              {
+                "id": "SWP-130-M2-T3",
+                "text": "Verify the recipient."
+              },
+              {
+                "id": "SWP-130-M2-T4",
+                "text": "Handle missing facts."
+              },
+              {
+                "id": "SWP-130-M2-T5",
+                "text": "Record revisions."
+              }
+            ]
+          },
+          {
+            "order": 3,
+            "title": "Confirm the handoff and learn from barriers",
+            "outcome": "Track referral stages and address unresolved access without disclosing case details.",
+            "teaching_points": [
+              {
+                "id": "SWP-130-M3-T1",
+                "text": "Distinguish receipt and service."
+              },
+              {
+                "id": "SWP-130-M3-T2",
+                "text": "Calculate documented reach."
+              },
+              {
+                "id": "SWP-130-M3-T3",
+                "text": "Use an accessible fallback."
+              },
+              {
+                "id": "SWP-130-M3-T4",
+                "text": "Protect monitoring data."
+              },
+              {
+                "id": "SWP-130-M3-T5",
+                "text": "Close the learning loop."
+              }
+            ]
+          }
+        ],
+        "questions": [
+          {
+            "id": "SWP-130-Q01",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 1,
+            "teaching_point_id": "SWP-130-M1-T1",
+            "question": "What should a worker check before sending a detailed follow-up text?",
+            "options": [
+              {
+                "text": "Only whether the number has a country code",
+                "correct": false
+              },
+              {
+                "text": "Whether the office has already printed the file",
+                "correct": false
+              },
+              {
+                "text": "Whether the recipient can safely and privately receive it",
+                "correct": true
+              },
+              {
+                "text": "Whether every neighbour has a phone",
+                "correct": false
+              }
+            ],
+            "rationale": "Contact access and confidentiality differ."
+          },
+          {
+            "id": "SWP-130-Q02",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 1,
+            "teaching_point_id": "SWP-130-M1-T2",
+            "question": "What belongs in the note about a hearing mentioned during intake?",
+            "options": [
+              {
+                "text": "A predicted decision at the hearing",
+                "correct": false
+              },
+              {
+                "text": "An unsupported replacement date",
+                "correct": false
+              },
+              {
+                "text": "Only a statement that the case is urgent",
+                "correct": false
+              },
+              {
+                "text": "The stated date and the source, with prompt verification if necessary",
+                "correct": true
+              }
+            ],
+            "rationale": "A dated source helps the adviser assess urgency."
+          },
+          {
+            "id": "SWP-130-Q03",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 1,
+            "teaching_point_id": "SWP-130-M1-T3",
+            "question": "Which question helps decide between a legal aid referral and an agency complaint?",
+            "options": [
+              {
+                "text": "What assistance does the person need and which body can provide it?",
+                "correct": true
+              },
+              {
+                "text": "Which office gives out more brochures?",
+                "correct": false
+              },
+              {
+                "text": "Which route attracts more publicity?",
+                "correct": false
+              },
+              {
+                "text": "Which route has the shortest printed name?",
+                "correct": false
+              }
+            ],
+            "rationale": "Options differ in purpose and mandate."
+          },
+          {
+            "id": "SWP-130-Q04",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 1,
+            "teaching_point_id": "SWP-130-M1-T4",
+            "question": "What should be done before relying on an older provider directory?",
+            "options": [
+              {
+                "text": "Assume each entry is permanent",
+                "correct": false
+              },
+              {
+                "text": "Verify current scope, capacity and access with authorised sources",
+                "correct": true
+              },
+              {
+                "text": "Send every case to the same address",
+                "correct": false
+              },
+              {
+                "text": "Remove dates to keep it reusable",
+                "correct": false
+              }
+            ],
+            "rationale": "Provider arrangements can change."
+          },
+          {
+            "id": "SWP-130-Q05",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 1,
+            "teaching_point_id": "SWP-130-M1-T5",
+            "question": "What makes an urgent referral more reliable?",
+            "options": [
+              {
+                "text": "A message with no recipient role",
+                "correct": false
+              },
+              {
+                "text": "An agreement to wait indefinitely",
+                "correct": false
+              },
+              {
+                "text": "A named receiving route and a fallback if contact fails",
+                "correct": true
+              },
+              {
+                "text": "A promise of case success",
+                "correct": false
+              }
+            ],
+            "rationale": "Continuity requires a reachable next step."
+          },
+          {
+            "id": "SWP-130-Q06",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 2,
+            "teaching_point_id": "SWP-130-M2-T1",
+            "question": "Which sentence appropriately attributes a claim?",
+            "options": [
+              {
+                "text": "The agency was conclusively liable",
+                "correct": false
+              },
+              {
+                "text": "The court will uphold the allegation",
+                "correct": false
+              },
+              {
+                "text": "Everybody agrees with the report",
+                "correct": false
+              },
+              {
+                "text": "The resident reported being turned away on Monday",
+                "correct": true
+              }
+            ],
+            "rationale": "Attribution distinguishes the account from an established finding."
+          },
+          {
+            "id": "SWP-130-Q07",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 2,
+            "teaching_point_id": "SWP-130-M2-T2",
+            "question": "What should be left out of an initial legal referral unless relevant and authorised?",
+            "options": [
+              {
+                "text": "Unrelated family or health information",
+                "correct": true
+              },
+              {
+                "text": "The service sought",
+                "correct": false
+              },
+              {
+                "text": "The verified urgent date",
+                "correct": false
+              },
+              {
+                "text": "A safe contact arrangement",
+                "correct": false
+              }
+            ],
+            "rationale": "Irrelevant details increase risk without helping the referral."
+          },
+          {
+            "id": "SWP-130-Q08",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 2,
+            "teaching_point_id": "SWP-130-M2-T3",
+            "question": "What should staff confirm before sharing a protected attachment?",
+            "options": [
+              {
+                "text": "Only the size of the file",
+                "correct": false
+              },
+              {
+                "text": "The authorised receiving role, need and safe transfer route",
+                "correct": true
+              },
+              {
+                "text": "Only how many people are in the chat",
+                "correct": false
+              },
+              {
+                "text": "Whether a public link is convenient",
+                "correct": false
+              }
+            ],
+            "rationale": "Protection depends on the recipient and route as well as the content."
+          },
+          {
+            "id": "SWP-130-Q09",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 2,
+            "teaching_point_id": "SWP-130-M2-T4",
+            "question": "How should an unknown date be entered?",
+            "options": [
+              {
+                "text": "Choose an approximate date and label it confirmed",
+                "correct": false
+              },
+              {
+                "text": "Use the report date as a replacement silently",
+                "correct": false
+              },
+              {
+                "text": "Identify it as unknown and assign verification",
+                "correct": true
+              },
+              {
+                "text": "Remove its significance from the case",
+                "correct": false
+              }
+            ],
+            "rationale": "Clear gaps help the recipient assess urgency accurately."
+          },
+          {
+            "id": "SWP-130-Q10",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 2,
+            "teaching_point_id": "SWP-130-M2-T5",
+            "question": "What is appropriate when a key date in the referral is corrected?",
+            "options": [
+              {
+                "text": "Delete all evidence of the earlier note",
+                "correct": false
+              },
+              {
+                "text": "Publish both versions publicly",
+                "correct": false
+              },
+              {
+                "text": "Change the date without any record",
+                "correct": false
+              },
+              {
+                "text": "Record the correction and notify the authorised recipient as needed",
+                "correct": true
+              }
+            ],
+            "rationale": "Traceability helps prevent conflicting or outdated decisions."
+          },
+          {
+            "id": "SWP-130-Q11",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 3,
+            "teaching_point_id": "SWP-130-M3-T1",
+            "question": "Which event establishes the person received legal advice?",
+            "options": [
+              {
+                "text": "Documented confirmation of the advice contact under the agreed rule",
+                "correct": true
+              },
+              {
+                "text": "The initial message was sent",
+                "correct": false
+              },
+              {
+                "text": "A delivery icon turned green",
+                "correct": false
+              },
+              {
+                "text": "The record was opened by an intake clerk",
+                "correct": false
+              }
+            ],
+            "rationale": "Sending and receiving meaningful help are distinct."
+          },
+          {
+            "id": "SWP-130-Q12",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 3,
+            "teaching_point_id": "SWP-130-M3-T2",
+            "question": "Ten of 20 sent referrals received advice in the defined period. What is the documented rate among sent referrals?",
+            "options": [
+              {
+                "text": "80 percent",
+                "correct": false
+              },
+              {
+                "text": "50 percent",
+                "correct": true
+              },
+              {
+                "text": "62.5 percent",
+                "correct": false
+              },
+              {
+                "text": "10 percent",
+                "correct": false
+              }
+            ],
+            "rationale": "Use the requested denominator of sent referrals."
+          },
+          {
+            "id": "SWP-130-Q13",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 3,
+            "teaching_point_id": "SWP-130-M3-T3",
+            "question": "What should happen if the primary provider is unable to offer needed interpretation?",
+            "options": [
+              {
+                "text": "Mark the referral as delivered regardless",
+                "correct": false
+              },
+              {
+                "text": "Require a family member without checking preferences",
+                "correct": false
+              },
+              {
+                "text": "Verify another appropriate accessible route with the person",
+                "correct": true
+              },
+              {
+                "text": "Send protected information to everyone",
+                "correct": false
+              }
+            ],
+            "rationale": "Alternatives should preserve access, choice and privacy."
+          },
+          {
+            "id": "SWP-130-Q14",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 3,
+            "teaching_point_id": "SWP-130-M3-T4",
+            "question": "Which report format supports oversight without unnecessary identification?",
+            "options": [
+              {
+                "text": "Names paired with sensitive referral reasons",
+                "correct": false
+              },
+              {
+                "text": "A public file of all case notes",
+                "correct": false
+              },
+              {
+                "text": "A list of callbacks tied to home addresses",
+                "correct": false
+              },
+              {
+                "text": "Aggregated stages with a review for small-cell disclosure",
+                "correct": true
+              }
+            ],
+            "rationale": "Aggregated and reviewed data support oversight and protect individuals."
+          },
+          {
+            "id": "SWP-130-Q15",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 3,
+            "teaching_point_id": "SWP-130-M3-T5",
+            "question": "How can a supervisor tell whether a changed route helped?",
+            "options": [
+              {
+                "text": "Compare defined service receipt and access barriers after the change",
+                "correct": true
+              },
+              {
+                "text": "Only count copies of the directory",
+                "correct": false
+              },
+              {
+                "text": "Assume every acknowledgement indicates service",
+                "correct": false
+              },
+              {
+                "text": "Check only the launch announcement",
+                "correct": false
+              }
+            ],
+            "rationale": "An outcome check follows the targeted barrier."
+          }
+        ]
+      }
+    },
+    {
+      "code": "SWP-131",
+      "title": "Rights-Based Campaign Design and Community Organizing",
+      "slug": "rights-based-campaign-design-and-community-organizing",
+      "cover_title": "Rights-Based\nCampaign Design and\nCommunity Organizing",
+      "school_code": "AHR",
+      "school_name": "School of Advocacy, Human Rights and Legal Literacy",
+      "school_display": "Advocacy, Human Rights\nand Legal Literacy",
+      "estimated_minutes": 180,
+      "audience": "Social work learners and practitioners developing rights literacy, referral and community advocacy skills.",
+      "study_guidance": "Work from the fictional Keta Reach service cases. In practice verify current law and referral routes with qualified local partners. Seek legal advice for individual cases. Complete the activity before comparing your reasoning with the feedback.",
+      "practice_safety_note": "Work from the fictional Keta Reach service cases. In practice verify current law and referral routes with qualified local partners. Seek legal advice for individual cases.",
+      "outcome": "Design a participatory campaign with a lawful decision route, protective measures and verifiable outcomes.",
+      "modules": [
+        {
+          "order": 1,
+          "title": "Define the change with affected groups",
+          "outcome": "Turn evidence and lived experience into a specific, accountable advocacy objective.",
+          "paragraphs": [
+            "Begin with the issue as experienced, not a campaign label. In fictional Keta Reach, people report that a benefits information desk accepts inquiries only through a digital form. Ask whose experience has been documented, whose perspective is absent and which service obligation or commitment is relevant. Consult people who use different communication formats and those who never reached the office. [S128] [S130]",
+            "Facilitate a safe process for setting priorities. Explain which decisions are open for participants, who will use the input and what cannot be shared publicly. Offer confidential or supported ways to contribute. Ensure that participating does not affect service access. A public event can be one option in a wider participation plan. [S129] [S130]",
+            "Convert a broad concern into an achievable decision. For example, ask the authorised service manager to pilot a staffed accessible alternative from a specified date and publish how people can use it. Identify which constraints the manager can change and which require other authorities. Write the intended outcome and the group affected.",
+            "Use local evidence responsibly. A contextual study of Port Harcourt waterfront communities can prompt questions about compound access barriers. It does not establish how many people face the Keta Reach barrier. Use existing service records, voluntary accounts and carefully scoped observations. Mark unresolved facts and invite review by affected people. [R117] [S131]",
+            "Write a problem statement, a concrete request and a check of who can authorise it. Compare alternative requests on access, cost, feasibility and potential harm. Identify how changes will be verified for groups who were previously excluded. Retain disagreement and give people a route to correct the way their contribution is summarised. [R115] [S130]"
+          ],
+          "example": "Fictional case: Residents want an accessible alternative to online-only benefits inquiries, but community meetings exclude some shift workers.",
+          "activity": "Draft a decision request and two ways for missed groups to influence it.",
+          "feedback": "Name the responsible office, format and review date. Offer accessible private and flexible participation routes.",
+          "sources": [
+            "R115",
+            "R117",
+            "S128",
+            "S129",
+            "S130",
+            "S131"
+          ]
+        },
+        {
+          "order": 2,
+          "title": "Build a coalition and select proportionate actions",
+          "outcome": "Map authority and influence and choose safe, lawful tactics with clear roles.",
+          "paragraphs": [
+            "A coalition combines people, knowledge and resources for a shared goal. Start by mapping the organisations and groups affected, those able to approve a change and those who influence implementation. Distinguish authority from visibility. A frontline worker can explain barriers and help test a solution, while a different office may control policy and resources. [S130] [R115]",
+            "Agree the coalition’s purpose, decisions, roles and safeguards. Choose who can speak for the coalition, how affected participants approve messages and where conflicts are handled. Respect a person’s choice not to be publicly identified. Agree how records are restricted and how corrections can be made. [S129]",
+            "Compare lawful, nonviolent actions such as a private meeting, authorised policy submission, an accessible community dialogue and publication of aggregate findings. Evaluate likely access, benefits, risks and alternatives. Consider whether public visibility could expose a complainant to retaliation or stigma. Verify relevant local rules before any public action, and route individual legal questions to qualified advisers. [S125] [S126]",
+            "Choose a sequence with review points. A private or official request may clarify whether an operational change is possible. A joint forum can help where both residents and providers can solve a barrier. Public communication may be suitable if facts are verified, approval is clear and risks have been addressed. Avoid promising a result before the responsible authority decides. [R115]",
+            "Prepare a briefing with the issue, evidence scope, decision request, authority, alternatives and a follow-up date. Agree a safe way for participants to report concerns. Check after each activity whether the coalition has heard excluded voices and whether conditions justify adapting or pausing the plan. [S130]"
+          ],
+          "example": "Fictional case: A partner wants to publish named accounts before the coalition has agreed a request or checked retaliation risk.",
+          "activity": "Specify spokesperson authority, a safer initial action and a review condition.",
+          "feedback": "Use approved aggregate evidence and a verified decision route. Confirm participation and privacy controls before considering wider communication.",
+          "sources": [
+            "R115",
+            "S125",
+            "S126",
+            "S129",
+            "S130"
+          ]
+        },
+        {
+          "order": 3,
+          "title": "Measure response and protect campaign feedback",
+          "outcome": "Design indicators for organisational action, actual access and possible harm.",
+          "paragraphs": [
+            "Campaign measurement should include what changed for the people affected. Attendance is an activity measure. A written agreement to pilot a channel is an institutional action. The share of eligible people able to complete an inquiry through it is an access measure. Use clear definitions, reasonable periods and a record of unknown results. [R115] [S131]",
+            "Consider a pilot with 30 eligible inquiries, 20 successfully completed and five unresolved because follow-up is incomplete. Report 20 of 30 documented completions, with five unknown outcomes. Define how the remaining cases are recorded. If some people are still unable to start, use a safe way to learn about their barriers without implying the register covers them. [S130]",
+            "Community monitoring can reveal problems and support dialogue. A randomised evaluation of a specific Ugandan accountability programme provides a useful example of testing observed changes against comparison and implementation evidence. Avoid assuming that a scorecard alone produces a fixed effect in a different country or service. Agree who will respond to information and verify follow-through. [R116] [R115]",
+            "Document possible harms such as unwanted publicity, exclusion or additional delays. Review small counts before publishing a breakdown. Collect only needed information and offer a private route for feedback or concerns. Keep feedback separate from individual service decisions and explain what can be shared. [S129]",
+            "End with an accountable review meeting. Compare the actual action with the decision and check whether access improved. Record the evidence, competing explanations, remaining barriers, next action and owner. Provide accessible updates to the community and distinguish a reported commitment from verified implementation. [S130] [R115]"
+          ],
+          "example": "Fictional case: A manager announces an alternative route. Only 20 of 30 recorded inquiries are completed and five outcomes are unknown.",
+          "activity": "Write a public-facing progress line and propose a safe next check.",
+          "feedback": "Report the documented count, eligible denominator and unknowns. Verify access and seek feedback from people missing at entry.",
+          "sources": [
+            "R115",
+            "R116",
+            "S129",
+            "S130",
+            "S131"
+          ]
+        }
+      ],
+      "assessment": {
+        "status": "draft_for_review",
+        "assessment_id": null,
+        "version": "0.1.0",
+        "course_code": "SWP-131",
+        "course_slug": "rights-based-campaign-design-and-community-organizing",
+        "title": "Rights-Based Campaign Design and Community Organizing",
+        "proposed_pass_percent": 70,
+        "minimum_correct": 11,
+        "source_hash_encoding": "canonical-json-sorted-keys-utf8",
+        "authoring_source_sha256": "2b564913aef614b0030130e951e1d0175da0435416a66f437ec99cea3172c4e1",
+        "catalogue_sha256": "79a1d96a2e401fb9daaab6f2ce0163fa9b6b5c5255ca76e13236885b9f34b61f",
+        "modules": [
+          {
+            "order": 1,
+            "title": "Define the change with affected groups",
+            "outcome": "Turn evidence and lived experience into a specific, accountable advocacy objective.",
+            "teaching_points": [
+              {
+                "id": "SWP-131-M1-T1",
+                "text": "Start with the barrier."
+              },
+              {
+                "id": "SWP-131-M1-T2",
+                "text": "Support decision participation."
+              },
+              {
+                "id": "SWP-131-M1-T3",
+                "text": "Make the ask concrete."
+              },
+              {
+                "id": "SWP-131-M1-T4",
+                "text": "Bound contextual evidence."
+              },
+              {
+                "id": "SWP-131-M1-T5",
+                "text": "Record meaningful dissent."
+              }
+            ]
+          },
+          {
+            "order": 2,
+            "title": "Build a coalition and select proportionate actions",
+            "outcome": "Map authority and influence and choose safe, lawful tactics with clear roles.",
+            "teaching_points": [
+              {
+                "id": "SWP-131-M2-T1",
+                "text": "Map authority."
+              },
+              {
+                "id": "SWP-131-M2-T2",
+                "text": "Set coalition roles."
+              },
+              {
+                "id": "SWP-131-M2-T3",
+                "text": "Select proportionate action."
+              },
+              {
+                "id": "SWP-131-M2-T4",
+                "text": "Review retaliation risk."
+              },
+              {
+                "id": "SWP-131-M2-T5",
+                "text": "Schedule adaptation."
+              }
+            ]
+          },
+          {
+            "order": 3,
+            "title": "Measure response and protect campaign feedback",
+            "outcome": "Design indicators for organisational action, actual access and possible harm.",
+            "teaching_points": [
+              {
+                "id": "SWP-131-M3-T1",
+                "text": "Distinguish action stages."
+              },
+              {
+                "id": "SWP-131-M3-T2",
+                "text": "Report unknowns."
+              },
+              {
+                "id": "SWP-131-M3-T3",
+                "text": "Apply study evidence cautiously."
+              },
+              {
+                "id": "SWP-131-M3-T4",
+                "text": "Protect public feedback."
+              },
+              {
+                "id": "SWP-131-M3-T5",
+                "text": "Verify follow-through."
+              }
+            ]
+          }
+        ],
+        "questions": [
+          {
+            "id": "SWP-131-Q01",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 1,
+            "teaching_point_id": "SWP-131-M1-T1",
+            "question": "Whose evidence is most likely missing from an online-only enquiry register?",
+            "options": [
+              {
+                "text": "Only staff reviewing completed records",
+                "correct": false
+              },
+              {
+                "text": "Every successful online applicant",
+                "correct": false
+              },
+              {
+                "text": "People who could not enter the form at all",
+                "correct": true
+              },
+              {
+                "text": "Only people who already work in the service office",
+                "correct": false
+              }
+            ],
+            "rationale": "The data starts at entry and misses those excluded before it."
+          },
+          {
+            "id": "SWP-131-Q02",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 1,
+            "teaching_point_id": "SWP-131-M1-T2",
+            "question": "How can shift workers influence the request when meetings occur during work?",
+            "options": [
+              {
+                "text": "Assume absence means agreement",
+                "correct": false
+              },
+              {
+                "text": "Ask people to share sensitive details publicly later",
+                "correct": false
+              },
+              {
+                "text": "Limit input to in-person attendees",
+                "correct": false
+              },
+              {
+                "text": "Offer a safe alternative time or supported asynchronous route",
+                "correct": true
+              }
+            ],
+            "rationale": "Alternative routes broaden meaningful participation."
+          },
+          {
+            "id": "SWP-131-Q03",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 1,
+            "teaching_point_id": "SWP-131-M1-T3",
+            "question": "Which request can be verified after a decision?",
+            "options": [
+              {
+                "text": "Pilot a staffed alternative and publish how to use it by an agreed date",
+                "correct": true
+              },
+              {
+                "text": "Make access better someday",
+                "correct": false
+              },
+              {
+                "text": "Host more meetings without follow-up",
+                "correct": false
+              },
+              {
+                "text": "List every issue with no assigned authority",
+                "correct": false
+              }
+            ],
+            "rationale": "A specific action and date make the request reviewable."
+          },
+          {
+            "id": "SWP-131-Q04",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 1,
+            "teaching_point_id": "SWP-131-M1-T4",
+            "question": "How can a separate waterfront study help frame this campaign?",
+            "options": [
+              {
+                "text": "Prove the local prevalence of barriers",
+                "correct": false
+              },
+              {
+                "text": "Suggest questions to test against local experience",
+                "correct": true
+              },
+              {
+                "text": "Replace the affected people’s input",
+                "correct": false
+              },
+              {
+                "text": "Establish individual legal liability",
+                "correct": false
+              }
+            ],
+            "rationale": "Contextual evidence is useful for enquiry, with limits."
+          },
+          {
+            "id": "SWP-131-Q05",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 1,
+            "teaching_point_id": "SWP-131-M1-T5",
+            "question": "What is appropriate when participants disagree about the safest alternative?",
+            "options": [
+              {
+                "text": "Remove it so the campaign appears unanimous",
+                "correct": false
+              },
+              {
+                "text": "Publish names and personal details",
+                "correct": false
+              },
+              {
+                "text": "Capture the disagreement and specify how it will be considered",
+                "correct": true
+              },
+              {
+                "text": "Decide that no other evidence is needed",
+                "correct": false
+              }
+            ],
+            "rationale": "A decision record should preserve material alternatives and risks."
+          },
+          {
+            "id": "SWP-131-Q06",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 2,
+            "teaching_point_id": "SWP-131-M2-T1",
+            "question": "Who should be the primary recipient of a request to authorise an operational pilot?",
+            "options": [
+              {
+                "text": "The most visible speaker with no decision power",
+                "correct": false
+              },
+              {
+                "text": "A random audience member",
+                "correct": false
+              },
+              {
+                "text": "A worker selected only by job title",
+                "correct": false
+              },
+              {
+                "text": "The verified role with authority to approve the pilot",
+                "correct": true
+              }
+            ],
+            "rationale": "Authority is tied to the actual decision."
+          },
+          {
+            "id": "SWP-131-Q07",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 2,
+            "teaching_point_id": "SWP-131-M2-T2",
+            "question": "What belongs in the coalition’s operating agreement?",
+            "options": [
+              {
+                "text": "Decision rights, spokesperson roles, information rules and escalation",
+                "correct": true
+              },
+              {
+                "text": "A requirement to publish every participant’s name",
+                "correct": false
+              },
+              {
+                "text": "An assumption that no conflicts will arise",
+                "correct": false
+              },
+              {
+                "text": "A promise to use one tactic regardless of risk",
+                "correct": false
+              }
+            ],
+            "rationale": "Clear roles protect participation and accountability."
+          },
+          {
+            "id": "SWP-131-Q08",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 2,
+            "teaching_point_id": "SWP-131-M2-T3",
+            "question": "What is a defensible initial step when service authority is unclear?",
+            "options": [
+              {
+                "text": "Publish unsupported accusations immediately",
+                "correct": false
+              },
+              {
+                "text": "Verify the mandate and seek a factual discussion through an approved channel",
+                "correct": true
+              },
+              {
+                "text": "Treat every obstacle as a final refusal",
+                "correct": false
+              },
+              {
+                "text": "Share identifying accounts to test interest",
+                "correct": false
+              }
+            ],
+            "rationale": "A verified route supports effective, safer engagement."
+          },
+          {
+            "id": "SWP-131-Q09",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 2,
+            "teaching_point_id": "SWP-131-M2-T4",
+            "question": "What should a coalition do if a story could expose a complainant to reprisals?",
+            "options": [
+              {
+                "text": "Publish because the story is persuasive",
+                "correct": false
+              },
+              {
+                "text": "Assume an earlier signature removes the risk",
+                "correct": false
+              },
+              {
+                "text": "Withhold identifying details and review safer evidence with the person",
+                "correct": true
+              },
+              {
+                "text": "Require public participation to get support",
+                "correct": false
+              }
+            ],
+            "rationale": "Protection takes priority when disclosure creates harm."
+          },
+          {
+            "id": "SWP-131-Q10",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 2,
+            "teaching_point_id": "SWP-131-M2-T5",
+            "question": "What should the coalition predefine before taking its first action?",
+            "options": [
+              {
+                "text": "A guarantee every action succeeds",
+                "correct": false
+              },
+              {
+                "text": "A requirement to continue regardless of feedback",
+                "correct": false
+              },
+              {
+                "text": "A rule to ignore new facts",
+                "correct": false
+              },
+              {
+                "text": "A review date and what evidence would change the approach",
+                "correct": true
+              }
+            ],
+            "rationale": "Learning and safety require a way to adapt."
+          },
+          {
+            "id": "SWP-131-Q11",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 3,
+            "teaching_point_id": "SWP-131-M3-T1",
+            "question": "Which measure directly tracks access after the policy decision?",
+            "options": [
+              {
+                "text": "Eligible inquiries that reached completion through the new route",
+                "correct": true
+              },
+              {
+                "text": "Number of signatures on the petition",
+                "correct": false
+              },
+              {
+                "text": "Number of coalition invitations sent",
+                "correct": false
+              },
+              {
+                "text": "Attendance at the launch",
+                "correct": false
+              }
+            ],
+            "rationale": "Actual service access requires evidence beyond activity."
+          },
+          {
+            "id": "SWP-131-Q12",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 3,
+            "teaching_point_id": "SWP-131-M3-T2",
+            "question": "How should five unresolved outcomes in the pilot be reported?",
+            "options": [
+              {
+                "text": "Relabel them automatically as successful",
+                "correct": false
+              },
+              {
+                "text": "Explicitly describe them as unknown under the reporting rule",
+                "correct": true
+              },
+              {
+                "text": "Remove them without changing the denominator explanation",
+                "correct": false
+              },
+              {
+                "text": "Treat them as five new participants",
+                "correct": false
+              }
+            ],
+            "rationale": "Readers need to understand missing outcomes."
+          },
+          {
+            "id": "SWP-131-Q13",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 3,
+            "teaching_point_id": "SWP-131-M3-T3",
+            "question": "What can an experiment on community monitoring in Uganda inform for another setting?",
+            "options": [
+              {
+                "text": "A guaranteed identical effect size",
+                "correct": false
+              },
+              {
+                "text": "An exemption from community input",
+                "correct": false
+              },
+              {
+                "text": "How to test changes with local evidence and comparison",
+                "correct": true
+              },
+              {
+                "text": "A universal legal decision route",
+                "correct": false
+              }
+            ],
+            "rationale": "Evidence from another setting guides design and requires transfer checks."
+          },
+          {
+            "id": "SWP-131-Q14",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 3,
+            "teaching_point_id": "SWP-131-M3-T4",
+            "question": "What helps protect a participant in a very small reporting group?",
+            "options": [
+              {
+                "text": "Publish the individual account with exact location",
+                "correct": false
+              },
+              {
+                "text": "Ask everyone to identify the person first",
+                "correct": false
+              },
+              {
+                "text": "Transfer all protected feedback to the public page",
+                "correct": false
+              },
+              {
+                "text": "Review possible identification and aggregate or restrict detail when needed",
+                "correct": true
+              }
+            ],
+            "rationale": "Small counts and context can identify people."
+          },
+          {
+            "id": "SWP-131-Q15",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 3,
+            "teaching_point_id": "SWP-131-M3-T5",
+            "question": "Which check distinguishes an agency announcement from implementation?",
+            "options": [
+              {
+                "text": "Test whether the promised alternative works for intended users",
+                "correct": true
+              },
+              {
+                "text": "Count news stories mentioning the announcement",
+                "correct": false
+              },
+              {
+                "text": "Assume opening hours were changed immediately",
+                "correct": false
+              },
+              {
+                "text": "Ask only whether the manager sent an email",
+                "correct": false
+              }
+            ],
+            "rationale": "Implementation must be observed in the service."
+          }
+        ]
+      }
+    },
+    {
+      "code": "SWP-132",
+      "title": "Strategic Advocacy and Accountability Practicum",
+      "slug": "strategic-advocacy-and-accountability-practicum",
+      "cover_title": "Strategic Advocacy\nand Accountability\nPracticum",
+      "school_code": "AHR",
+      "school_name": "School of Advocacy, Human Rights and Legal Literacy",
+      "school_display": "Advocacy, Human Rights\nand Legal Literacy",
+      "estimated_minutes": 180,
+      "audience": "Social work learners and practitioners developing rights literacy, referral and community advocacy skills.",
+      "study_guidance": "Work from the fictional Keta Reach service cases. In practice verify current law and referral routes with qualified local partners. Seek legal advice for individual cases. Complete the activity before comparing your reasoning with the feedback.",
+      "practice_safety_note": "Work from the fictional Keta Reach service cases. In practice verify current law and referral routes with qualified local partners. Seek legal advice for individual cases.",
+      "outcome": "Prepare and defend a simulated advocacy decision with safe referrals, evidence and implementation checks.",
+      "modules": [
+        {
+          "order": 1,
+          "title": "Diagnose barriers and prepare the case",
+          "outcome": "Integrate retained AHR practice with source checks and a protected evidence plan.",
+          "paragraphs": [
+            "Keta Reach is a fictional community. A service closes its walk-in advice desk and publicises a digital form. Several people returning from custody report that inconsistent identification requirements prevent entry. Other residents need interpretation and cannot access the form independently. The coalition must decide which immediate referrals and systemic changes are needed. [S128] [S130]",
+            "Use the forensic practice course to define professional roles and avoid conclusions outside scope. Use the diversion and restorative justice course to think about qualified routes and voluntary participation when relevant. Use the reentry course to consider documentation, service continuity and follow-up. Use the legislative advocacy course to distinguish routine management from policy or legislative change.",
+            "Record a source-backed evidence plan. Summarise the known service rule and the scope of the records. Seek safe input from eligible residents who could not enter, as well as people who accessed the service. Use contextual Nigerian evidence to frame questions on administrative barriers and previous justice journeys. Do not present contextual results as local service counts. [S131] [R117]",
+            "Separate individual support from coalition evidence. When a person brings a time-sensitive notice, verify prompt qualified advice and a safe next contact. Obtain applicable authority before sharing. The campaign can make a bounded service improvement request with aggregated or synthetic illustrations. Protect private files and avoid gathering real cases in the practicum. [S127] [S129]",
+            "Write a case brief with the need, relevant rights sources, what is verified, whose evidence is missing and two possible routes. Assign a named role to confirm actual decision authority and service capacity. Set an early review to check that people can reach individual support while the coalition builds its proposal. [S125] [S126] [S130]"
+          ],
+          "example": "Fictional case: The intake dataset describes completed online submissions. People who could not obtain the expected documents are absent.",
+          "activity": "Build a diagnosis with protected referral actions and a plan to hear missing perspectives.",
+          "feedback": "Mark dataset coverage, verify case timelines separately and invite affected groups through accessible private options.",
+          "sources": [
+            "R117",
+            "S125",
+            "S126",
+            "S127",
+            "S128",
+            "S129",
+            "S130",
+            "S131"
+          ]
+        },
+        {
+          "order": 2,
+          "title": "Present options and negotiate a decision",
+          "outcome": "Defend a realistic request and test the decision route against a change in conditions.",
+          "paragraphs": [
+            "Begin a mock meeting by explaining the requested decision and the evidence that supports it. Describe the Keta Reach dataset in terms of its classroom definitions and identify what it misses, including people excluded before intake. Give the responsible role a practical request with conditions, alternatives and an initial review date. [S130]",
+            "Compare models for a staffed alternate intake route. Consider a private telephone line, accessible drop-in hours and supported digital access. Identify who can operate them, what each costs, which groups are excluded and how exceptions are handled. Check interpreter availability and how to protect privacy for users of shared devices. [S128] [S129]",
+            "Ask the mock panel to confirm authority, operating resources and proposed start date. Explain how the coalition collected input and whether limitations affect the request. If the panel offers a public list of cases as an alternative, reject the disclosure and propose a limited, protected way to establish demand. [S129] [R115]",
+            "Write the agreed decision in plain language. Include who does what, by when, with which access safeguards and what happens if the route fails. State which issues need legal advice or another approval. Keep an unresolved item open when the panel cannot confirm its authority, resources or capacity. [S126] [S127]",
+            "Rehearse responding to a change in conditions. Suppose interpreter cover is available for only one shift. Reassess who would be excluded and which fallback can be tested. Preserve the intended access outcome while changing the delivery plan. Write a follow-up action for the coalition and an accessible update for residents. [S128] [S130]"
+          ],
+          "example": "Fictional case: The service agrees to a phone trial but has no private interpreter channel during evening shifts.",
+          "activity": "Give two conditions for the decision, one usable alternative and a verification date.",
+          "feedback": "Confirm authority and confidential language support. Agree an alternate route for uncovered shifts and schedule a documented check.",
+          "sources": [
+            "R115",
+            "S126",
+            "S127",
+            "S128",
+            "S129",
+            "S130"
+          ]
+        },
+        {
+          "order": 3,
+          "title": "Verify implementation and close the accountability loop",
+          "outcome": "Use protected outcome evidence to decide whether to continue, adapt or pause.",
+          "paragraphs": [
+            "After the fictional trial, the service reports 40 requests and 28 completed inquiries. Seven have unknown outcomes. Five did not complete. Calculate 28 of 40, or 70 percent documented completion among recorded requests. Include the unknowns and note that people who could not enter remain outside this denominator. [S131]",
+            "Compare the outcome with the agreed request and test records. A service can implement the pilot while leaving important barriers in place. Review timing, accessibility and participation with affected groups, and examine whether results differ by channel when disclosure risk permits. Check how unresolved cases reach a safe next action. [S128] [S129]",
+            "Community engagement research suggests that response and provider participation matter. Examine whether staff have authority and resources to act on feedback. The Uganda study gives an example of testing community monitoring through comparison. A small classroom pilot can guide a follow-up decision without claiming causal proof. [R115] [R116]",
+            "Draft a review memo with the implemented changes, verified outcomes, gaps, differing views and a decision to continue, adapt or pause. Assign a date and an owner for each action. Maintain an appropriate private escalation route, and publish a safe summary of the decision and how feedback was used. [S130]",
+            "Finish with a portfolio containing the case brief, authority map, protected referral design, decision record and outcome review. Review it with another learner to check whether each recommendation follows evidence and respects role boundaries. Use the practicum to test what the team would do if a deadline, provider arrangement or privacy condition changes. [S126] [S127]"
+          ],
+          "example": "Fictional case: Twenty-eight of 40 registered requests completed. Seven outcomes are unknown and additional residents could not enter the trial.",
+          "activity": "Write the progress claim and recommend one action before expanding the trial.",
+          "feedback": "Report 70 percent documented completion among recorded requests and seven unknown outcomes. Test pre-entry accessibility before expansion.",
+          "sources": [
+            "R115",
+            "R116",
+            "S126",
+            "S127",
+            "S128",
+            "S129",
+            "S130",
+            "S131"
+          ]
+        }
+      ],
+      "assessment": {
+        "status": "draft_for_review",
+        "assessment_id": null,
+        "version": "0.1.0",
+        "course_code": "SWP-132",
+        "course_slug": "strategic-advocacy-and-accountability-practicum",
+        "title": "Strategic Advocacy and Accountability Practicum",
+        "proposed_pass_percent": 70,
+        "minimum_correct": 11,
+        "source_hash_encoding": "canonical-json-sorted-keys-utf8",
+        "authoring_source_sha256": "06a3595474cefa22b90d0b07e69acb865f98f65f0f2dd15e0d5a0a9454bb5459",
+        "catalogue_sha256": "e9ba5ca72f0ec1b79d3ef5986d9d117f442ff610910310ebdd05d0960e742aa8",
+        "modules": [
+          {
+            "order": 1,
+            "title": "Diagnose barriers and prepare the case",
+            "outcome": "Integrate retained AHR practice with source checks and a protected evidence plan.",
+            "teaching_points": [
+              {
+                "id": "SWP-132-M1-T1",
+                "text": "Set a professional boundary."
+              },
+              {
+                "id": "SWP-132-M1-T2",
+                "text": "Find the missing cohort."
+              },
+              {
+                "id": "SWP-132-M1-T3",
+                "text": "Preserve case separation."
+              },
+              {
+                "id": "SWP-132-M1-T4",
+                "text": "Distinguish policy levels."
+              },
+              {
+                "id": "SWP-132-M1-T5",
+                "text": "Set a reliable first action."
+              }
+            ]
+          },
+          {
+            "order": 2,
+            "title": "Present options and negotiate a decision",
+            "outcome": "Defend a realistic request and test the decision route against a change in conditions.",
+            "teaching_points": [
+              {
+                "id": "SWP-132-M2-T1",
+                "text": "Make the decision request specific."
+              },
+              {
+                "id": "SWP-132-M2-T2",
+                "text": "Test an option’s access."
+              },
+              {
+                "id": "SWP-132-M2-T3",
+                "text": "Keep evidence safe under pressure."
+              },
+              {
+                "id": "SWP-132-M2-T4",
+                "text": "Record a conditional decision."
+              },
+              {
+                "id": "SWP-132-M2-T5",
+                "text": "Adapt responsibly."
+              }
+            ]
+          },
+          {
+            "order": 3,
+            "title": "Verify implementation and close the accountability loop",
+            "outcome": "Use protected outcome evidence to decide whether to continue, adapt or pause.",
+            "teaching_points": [
+              {
+                "id": "SWP-132-M3-T1",
+                "text": "Calculate the observed rate."
+              },
+              {
+                "id": "SWP-132-M3-T2",
+                "text": "State the coverage."
+              },
+              {
+                "id": "SWP-132-M3-T3",
+                "text": "Assess implementation quality."
+              },
+              {
+                "id": "SWP-132-M3-T4",
+                "text": "Select a bounded conclusion."
+              },
+              {
+                "id": "SWP-132-M3-T5",
+                "text": "Close accountability."
+              }
+            ]
+          }
+        ],
+        "questions": [
+          {
+            "id": "SWP-132-Q01",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 1,
+            "teaching_point_id": "SWP-132-M1-T1",
+            "question": "Which response fits a worker who sees a possible legal deadline in a reentry case?",
+            "options": [
+              {
+                "text": "Guarantee that the deadline has been extended",
+                "correct": false
+              },
+              {
+                "text": "Issue the final legal opinion at the campaign meeting",
+                "correct": false
+              },
+              {
+                "text": "Refer promptly to qualified advice and document the stated date",
+                "correct": true
+              },
+              {
+                "text": "Collect every unrelated detail as a condition of help",
+                "correct": false
+              }
+            ],
+            "rationale": "A worker can support referral within their role."
+          },
+          {
+            "id": "SWP-132-Q02",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 1,
+            "teaching_point_id": "SWP-132-M1-T2",
+            "question": "Who can explain what happened before the form was submitted?",
+            "options": [
+              {
+                "text": "Only people whose applications were processed",
+                "correct": false
+              },
+              {
+                "text": "Only the person who designed the form",
+                "correct": false
+              },
+              {
+                "text": "Only staff who read the public notice",
+                "correct": false
+              },
+              {
+                "text": "Eligible residents who could not reach or finish the form",
+                "correct": true
+              }
+            ],
+            "rationale": "An incomplete entry frame omits pre-entry barriers."
+          },
+          {
+            "id": "SWP-132-Q03",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 1,
+            "teaching_point_id": "SWP-132-M1-T3",
+            "question": "What should a public coalition brief normally use?",
+            "options": [
+              {
+                "text": "Appropriately aggregated verified evidence and labelled illustrations",
+                "correct": true
+              },
+              {
+                "text": "Unredacted individual case files",
+                "correct": false
+              },
+              {
+                "text": "Named records tied to release dates without review",
+                "correct": false
+              },
+              {
+                "text": "Private legal documents copied from a clinic",
+                "correct": false
+              }
+            ],
+            "rationale": "Public evidence should protect confidentiality."
+          },
+          {
+            "id": "SWP-132-Q04",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 1,
+            "teaching_point_id": "SWP-132-M1-T4",
+            "question": "What action may fall within a service manager’s authority?",
+            "options": [
+              {
+                "text": "Unilaterally changing the Constitution",
+                "correct": false
+              },
+              {
+                "text": "Testing an approved adjustment to the intake process within delegation",
+                "correct": true
+              },
+              {
+                "text": "Granting a national statutory amendment personally",
+                "correct": false
+              },
+              {
+                "text": "Directing a court to decide a case",
+                "correct": false
+              }
+            ],
+            "rationale": "Authority must fit the decision."
+          },
+          {
+            "id": "SWP-132-Q05",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 1,
+            "teaching_point_id": "SWP-132-M1-T5",
+            "question": "Which plan protects people while advocacy continues?",
+            "options": [
+              {
+                "text": "Delay all help until the campaign succeeds",
+                "correct": false
+              },
+              {
+                "text": "Publish every pending issue to obtain attention",
+                "correct": false
+              },
+              {
+                "text": "Verify case referral ownership and monitor unresolved needs privately",
+                "correct": true
+              },
+              {
+                "text": "Assume policy changes apply immediately",
+                "correct": false
+              }
+            ],
+            "rationale": "Individual support and systemic work can progress together."
+          },
+          {
+            "id": "SWP-132-Q06",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 2,
+            "teaching_point_id": "SWP-132-M2-T1",
+            "question": "Which opening helps a panel decide?",
+            "options": [
+              {
+                "text": "Offer a general slogan without a decision",
+                "correct": false
+              },
+              {
+                "text": "Demand that all cases succeed immediately",
+                "correct": false
+              },
+              {
+                "text": "Read the audience list without an action",
+                "correct": false
+              },
+              {
+                "text": "Ask for a bounded accessible intake pilot with responsibility and review timing",
+                "correct": true
+              }
+            ],
+            "rationale": "A clear request lets the panel evaluate feasibility and authority."
+          },
+          {
+            "id": "SWP-132-Q07",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 2,
+            "teaching_point_id": "SWP-132-M2-T2",
+            "question": "What should be checked when phone access is proposed for people sharing devices?",
+            "options": [
+              {
+                "text": "Private use and acceptable alternatives",
+                "correct": true
+              },
+              {
+                "text": "Whether the phone has the same brand as the office",
+                "correct": false
+              },
+              {
+                "text": "Only the number of service brochures",
+                "correct": false
+              },
+              {
+                "text": "Whether every user already knows the script",
+                "correct": false
+              }
+            ],
+            "rationale": "Shared devices can create access and confidentiality problems."
+          },
+          {
+            "id": "SWP-132-Q08",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 2,
+            "teaching_point_id": "SWP-132-M2-T3",
+            "question": "What should a team do when a panel asks for public names to verify demand?",
+            "options": [
+              {
+                "text": "Publish the names at once",
+                "correct": false
+              },
+              {
+                "text": "Use an appropriate verified alternative with less disclosure",
+                "correct": true
+              },
+              {
+                "text": "Invent additional named cases",
+                "correct": false
+              },
+              {
+                "text": "Promise permanent permission from everyone",
+                "correct": false
+              }
+            ],
+            "rationale": "Verification and public identification serve different purposes."
+          },
+          {
+            "id": "SWP-132-Q09",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 2,
+            "teaching_point_id": "SWP-132-M2-T4",
+            "question": "What belongs in a pilot decision when language cover is incomplete?",
+            "options": [
+              {
+                "text": "A statement that the issue is now resolved",
+                "correct": false
+              },
+              {
+                "text": "A commitment that no alternative is needed",
+                "correct": false
+              },
+              {
+                "text": "The condition, fallback, owner and date for checking coverage",
+                "correct": true
+              },
+              {
+                "text": "A change of title only",
+                "correct": false
+              }
+            ],
+            "rationale": "Conditions must be actionable and verifiable."
+          },
+          {
+            "id": "SWP-132-Q10",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 2,
+            "teaching_point_id": "SWP-132-M2-T5",
+            "question": "What follows if a major access condition fails before launch?",
+            "options": [
+              {
+                "text": "Launch as planned and remove the condition",
+                "correct": false
+              },
+              {
+                "text": "Count all intended users as served",
+                "correct": false
+              },
+              {
+                "text": "Ask people to accept reduced privacy",
+                "correct": false
+              },
+              {
+                "text": "Reassess and adapt the route through the agreed authority",
+                "correct": true
+              }
+            ],
+            "rationale": "A failed condition calls for a controlled response."
+          },
+          {
+            "id": "SWP-132-Q11",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 3,
+            "teaching_point_id": "SWP-132-M3-T1",
+            "question": "What documented rate follows from 28 completed requests among 40 recorded requests?",
+            "options": [
+              {
+                "text": "70 percent",
+                "correct": true
+              },
+              {
+                "text": "82.5 percent",
+                "correct": false
+              },
+              {
+                "text": "28 percent",
+                "correct": false
+              },
+              {
+                "text": "57 percent",
+                "correct": false
+              }
+            ],
+            "rationale": "Divide the 28 documented completions by the specified 40 records."
+          },
+          {
+            "id": "SWP-132-Q12",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 3,
+            "teaching_point_id": "SWP-132-M3-T2",
+            "question": "What limit applies to the recorded-request outcome?",
+            "options": [
+              {
+                "text": "It includes every eligible resident automatically",
+                "correct": false
+              },
+              {
+                "text": "It cannot describe people who failed before registration",
+                "correct": true
+              },
+              {
+                "text": "It proves every non-completion was a refusal",
+                "correct": false
+              },
+              {
+                "text": "It demonstrates the cause of the change",
+                "correct": false
+              }
+            ],
+            "rationale": "The denominator begins with recorded requests."
+          },
+          {
+            "id": "SWP-132-Q13",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 3,
+            "teaching_point_id": "SWP-132-M3-T3",
+            "question": "What evidence would help a coalition understand uneven access after a pilot?",
+            "options": [
+              {
+                "text": "Only the written authorisation to run the pilot",
+                "correct": false
+              },
+              {
+                "text": "Only photographs from launch day",
+                "correct": false
+              },
+              {
+                "text": "Protected outcome and feedback checks across relevant routes",
+                "correct": true
+              },
+              {
+                "text": "The number of times staff forwarded the decision",
+                "correct": false
+              }
+            ],
+            "rationale": "Outcome and feedback checks help identify persistent barriers."
+          },
+          {
+            "id": "SWP-132-Q14",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 3,
+            "teaching_point_id": "SWP-132-M3-T4",
+            "question": "What can a short local trial responsibly support?",
+            "options": [
+              {
+                "text": "A universal causal conclusion",
+                "correct": false
+              },
+              {
+                "text": "An assertion that participation is now unnecessary",
+                "correct": false
+              },
+              {
+                "text": "An unrestricted release of confidential files",
+                "correct": false
+              },
+              {
+                "text": "A provisional decision with limits and a further verification plan",
+                "correct": true
+              }
+            ],
+            "rationale": "A short local trial informs a bounded decision."
+          },
+          {
+            "id": "SWP-132-Q15",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 3,
+            "teaching_point_id": "SWP-132-M3-T5",
+            "question": "What should a coalition share after the review?",
+            "options": [
+              {
+                "text": "An accessible protected summary of findings, action and responsibility",
+                "correct": true
+              },
+              {
+                "text": "All private records for public discussion",
+                "correct": false
+              },
+              {
+                "text": "An unsupported claim that the goal was met",
+                "correct": false
+              },
+              {
+                "text": "Only a notice that the meeting ended",
+                "correct": false
+              }
+            ],
+            "rationale": "An accountable update shows actions without unnecessary disclosure."
+          }
+        ]
+      }
+    }
+  ],
+  "evidence_note": "Evidence checked 29 November 2026. Cases and figures are fictional. Source notes explain how to use open methodological research, professional guidance and contextual Nigerian scholarship. Graded ParaLearn delivery needs verified configuration and unpublished assessment items."
+}
