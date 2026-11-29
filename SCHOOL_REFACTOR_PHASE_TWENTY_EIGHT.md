@@ -24,3 +24,15 @@ Course badges follow verified course completion. The SNC school certificate requ
 ## Build
 
 Run `scripts/build_snc_source.py`, `scripts/build_snc_six_course_exam.py` with its local private written-items input, and `scripts/build_snc_media.py`. Run Django tests against isolated SQLite. The established LMS workflow uses `snc-2026-11-29`. [Phase 29 checkpoint for the School of Social Work and the Petroleum Industry Act](production_courseware/phase_twenty_eight/next_phase.json)
+
+## Verified release
+
+Phase 28 was approved and published through the production LMS on 30 November 2026. Both Academy domains served the 172-course catalogue and all six SNC pages. The production audit counted 824 published resources and verified all 24 new file checksums and guest download guards. Existing Academy course records and all 34 CBT bindings matched the live baseline. All 25 school-level enrolment settings remain closed.
+
+The local build passed 235 isolated Django tests and the SNC release smoke test. Visual review covered 154 PDF pages, including 100 slides. The editable PowerPoints passed structural checks. The slide PDFs were exported through LibreOffice.
+
+The six new courses are asset-only. Live verification covered the LMS, private storage and guest access. Signed-in learner downloads, the ParaLearn workspace and native PowerPoint rendering remain unverified. The comprehensive exam remains a private draft for academic review and moderation.
+
+The verified source build was pushed to main as `e258b880c677cfe30652c28fdc2f049b68b0c87b`. GitHub Actions could not start because of the account billing lock. [GitHub Actions run](https://github.com/remikeks/project-sweep/actions/runs/46321215045)
+
+[One-page report for Prof. Mina](production_courseware/phase_twenty_eight/SWEEP_Phase_28_Report_Prof_Mina.pdf) · [Release record](production_courseware/phase_twenty_eight/build_summary.json)
