@@ -9,6 +9,7 @@ parser.add_argument("--release",type=Path,required=True)
 parser.add_argument("--soffice",type=Path,required=True)
 parser.add_argument("--pdftoppm",type=Path,required=True)
 parser.add_argument("--code",default="")
+parser.add_argument("--conversion-timeout", type=int, default=120, help="per-deck PDF export timeout in seconds")
 parser.add_argument("--pdf-only",action="store_true")
 args=parser.parse_args()
 release=args.release.resolve()
@@ -17,7 +18,7 @@ for deck in ([] if args.pdf_only else sorted((release/"pptx").glob(args.code+"*.
         profile=Path(temporary)/"profile"
         command=[str(args.soffice.resolve()),"-env:UserInstallation="+profile.as_uri(),"--headless","--convert-to","pdf:impress_pdf_Export",
                  "--outdir",str(release/"pdf"),str(deck)]
-        result=subprocess.run(command,capture_output=True,text=True,timeout=120)
+        result=subprocess.run(command,capture_output=True,text=True,timeout=args.conversion_timeout)
         if result.returncode or not (release/"pdf"/(deck.stem+".pdf")).is_file():
             raise RuntimeError("Slide PDF conversion failed: "+result.stdout+result.stderr)
         print(deck.name,"converted to matching slide PDF",flush=True)

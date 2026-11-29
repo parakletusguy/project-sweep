@@ -1,0 +1,132 @@
+{
+  "profile": "pdf_slides",
+  "source_package_sha256": "baa7228a248dda21b1776b6dece35f129223c8d0c05a7223923c73f8ffa7ec94",
+  "summary": {
+    "assets": 24,
+    "asset_courses": 6
+  },
+  "files": [
+    {
+      "path": "pdf/SWP-123-ethical-fundraising-and-resource-strategy-learner-guide.pdf",
+      "pages": 7,
+      "sha256": "1197d5dcd5a139b5bb559170d5a46641d159ccceba41836ef758205d507fa65c"
+    },
+    {
+      "path": "pdf/SWP-123-ethical-fundraising-and-resource-strategy-practice-worksheet.pdf",
+      "pages": 3,
+      "sha256": "8f3867cd1f03c4d0dcf746c740b2733dcffd9ce43ba47c258dc890f8d2fc775b"
+    },
+    {
+      "path": "pptx/SWP-123-ethical-fundraising-and-resource-strategy-course-slides.pptx",
+      "pages": null,
+      "sha256": "24cbf64ccc41d90c318f89c208c67c2b7d339383ce1d1db588b8e7d7e8be66a1"
+    },
+    {
+      "path": "pdf/SWP-123-ethical-fundraising-and-resource-strategy-course-slides.pdf",
+      "pages": 18,
+      "sha256": "4b91aee799fcf95f7300fe8948fd020ac86fa27f7400fa3574c76f264d0c04d7"
+    },
+    {
+      "path": "pdf/SWP-124-donor-research-and-relationship-stewardship-learner-guide.pdf",
+      "pages": 7,
+      "sha256": "fa0a9ec1655aa96b529e883d7dcac03bc8ee70490b0a8eb9c8a918ddaee2654a"
+    },
+    {
+      "path": "pdf/SWP-124-donor-research-and-relationship-stewardship-practice-worksheet.pdf",
+      "pages": 3,
+      "sha256": "f892f09d417a57ea3b11b5b6df40cf358ce2dfdc110b69944beb70559e84f8d5"
+    },
+    {
+      "path": "pptx/SWP-124-donor-research-and-relationship-stewardship-course-slides.pptx",
+      "pages": null,
+      "sha256": "f8c661fe946266e5f36c119108f1dc092f0040ea18e7836c78faffc84fa796df"
+    },
+    {
+      "path": "pdf/SWP-124-donor-research-and-relationship-stewardship-course-slides.pdf",
+      "pages": 18,
+      "sha256": "5be47c8e324b10eebd29c1801724dab4714a37e883f6764ed73d77cef6a7c499"
+    },
+    {
+      "path": "pdf/SWP-125-grant-proposals-theory-of-change-and-budgets-learner-guide.pdf",
+      "pages": 6,
+      "sha256": "ca3c536ef784d7d3d26d034fb8c8b657b17cf0619def04790cf1f6aae3413c4b"
+    },
+    {
+      "path": "pdf/SWP-125-grant-proposals-theory-of-change-and-budgets-practice-worksheet.pdf",
+      "pages": 3,
+      "sha256": "b5f494f11db22b76ca038ed25d866fd3c02082fce72601e056f672ce5d0b4f8c"
+    },
+    {
+      "path": "pptx/SWP-125-grant-proposals-theory-of-change-and-budgets-course-slides.pptx",
+      "pages": null,
+      "sha256": "ec5057f9b3170dfb1c06d813d88201644d0eb49d86ade61fe33ffede05514e70"
+    },
+    {
+      "path": "pdf/SWP-125-grant-proposals-theory-of-change-and-budgets-course-slides.pdf",
+      "pages": 17,
+      "sha256": "638badd01f3c791bc0904283716d589f00eaa66a51ddda4574c0b529f338b021"
+    },
+    {
+      "path": "pdf/SWP-126-grant-compliance-reporting-and-controls-learner-guide.pdf",
+      "pages": 6,
+      "sha256": "b2405e74b9eeb5919cb517042ed01ff14fde0f18e4ad44de7e0b8cf54a3a55c7"
+    },
+    {
+      "path": "pdf/SWP-126-grant-compliance-reporting-and-controls-practice-worksheet.pdf",
+      "pages": 3,
+      "sha256": "6f12d2b7979d185b859e930727abcab554819193aa476db44322ae0682b42742"
+    },
+    {
+      "path": "pptx/SWP-126-grant-compliance-reporting-and-controls-course-slides.pptx",
+      "pages": null,
+      "sha256": "7eddf05b050183bab2ffc0c70f015754af5b3808133f575bc9d708b131ce352f"
+    },
+    {
+      "path": "pdf/SWP-126-grant-compliance-reporting-and-controls-course-slides.pdf",
+      "pages": 16,
+      "sha256": "4ce33664778cc97ac0a8c397ccbeb83100d726a192775c7451bd89b9671bfc1c"
+    },
+    {
+      "path": "pdf/SWP-127-digital-fundraising-and-responsible-storytelling-learner-guide.pdf",
+      "pages": 6,
+      "sha256": "47a21351d9a8bc1c636f3ceed910070049a78305320c16d20741c39c7e58fa92"
+    },
+    {
+      "path": "pdf/SWP-127-digital-fundraising-and-responsible-storytelling-practice-worksheet.pdf",
+      "pages": 3,
+      "sha256": "123407f39efcb542aacb295f53078971d637d4c4e7266cba0e14c4152cd327a5"
+    },
+    {
+      "path": "pptx/SWP-127-digital-fundraising-and-responsible-storytelling-course-slides.pptx",
+      "pages": null,
+      "sha256": "5ca6af946c27cae5b557fe38dba50333ee663217ee6f18cce543f50ee6ab33a0"
+    },
+    {
+      "path": "pdf/SWP-127-digital-fundraising-and-responsible-storytelling-course-slides.pdf",
+      "pages": 17,
+      "sha256": "1476036aa555fc5ca19bf436004ce591bc38022d22e3d07891c74849dad15544"
+    },
+    {
+      "path": "pdf/SWP-128-resource-mobilization-proposal-practicum-learner-guide.pdf",
+      "pages": 7,
+      "sha256": "aa0c50495fa71508c2de1a6d5e50621e191eed8598512606704335482d526b61"
+    },
+    {
+      "path": "pdf/SWP-128-resource-mobilization-proposal-practicum-practice-worksheet.pdf",
+      "pages": 3,
+      "sha256": "51a508ccd5dc8332969a18ee36d932bfa8afa40df524cd650a07234c8a521164"
+    },
+    {
+      "path": "pptx/SWP-128-resource-mobilization-proposal-practicum-course-slides.pptx",
+      "pages": null,
+      "sha256": "73493816c99c229d436cefe118f7491a157763878a4341ce45d11ca02f41f3f2"
+    },
+    {
+      "path": "pdf/SWP-128-resource-mobilization-proposal-practicum-course-slides.pdf",
+      "pages": 18,
+      "sha256": "465c76b419353f8270fb61d267a131b56a762ffc5ec9af7f74436d04a21720c4"
+    }
+  ],
+  "video_status": "not_produced",
+  "academic_review": "pending"
+}

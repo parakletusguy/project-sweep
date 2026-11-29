@@ -1,0 +1,715 @@
+{
+  "status": "draft_for_review",
+  "school_code": "FGR",
+  "curriculum_version": "FGR-proposed-six-course-0.1.0",
+  "provider": "ParaLearn CBT",
+  "provider_assessment_id": null,
+  "provider_contract_verified": false,
+  "required_courses": [
+    "SWP-123",
+    "SWP-124",
+    "SWP-125",
+    "SWP-126",
+    "SWP-127",
+    "SWP-128"
+  ],
+  "programme_target_course_count": 6,
+  "draft_catalogue_complete": true,
+  "curriculum_complete": false,
+  "remaining_curriculum_titles": [],
+  "retained_course_domains": {},
+  "scope_note": "Six or seven MCQ slots and one short answer per course. Both essays integrate all six courses.",
+  "proposed_duration_minutes": 210,
+  "duration_status": "Proposed timing for learner and accessibility piloting.",
+  "marking_policy": {
+    "proposed_pass_percent": 70,
+    "moderation_required": true,
+    "ai_only_finalisation": false,
+    "rubric_rule": "Record human criterion scores, reasons, rubric version and the independent moderator.",
+    "appeals": "Retain responses, criteria, explanations, moderation and the dated appeal and amendment outcomes."
+  },
+  "certification": {
+    "authorised": false,
+    "requirements": [
+      "Complete each approved course and pass the final verified mixed ParaLearn exam.",
+      "Human marking and independent moderation for written responses.",
+      "Authorised signatures from the Head of Learning and Founder Prof. Mina Ogbanga."
+    ]
+  },
+  "items": [
+    {
+      "id": "FGR6-SWP-123-MCQ-01",
+      "type": "MCQ",
+      "marks": 1,
+      "course_codes": [
+        "SWP-123"
+      ],
+      "question_binding": null
+    },
+    {
+      "id": "FGR6-SWP-123-MCQ-02",
+      "type": "MCQ",
+      "marks": 1,
+      "course_codes": [
+        "SWP-123"
+      ],
+      "question_binding": null
+    },
+    {
+      "id": "FGR6-SWP-123-MCQ-03",
+      "type": "MCQ",
+      "marks": 1,
+      "course_codes": [
+        "SWP-123"
+      ],
+      "question_binding": null
+    },
+    {
+      "id": "FGR6-SWP-123-MCQ-04",
+      "type": "MCQ",
+      "marks": 1,
+      "course_codes": [
+        "SWP-123"
+      ],
+      "question_binding": null
+    },
+    {
+      "id": "FGR6-SWP-123-MCQ-05",
+      "type": "MCQ",
+      "marks": 1,
+      "course_codes": [
+        "SWP-123"
+      ],
+      "question_binding": null
+    },
+    {
+      "id": "FGR6-SWP-123-MCQ-06",
+      "type": "MCQ",
+      "marks": 1,
+      "course_codes": [
+        "SWP-123"
+      ],
+      "question_binding": null
+    },
+    {
+      "id": "FGR6-SWP-123-MCQ-07",
+      "type": "MCQ",
+      "marks": 1,
+      "course_codes": [
+        "SWP-123"
+      ],
+      "question_binding": null
+    },
+    {
+      "id": "FGR6-SWP-124-MCQ-01",
+      "type": "MCQ",
+      "marks": 1,
+      "course_codes": [
+        "SWP-124"
+      ],
+      "question_binding": null
+    },
+    {
+      "id": "FGR6-SWP-124-MCQ-02",
+      "type": "MCQ",
+      "marks": 1,
+      "course_codes": [
+        "SWP-124"
+      ],
+      "question_binding": null
+    },
+    {
+      "id": "FGR6-SWP-124-MCQ-03",
+      "type": "MCQ",
+      "marks": 1,
+      "course_codes": [
+        "SWP-124"
+      ],
+      "question_binding": null
+    },
+    {
+      "id": "FGR6-SWP-124-MCQ-04",
+      "type": "MCQ",
+      "marks": 1,
+      "course_codes": [
+        "SWP-124"
+      ],
+      "question_binding": null
+    },
+    {
+      "id": "FGR6-SWP-124-MCQ-05",
+      "type": "MCQ",
+      "marks": 1,
+      "course_codes": [
+        "SWP-124"
+      ],
+      "question_binding": null
+    },
+    {
+      "id": "FGR6-SWP-124-MCQ-06",
+      "type": "MCQ",
+      "marks": 1,
+      "course_codes": [
+        "SWP-124"
+      ],
+      "question_binding": null
+    },
+    {
+      "id": "FGR6-SWP-125-MCQ-01",
+      "type": "MCQ",
+      "marks": 1,
+      "course_codes": [
+        "SWP-125"
+      ],
+      "question_binding": null
+    },
+    {
+      "id": "FGR6-SWP-125-MCQ-02",
+      "type": "MCQ",
+      "marks": 1,
+      "course_codes": [
+        "SWP-125"
+      ],
+      "question_binding": null
+    },
+    {
+      "id": "FGR6-SWP-125-MCQ-03",
+      "type": "MCQ",
+      "marks": 1,
+      "course_codes": [
+        "SWP-125"
+      ],
+      "question_binding": null
+    },
+    {
+      "id": "FGR6-SWP-125-MCQ-04",
+      "type": "MCQ",
+      "marks": 1,
+      "course_codes": [
+        "SWP-125"
+      ],
+      "question_binding": null
+    },
+    {
+      "id": "FGR6-SWP-125-MCQ-05",
+      "type": "MCQ",
+      "marks": 1,
+      "course_codes": [
+        "SWP-125"
+      ],
+      "question_binding": null
+    },
+    {
+      "id": "FGR6-SWP-125-MCQ-06",
+      "type": "MCQ",
+      "marks": 1,
+      "course_codes": [
+        "SWP-125"
+      ],
+      "question_binding": null
+    },
+    {
+      "id": "FGR6-SWP-125-MCQ-07",
+      "type": "MCQ",
+      "marks": 1,
+      "course_codes": [
+        "SWP-125"
+      ],
+      "question_binding": null
+    },
+    {
+      "id": "FGR6-SWP-126-MCQ-01",
+      "type": "MCQ",
+      "marks": 1,
+      "course_codes": [
+        "SWP-126"
+      ],
+      "question_binding": null
+    },
+    {
+      "id": "FGR6-SWP-126-MCQ-02",
+      "type": "MCQ",
+      "marks": 1,
+      "course_codes": [
+        "SWP-126"
+      ],
+      "question_binding": null
+    },
+    {
+      "id": "FGR6-SWP-126-MCQ-03",
+      "type": "MCQ",
+      "marks": 1,
+      "course_codes": [
+        "SWP-126"
+      ],
+      "question_binding": null
+    },
+    {
+      "id": "FGR6-SWP-126-MCQ-04",
+      "type": "MCQ",
+      "marks": 1,
+      "course_codes": [
+        "SWP-126"
+      ],
+      "question_binding": null
+    },
+    {
+      "id": "FGR6-SWP-126-MCQ-05",
+      "type": "MCQ",
+      "marks": 1,
+      "course_codes": [
+        "SWP-126"
+      ],
+      "question_binding": null
+    },
+    {
+      "id": "FGR6-SWP-126-MCQ-06",
+      "type": "MCQ",
+      "marks": 1,
+      "course_codes": [
+        "SWP-126"
+      ],
+      "question_binding": null
+    },
+    {
+      "id": "FGR6-SWP-126-MCQ-07",
+      "type": "MCQ",
+      "marks": 1,
+      "course_codes": [
+        "SWP-126"
+      ],
+      "question_binding": null
+    },
+    {
+      "id": "FGR6-SWP-127-MCQ-01",
+      "type": "MCQ",
+      "marks": 1,
+      "course_codes": [
+        "SWP-127"
+      ],
+      "question_binding": null
+    },
+    {
+      "id": "FGR6-SWP-127-MCQ-02",
+      "type": "MCQ",
+      "marks": 1,
+      "course_codes": [
+        "SWP-127"
+      ],
+      "question_binding": null
+    },
+    {
+      "id": "FGR6-SWP-127-MCQ-03",
+      "type": "MCQ",
+      "marks": 1,
+      "course_codes": [
+        "SWP-127"
+      ],
+      "question_binding": null
+    },
+    {
+      "id": "FGR6-SWP-127-MCQ-04",
+      "type": "MCQ",
+      "marks": 1,
+      "course_codes": [
+        "SWP-127"
+      ],
+      "question_binding": null
+    },
+    {
+      "id": "FGR6-SWP-127-MCQ-05",
+      "type": "MCQ",
+      "marks": 1,
+      "course_codes": [
+        "SWP-127"
+      ],
+      "question_binding": null
+    },
+    {
+      "id": "FGR6-SWP-127-MCQ-06",
+      "type": "MCQ",
+      "marks": 1,
+      "course_codes": [
+        "SWP-127"
+      ],
+      "question_binding": null
+    },
+    {
+      "id": "FGR6-SWP-128-MCQ-01",
+      "type": "MCQ",
+      "marks": 1,
+      "course_codes": [
+        "SWP-128"
+      ],
+      "question_binding": null
+    },
+    {
+      "id": "FGR6-SWP-128-MCQ-02",
+      "type": "MCQ",
+      "marks": 1,
+      "course_codes": [
+        "SWP-128"
+      ],
+      "question_binding": null
+    },
+    {
+      "id": "FGR6-SWP-128-MCQ-03",
+      "type": "MCQ",
+      "marks": 1,
+      "course_codes": [
+        "SWP-128"
+      ],
+      "question_binding": null
+    },
+    {
+      "id": "FGR6-SWP-128-MCQ-04",
+      "type": "MCQ",
+      "marks": 1,
+      "course_codes": [
+        "SWP-128"
+      ],
+      "question_binding": null
+    },
+    {
+      "id": "FGR6-SWP-128-MCQ-05",
+      "type": "MCQ",
+      "marks": 1,
+      "course_codes": [
+        "SWP-128"
+      ],
+      "question_binding": null
+    },
+    {
+      "id": "FGR6-SWP-128-MCQ-06",
+      "type": "MCQ",
+      "marks": 1,
+      "course_codes": [
+        "SWP-128"
+      ],
+      "question_binding": null
+    },
+    {
+      "id": "FGR6-SWP-128-MCQ-07",
+      "type": "MCQ",
+      "marks": 1,
+      "course_codes": [
+        "SWP-128"
+      ],
+      "question_binding": null
+    },
+    {
+      "id": "FGR6-SA-01",
+      "type": "SHORT_ANSWER",
+      "marks": 5,
+      "course_codes": [
+        "SWP-123"
+      ],
+      "prompt": "A funder offers money for transport if named households are publicised and selected by the donor. Give five elements of the gift decision.",
+      "model_answer": "Check mission, safeguard dignity and privacy, preserve fair eligibility, verify authority and document revised terms or a decline.",
+      "human_marking_required": true,
+      "rubric": [
+        {
+          "criterion": "Mission fit",
+          "marks": 1,
+          "scoring": "0 missing or unsound. 1 accurate reasoning applied to the case."
+        },
+        {
+          "criterion": "Safeguarding",
+          "marks": 1,
+          "scoring": "0 missing or unsound. 1 accurate reasoning applied to the case."
+        },
+        {
+          "criterion": "Eligibility",
+          "marks": 1,
+          "scoring": "0 missing or unsound. 1 accurate reasoning applied to the case."
+        },
+        {
+          "criterion": "Authority",
+          "marks": 1,
+          "scoring": "0 missing or unsound. 1 accurate reasoning applied to the case."
+        },
+        {
+          "criterion": "Decision record",
+          "marks": 1,
+          "scoring": "0 missing or unsound. 1 accurate reasoning applied to the case."
+        }
+      ]
+    },
+    {
+      "id": "FGR6-SA-02",
+      "type": "SHORT_ANSWER",
+      "marks": 5,
+      "course_codes": [
+        "SWP-124"
+      ],
+      "prompt": "A prior cohort of 75 donors includes 45 returning donors this year. One donor wants a private receipt and no appeal messages. Calculate retention and give four stewardship actions.",
+      "model_answer": "Report 60 percent with the relevant denominator, send the requested receipt, protect the donor\u2019s recognition choice, apply the outreach preference and verify the update.",
+      "human_marking_required": true,
+      "rubric": [
+        {
+          "criterion": "Retention",
+          "marks": 1,
+          "scoring": "0 missing or unsound. 1 accurate reasoning applied to the case."
+        },
+        {
+          "criterion": "Receipt",
+          "marks": 1,
+          "scoring": "0 missing or unsound. 1 accurate reasoning applied to the case."
+        },
+        {
+          "criterion": "Recognition",
+          "marks": 1,
+          "scoring": "0 missing or unsound. 1 accurate reasoning applied to the case."
+        },
+        {
+          "criterion": "Preference",
+          "marks": 1,
+          "scoring": "0 missing or unsound. 1 accurate reasoning applied to the case."
+        },
+        {
+          "criterion": "Verification",
+          "marks": 1,
+          "scoring": "0 missing or unsound. 1 accurate reasoning applied to the case."
+        }
+      ]
+    },
+    {
+      "id": "FGR6-SA-03",
+      "type": "SHORT_ANSWER",
+      "marks": 5,
+      "course_codes": [
+        "SWP-125"
+      ],
+      "prompt": "A proposal has NGN 850,000 in eligible costs and NGN 150,000 in confirmed eligible support. Calculate the request, distinguish output and outcome, and give two cross-checks.",
+      "model_answer": "Request NGN 700,000. Define delivery as an output and timely advice as an outcome. Check eligible grant terms and match costed volume with the work plan.",
+      "human_marking_required": true,
+      "rubric": [
+        {
+          "criterion": "Request",
+          "marks": 1,
+          "scoring": "0 missing or unsound. 1 accurate reasoning applied to the case."
+        },
+        {
+          "criterion": "Output",
+          "marks": 1,
+          "scoring": "0 missing or unsound. 1 accurate reasoning applied to the case."
+        },
+        {
+          "criterion": "Outcome",
+          "marks": 1,
+          "scoring": "0 missing or unsound. 1 accurate reasoning applied to the case."
+        },
+        {
+          "criterion": "Award conditions",
+          "marks": 1,
+          "scoring": "0 missing or unsound. 1 accurate reasoning applied to the case."
+        },
+        {
+          "criterion": "Reconciliation",
+          "marks": 1,
+          "scoring": "0 missing or unsound. 1 accurate reasoning applied to the case."
+        }
+      ]
+    },
+    {
+      "id": "FGR6-SA-04",
+      "type": "SHORT_ANSWER",
+      "marks": 5,
+      "course_codes": [
+        "SWP-126"
+      ],
+      "prompt": "Verified records show 25 of 100 shared hours benefit an award. An approved hours-based rule applies, but the full cost was claimed. Give five elements of the correction.",
+      "model_answer": "Identify the supported 25 percent. Document the evidence and exception, escalate, correct under the award and independently retest subsequent claims.",
+      "human_marking_required": true,
+      "rubric": [
+        {
+          "criterion": "Allocation",
+          "marks": 1,
+          "scoring": "0 missing or unsound. 1 accurate reasoning applied to the case."
+        },
+        {
+          "criterion": "Evidence",
+          "marks": 1,
+          "scoring": "0 missing or unsound. 1 accurate reasoning applied to the case."
+        },
+        {
+          "criterion": "Escalation",
+          "marks": 1,
+          "scoring": "0 missing or unsound. 1 accurate reasoning applied to the case."
+        },
+        {
+          "criterion": "Correction",
+          "marks": 1,
+          "scoring": "0 missing or unsound. 1 accurate reasoning applied to the case."
+        },
+        {
+          "criterion": "Control test",
+          "marks": 1,
+          "scoring": "0 missing or unsound. 1 accurate reasoning applied to the case."
+        }
+      ]
+    },
+    {
+      "id": "FGR6-SA-05",
+      "type": "SHORT_ANSWER",
+      "marks": 5,
+      "course_codes": [
+        "SWP-127"
+      ],
+      "prompt": "An appeal has 300 eligible unique visitors, 30 cleared donors and a photograph that could identify a child. Calculate conversion and give four responsible next steps.",
+      "model_answer": "Report 10 percent. Withhold the risky story, review indirect identifiers and best interests, choose an accurate alternative and verify accessibility and approval.",
+      "human_marking_required": true,
+      "rubric": [
+        {
+          "criterion": "Conversion",
+          "marks": 1,
+          "scoring": "0 missing or unsound. 1 accurate reasoning applied to the case."
+        },
+        {
+          "criterion": "Withhold",
+          "marks": 1,
+          "scoring": "0 missing or unsound. 1 accurate reasoning applied to the case."
+        },
+        {
+          "criterion": "Risk review",
+          "marks": 1,
+          "scoring": "0 missing or unsound. 1 accurate reasoning applied to the case."
+        },
+        {
+          "criterion": "Safer format",
+          "marks": 1,
+          "scoring": "0 missing or unsound. 1 accurate reasoning applied to the case."
+        },
+        {
+          "criterion": "Approval and access",
+          "marks": 1,
+          "scoring": "0 missing or unsound. 1 accurate reasoning applied to the case."
+        }
+      ]
+    },
+    {
+      "id": "FGR6-SA-06",
+      "type": "SHORT_ANSWER",
+      "marks": 5,
+      "course_codes": [
+        "SWP-128"
+      ],
+      "prompt": "A partner contribution will arrive after the first proposal commitments fall due. Give five elements of a revised and defensible bid.",
+      "model_answer": "Update cash dates, review award and restrictions, protect open services, compare a safe reduced-scope or bridged option, and reconcile final documents and authorisations.",
+      "human_marking_required": true,
+      "rubric": [
+        {
+          "criterion": "Cash timing",
+          "marks": 1,
+          "scoring": "0 missing or unsound. 1 accurate reasoning applied to the case."
+        },
+        {
+          "criterion": "Conditions",
+          "marks": 1,
+          "scoring": "0 missing or unsound. 1 accurate reasoning applied to the case."
+        },
+        {
+          "criterion": "Continuity",
+          "marks": 1,
+          "scoring": "0 missing or unsound. 1 accurate reasoning applied to the case."
+        },
+        {
+          "criterion": "Options",
+          "marks": 1,
+          "scoring": "0 missing or unsound. 1 accurate reasoning applied to the case."
+        },
+        {
+          "criterion": "Reconciled proposal",
+          "marks": 1,
+          "scoring": "0 missing or unsound. 1 accurate reasoning applied to the case."
+        }
+      ]
+    },
+    {
+      "id": "FGR6-ESSAY-01",
+      "type": "ESSAY",
+      "marks": 15,
+      "course_codes": [
+        "SWP-123",
+        "SWP-124",
+        "SWP-125",
+        "SWP-126",
+        "SWP-127",
+        "SWP-128"
+      ],
+      "prompt": "Koru Access Trust seeks a transport grant and flexible appeal income. The register excludes some households, the partner requests a funded decision role, and a donor wants personal stories. Use all six FGR courses to defend a viable funding proposal.",
+      "model_answer": "Define a mission-aligned mix and gift conditions. Verify prospects and preferences. Build a bounded need, theory, outcome and budget. Specify cost and reporting checks. Use safe accurate storytelling and measures. Present a coherent bid with authority, contingency and review dates.",
+      "human_marking_required": true,
+      "rubric": [
+        {
+          "criterion": "Mission, ethics and donor relationships (123 and 124)",
+          "marks": 3,
+          "scoring": "0 missing or unsafe. 1 limited relevant point. 2 sound reasoning with a gap. 3 applied reasoning with a verifiable action."
+        },
+        {
+          "criterion": "Evidence, theory of change and defensible budget (125)",
+          "marks": 3,
+          "scoring": "0 missing or unsafe. 1 limited relevant point. 2 sound reasoning with a gap. 3 applied reasoning with a verifiable action."
+        },
+        {
+          "criterion": "Grant controls and accountable reporting (126)",
+          "marks": 3,
+          "scoring": "0 missing or unsafe. 1 limited relevant point. 2 sound reasoning with a gap. 3 applied reasoning with a verifiable action."
+        },
+        {
+          "criterion": "Accessible, accurate and responsible communications (127)",
+          "marks": 3,
+          "scoring": "0 missing or unsafe. 1 limited relevant point. 2 sound reasoning with a gap. 3 applied reasoning with a verifiable action."
+        },
+        {
+          "criterion": "Integrated proposal decision, continuity and review (128)",
+          "marks": 3,
+          "scoring": "0 missing or unsafe. 1 limited relevant point. 2 sound reasoning with a gap. 3 applied reasoning with a verifiable action."
+        }
+      ]
+    },
+    {
+      "id": "FGR6-ESSAY-02",
+      "type": "ESSAY",
+      "marks": 15,
+      "course_codes": [
+        "SWP-123",
+        "SWP-124",
+        "SWP-125",
+        "SWP-126",
+        "SWP-127",
+        "SWP-128"
+      ],
+      "prompt": "A grant report overstates service completion, charges all shared costs to one award and uses a risky social media story. A donor wishes to amend the use of funds. Apply all six FGR courses to propose a transparent corrective plan.",
+      "model_answer": "Assess mission, donor intent and approvals. Preserve donor choices. Correct the theory, terms and budget where authorised. Reconcile records and test controls. Assess the story and use a safer appeal. Integrate a feasible revision, cash and service-continuity plan with a named reviewer.",
+      "human_marking_required": true,
+      "rubric": [
+        {
+          "criterion": "Mission, ethics and donor relationships (123 and 124)",
+          "marks": 3,
+          "scoring": "0 missing or unsafe. 1 limited relevant point. 2 sound reasoning with a gap. 3 applied reasoning with a verifiable action."
+        },
+        {
+          "criterion": "Evidence, theory of change and defensible budget (125)",
+          "marks": 3,
+          "scoring": "0 missing or unsafe. 1 limited relevant point. 2 sound reasoning with a gap. 3 applied reasoning with a verifiable action."
+        },
+        {
+          "criterion": "Grant controls and accountable reporting (126)",
+          "marks": 3,
+          "scoring": "0 missing or unsafe. 1 limited relevant point. 2 sound reasoning with a gap. 3 applied reasoning with a verifiable action."
+        },
+        {
+          "criterion": "Accessible, accurate and responsible communications (127)",
+          "marks": 3,
+          "scoring": "0 missing or unsafe. 1 limited relevant point. 2 sound reasoning with a gap. 3 applied reasoning with a verifiable action."
+        },
+        {
+          "criterion": "Integrated proposal decision, continuity and review (128)",
+          "marks": 3,
+          "scoring": "0 missing or unsafe. 1 limited relevant point. 2 sound reasoning with a gap. 3 applied reasoning with a verifiable action."
+        }
+      ]
+    }
+  ]
+}

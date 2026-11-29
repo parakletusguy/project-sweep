@@ -41,6 +41,7 @@ RELEASE_PLANS = {
     'hdr-2026-11-28': dict(batches=[('phase_seventeen/hdr_batch_01', 'phase_seventeen/hdr_media_01')], codes=range(105, 110), scope='SWP-105-SWP-109 materials and individual course access'),
     'rds-2026-11-28': dict(batches=[('phase_eighteen/rds_batch_01', 'phase_eighteen/rds_media_01')], codes=range(110, 116), scope='SWP-110-SWP-115 materials and individual course access'),
     'lmi-2026-11-29': dict(batches=[('phase_nineteen/lmi_batch_01', 'phase_nineteen/lmi_media_01')], codes=range(116, 123), scope='SWP-116-SWP-122 materials and individual course access'),
+    'fgr-2026-11-29': dict(batches=[('phase_twenty/fgr_batch_01', 'phase_twenty/fgr_media_01')], codes=range(123, 129), scope='SWP-123-SWP-128 materials and individual course access'),
 }
 
 

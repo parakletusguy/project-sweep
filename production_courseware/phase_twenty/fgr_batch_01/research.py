@@ -1,0 +1,68 @@
+"""Evidence register for the FGR teaching materials."""
+
+
+def note(code, author, year, title, url, use, appraisal, heading, limit, rank=None):
+    row = dict(id=code, author=author, year=year, title=title, url=url, use=use, appraisal=appraisal,
+               kind='peer_reviewed_research' if rank else ('contextual_scholarship' if code == 'R114' else 'practice_guidance'),
+               licence='Original teaching and fictional examples. Read the linked reference at the issuing organisation or publisher.',
+               checked_on='2026-11-29', slide_title=heading, slide_limit=limit,
+               link_label=url.split('://', 1)[1] if 'doi.org' in url else url.split('/')[2])
+    if rank:
+        row['quartile'] = rank
+    return row
+
+
+REFERENCES = [
+    note('S116', 'Association of Fundraising Professionals', 2023, 'Code of Ethical Standards',
+         'https://afpglobal.org/ethics/code-ethical-standards',
+         'Assess mission fit, conflicts, truthfulness, gift restrictions and donor confidentiality.',
+         'Professional benchmark. Confirm local law, authority and organisational policy.',
+         'Ethics and stewardship', 'Apply the principles through local approval procedures.'),
+    note('S117', 'AFP and partner associations', 2026, 'The Donor Bill of Rights',
+         'https://afpglobal.org/donor-bill-rights', 'Plan truthful responses, appropriate recognition and confidentiality.',
+         'Standing sector statement accessed in 2026. Apply current obligations and documented preferences.',
+         'Donor rights and preferences', 'Explain gift use and protect donor choices.'),
+    note('S118', 'Nigeria Data Protection Commission', 2025, 'Nigeria Data Protection Act General Application and Implementation Directive 2025',
+         'https://ndpc.gov.ng/wp-content/uploads/2025/07/NDP-ACT-GAID-2025-MARCH-20TH.pdf',
+         'Review purpose, lawful processing, access and information-handling responsibilities.',
+         'Official implementation guidance. An authorised role must determine the actual basis and duties for each use.',
+         'Nigerian data protection', 'Confirm the legal basis and handling safeguards.'),
+    note('S119', 'OECD', 2024, 'Effective Results Frameworks for Sustainable Development: Achieving Impact by Design',
+         'https://doi.org/10.1787/aaa4bb52-en', 'Build a theory of change, measurable outcomes and a learning plan.',
+         'Official practical toolkit. Indicators, funding conditions and reporting must fit the programme and evidence.',
+         'Results frameworks', 'Link budgeted work to outcomes and learning.'),
+    note('S120', 'United States Office of Management and Budget', 2026, '2 CFR Part 200, Uniform Administrative Requirements, Cost Principles, and Audit Requirements for Federal Awards',
+         'https://www.ecfr.gov/current/title-2/subtitle-A/chapter-II/part-200',
+         'Use sections 200.303, 200.403 and 200.405 to discuss controls, allowability and allocation.',
+         'Living US federal regulation accessed in 2026. Applies where relevant to an award. Verify actual terms and local requirements.',
+         'Controls and cost principles', 'Check which requirements the award incorporates.'),
+    note('S121', 'UNICEF', 2026, 'Ethical reporting guidelines',
+         'https://www.unicef.org/media/reporting-guidelines', 'Apply child-centred dignity, best interests and harm assessment to stories.',
+         'Living guidance accessed in 2026. Consider indirect identification and applicable permission and safeguarding procedures.',
+         'Child-centred communications', 'Withhold individual stories when risk remains.'),
+    note('S122', 'OECD', 2026, 'Practical Guidelines for Supporting Locally Led Development',
+         'https://www.oecd.org/en/publications/practical-guidelines-for-supporting-locally-led-development_eaecf72b-en/full-report/action-area-equitable-partnership-approaches_e69035a9.html',
+         'Assess shared authority, fair costs and proportionate risk in funding partnerships.',
+         'Development co-operation guidance. Decision arrangements need local authorisation.',
+         'Equitable funding relationships', 'Make rights, full costs and risk sharing explicit.'),
+    note('S123', 'United States Government Accountability Office', 2025, 'Standards for Internal Control in the Federal Government',
+         'https://www.gao.gov/greenbook', 'Translate operating risks into preventive and detective controls.',
+         'US federal standard used as a practice benchmark. Award-specific and local requirements still apply.',
+         'Internal control design', 'Use documented independent checks.'),
+    note('R112', 'Cassandra M. Chapman and colleagues', 2026, 'Measuring Charitable Giving: How to Capture Charitable Behavior in Philanthropy Research',
+         'https://doi.org/10.1177/08997640251351548',
+         'Distinguish intentions and observed gifts, and donation likelihood and amount.',
+         'Open access review of 437 studies, first online in 2025 and issued in 2026. Designs and populations vary.',
+         'Measuring giving behaviour', 'Match evidence to the behaviour and population.',
+         'SJR 2025 Q1 Social Sciences (miscellaneous), https://www.scimagojr.com/journalsearch.php?q=13197&tip=sid'),
+    note('R113', 'Sachin Gupta, Sungjin Kim and Anirban Mukherjee', 2026, 'Is volunteering a gateway to increased monetary giving? Evidence from a field experiment',
+         'https://doi.org/10.1007/s11002-026-09820-x',
+         'Distinguish participation from gift size and test whether an intervention transfers.',
+         'Open access experiment at one nonprofit. Additional volunteer encouragement increased subsequent giving participation in that setting. The average gift size did not change.',
+         'Volunteering and later giving', 'Respect independent volunteer choice and local context.',
+         'SJR 2025 Q1 Marketing, https://www.scimagojr.com/journalsearch.php?q=23687&tip=sid'),
+    note('R114', 'Raymond Iheanyichukwu Mbata', 2026, 'Compounding Vulnerabilities: An Architectural Study of the Socio-Spatial, Economic, and Environmental Characteristics of Marginalized Waterfront Communities in Port Harcourt, Nigeria, and Its Implications for Social Work and Development Practice',
+         'https://www.ijsds.org/papers', 'Use the named local case study to frame questions about context and access barriers.',
+         'IJSDS, volume 2 issue 2, DOI 10.67007/ijsds-2026-v2_i2_002. Three waterfront communities. Verify local needs independently. No quartile claimed.',
+         'Waterfront access considerations', 'Use the case to frame enquiry alongside local voices.'),
+]

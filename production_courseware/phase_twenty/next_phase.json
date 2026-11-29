@@ -1,0 +1,19 @@
+{
+  "phase": 21,
+  "school_code": "AHR",
+  "school_name": "School of Advocacy, Human Rights and Legal Literacy",
+  "target_courses": 8,
+  "planned_retained_codes": [
+    "SWP-022",
+    "SWP-023",
+    "SWP-024",
+    "SWP-029"
+  ],
+  "proposed_additions": [
+    "Human Rights Instruments and Local Legal Literacy",
+    "Legal Aid Referral Documentation and Access to Justice",
+    "Rights Based Campaign Design and Community Organizing",
+    "Strategic Advocacy and Accountability Practicum"
+  ],
+  "first_step": "Verify the live inventory and CBT bindings before developing the next set of courses."
+}

@@ -1,0 +1,268 @@
+{
+  "school_code": "FGR",
+  "target": 6,
+  "checked_on": "2026-11-29",
+  "retained_courses": [],
+  "depth": "Applied short courses using fictional nonprofit decisions, worked grant budgets, controls and a simulated proposal review.",
+  "comparators": [
+    {
+      "name": "University of Michigan School of Social Work, SW663 Fundraising and Grant Writing",
+      "url": "https://ssw.umich.edu/courses/2490/sw663/63508",
+      "fit": "Resource mix, grant seeking, proposal preparation, donor development and mission communication."
+    },
+    {
+      "name": "Boston University School of Social Work, Macro Social Work Practice",
+      "url": "https://www.bu.edu/academics/ssw/programs/macro-social-work-practice/",
+      "fit": "Grassroots fundraising, development practice, grant writing, finance, evaluation and social media."
+    },
+    {
+      "name": "Evidence and professional guidance",
+      "source_ids": [
+        "S116",
+        "S117",
+        "S118",
+        "S119",
+        "S120",
+        "S121",
+        "S122",
+        "S123",
+        "R112",
+        "R113",
+        "R114"
+      ],
+      "fit": "Fundraising safeguards, observed giving, contextual participation, grant controls and reporting."
+    }
+  ],
+  "course_map": [
+    {
+      "course_code": "SWP-123",
+      "title": "Ethical Fundraising and Resource Strategy",
+      "outcome": "Choose a mission-aligned resource mix and apply an ethical gift acceptance process.",
+      "modules": [
+        {
+          "title": "Map resource needs and funding choices",
+          "sources": [
+            "R113",
+            "S116",
+            "S119",
+            "S122"
+          ]
+        },
+        {
+          "title": "Accept gifts with clear ethical conditions",
+          "sources": [
+            "S116",
+            "S117",
+            "S118",
+            "S120",
+            "S123"
+          ]
+        },
+        {
+          "title": "Set targets and review fundraising results",
+          "sources": [
+            "R112",
+            "S116",
+            "S117",
+            "S118",
+            "S119",
+            "S123"
+          ]
+        }
+      ]
+    },
+    {
+      "course_code": "SWP-124",
+      "title": "Donor Research and Relationship Stewardship",
+      "outcome": "Research relevant funding opportunities, record donor choices and measure ethical stewardship.",
+      "modules": [
+        {
+          "title": "Research prospects for relevant fit",
+          "sources": [
+            "S116",
+            "S117",
+            "S118",
+            "S122"
+          ]
+        },
+        {
+          "title": "Steward gifts and honour preferences",
+          "sources": [
+            "R113",
+            "S116",
+            "S117",
+            "S118",
+            "S119",
+            "S120",
+            "S122"
+          ]
+        },
+        {
+          "title": "Measure retention and improve stewardship",
+          "sources": [
+            "R112",
+            "S116",
+            "S117",
+            "S118",
+            "S119",
+            "S122",
+            "S123"
+          ]
+        }
+      ]
+    },
+    {
+      "course_code": "SWP-125",
+      "title": "Grant Proposals, Theory of Change and Budgets",
+      "outcome": "Design a grant proposal with a defensible need, testable logic and realistic budget.",
+      "modules": [
+        {
+          "title": "Screen opportunities and frame the need",
+          "sources": [
+            "R114",
+            "S116",
+            "S119",
+            "S120",
+            "S121",
+            "S122"
+          ]
+        },
+        {
+          "title": "Build a testable theory of change",
+          "sources": [
+            "S118",
+            "S119",
+            "S120",
+            "S122"
+          ]
+        },
+        {
+          "title": "Cost the plan and prepare the package",
+          "sources": [
+            "S116",
+            "S119",
+            "S120",
+            "S122",
+            "S123"
+          ]
+        }
+      ]
+    },
+    {
+      "course_code": "SWP-126",
+      "title": "Grant Compliance, Reporting and Controls",
+      "outcome": "Translate grant conditions into operating checks, credible reports and an auditable closeout.",
+      "modules": [
+        {
+          "title": "Turn the award into a compliance calendar",
+          "sources": [
+            "S116",
+            "S119",
+            "S120",
+            "S123"
+          ]
+        },
+        {
+          "title": "Check costs, controls and records",
+          "sources": [
+            "S116",
+            "S118",
+            "S120",
+            "S123"
+          ]
+        },
+        {
+          "title": "Report outcomes and close the grant",
+          "sources": [
+            "S116",
+            "S118",
+            "S119",
+            "S120",
+            "S122",
+            "S123"
+          ]
+        }
+      ]
+    },
+    {
+      "course_code": "SWP-127",
+      "title": "Digital Fundraising and Responsible Storytelling",
+      "outcome": "Design an accessible campaign, assess story safeguards and interpret verified funnel measures.",
+      "modules": [
+        {
+          "title": "Design a transparent digital appeal",
+          "sources": [
+            "S116",
+            "S117",
+            "S118",
+            "S121",
+            "S123"
+          ]
+        },
+        {
+          "title": "Review stories for dignity and risk",
+          "sources": [
+            "S116",
+            "S118",
+            "S121",
+            "S122"
+          ]
+        },
+        {
+          "title": "Measure conversion and assess trade-offs",
+          "sources": [
+            "R112",
+            "S116",
+            "S118",
+            "S119",
+            "S123"
+          ]
+        }
+      ]
+    },
+    {
+      "course_code": "SWP-128",
+      "title": "Resource Mobilization Proposal Practicum",
+      "outcome": "Build, defend and revise an integrated fictional funding proposal with safeguards and a delivery plan.",
+      "modules": [
+        {
+          "title": "Define the funding bid and evidence",
+          "sources": [
+            "R114",
+            "S116",
+            "S117",
+            "S119",
+            "S120",
+            "S122"
+          ]
+        },
+        {
+          "title": "Build an integrated proposal package",
+          "sources": [
+            "S116",
+            "S117",
+            "S118",
+            "S119",
+            "S120",
+            "S121",
+            "S122",
+            "S123"
+          ]
+        },
+        {
+          "title": "Defend the proposal and respond to change",
+          "sources": [
+            "S116",
+            "S117",
+            "S118",
+            "S119",
+            "S120",
+            "S122",
+            "S123"
+          ]
+        }
+      ]
+    }
+  ],
+  "assessment": "Six or seven unbound MCQ slots and one draft short answer per course. Two integrated essays cover all six courses."
+}
