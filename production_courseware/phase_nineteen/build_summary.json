@@ -1,0 +1,55 @@
+{
+  "phase": 19,
+  "school_code": "LMI",
+  "live_verified": true,
+  "production_ready": true,
+  "school_courses": 8,
+  "retained_courses": [
+    "SWP-033"
+  ],
+  "preserved_prior_records_verified": true,
+  "retained_cbt": {
+    "course_code": "SWP-033",
+    "live_binding_matches_archived_provider_record": true,
+    "historical_provider_qa_questions": 15,
+    "historical_provider_result_status": "SUBMITTED",
+    "current_provider_workspace_read": false
+  },
+  "paralearn_verification_note": "SWP-033 retained its live LMS binding, which matched the archived ParaLearn exam and submitted 15-question test. A current provider workspace check requires active ParaLearn access.",
+  "new_courses": 7,
+  "new_modules": 21,
+  "review_mcqs": 105,
+  "prior_question_stems_checked": 1215,
+  "active_courses": 122,
+  "published_resources": 624,
+  "closed_school_enrolments": 25,
+  "published_new_resources": 28,
+  "private_hashes_verified": 28,
+  "public_pages_verified": 123,
+  "guest_download_guards_verified": 28,
+  "published_lmi_pages_verified": 8,
+  "isolated_tests": 233,
+  "test_seconds": 411.912,
+  "protected_courseware_files": 1051,
+  "pdf_pages_reviewed": 173,
+  "slide_pages_reviewed": 113,
+  "native_powerpoint_checked": false,
+  "source_package_sha256": "183a4161bfb64537e7f7cd90f035cb1dbf0fa741904ace937e761767cd9e0587",
+  "pushed_source_commit": "8a48600a906cd2fdcf6264f15918a57de628de11",
+  "production_domains": [
+    "sweepacademy.org",
+    "www.sweepacademy.org"
+  ],
+  "delivery": "Production LMS publication.",
+  "github_ci_status": "not_started_account_billing",
+  "github_ci_url": "https://github.com/remikeks/project-sweep/actions/runs/46224958919",
+  "github_ci_annotation": "The job was not started because your account is locked due to a billing issue.",
+  "authoring_progress": {
+    "completed": 88,
+    "planned": 150,
+    "remaining": 62
+  },
+  "school_exam_status": "Draft mixed exam. Private graded items, ParaLearn bindings, written moderation and authorised signatures are pending.",
+  "verified_on": "2026-11-29T04:28:23.316939+00:00",
+  "report_date": "29 November 2026"
+}
