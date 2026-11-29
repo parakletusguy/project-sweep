@@ -24,3 +24,15 @@ Course badges require verified completion. The GPS certificate requires all six 
 ## Build
 
 Run `scripts/build_gps_source.py`, `scripts/build_gps_six_course_exam.py` with its private written-items input, and `scripts/build_gps_media.py`. Run Django tests against isolated SQLite. The established LMS workflow uses the `gps-2026-11-29` release. [Phase 26 checkpoint for Social Work and Environmental Sustainability](production_courseware/phase_twenty_five/next_phase.json)
+
+## Verified release
+
+Phase 25 was approved and published through the production LMS on 29 November 2026. Both Academy domains served the 154-course catalogue and all six GPS pages. The production audit counted 752 published resources and verified all 24 new file checksums and guest download guards. GPS had no courses to retain. Existing Academy courses and CBT bindings matched the live baseline. All 25 school-level enrolment settings remain closed.
+
+The local build passed 235 isolated Django tests and the GPS release smoke test. Visual review covered 149 PDF pages, including 96 slides. The editable PowerPoints passed structural checks. The slide PDFs were exported through LibreOffice.
+
+The six new courses are asset-only. Live verification covered the LMS, private storage and guest access. Signed-in learner downloads, the ParaLearn workspace and native PowerPoint rendering remain unverified. The comprehensive exam remains a private draft for academic review and moderation.
+
+The verified source build was pushed to main as `640256d1c708d1f73d0e95fe75c6675b83e01b87`. GitHub Actions could not start because of the account billing lock. [GitHub Actions run](https://github.com/remikeks/project-sweep/actions/runs/46283575512)
+
+[One-page report for Prof. Mina](production_courseware/phase_twenty_five/SWEEP_Phase_25_Report_Prof_Mina.pdf) · [Release record](production_courseware/phase_twenty_five/build_summary.json)
