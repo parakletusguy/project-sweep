@@ -1,0 +1,65 @@
+{
+  "status": "draft_for_review",
+  "school_code": "YDE",
+  "curriculum_version": "YDE-proposed-eight-course-0.1.0",
+  "provider": "ParaLearn CBT",
+  "provider_assessment_id": null,
+  "provider_contract_verified": false,
+  "required_courses": [
+    "SWP-019",
+    "SWP-020",
+    "SWP-021",
+    "SWP-139",
+    "SWP-140",
+    "SWP-141",
+    "SWP-142",
+    "SWP-143"
+  ],
+  "programme_target_course_count": 8,
+  "retained_course_domains": [
+    "SWP-019",
+    "SWP-020",
+    "SWP-021"
+  ],
+  "draft_catalogue_complete": true,
+  "curriculum_complete": false,
+  "remaining_curriculum_titles": [],
+  "scope_note": "Five unbound MCQ slots per course. Six short answers cover all eight courses. Both essays integrate all eight.",
+  "proposed_duration_minutes": 210,
+  "duration_status": "Proposed pending accessibility and timing pilot.",
+  "marking_policy": {
+    "proposed_pass_percent": 70,
+    "moderation_required": true,
+    "ai_only_finalisation": false,
+    "rubric_rule": "Human markers record criterion scores and reasons. An independent moderator checks anchors, borderline decisions and disagreements.",
+    "appeals": "Retain the evidence, marks, rubric version, moderation, reasons and dated appeal decisions in the approved system."
+  },
+  "certification": {
+    "authorised": false,
+    "requirements": [
+      "Complete all eight courses and pass the verified comprehensive ParaLearn exam.",
+      "Human marking and independent moderation for written responses.",
+      "Authorised signatures from Founder Prof. Mina Ogbanga and the Head of Learning. Head of Learning name and signature are pending."
+    ]
+  },
+  "sections": [
+    {
+      "type": "MCQ",
+      "items": 40,
+      "marks_each": 1,
+      "marks": 40
+    },
+    {
+      "type": "SHORT_ANSWER",
+      "items": 6,
+      "marks_each": 5,
+      "marks": 30
+    },
+    {
+      "type": "ESSAY",
+      "items": 2,
+      "marks_each": 15,
+      "marks": 30
+    }
+  ]
+}

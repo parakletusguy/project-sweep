@@ -1,0 +1,316 @@
+{
+  "school_code": "YDE",
+  "evidence_checked_on": "2026-11-29",
+  "retained_courses": [
+    "SWP-019",
+    "SWP-020",
+    "SWP-021"
+  ],
+  "curriculum_scope": "Youth-centred education and work transitions, retaining the three student-support courses and their prior CBT bindings.",
+  "courses": [
+    {
+      "course_code": "SWP-019",
+      "title": "Student Support & Attendance",
+      "retained": true,
+      "modules": [
+        {
+          "order": 1,
+          "title": "Understanding absenteeism",
+          "school_exam_mcq_slots": 1
+        },
+        {
+          "order": 2,
+          "title": "Student and family engagement",
+          "school_exam_mcq_slots": 2
+        },
+        {
+          "order": 3,
+          "title": "Intervention and monitoring",
+          "school_exam_mcq_slots": 2
+        }
+      ]
+    },
+    {
+      "course_code": "SWP-020",
+      "title": "Behavioral & Emotional Support in Schools",
+      "retained": true,
+      "modules": [
+        {
+          "order": 1,
+          "title": "Behaviour as communication",
+          "school_exam_mcq_slots": 1
+        },
+        {
+          "order": 2,
+          "title": "Tiered supports",
+          "school_exam_mcq_slots": 2
+        },
+        {
+          "order": 3,
+          "title": "Collaboration and review",
+          "school_exam_mcq_slots": 2
+        }
+      ]
+    },
+    {
+      "course_code": "SWP-021",
+      "title": "School-Wide Systems & Policy",
+      "retained": true,
+      "modules": [
+        {
+          "order": 1,
+          "title": "School systems and climate",
+          "school_exam_mcq_slots": 1
+        },
+        {
+          "order": 2,
+          "title": "Policy analysis and improvement",
+          "school_exam_mcq_slots": 2
+        },
+        {
+          "order": 3,
+          "title": "Whole-school change",
+          "school_exam_mcq_slots": 2
+        }
+      ]
+    },
+    {
+      "course_code": "SWP-139",
+      "title": "Positive Youth Development and Youth Participation",
+      "retained": false,
+      "modules": [
+        {
+          "order": 1,
+          "title": "Map strengths and participation barriers",
+          "outcome": "Classify evidence by positive youth development domain and agree a feasible support.",
+          "evidence_sources": [
+            "R144",
+            "S145",
+            "S146",
+            "S152"
+          ],
+          "practice_evidence": "Prepare a four-domain profile and agree one access change and one decision role for Mariam.",
+          "school_exam_mcq_slots": 1
+        },
+        {
+          "order": 2,
+          "title": "Share decisions and make participation accessible",
+          "outcome": "Specify where young people can shape a decision and design equitable ways to contribute.",
+          "evidence_sources": [
+            "S145",
+            "S146",
+            "S152"
+          ],
+          "practice_evidence": "Draft a decision brief and a response log that accounts for every agreed contribution channel.",
+          "school_exam_mcq_slots": 2
+        },
+        {
+          "order": 3,
+          "title": "Build safety and accountability into participation",
+          "outcome": "Plan consent, safe feedback, escalation and review for a mixed-age youth activity.",
+          "evidence_sources": [
+            "S145",
+            "S152",
+            "S154"
+          ],
+          "practice_evidence": "Draft a participation and feedback protocol with a separate publicity choice and an independent reporting route.",
+          "school_exam_mcq_slots": 2
+        }
+      ]
+    },
+    {
+      "course_code": "SWP-140",
+      "title": "Career Guidance Job Search and Transition Planning",
+      "retained": false,
+      "modules": [
+        {
+          "order": 1,
+          "title": "Explore education and work routes",
+          "outcome": "Compare routes using goals, readiness, reliable local evidence and practical access.",
+          "evidence_sources": [
+            "S147",
+            "S150",
+            "S153"
+          ],
+          "practice_evidence": "Create an option table and name the people or documents that can verify schedules, recognition and costs.",
+          "school_exam_mcq_slots": 1
+        },
+        {
+          "order": 2,
+          "title": "Prepare a safe job search and application",
+          "outcome": "Verify a vacancy and build an application around truthful, relevant evidence.",
+          "evidence_sources": [
+            "S147",
+            "S149",
+            "S152"
+          ],
+          "practice_evidence": "Write a safe verification plan and one truthful experience statement for a separate verified job.",
+          "school_exam_mcq_slots": 2
+        },
+        {
+          "order": 3,
+          "title": "Review a supported transition plan",
+          "outcome": "Build a realistic plan with dated milestones, fallback routes and verified follow-up.",
+          "evidence_sources": [
+            "S145",
+            "S147",
+            "S148",
+            "S150",
+            "S152"
+          ],
+          "practice_evidence": "Draft a four-week plan with two dated actions, a fallback and a 30-day outcome check.",
+          "school_exam_mcq_slots": 2
+        }
+      ]
+    },
+    {
+      "course_code": "SWP-141",
+      "title": "Youth Livelihoods Financial Capability and Inclusion",
+      "retained": false,
+      "modules": [
+        {
+          "order": 1,
+          "title": "Assess livelihood options and constraints",
+          "outcome": "Compare youth livelihood routes using verified terms, opportunity costs, access and protection.",
+          "evidence_sources": [
+            "R143",
+            "S147",
+            "S148",
+            "S154"
+          ],
+          "practice_evidence": "Compare the offers over one weekend and identify a cost, an access barrier and a condition to verify.",
+          "school_exam_mcq_slots": 1
+        },
+        {
+          "order": 2,
+          "title": "Plan cash flow and compare consumer terms",
+          "outcome": "Prepare a simple irregular-income plan and compare the total cost of fictional offers.",
+          "evidence_sources": [
+            "S151",
+            "S152",
+            "S154"
+          ],
+          "practice_evidence": "Calculate the timing gap and total repayment. List two terms to verify and one alternative to discuss.",
+          "school_exam_mcq_slots": 2
+        },
+        {
+          "order": 3,
+          "title": "Design inclusive livelihood support",
+          "outcome": "Identify access barriers, agree a feasible inclusion measure and evaluate its use.",
+          "evidence_sources": [
+            "S145",
+            "S148",
+            "S149",
+            "S150",
+            "S152"
+          ],
+          "practice_evidence": "Design equivalent access options, define one completion indicator and explain a limitation of comparing self-selected groups.",
+          "school_exam_mcq_slots": 2
+        }
+      ]
+    },
+    {
+      "course_code": "SWP-142",
+      "title": "Mentoring Life Skills and Workplace Readiness",
+      "retained": false,
+      "modules": [
+        {
+          "order": 1,
+          "title": "Set a safe mentoring agreement",
+          "outcome": "Agree a mentoring goal, contact boundaries, supervision and a safe route for concerns.",
+          "evidence_sources": [
+            "S145",
+            "S149",
+            "S152",
+            "S154"
+          ],
+          "practice_evidence": "Write a six-session agreement covering a learner-led target, contact limits, supervision and an independent concerns route.",
+          "school_exam_mcq_slots": 1
+        },
+        {
+          "order": 2,
+          "title": "Coach communication and problem solving",
+          "outcome": "Use rehearsal, observation and feedback to teach a transferable workplace skill.",
+          "evidence_sources": [
+            "S149",
+            "S152"
+          ],
+          "practice_evidence": "Write one observation, one actionable feedback sentence and a comparable practice scenario.",
+          "school_exam_mcq_slots": 2
+        },
+        {
+          "order": 3,
+          "title": "Assess readiness and support early work experiences",
+          "outcome": "Use evidence of transferable skills and available supervision to decide an appropriate next step.",
+          "evidence_sources": [
+            "S147",
+            "S148",
+            "S149",
+            "S154"
+          ],
+          "practice_evidence": "Write three observation criteria, an equivalent accessible alternative and a dated transition review.",
+          "school_exam_mcq_slots": 2
+        }
+      ]
+    },
+    {
+      "course_code": "SWP-143",
+      "title": "Youth Programme Design and Transition Practicum",
+      "retained": false,
+      "modules": [
+        {
+          "order": 1,
+          "title": "Design a youth transition pilot",
+          "outcome": "Use learner participation and local evidence to write a focused pilot with a credible change pathway.",
+          "evidence_sources": [
+            "R144",
+            "S145",
+            "S147",
+            "S148",
+            "S150",
+            "S152",
+            "S154"
+          ],
+          "practice_evidence": "Write a one-page proposal with a specific barrier, change pathway, learner decision role and two testable assumptions.",
+          "school_exam_mcq_slots": 1
+        },
+        {
+          "order": 2,
+          "title": "Deliver and monitor an inclusive transition pathway",
+          "outcome": "Track referrals, starts, retention and barriers using consistent definitions and responsible records.",
+          "evidence_sources": [
+            "S145",
+            "S147",
+            "S148",
+            "S150",
+            "S152",
+            "S154"
+          ],
+          "practice_evidence": "Calculate both rates, document the unknowns and propose one protected follow-up and one delivery correction.",
+          "school_exam_mcq_slots": 2
+        },
+        {
+          "order": 3,
+          "title": "Judge outcomes and communicate a decision",
+          "outcome": "Use verified outcomes, limitations and participant feedback to defend a continue, adapt or pause decision.",
+          "evidence_sources": [
+            "S145",
+            "S148",
+            "S149",
+            "S152",
+            "S154"
+          ],
+          "practice_evidence": "Write a decision note using separate referral and start measures, a safety action, a verification owner and a youth feedback route.",
+          "school_exam_mcq_slots": 2
+        }
+      ]
+    }
+  ],
+  "school_exam": {
+    "courses": 8,
+    "items": 48,
+    "marks": 100,
+    "unbound_mcqs": 40,
+    "ready_for_launch": false
+  }
+}

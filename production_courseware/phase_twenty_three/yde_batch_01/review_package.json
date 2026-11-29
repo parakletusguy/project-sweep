@@ -1,0 +1,3109 @@
+{
+  "version": "0.1.0",
+  "status": "draft_for_review",
+  "evidence_checked_on": "2026-11-29",
+  "review": {
+    "subject_matter": "pending",
+    "Nigerian_practice_and_legal": "pending",
+    "accessibility_and_pilot": "pending",
+    "publication": "not_approved",
+    "paralearn_mixed_exam": "unverified"
+  },
+  "references": [
+    {
+      "id": "S145",
+      "author": "UNICEF",
+      "year": 2020,
+      "title": "Engaged and Heard Guidelines on Adolescent Participation and Civic Engagement",
+      "url": "https://www.unicef.org/documents/engaged-and-heard-guidelines-adolescent-participation-and-civic-engagement",
+      "use": "Design meaningful, accessible and accountable participation with adolescents.",
+      "appraisal": "Global guidance based on published work and consultations. Adapt age, permission, feedback and protection arrangements locally.",
+      "kind": "official_or_contextual_source",
+      "licence": "Open to read at the linked source. Classroom cases and interpretation are original.",
+      "checked_on": "2026-11-29",
+      "slide_title": "Engaged and Heard",
+      "slide_limit": "Adapt participation and safeguarding locally.",
+      "link_label": "www.unicef.org"
+    },
+    {
+      "id": "S146",
+      "author": "USAID",
+      "year": 2022,
+      "title": "Youth in Development Policy",
+      "url": "https://www.usaid.gov/sites/default/files/2022-12/USAID-Youth-in-Development-Policy-2022-Update-508.pdf",
+      "use": "Use the four positive youth development domains to identify actionable supports and opportunities.",
+      "appraisal": "A published programme policy framework whose domains support design. It does not estimate programme impact.",
+      "kind": "official_or_contextual_source",
+      "licence": "Open to read at the linked source. Classroom cases and interpretation are original.",
+      "checked_on": "2026-11-29",
+      "slide_title": "Positive youth development domains",
+      "slide_limit": "A planning framework rather than an impact estimate.",
+      "link_label": "www.usaid.gov"
+    },
+    {
+      "id": "S147",
+      "author": "International Labour Organization",
+      "year": 2024,
+      "title": "Handbook for Career Development",
+      "url": "https://www.ilo.org/resource/other/handbook-career-development",
+      "use": "Apply a career development framework adapted to low- and middle-income country settings.",
+      "appraisal": "Confirm local labour conditions, provider recognition, opportunity terms and age requirements independently.",
+      "kind": "official_or_contextual_source",
+      "licence": "Open to read at the linked source. Classroom cases and interpretation are original.",
+      "checked_on": "2026-11-29",
+      "slide_title": "ILO career development handbook",
+      "slide_limit": "Confirm local opportunities and terms directly.",
+      "link_label": "www.ilo.org"
+    },
+    {
+      "id": "S148",
+      "author": "International Labour Organization and World Bank",
+      "year": 2026,
+      "title": "The Impact of Active Labour Market Programmes on Youth",
+      "url": "https://www.ilo.org/publications/impact-active-labour-market-programmes-youth",
+      "use": "Appraise what evidence on youth labour programmes suggests about design and follow-up.",
+      "appraisal": "Systematic synthesis of 228 studies across 62 countries. Effects depend on intervention, setting and population.",
+      "kind": "official_or_contextual_source",
+      "licence": "Open to read at the linked source. Classroom cases and interpretation are original.",
+      "checked_on": "2026-11-29",
+      "slide_title": "Evidence on youth employment programmes",
+      "slide_limit": "Effects vary by intervention and context.",
+      "link_label": "www.ilo.org"
+    },
+    {
+      "id": "S149",
+      "author": "UNICEF",
+      "year": 2019,
+      "title": "Global Framework on Transferable Skills",
+      "url": "https://www.unicef.org/reports/global-framework-transferable-skills",
+      "use": "Define teachable communication, problem-solving and work practices across learning settings.",
+      "appraisal": "Use as a competency reference. Observed performance and local evidence govern readiness judgements.",
+      "kind": "official_or_contextual_source",
+      "licence": "Open to read at the linked source. Classroom cases and interpretation are original.",
+      "checked_on": "2026-11-29",
+      "slide_title": "Global Framework on Transferable Skills",
+      "slide_limit": "Check skill use in an observed task.",
+      "link_label": "www.unicef.org"
+    },
+    {
+      "id": "S150",
+      "author": "International Labour Organization",
+      "year": 2025,
+      "title": "Handbook on Policy Areas to Reduce Youth in NEET Status",
+      "url": "https://www.ilo.org/publications/handbook-policy-areas-reduce-youth-neet-status",
+      "use": "Distinguish prevention, outreach, reintegration and employment support.",
+      "appraisal": "The status describes education and work at a point in time. It does not establish individual capability or preferences.",
+      "kind": "official_or_contextual_source",
+      "licence": "Open to read at the linked source. Classroom cases and interpretation are original.",
+      "checked_on": "2026-11-29",
+      "slide_title": "Youth education and employment transitions",
+      "slide_limit": "Use status to guide outreach and support.",
+      "link_label": "www.ilo.org"
+    },
+    {
+      "id": "S151",
+      "author": "Central Bank of Nigeria",
+      "year": 2026,
+      "title": "Financial Literacy",
+      "url": "https://www.cbn.gov.ng/FinInc/FinLit/",
+      "use": "Anchor financial capability, consumer rights and financial inclusion in the Nigerian context.",
+      "appraisal": "Live overview checked in 2026. Verify current product costs and complaint routes through authorised channels.",
+      "kind": "official_or_contextual_source",
+      "licence": "Open to read at the linked source. Classroom cases and interpretation are original.",
+      "checked_on": "2026-11-29",
+      "slide_title": "Nigeria financial literacy guidance",
+      "slide_limit": "Verify provider status and product terms locally.",
+      "link_label": "www.cbn.gov.ng"
+    },
+    {
+      "id": "S152",
+      "author": "Nigeria Data Protection Commission",
+      "year": 2023,
+      "title": "Nigeria Data Protection Act 2023",
+      "url": "https://ndpc.gov.ng/wp-content/uploads/2024/03/Nigeria_Data_Protection_Act_2023.pdf",
+      "use": "Use purpose limitation, data minimisation and secure handling in youth records.",
+      "appraisal": "Applicable authority, lawful basis and reporting rules depend on the activity and local procedure.",
+      "kind": "official_or_contextual_source",
+      "licence": "Open to read at the linked source. Classroom cases and interpretation are original.",
+      "checked_on": "2026-11-29",
+      "slide_title": "Nigeria Data Protection Act 2023",
+      "slide_limit": "Use synthetic records during practice.",
+      "link_label": "ndpc.gov.ng"
+    },
+    {
+      "id": "S153",
+      "author": "National Bureau of Statistics",
+      "year": 2025,
+      "title": "Nigeria Labour Force Survey Q2 2024 to Q2 2025",
+      "url": "https://microdata.nigerianstat.gov.ng/index.php/catalog/152/related-materials",
+      "use": "Distinguish labour market indicators and relevant population definitions.",
+      "appraisal": "Aggregate indicators do not establish vacancies, pay, participation barriers or results for one programme.",
+      "kind": "official_or_contextual_source",
+      "licence": "Open to read at the linked source. Classroom cases and interpretation are original.",
+      "checked_on": "2026-11-29",
+      "slide_title": "Nigeria Labour Force Survey",
+      "slide_limit": "Check population, denominator and period.",
+      "link_label": "microdata.nigerianstat.gov.ng"
+    },
+    {
+      "id": "S154",
+      "author": "UNICEF",
+      "year": 2024,
+      "title": "Policy on Safeguarding",
+      "url": "https://www.unicef.org/evaluation/baseline-assessment-unicef-human-resources-safeguarding-practices",
+      "use": "Use the policy context to identify organisational prevention, reporting and response duties.",
+      "appraisal": "UNICEF evaluation describes its institutional policy. Verify local procedures and the competent authority for a specific case.",
+      "kind": "official_or_contextual_source",
+      "licence": "Open to read at the linked source. Classroom cases and interpretation are original.",
+      "checked_on": "2026-11-29",
+      "slide_title": "UNICEF safeguarding policy evaluation",
+      "slide_limit": "Use the approved local escalation route.",
+      "link_label": "www.unicef.org"
+    },
+    {
+      "id": "R143",
+      "author": "Bandiera et al.",
+      "year": 2020,
+      "title": "Women’s Empowerment in Action Evidence from a Randomized Control Trial in Africa",
+      "url": "https://eprints.lse.ac.uk/102465/1/womens_empowerment_in_action.pdf",
+      "use": "Appraise a combined vocational and life-skills programme for adolescent girls in Uganda. Published article DOI 10.1257/app.20170416.",
+      "appraisal": "The intervention combined components. Findings for the studied population do not isolate the effect of a single component or guarantee local results.",
+      "kind": "peer_reviewed_research",
+      "licence": "Open to read at the linked source. Classroom cases and interpretation are original.",
+      "checked_on": "2026-11-29",
+      "slide_title": "Adolescent girls’ programme in Uganda",
+      "slide_limit": "A combined intervention in a specific setting.",
+      "link_label": "eprints.lse.ac.uk",
+      "quartile": "American Economic Journal Applied Economics, SCImago 2025 Q1 in Economics, Econometrics and Finance (miscellaneous). https://www.scimagojr.com/journalsearch.php?q=19900191767&tip=sid"
+    },
+    {
+      "id": "R144",
+      "author": "Kasi Blessing Leton De-Great",
+      "year": 2026,
+      "title": "Socio-Economic Characteristics of Youth Organizations and the Factors Affecting Youth Effectiveness in Community Development in Rivers State",
+      "url": "https://www.ijsds.org/article/socio-economic-characteristics-of-youth-organizations-and-the-factors-affecting-youth-effectiveness-in-community-development-in-rivers-state%2B10.67007-ijsds-2026-5100043",
+      "use": "Use an IJSDS survey in Rivers State to frame questions about youth organisations and local participation.",
+      "appraisal": "Descriptive survey with 247 valid replies from registered groups. The respondents skewed older and male. The findings inform local questions about access and do not establish causal effects.",
+      "kind": "open_contextual_research",
+      "licence": "Open to read at the linked source. Classroom cases and interpretation are original.",
+      "checked_on": "2026-11-29",
+      "slide_title": "Youth organisations in Rivers State",
+      "slide_limit": "Descriptive, context-specific survey.",
+      "link_label": "www.ijsds.org"
+    }
+  ],
+  "courses": [
+    {
+      "code": "SWP-139",
+      "title": "Positive Youth Development and Youth Participation",
+      "slug": "positive-youth-development-and-youth-participation",
+      "cover_title": "Positive Youth\nDevelopment and\nYouth Participation",
+      "school_code": "YDE",
+      "school_name": "School of Youth Development and Employability",
+      "school_display": "Youth Development\nand Employability",
+      "estimated_minutes": 180,
+      "audience": "Youth workers, school support staff and programme facilitators helping young people navigate education and work transitions.",
+      "study_guidance": "Use fictional Omi Junction records. For actual youth work, follow the applicable safeguarding, accessibility and privacy procedures. Confirm the responsible local referral role before using any route. Complete each practice task before reading the feedback.",
+      "practice_safety_note": "Use fictional Omi Junction records. For actual youth work, follow the applicable safeguarding, accessibility and privacy procedures. Confirm the responsible local referral role before using any route.",
+      "outcome": "Use strengths, participation and safeguarding evidence to design a youth-led decision process with accountable feedback.",
+      "modules": [
+        {
+          "order": 1,
+          "title": "Map strengths and participation barriers",
+          "outcome": "Classify evidence by positive youth development domain and agree a feasible support.",
+          "paragraphs": [
+            "Positive youth development starts with young people’s capabilities and choices. A practical profile asks what a learner can do, what they want to influence and which opportunities are available. Gather examples with the learner and invite them to correct the record. A single missed session cannot establish a person’s motivation or potential. [S146]",
+            "Four domains turn this into an action plan. Assets include skills and resources. Agency concerns the ability to choose and act. Contribution includes opportunities to shape decisions or serve a group. An enabling environment comprises safe relationships, services, institutions and conditions that make participation possible. Use the domains to notice which support is missing. [S146]",
+            "At fictional Omi Junction, Mariam designed visual notices for a school club and wants to contribute to a community event. She cannot attend the evening meetings because transport home is unavailable. Her notices show a communication asset. An earlier meeting or supported written contribution addresses a condition around participation, while a decision role offers an opportunity to contribute.",
+            "Compare what the evidence can establish. A coordinator might collect a sample of Mariam’s work and ask about her preferred role. A Rivers State youth-organisation survey can inform questions about resources and participation, while its respondents cannot speak for every youth group. Ask who had a chance to join the process and which barriers remain unknown. [R144] [S145]",
+            "Record the priority, evidence, proposed support, decision owner and time for review. Collect the minimum details needed and use an agreed safe contact method. Discuss the proposal before sharing it more widely. The first review should establish whether the change enabled real influence, even if attendance counts are already increasing. [S145] [S152]"
+          ],
+          "example": "Fictional case: Mariam creates useful club notices and wants a role in event planning. The existing meeting time excludes her.",
+          "activity": "Prepare a four-domain profile and agree one access change and one decision role for Mariam.",
+          "feedback": "Link the evidence to her strengths and chosen role. Assign a facilitator to test the access change and confirm it with Mariam.",
+          "sources": [
+            "R144",
+            "S145",
+            "S146",
+            "S152"
+          ]
+        },
+        {
+          "order": 2,
+          "title": "Share decisions and make participation accessible",
+          "outcome": "Specify where young people can shape a decision and design equitable ways to contribute.",
+          "paragraphs": [
+            "Meaningful participation involves room to contribute, support to express views, an audience able to act and an account of how those views affected the decision. Define the real decision and identify who holds authority. Explain choices that are open, time and resource constraints, and when reasons will be reported back. [S145]",
+            "Map who may be absent from the usual meeting. A school nomination can miss people outside education, caregivers and youth with transport or communication barriers. Invite participation through appropriate partners and offer practical formats such as small groups, accessible text, interpretation or a scheduled phone contribution. Confirm preferences with participants and budget for access. [S145] [S146]",
+            "Use an agenda that gives youth time and information to decide. For example, give a youth panel the budget and safety constraints for selecting two practice locations. Allow questions and independent discussion before a decision. Ask adults to explain any reserved decision in advance and document how young people can challenge an error.",
+            "Record proposals and decisions using a simple response log. If the youth panel proposes a Saturday session but the site is unavailable, write who checked the booking and propose a feasible alternative for panel review. Keep contributions attributable only where the participant agrees and the purpose requires it. Summarise common themes without exposing individual circumstances. [S145] [S152]",
+            "Finally, ask a group member and at least one person who used an alternative channel whether they understood the decision and had a fair chance to affect it. If a channel was excluded from the summary, reopen the decision before calling it youth-led. Use the response to improve facilitation and explain the next review date. [S145]"
+          ],
+          "example": "Fictional case: The youth panel submits a venue preference, but organisers circulate a decision before reading phone contributions.",
+          "activity": "Draft a decision brief and a response log that accounts for every agreed contribution channel.",
+          "feedback": "Reopen the decision if contributions were missed. Record authority, constraints, accessibility and the response date.",
+          "sources": [
+            "S145",
+            "S146",
+            "S152"
+          ]
+        },
+        {
+          "order": 3,
+          "title": "Build safety and accountability into participation",
+          "outcome": "Plan consent, safe feedback, escalation and review for a mixed-age youth activity.",
+          "paragraphs": [
+            "Set safety boundaries before participation opens. Identify the age range, access arrangements, responsible staff, contact rules and reporting channel. When minors are involved, verify what permission and assent are required under the applicable procedure. Explain in plain language how a young person can decline or withdraw, and when information may be shared for their protection. [S145] [S154]",
+            "Ask only for information the activity needs. Participation in a group discussion does not require a public profile or publishing a photograph. Plan separate permission for optional publicity and a way to participate without appearing in it. Store records within the approved system and explain who can view them. Never put real learner details into classroom exercises. [S152]",
+            "If someone raises a concern, focus on immediate safety and listen calmly. Explain the limits of confidentiality, avoid pressing for a detailed account, and contact the authorised safeguarding role under the approved procedure. Record the minimum facts, their source and the action taken. Avoid contacting a person implicated in the report as the sole reporting route. [S154]",
+            "Use a feedback route that people can access independently. At fictional Omi Junction, applicants worry a facilitator sees complaints about their own conduct. A second authorised contact, an accessible format and an expected response time can reduce that barrier. Test the route with a synthetic message and ensure staff know who acknowledges and escalates it.",
+            "Assess quality with several forms of evidence. Record uptake by channel, which youth proposals received responses and whether participants understood the decision. Keep totals aggregate and suppress details that identify an individual in a small group. Review recurring access gaps with the panel and make a documented change where the evidence supports one. [S145] [S152]"
+          ],
+          "example": "Fictional case: A mixed-age youth panel is invited to a public photo call, and its facilitator is the only listed complaints contact.",
+          "activity": "Draft a participation and feedback protocol with a separate publicity choice and an independent reporting route.",
+          "feedback": "Explain safe contribution, age-appropriate permissions, minimum records, a separate publicity choice and escalation.",
+          "sources": [
+            "S145",
+            "S152",
+            "S154"
+          ]
+        }
+      ],
+      "assessment": {
+        "status": "draft_for_review",
+        "assessment_id": null,
+        "version": "0.1.0",
+        "course_code": "SWP-139",
+        "course_slug": "positive-youth-development-and-youth-participation",
+        "title": "Positive Youth Development and Youth Participation",
+        "proposed_pass_percent": 70,
+        "minimum_correct": 11,
+        "source_hash_encoding": "canonical-json-sorted-keys-utf8",
+        "authoring_source_sha256": "7f4753673ead09b5bf7f7a9d012eb23d29a249197775623cfac4440bee01997a",
+        "catalogue_sha256": "2fe504e430299ed09b9f02d3733b4e2142f5a8efeb65d6194e5f1d5cdef371f4",
+        "modules": [
+          {
+            "order": 1,
+            "title": "Map strengths and participation barriers",
+            "outcome": "Classify evidence by positive youth development domain and agree a feasible support.",
+            "teaching_points": [
+              {
+                "id": "SWP-139-M1-T1",
+                "text": "Elicit a personal priority."
+              },
+              {
+                "id": "SWP-139-M1-T2",
+                "text": "Distinguish agency and assets."
+              },
+              {
+                "id": "SWP-139-M1-T3",
+                "text": "Address the enabling environment."
+              },
+              {
+                "id": "SWP-139-M1-T4",
+                "text": "Use local research within scope."
+              },
+              {
+                "id": "SWP-139-M1-T5",
+                "text": "Plan a participation review."
+              }
+            ]
+          },
+          {
+            "order": 2,
+            "title": "Share decisions and make participation accessible",
+            "outcome": "Specify where young people can shape a decision and design equitable ways to contribute.",
+            "teaching_points": [
+              {
+                "id": "SWP-139-M2-T1",
+                "text": "Specify the real decision."
+              },
+              {
+                "id": "SWP-139-M2-T2",
+                "text": "Reach people outside established groups."
+              },
+              {
+                "id": "SWP-139-M2-T3",
+                "text": "Support informed input."
+              },
+              {
+                "id": "SWP-139-M2-T4",
+                "text": "Close the feedback loop."
+              },
+              {
+                "id": "SWP-139-M2-T5",
+                "text": "Correct a missing contribution channel."
+              }
+            ]
+          },
+          {
+            "order": 3,
+            "title": "Build safety and accountability into participation",
+            "outcome": "Plan consent, safe feedback, escalation and review for a mixed-age youth activity.",
+            "teaching_points": [
+              {
+                "id": "SWP-139-M3-T1",
+                "text": "Confirm age-appropriate participation arrangements."
+              },
+              {
+                "id": "SWP-139-M3-T2",
+                "text": "Keep optional publicity separate."
+              },
+              {
+                "id": "SWP-139-M3-T3",
+                "text": "Respond to a concern within role."
+              },
+              {
+                "id": "SWP-139-M3-T4",
+                "text": "Make feedback usable."
+              },
+              {
+                "id": "SWP-139-M3-T5",
+                "text": "Measure accountable participation."
+              }
+            ]
+          }
+        ],
+        "questions": [
+          {
+            "id": "SWP-139-Q01",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 1,
+            "teaching_point_id": "SWP-139-M1-T1",
+            "question": "What helps establish the purpose of Mariam’s participation?",
+            "options": [
+              {
+                "text": "Ask how many posters the group owns",
+                "correct": false
+              },
+              {
+                "text": "Let the club leader choose all her preferences",
+                "correct": false
+              },
+              {
+                "text": "Ask which event decision she wants to influence",
+                "correct": true
+              },
+              {
+                "text": "Copy the goal from a generic intake form",
+                "correct": false
+              }
+            ],
+            "rationale": "Mariam can identify the role she wants."
+          },
+          {
+            "id": "SWP-139-Q02",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 1,
+            "teaching_point_id": "SWP-139-M1-T2",
+            "question": "Which example most directly shows agency?",
+            "options": [
+              {
+                "text": "The venue owns a printer",
+                "correct": false
+              },
+              {
+                "text": "The mentor knows graphic design",
+                "correct": false
+              },
+              {
+                "text": "The group has a large budget",
+                "correct": false
+              },
+              {
+                "text": "Mariam chooses her contribution and acts on that choice",
+                "correct": true
+              }
+            ],
+            "rationale": "Agency concerns the ability to choose and act."
+          },
+          {
+            "id": "SWP-139-Q03",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 1,
+            "teaching_point_id": "SWP-139-M1-T3",
+            "question": "Which change addresses the transport barrier described?",
+            "options": [
+              {
+                "text": "Agree a feasible earlier meeting or a supported contribution route",
+                "correct": true
+              },
+              {
+                "text": "Issue a certificate for just hearing about meetings",
+                "correct": false
+              },
+              {
+                "text": "Add a complicated evening task",
+                "correct": false
+              },
+              {
+                "text": "Ask Mariam to produce more posters in the existing slot",
+                "correct": false
+              }
+            ],
+            "rationale": "The change makes participation practically accessible."
+          },
+          {
+            "id": "SWP-139-Q04",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 1,
+            "teaching_point_id": "SWP-139-M1-T4",
+            "question": "How can the Rivers State survey inform a new youth group?",
+            "options": [
+              {
+                "text": "Use estimates as exact rates for every community",
+                "correct": false
+              },
+              {
+                "text": "Use findings to frame local questions and validate them with participants",
+                "correct": true
+              },
+              {
+                "text": "Assume the surveyed groups establish causation",
+                "correct": false
+              },
+              {
+                "text": "Infer the motives of every absent youth",
+                "correct": false
+              }
+            ],
+            "rationale": "Local validation supports transfer without overstating study scope."
+          },
+          {
+            "id": "SWP-139-Q05",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 1,
+            "teaching_point_id": "SWP-139-M1-T5",
+            "question": "What should the first review establish beyond attendance?",
+            "options": [
+              {
+                "text": "Whether her name was printed on an agenda",
+                "correct": false
+              },
+              {
+                "text": "Whether a group photo was shared",
+                "correct": false
+              },
+              {
+                "text": "Whether Mariam could influence the agreed decision",
+                "correct": true
+              },
+              {
+                "text": "Whether more chairs were ordered",
+                "correct": false
+              }
+            ],
+            "rationale": "The intended outcome is influence as well as presence."
+          },
+          {
+            "id": "SWP-139-Q06",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 2,
+            "teaching_point_id": "SWP-139-M2-T1",
+            "question": "What should organisers state at the start of a youth venue panel?",
+            "options": [
+              {
+                "text": "Only the adults’ preferred venue",
+                "correct": false
+              },
+              {
+                "text": "The number of seats at the launch event",
+                "correct": false
+              },
+              {
+                "text": "The final choice before the discussion begins",
+                "correct": false
+              },
+              {
+                "text": "The options the panel can choose and the budget or safety limits",
+                "correct": true
+              }
+            ],
+            "rationale": "Early clarity lets participants use their actual authority."
+          },
+          {
+            "id": "SWP-139-Q07",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 2,
+            "teaching_point_id": "SWP-139-M2-T2",
+            "question": "Which outreach method helps reach youth missed by school nominations?",
+            "options": [
+              {
+                "text": "Work with appropriate community partners and accessible alternative formats",
+                "correct": true
+              },
+              {
+                "text": "Invite only existing school delegates again",
+                "correct": false
+              },
+              {
+                "text": "Select people solely by prior attendance",
+                "correct": false
+              },
+              {
+                "text": "Require every contribution to be a public speech",
+                "correct": false
+              }
+            ],
+            "rationale": "Several channels reduce dependence on school membership."
+          },
+          {
+            "id": "SWP-139-Q08",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 2,
+            "teaching_point_id": "SWP-139-M2-T3",
+            "question": "What information should the panel get before ranking locations?",
+            "options": [
+              {
+                "text": "The guest list from an unrelated event",
+                "correct": false
+              },
+              {
+                "text": "Relevant costs, availability and access checks",
+                "correct": true
+              },
+              {
+                "text": "A photo collage with no locations",
+                "correct": false
+              },
+              {
+                "text": "A list of options after the vote",
+                "correct": false
+              }
+            ],
+            "rationale": "Participants need decision-relevant facts."
+          },
+          {
+            "id": "SWP-139-Q09",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 2,
+            "teaching_point_id": "SWP-139-M2-T4",
+            "question": "What belongs in the response log when a preferred venue is unavailable?",
+            "options": [
+              {
+                "text": "Only the final address",
+                "correct": false
+              },
+              {
+                "text": "Private stories from all panellists",
+                "correct": false
+              },
+              {
+                "text": "Booking check, reason and an alternative for panel review",
+                "correct": true
+              },
+              {
+                "text": "A statement that no preference was submitted",
+                "correct": false
+              }
+            ],
+            "rationale": "A reason and next step explain influence."
+          },
+          {
+            "id": "SWP-139-Q10",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 2,
+            "teaching_point_id": "SWP-139-M2-T5",
+            "question": "How should the organiser respond if agreed phone comments were omitted?",
+            "options": [
+              {
+                "text": "Remove the phone channel from the record",
+                "correct": false
+              },
+              {
+                "text": "Count all phone participants as approving",
+                "correct": false
+              },
+              {
+                "text": "Proceed without telling the panel",
+                "correct": false
+              },
+              {
+                "text": "Reopen or review the decision with the complete evidence",
+                "correct": true
+              }
+            ],
+            "rationale": "Input needs a real opportunity to affect the outcome."
+          },
+          {
+            "id": "SWP-139-Q11",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 3,
+            "teaching_point_id": "SWP-139-M3-T1",
+            "question": "What should the team check before inviting minors to an activity?",
+            "options": [
+              {
+                "text": "Applicable permission, assent and safeguarding procedures",
+                "correct": true
+              },
+              {
+                "text": "Whether adults have already posted photographs",
+                "correct": false
+              },
+              {
+                "text": "Which participant owns a phone",
+                "correct": false
+              },
+              {
+                "text": "Only the total number of invitations",
+                "correct": false
+              }
+            ],
+            "rationale": "Age and procedure affect safe and voluntary participation."
+          },
+          {
+            "id": "SWP-139-Q12",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 3,
+            "teaching_point_id": "SWP-139-M3-T2",
+            "question": "How can a young person decline publicity and still take part?",
+            "options": [
+              {
+                "text": "Require consent to photography at registration",
+                "correct": false
+              },
+              {
+                "text": "Provide a genuine participation format without identifiable images",
+                "correct": true
+              },
+              {
+                "text": "Accept attendance only on a live broadcast",
+                "correct": false
+              },
+              {
+                "text": "Publish the photo and offer removal afterwards",
+                "correct": false
+              }
+            ],
+            "rationale": "Publicity is a separate decision."
+          },
+          {
+            "id": "SWP-139-Q13",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 3,
+            "teaching_point_id": "SWP-139-M3-T3",
+            "question": "What is an appropriate first response to a safeguarding concern?",
+            "options": [
+              {
+                "text": "Promise secrecy and investigate independently",
+                "correct": false
+              },
+              {
+                "text": "Discuss the concern in a public group",
+                "correct": false
+              },
+              {
+                "text": "Check immediate safety and refer through the authorised route with minimal factual records",
+                "correct": true
+              },
+              {
+                "text": "Ask the alleged person to manage the report alone",
+                "correct": false
+              }
+            ],
+            "rationale": "The approved route supports an appropriate protected response."
+          },
+          {
+            "id": "SWP-139-Q14",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 3,
+            "teaching_point_id": "SWP-139-M3-T4",
+            "question": "Which arrangement reduces the problem of a facilitator reviewing complaints about themselves?",
+            "options": [
+              {
+                "text": "A second phone number held only by the same facilitator",
+                "correct": false
+              },
+              {
+                "text": "An open noticeboard listing complainants",
+                "correct": false
+              },
+              {
+                "text": "A rule that complaints can be filed after the programme closes",
+                "correct": false
+              },
+              {
+                "text": "A verified independent reporting contact with accessible options",
+                "correct": true
+              }
+            ],
+            "rationale": "An independent and accessible route reduces conflicts."
+          },
+          {
+            "id": "SWP-139-Q15",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 3,
+            "teaching_point_id": "SWP-139-M3-T5",
+            "question": "Which indicator captures attention to youth proposals?",
+            "options": [
+              {
+                "text": "Proposals receiving a reasoned response divided by proposals logged",
+                "correct": true
+              },
+              {
+                "text": "Number of branded signs printed",
+                "correct": false
+              },
+              {
+                "text": "Total event floor space",
+                "correct": false
+              },
+              {
+                "text": "Number of personal profiles collected",
+                "correct": false
+              }
+            ],
+            "rationale": "A response rate tracks whether proposals received an account."
+          }
+        ]
+      }
+    },
+    {
+      "code": "SWP-140",
+      "title": "Career Guidance Job Search and Transition Planning",
+      "slug": "career-guidance-job-search-and-transition-planning",
+      "cover_title": "Career Guidance\nJob Search and\nTransition Planning",
+      "school_code": "YDE",
+      "school_name": "School of Youth Development and Employability",
+      "school_display": "Youth Development\nand Employability",
+      "estimated_minutes": 180,
+      "audience": "Youth workers, school support staff and programme facilitators helping young people navigate education and work transitions.",
+      "study_guidance": "Use fictional Omi Junction records. For actual youth work, follow the applicable safeguarding, accessibility and privacy procedures. Confirm the responsible local referral role before using any route. Complete each practice task before reading the feedback.",
+      "practice_safety_note": "Use fictional Omi Junction records. For actual youth work, follow the applicable safeguarding, accessibility and privacy procedures. Confirm the responsible local referral role before using any route.",
+      "outcome": "Help a young person verify opportunities, document relevant skills and build a supported transition plan with alternatives.",
+      "modules": [
+        {
+          "order": 1,
+          "title": "Explore education and work routes",
+          "outcome": "Compare routes using goals, readiness, reliable local evidence and practical access.",
+          "paragraphs": [
+            "Career guidance begins with an individual goal and a range of possible routes. Ask what the learner wants to change and which parts of work or further study interest them. Identify constraints such as school timetables, travel and care, and which can be addressed. Keep the learner involved in the decision and avoid selecting a route by age or label alone. [S147]",
+            "Compare a return to education, a recognised training offer and verified entry-level work as distinct possibilities. A learner with caring duties may need a route with flexible hours or a phased start. Ask each provider about entry criteria, actual schedule, recognised outcomes and costs. Mark every unsupported claim as provisional and name who can verify it.",
+            "Read labour market evidence at the scale it supports. The Nigeria Labour Force Survey describes conditions for defined populations and periods. A local employer or training provider can confirm whether it has current places. Combine time-stamped local offers with survey context and a learner conversation. Use the survey to ask better questions about work types and access. [S153]",
+            "A young person currently outside employment, education and training may be between programmes, looking for work, caring or facing exclusion. The ILO handbook distinguishes outreach, re-engagement and employment support. Ask what support is needed, record the young person’s own priorities and agree a contact route. Avoid assuming a single service fits every person in the same status group. [S150]",
+            "In Omi Junction, Kene is finishing secondary school and is choosing between a part-time course and an entry-level job. Put both offers on one sheet with verified hours, dates, transport and an unanswered question. Agree a date to review the options after a provider confirms which weekend sessions are required. [S147]"
+          ],
+          "example": "Fictional case: Kene can attend on weekday afternoons but a provider’s brochure lists weekend attendance without an exact schedule.",
+          "activity": "Create an option table and name the people or documents that can verify schedules, recognition and costs.",
+          "feedback": "Keep disputed terms provisional. Compare the routes against Kene’s priorities and set a date to decide.",
+          "sources": [
+            "S147",
+            "S150",
+            "S153"
+          ]
+        },
+        {
+          "order": 2,
+          "title": "Prepare a safe job search and application",
+          "outcome": "Verify a vacancy and build an application around truthful, relevant evidence.",
+          "paragraphs": [
+            "Read a vacancy against the expected tasks, qualifications, location, terms and application route. Identify the employer and confirm the vacancy through an independently established contact or official site. Be cautious when a recruiter requests account codes, disproportionate personal details or an unexplained payment. Ask the responsible guidance or safeguarding role for help when the offer is unclear. [S147] [S152]",
+            "Turn experience into evidence. A learner who organised attendance at a club can describe the purpose, their actions and the outcome. Write one concise example tied to the wording of a genuine role. Ask permission before naming a referee. Avoid inventing results or including other people’s private information to make the example appear stronger.",
+            "Practise a short interview response using the situation, task, action and result format. Describe a real contribution, including a limitation where relevant. For a simulated case, label the experience as practice. Confirm whether the application format can be adapted to a need, such as requesting accessible directions or a usable text version of detailed instructions. [S147] [S149]",
+            "Manage application records with a safe tracker. Include the verified employer, closing date, submitted evidence, next action and response. Keep confidential documents within the approved channel. A record marked as awaiting reply should stay distinct from rejected or shortlisted. Clarify how and when it is appropriate to follow up. [S152]",
+            "In Omi Junction, Kene receives an unsolicited message offering a role in exchange for a personal account code. The vacancy appears on no official employer page. Kene pauses, independently verifies the employer’s route with a coach and selects one evidence-backed example for a legitimate vacancy while the offer remains unverified. [S147]"
+          ],
+          "example": "Fictional case: An unsolicited recruiter requests a personal account code before Kene can read the job description.",
+          "activity": "Write a safe verification plan and one truthful experience statement for a separate verified job.",
+          "feedback": "Verify independently without sharing account codes. Tie the experience statement to evidence and the role requirement.",
+          "sources": [
+            "S147",
+            "S149",
+            "S152"
+          ]
+        },
+        {
+          "order": 3,
+          "title": "Review a supported transition plan",
+          "outcome": "Build a realistic plan with dated milestones, fallback routes and verified follow-up.",
+          "paragraphs": [
+            "A transition plan turns a chosen direction into concrete steps. Each step should identify who acts, the date, the support needed and what counts as evidence. Use manageable actions such as confirming a training timetable, practising an interview or requesting travel support, and give the learner time to reconsider after checking actual conditions. [S147]",
+            "Include a fallback for predictable changes. A missed interview can lead to asking whether it can be rescheduled. A training offer that no longer fits a learner’s care responsibilities might lead to a phased class schedule or a verified alternative provider. Agree who can help and how to reach them. Put important decision triggers in the written plan.",
+            "Measure early progress and sustained transitions separately. A submitted application is an activity. An offer is a decision by an employer or provider. A verified start and participation still active after 30 days are subsequent outcomes. Do not change an uncontacted learner’s status to success or failure because a reporting deadline arrives. [S148] [S150]",
+            "Keep contact voluntary and appropriate under the applicable youth and privacy procedures. Agree the next contact method with the learner. If the placement starts, check workload, access and support with the learner, and verify any change to terms through the appropriate role. Record the minimum evidence needed to explain the next action. [S145] [S152]",
+            "In fictional Omi Junction, Kene completes two applications, attends one interview and receives an offer with uncertain start times. Kene and the adviser agree to check shifts before accepting, continue the second application and talk again one month after any start. The plan records whether the route is still feasible and whether further adjustment is needed. [S147]"
+          ],
+          "example": "Fictional case: Kene has one offer with uncertain shifts and another application awaiting a reply.",
+          "activity": "Draft a four-week plan with two dated actions, a fallback and a 30-day outcome check.",
+          "feedback": "Resolve the shift condition before committing. Track actions, offer, actual start and sustained participation separately.",
+          "sources": [
+            "S145",
+            "S147",
+            "S148",
+            "S150",
+            "S152"
+          ]
+        }
+      ],
+      "assessment": {
+        "status": "draft_for_review",
+        "assessment_id": null,
+        "version": "0.1.0",
+        "course_code": "SWP-140",
+        "course_slug": "career-guidance-job-search-and-transition-planning",
+        "title": "Career Guidance Job Search and Transition Planning",
+        "proposed_pass_percent": 70,
+        "minimum_correct": 11,
+        "source_hash_encoding": "canonical-json-sorted-keys-utf8",
+        "authoring_source_sha256": "86ce07ae098a2472450fdaaf9c29de94fa6b68630068973e62e355f0de8e4f6f",
+        "catalogue_sha256": "9a7a4599e5c34f6c3fd8205670737b2a19c36727172b5a8ec6256e30e69f39b5",
+        "modules": [
+          {
+            "order": 1,
+            "title": "Explore education and work routes",
+            "outcome": "Compare routes using goals, readiness, reliable local evidence and practical access.",
+            "teaching_points": [
+              {
+                "id": "SWP-140-M1-T1",
+                "text": "Begin with choice and context."
+              },
+              {
+                "id": "SWP-140-M1-T2",
+                "text": "Verify recognition directly."
+              },
+              {
+                "id": "SWP-140-M1-T3",
+                "text": "Match evidence to geographic scale."
+              },
+              {
+                "id": "SWP-140-M1-T4",
+                "text": "Use status to guide inquiry."
+              },
+              {
+                "id": "SWP-140-M1-T5",
+                "text": "Name a practicable decision trigger."
+              }
+            ]
+          },
+          {
+            "order": 2,
+            "title": "Prepare a safe job search and application",
+            "outcome": "Verify a vacancy and build an application around truthful, relevant evidence.",
+            "teaching_points": [
+              {
+                "id": "SWP-140-M2-T1",
+                "text": "Verify the vacancy independently."
+              },
+              {
+                "id": "SWP-140-M2-T2",
+                "text": "Match experience to a competency."
+              },
+              {
+                "id": "SWP-140-M2-T3",
+                "text": "Label simulated evidence."
+              },
+              {
+                "id": "SWP-140-M2-T4",
+                "text": "Keep tracker states distinct."
+              },
+              {
+                "id": "SWP-140-M2-T5",
+                "text": "Ask permission for references."
+              }
+            ]
+          },
+          {
+            "order": 3,
+            "title": "Review a supported transition plan",
+            "outcome": "Build a realistic plan with dated milestones, fallback routes and verified follow-up.",
+            "teaching_points": [
+              {
+                "id": "SWP-140-M3-T1",
+                "text": "Write an observable milestone."
+              },
+              {
+                "id": "SWP-140-M3-T2",
+                "text": "Use a workable fallback."
+              },
+              {
+                "id": "SWP-140-M3-T3",
+                "text": "Distinguish an offer from a start."
+              },
+              {
+                "id": "SWP-140-M3-T4",
+                "text": "Preserve an unknown follow-up state."
+              },
+              {
+                "id": "SWP-140-M3-T5",
+                "text": "Review terms with the learner."
+              }
+            ]
+          }
+        ],
+        "questions": [
+          {
+            "id": "SWP-140-Q01",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 1,
+            "teaching_point_id": "SWP-140-M1-T1",
+            "question": "Which question helps Kene choose a feasible education or work route?",
+            "options": [
+              {
+                "text": "Which route has the most promotional posters?",
+                "correct": false
+              },
+              {
+                "text": "Who else can choose before speaking to Kene?",
+                "correct": false
+              },
+              {
+                "text": "Which goal and schedule would support your next transition?",
+                "correct": true
+              },
+              {
+                "text": "Can we skip fact checks if the brochure is recent?",
+                "correct": false
+              }
+            ],
+            "rationale": "A purposeful discussion establishes criteria for comparing routes."
+          },
+          {
+            "id": "SWP-140-Q02",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 1,
+            "teaching_point_id": "SWP-140-M1-T2",
+            "question": "What is the strongest source for a route's claimed credential?",
+            "options": [
+              {
+                "text": "A previous applicant's unverified message",
+                "correct": false
+              },
+              {
+                "text": "A slogan on an unrelated website",
+                "correct": false
+              },
+              {
+                "text": "The coach's recollection of an old programme",
+                "correct": false
+              },
+              {
+                "text": "The recognised provider or awarding authority’s current confirmation",
+                "correct": true
+              }
+            ],
+            "rationale": "Recognition depends on the applicable authority and programme."
+          },
+          {
+            "id": "SWP-140-Q03",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 1,
+            "teaching_point_id": "SWP-140-M1-T3",
+            "question": "What can national labour survey figures establish for Kene?",
+            "options": [
+              {
+                "text": "Context about defined populations and employment patterns",
+                "correct": true
+              },
+              {
+                "text": "A current vacancy at a particular shop",
+                "correct": false
+              },
+              {
+                "text": "The exact amount of Kene’s future pay",
+                "correct": false
+              },
+              {
+                "text": "The supervisor’s shift availability",
+                "correct": false
+              }
+            ],
+            "rationale": "Aggregate statistics inform context and cannot confirm a particular offer."
+          },
+          {
+            "id": "SWP-140-Q04",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 1,
+            "teaching_point_id": "SWP-140-M1-T4",
+            "question": "What can being outside work and education tell a youth adviser?",
+            "options": [
+              {
+                "text": "Which career the learner must choose",
+                "correct": false
+              },
+              {
+                "text": "Which transition issues to discuss and verify with the learner",
+                "correct": true
+              },
+              {
+                "text": "How capable the learner will be at a future job",
+                "correct": false
+              },
+              {
+                "text": "That no family or service supports exist",
+                "correct": false
+              }
+            ],
+            "rationale": "Status helps guide questions and does not establish individual capability."
+          },
+          {
+            "id": "SWP-140-Q05",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 1,
+            "teaching_point_id": "SWP-140-M1-T5",
+            "question": "What should prompt a review of Kene’s tentative choice?",
+            "options": [
+              {
+                "text": "The brochure changes colour",
+                "correct": false
+              },
+              {
+                "text": "An unrelated employer holds a launch event",
+                "correct": false
+              },
+              {
+                "text": "The provider confirms the required weekend schedule and cost",
+                "correct": true
+              },
+              {
+                "text": "A friend recommends making no plan",
+                "correct": false
+              }
+            ],
+            "rationale": "A verified condition changes the availability of an option."
+          },
+          {
+            "id": "SWP-140-Q06",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 2,
+            "teaching_point_id": "SWP-140-M2-T1",
+            "question": "Which action best checks an unsolicited vacancy?",
+            "options": [
+              {
+                "text": "Send an account code to see what happens",
+                "correct": false
+              },
+              {
+                "text": "Ask the sender to verify themselves through the same message",
+                "correct": false
+              },
+              {
+                "text": "Pay the requested charge before asking questions",
+                "correct": false
+              },
+              {
+                "text": "Use a known employer route to confirm the vacancy and application terms",
+                "correct": true
+              }
+            ],
+            "rationale": "Independent confirmation reduces reliance on the unverified sender."
+          },
+          {
+            "id": "SWP-140-Q07",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 2,
+            "teaching_point_id": "SWP-140-M2-T2",
+            "question": "Which example is most useful for a role requiring record accuracy?",
+            "options": [
+              {
+                "text": "A factual account of keeping and checking the club attendance record",
+                "correct": true
+              },
+              {
+                "text": "A general claim that the applicant excels at everything",
+                "correct": false
+              },
+              {
+                "text": "Another volunteer’s achievements rewritten in first person",
+                "correct": false
+              },
+              {
+                "text": "A photo of everyone who attended",
+                "correct": false
+              }
+            ],
+            "rationale": "A truthful task and result demonstrate a relevant skill."
+          },
+          {
+            "id": "SWP-140-Q08",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 2,
+            "teaching_point_id": "SWP-140-M2-T3",
+            "question": "How should a practice task appear in a job application?",
+            "options": [
+              {
+                "text": "Say it was paid work with invented dates",
+                "correct": false
+              },
+              {
+                "text": "Describe it as a simulation and explain the demonstrated skill",
+                "correct": true
+              },
+              {
+                "text": "Omit any context concerning the task",
+                "correct": false
+              },
+              {
+                "text": "Describe it as a completed formal apprenticeship",
+                "correct": false
+              }
+            ],
+            "rationale": "The reader needs to understand the experience accurately."
+          },
+          {
+            "id": "SWP-140-Q09",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 2,
+            "teaching_point_id": "SWP-140-M2-T4",
+            "question": "What should Kene record after submitting an application with no reply yet?",
+            "options": [
+              {
+                "text": "Rejected as soon as it is submitted",
+                "correct": false
+              },
+              {
+                "text": "Shortlisted by default",
+                "correct": false
+              },
+              {
+                "text": "Awaiting response with a follow-up date",
+                "correct": true
+              },
+              {
+                "text": "Completed employment outcome",
+                "correct": false
+              }
+            ],
+            "rationale": "Application states support accurate next action."
+          },
+          {
+            "id": "SWP-140-Q10",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 2,
+            "teaching_point_id": "SWP-140-M2-T5",
+            "question": "What should happen before including a named referee’s contact details?",
+            "options": [
+              {
+                "text": "Publish the contact in open comments",
+                "correct": false
+              },
+              {
+                "text": "Assume the referee agreed because they were a teacher",
+                "correct": false
+              },
+              {
+                "text": "Send the contact to every recruiter in the search",
+                "correct": false
+              },
+              {
+                "text": "Confirm permission and share through the verified application route",
+                "correct": true
+              }
+            ],
+            "rationale": "Permission and purpose limit unnecessary sharing."
+          },
+          {
+            "id": "SWP-140-Q11",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 3,
+            "teaching_point_id": "SWP-140-M3-T1",
+            "question": "Which action can Kene verify on Monday?",
+            "options": [
+              {
+                "text": "Adviser confirms the weekly shift range with the employer by Monday",
+                "correct": true
+              },
+              {
+                "text": "Become job-ready at some point",
+                "correct": false
+              },
+              {
+                "text": "Find more motivation without any support",
+                "correct": false
+              },
+              {
+                "text": "Secure a perfect career by next year",
+                "correct": false
+              }
+            ],
+            "rationale": "A named role and dated evidence make completion observable."
+          },
+          {
+            "id": "SWP-140-Q12",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 3,
+            "teaching_point_id": "SWP-140-M3-T2",
+            "question": "Which response fits an offer that conflicts with a confirmed care schedule?",
+            "options": [
+              {
+                "text": "Accept immediately and assume the conflict will disappear",
+                "correct": false
+              },
+              {
+                "text": "Ask about a feasible shift change and keep the verified alternative active",
+                "correct": true
+              },
+              {
+                "text": "Delete all other options before checking",
+                "correct": false
+              },
+              {
+                "text": "Stop regular contact without agreement",
+                "correct": false
+              }
+            ],
+            "rationale": "A fallback protects continuity while the condition is checked."
+          },
+          {
+            "id": "SWP-140-Q13",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 3,
+            "teaching_point_id": "SWP-140-M3-T3",
+            "question": "Which observation proves a training start?",
+            "options": [
+              {
+                "text": "An offer letter was emailed",
+                "correct": false
+              },
+              {
+                "text": "An application moved to a different folder",
+                "correct": false
+              },
+              {
+                "text": "The learner attended their agreed first training session",
+                "correct": true
+              },
+              {
+                "text": "A coach prepared a timetable",
+                "correct": false
+              }
+            ],
+            "rationale": "A start requires actual participation."
+          },
+          {
+            "id": "SWP-140-Q14",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 3,
+            "teaching_point_id": "SWP-140-M3-T4",
+            "question": "How should an unanswered day-30 contact be classified?",
+            "options": [
+              {
+                "text": "Sustained participation by default",
+                "correct": false
+              },
+              {
+                "text": "Permanent exit without confirmation",
+                "correct": false
+              },
+              {
+                "text": "Move the learner into another denominator without explanation",
+                "correct": false
+              },
+              {
+                "text": "Unknown, with another agreed safe contact opportunity if appropriate",
+                "correct": true
+              }
+            ],
+            "rationale": "Silence does not establish the outcome."
+          },
+          {
+            "id": "SWP-140-Q15",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 3,
+            "teaching_point_id": "SWP-140-M3-T5",
+            "question": "Which follow-up can reveal an unexpected barrier after starting?",
+            "options": [
+              {
+                "text": "Ask whether hours, travel and promised support match the agreement",
+                "correct": true
+              },
+              {
+                "text": "Count all files mailed to the host",
+                "correct": false
+              },
+              {
+                "text": "Ask only if the learner remembers the course name",
+                "correct": false
+              },
+              {
+                "text": "Review the brochure without checking the actual arrangement",
+                "correct": false
+              }
+            ],
+            "rationale": "Current experience and verified terms support a useful adjustment."
+          }
+        ]
+      }
+    },
+    {
+      "code": "SWP-141",
+      "title": "Youth Livelihoods Financial Capability and Inclusion",
+      "slug": "youth-livelihoods-financial-capability-and-inclusion",
+      "cover_title": "Youth Livelihoods\nFinancial Capability\nand Inclusion",
+      "school_code": "YDE",
+      "school_name": "School of Youth Development and Employability",
+      "school_display": "Youth Development\nand Employability",
+      "estimated_minutes": 180,
+      "audience": "Youth workers, school support staff and programme facilitators helping young people navigate education and work transitions.",
+      "study_guidance": "Use fictional Omi Junction records. For actual youth work, follow the applicable safeguarding, accessibility and privacy procedures. Confirm the responsible local referral role before using any route. Complete each practice task before reading the feedback.",
+      "practice_safety_note": "Use fictional Omi Junction records. For actual youth work, follow the applicable safeguarding, accessibility and privacy procedures. Confirm the responsible local referral role before using any route.",
+      "outcome": "Compare realistic livelihood choices, build a basic cash plan and evaluate whether support is accessible and protective.",
+      "modules": [
+        {
+          "order": 1,
+          "title": "Assess livelihood options and constraints",
+          "outcome": "Compare youth livelihood routes using verified terms, opportunity costs, access and protection.",
+          "paragraphs": [
+            "A livelihood combines the activities, resources and relationships people use to support themselves. A young person may balance paid work, study, care and an occasional income activity. Begin with their priorities and the time available. Ask about costs, rights, income volatility and safety before assuming a particular route is feasible. [S147] [S148]",
+            "Compare options over a consistent period. For an informal market assignment, check how and when payments arrive, which costs the worker bears and what happens if work is cancelled. For a training route, check fees, travel and the effect on other commitments. Make spoken commitments visible through a trusted verification process and record unknowns separately.",
+            "In the fictional Omi Junction case, Zara expects NGN 8,000 for two weekend shifts and pays NGN 1,500 in total for travel. The amount remaining before other costs is NGN 6,500. A different route offers NGN 7,000 after travel but overlaps with a mandatory class. Use the figures to ask about excluded expenses, schedule and the value of continuing education.",
+            "Research can suggest conditions worth testing. The Uganda evaluation by Bandiera and colleagues considered a package combining vocational and other skills and observed outcomes over time. Its findings provide a reason to evaluate combined support. A different local programme needs its own evidence and the study does not isolate effects of individual components. [R143] [S148]",
+            "Ask which route Zara prefers and agree an independently verified next step. Check any applicable minimum age, supervision and safety arrangements through the responsible local authority. An appropriate comparison records what Zara needs to know and what would lead her to pause or choose a different route rather than treating highest advertised payment as decisive. [S154]"
+          ],
+          "example": "Fictional case: Zara has an offer for two weekend shifts and another with slightly higher stated returns but a recurring class conflict.",
+          "activity": "Compare the offers over one weekend and identify a cost, an access barrier and a condition to verify.",
+          "feedback": "Calculate the travel-adjusted figures, flag excluded costs and check feasibility with Zara before accepting terms.",
+          "sources": [
+            "R143",
+            "S147",
+            "S148",
+            "S154"
+          ]
+        },
+        {
+          "order": 2,
+          "title": "Plan cash flow and compare consumer terms",
+          "outcome": "Prepare a simple irregular-income plan and compare the total cost of fictional offers.",
+          "paragraphs": [
+            "Cash planning matches when money is likely to arrive with when payments are due. Separate confirmed receipts, possible receipts and commitments. Put recurring needs and time-sensitive costs on the calendar first. A budget can show a gap even when projected income exceeds total expenses across the month, because payments and receipts may fall in different weeks. [S151]",
+            "Consider this fictional timing problem. Zara has NGN 7,000 now. Travel and school costs of NGN 9,000 fall due Friday. An expected NGN 5,000 arrives the following week. The Friday shortfall is NGN 2,000 if no other income is confirmed. Discuss feasible options such as checking a permitted due-date change or using agreed travel support.",
+            "Compare product costs and obligations using written terms. For a fictional NGN 10,000 advance repaid in two NGN 5,800 instalments plus a separate NGN 500 fee, total payment is NGN 12,100 and the cost above the amount received is NGN 2,100. Ask how late charges, deductions and the actual amount received would change that figure. [S151]",
+            "Plan how to verify providers and documents before any money or personal information changes hands. Confirm the provider’s current status through official sources, independently check the offer and find the relevant complaint route. Adapt the exercise to real access barriers by using plain language and printable alternatives. Adult learners can practise with entirely fictional records. [S151] [S152]",
+            "Keep the adviser’s role clear. Explain how to compare, question and document costs and allow the learner to decide. Where a topic requires legal, regulated financial or safeguarding expertise, use the appropriate qualified referral. A simple decision note can list the competing obligations, responsible role and the date when funds and terms will be checked. [S151] [S154]"
+          ],
+          "example": "Fictional case: Zara is short NGN 2,000 on Friday and receives a fictional advance offer with instalments plus a separate fee.",
+          "activity": "Calculate the timing gap and total repayment. List two terms to verify and one alternative to discuss.",
+          "feedback": "Show both the amount and timing of the gap. Compare written all-in terms and refer individual product decisions appropriately.",
+          "sources": [
+            "S151",
+            "S152",
+            "S154"
+          ]
+        },
+        {
+          "order": 3,
+          "title": "Design inclusive livelihood support",
+          "outcome": "Identify access barriers, agree a feasible inclusion measure and evaluate its use.",
+          "paragraphs": [
+            "A support design should start with the people it misses. Check enrolment hours, travel, device access, communication and caregiving. Ask which condition blocks participation and whether the proposed remedy addresses it. A convenient solution for staff may still create extra costs for the intended group. Use confidential channels when asking about barriers. [S149] [S150]",
+            "At Omi Junction, some prospective learners have no personal device and cannot use app-only budgeting sessions. A small group tests a printed version and an optional assisted session with the same calculation task. The provider checks readability and avoids asking participants to show real transaction histories. Useful access support preserves the intended competency. [S149] [S152]",
+            "Define an indicator that can show whether the change reaches people previously excluded. Record how many chose each format, how many completed the same task and whether participants used the support. For a small programme, seek feedback privately and report broad patterns. Avoid publishing small categories that identify young people. [S145] [S152]",
+            "Separate programme effects from reasons for joining. Comparing completion for people who chose paper and those who chose mobile does not establish the effect of the format, because the groups may differ. Ask how options were offered and whether participants had equal opportunities to choose. Keep missing results visible and propose a fairer next comparison. [S148]",
+            "End by recording what should continue, adapt or pause. Agree the change with people using the service, give the action an owner and date, and check whether the intended group could use it. An inclusion measure is stronger when the task remains equivalent, the practical barrier falls and participants confirm the format is safe and useful. [S145] [S149]"
+          ],
+          "example": "Fictional case: An app-only budgeting class misses applicants who use shared devices. Some can use printed exercises at a supervised venue.",
+          "activity": "Design equivalent access options, define one completion indicator and explain a limitation of comparing self-selected groups.",
+          "feedback": "Use a common skill task, guard privacy, count unknowns and validate the arrangement with the participants.",
+          "sources": [
+            "S145",
+            "S148",
+            "S149",
+            "S150",
+            "S152"
+          ]
+        }
+      ],
+      "assessment": {
+        "status": "draft_for_review",
+        "assessment_id": null,
+        "version": "0.1.0",
+        "course_code": "SWP-141",
+        "course_slug": "youth-livelihoods-financial-capability-and-inclusion",
+        "title": "Youth Livelihoods Financial Capability and Inclusion",
+        "proposed_pass_percent": 70,
+        "minimum_correct": 11,
+        "source_hash_encoding": "canonical-json-sorted-keys-utf8",
+        "authoring_source_sha256": "12fa3817f99e85bf4a516c2f096e2595e5a248538b85ab06efcb0b1ee5e6265d",
+        "catalogue_sha256": "54fda89825c95794d43f6e218b6ee72708243c165dac64ddbcd3a7a5614fc7b4",
+        "modules": [
+          {
+            "order": 1,
+            "title": "Assess livelihood options and constraints",
+            "outcome": "Compare youth livelihood routes using verified terms, opportunity costs, access and protection.",
+            "teaching_points": [
+              {
+                "id": "SWP-141-M1-T1",
+                "text": "Compare actual cash by period."
+              },
+              {
+                "id": "SWP-141-M1-T2",
+                "text": "Recognise the cost of a conflicting commitment."
+              },
+              {
+                "id": "SWP-141-M1-T3",
+                "text": "Make pay timing visible."
+              },
+              {
+                "id": "SWP-141-M1-T4",
+                "text": "Interpret a combined intervention carefully."
+              },
+              {
+                "id": "SWP-141-M1-T5",
+                "text": "Include safety in a choice."
+              }
+            ]
+          },
+          {
+            "order": 2,
+            "title": "Plan cash flow and compare consumer terms",
+            "outcome": "Prepare a simple irregular-income plan and compare the total cost of fictional offers.",
+            "teaching_points": [
+              {
+                "id": "SWP-141-M2-T1",
+                "text": "Test timing before totals."
+              },
+              {
+                "id": "SWP-141-M2-T2",
+                "text": "Calculate the full repayment."
+              },
+              {
+                "id": "SWP-141-M2-T3",
+                "text": "Compare a product’s actual cost."
+              },
+              {
+                "id": "SWP-141-M2-T4",
+                "text": "Check product terms and authority."
+              },
+              {
+                "id": "SWP-141-M2-T5",
+                "text": "Stay within the adviser role."
+              }
+            ]
+          },
+          {
+            "order": 3,
+            "title": "Design inclusive livelihood support",
+            "outcome": "Identify access barriers, agree a feasible inclusion measure and evaluate its use.",
+            "teaching_points": [
+              {
+                "id": "SWP-141-M3-T1",
+                "text": "Find the barrier at the point of entry."
+              },
+              {
+                "id": "SWP-141-M3-T2",
+                "text": "Preserve the competency across formats."
+              },
+              {
+                "id": "SWP-141-M3-T3",
+                "text": "Use a defensible denominator."
+              },
+              {
+                "id": "SWP-141-M3-T4",
+                "text": "Protect small-group privacy."
+              },
+              {
+                "id": "SWP-141-M3-T5",
+                "text": "Appraise self-selection."
+              }
+            ]
+          }
+        ],
+        "questions": [
+          {
+            "id": "SWP-141-Q01",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 1,
+            "teaching_point_id": "SWP-141-M1-T1",
+            "question": "How much remains from NGN 8,000 after NGN 1,500 in travel, before other costs?",
+            "options": [
+              {
+                "text": "NGN 7,500",
+                "correct": false
+              },
+              {
+                "text": "NGN 9,500",
+                "correct": false
+              },
+              {
+                "text": "NGN 6,500",
+                "correct": true
+              },
+              {
+                "text": "NGN 4,000",
+                "correct": false
+              }
+            ],
+            "rationale": "Subtract the full stated travel cost from the receipts."
+          },
+          {
+            "id": "SWP-141-Q02",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 1,
+            "teaching_point_id": "SWP-141-M1-T2",
+            "question": "Why should the class conflict be recorded for the higher-return offer?",
+            "options": [
+              {
+                "text": "It automatically increases the wage",
+                "correct": false
+              },
+              {
+                "text": "It verifies the employer’s terms",
+                "correct": false
+              },
+              {
+                "text": "It turns projected income into savings",
+                "correct": false
+              },
+              {
+                "text": "It changes the feasibility and may have a long-term education cost",
+                "correct": true
+              }
+            ],
+            "rationale": "The learner needs to weigh time and education as well as cash."
+          },
+          {
+            "id": "SWP-141-Q03",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 1,
+            "teaching_point_id": "SWP-141-M1-T3",
+            "question": "Which question helps Zara assess an offer with uncertain cash flow?",
+            "options": [
+              {
+                "text": "When is payment due and what happens if a shift is cancelled?",
+                "correct": true
+              },
+              {
+                "text": "How many signs does the employer own?",
+                "correct": false
+              },
+              {
+                "text": "Which logo appears on the first page?",
+                "correct": false
+              },
+              {
+                "text": "Can we count all possible shifts as confirmed?",
+                "correct": false
+              }
+            ],
+            "rationale": "Payment terms determine what can support current commitments."
+          },
+          {
+            "id": "SWP-141-Q04",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 1,
+            "teaching_point_id": "SWP-141-M1-T4",
+            "question": "What conclusion fits the Ugandan study’s combined programme?",
+            "options": [
+              {
+                "text": "Vocational training alone caused all the observed changes",
+                "correct": false
+              },
+              {
+                "text": "It supports examining a package while local results and component contributions require evidence",
+                "correct": true
+              },
+              {
+                "text": "Every youth programme will have equal results",
+                "correct": false
+              },
+              {
+                "text": "The exact outcome applies to Zara",
+                "correct": false
+              }
+            ],
+            "rationale": "A bundled study cannot isolate each component or predict local results."
+          },
+          {
+            "id": "SWP-141-Q05",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 1,
+            "teaching_point_id": "SWP-141-M1-T5",
+            "question": "What should be verified when a young person considers unfamiliar weekend work?",
+            "options": [
+              {
+                "text": "Only the attraction of the advertised income",
+                "correct": false
+              },
+              {
+                "text": "Only what other applicants posted online",
+                "correct": false
+              },
+              {
+                "text": "Applicable age, consent, supervision and protection arrangements",
+                "correct": true
+              },
+              {
+                "text": "The colour of the work uniform",
+                "correct": false
+              }
+            ],
+            "rationale": "Protection and capability affect whether the route is suitable."
+          },
+          {
+            "id": "SWP-141-Q06",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 2,
+            "teaching_point_id": "SWP-141-M2-T1",
+            "question": "What is Zara’s cash gap on Friday with NGN 7,000 available and NGN 9,000 due?",
+            "options": [
+              {
+                "text": "No gap because another payment may come next week",
+                "correct": false
+              },
+              {
+                "text": "NGN 5,000",
+                "correct": false
+              },
+              {
+                "text": "NGN 16,000",
+                "correct": false
+              },
+              {
+                "text": "NGN 2,000",
+                "correct": true
+              }
+            ],
+            "rationale": "The later receipt does not cover a current due date."
+          },
+          {
+            "id": "SWP-141-Q07",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 2,
+            "teaching_point_id": "SWP-141-M2-T2",
+            "question": "What is two NGN 5,800 instalments plus a separate NGN 500 fee?",
+            "options": [
+              {
+                "text": "NGN 12,100",
+                "correct": true
+              },
+              {
+                "text": "NGN 11,600",
+                "correct": false
+              },
+              {
+                "text": "NGN 10,500",
+                "correct": false
+              },
+              {
+                "text": "NGN 5,800",
+                "correct": false
+              }
+            ],
+            "rationale": "Two instalments plus the fee equal NGN 12,100."
+          },
+          {
+            "id": "SWP-141-Q08",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 2,
+            "teaching_point_id": "SWP-141-M2-T3",
+            "question": "What is the cost above NGN 10,000 received if total payment is NGN 12,100?",
+            "options": [
+              {
+                "text": "NGN 2,600",
+                "correct": false
+              },
+              {
+                "text": "NGN 2,100",
+                "correct": true
+              },
+              {
+                "text": "NGN 500",
+                "correct": false
+              },
+              {
+                "text": "NGN 1,600",
+                "correct": false
+              }
+            ],
+            "rationale": "Subtract the received amount from total payments."
+          },
+          {
+            "id": "SWP-141-Q09",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 2,
+            "teaching_point_id": "SWP-141-M2-T4",
+            "question": "Which action improves consumer protection before committing to an offer?",
+            "options": [
+              {
+                "text": "Trust an anonymous advert because the fee is low",
+                "correct": false
+              },
+              {
+                "text": "Share a financial account code as a condition for viewing terms",
+                "correct": false
+              },
+              {
+                "text": "Verify the provider and read all required fees, dates and complaint routes",
+                "correct": true
+              },
+              {
+                "text": "Assume withdrawals can be cancelled without checking",
+                "correct": false
+              }
+            ],
+            "rationale": "A verified source and complete terms support an informed choice."
+          },
+          {
+            "id": "SWP-141-Q10",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 2,
+            "teaching_point_id": "SWP-141-M2-T5",
+            "question": "What can a youth facilitator do in the classroom?",
+            "options": [
+              {
+                "text": "Open credit accounts for attendees without procedures",
+                "correct": false
+              },
+              {
+                "text": "Promise a loan will be approved",
+                "correct": false
+              },
+              {
+                "text": "Collect participants’ banking credentials to demonstrate budgeting",
+                "correct": false
+              },
+              {
+                "text": "Use fictional terms to teach comparison and refer product-specific advice appropriately",
+                "correct": true
+              }
+            ],
+            "rationale": "Education can use synthetic records and avoid regulated decisions."
+          },
+          {
+            "id": "SWP-141-Q11",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 3,
+            "teaching_point_id": "SWP-141-M3-T1",
+            "question": "What should staff ask before offering a second budgeting format?",
+            "options": [
+              {
+                "text": "Which specific access condition stopped people from joining or completing the task?",
+                "correct": true
+              },
+              {
+                "text": "Which format has the largest logo?",
+                "correct": false
+              },
+              {
+                "text": "Can the invitation be shortened without consulting anyone?",
+                "correct": false
+              },
+              {
+                "text": "Should people without devices be removed from outreach?",
+                "correct": false
+              }
+            ],
+            "rationale": "The condition explains which support might improve access."
+          },
+          {
+            "id": "SWP-141-Q12",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 3,
+            "teaching_point_id": "SWP-141-M3-T2",
+            "question": "What makes the printed option equivalent for this exercise?",
+            "options": [
+              {
+                "text": "It gives full marks for picking up a copy",
+                "correct": false
+              },
+              {
+                "text": "It requires the same cost comparison and reasoning as the app task",
+                "correct": true
+              },
+              {
+                "text": "It removes the calculation step for some learners",
+                "correct": false
+              },
+              {
+                "text": "It uses a different unrelated task",
+                "correct": false
+              }
+            ],
+            "rationale": "Equivalent evidence supports comparable judgement."
+          },
+          {
+            "id": "SWP-141-Q13",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 3,
+            "teaching_point_id": "SWP-141-M3-T3",
+            "question": "How can staff report task completion among paper-format starters?",
+            "options": [
+              {
+                "text": "Divide all programme applicants by paper completions",
+                "correct": false
+              },
+              {
+                "text": "Count only people who answered positively",
+                "correct": false
+              },
+              {
+                "text": "Divide completed paper tasks by the number who started that format",
+                "correct": true
+              },
+              {
+                "text": "Remove unknown results silently",
+                "correct": false
+              }
+            ],
+            "rationale": "A stated starter denominator preserves scope."
+          },
+          {
+            "id": "SWP-141-Q14",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 3,
+            "teaching_point_id": "SWP-141-M3-T4",
+            "question": "How should a programme report sensitive barriers from a very small group?",
+            "options": [
+              {
+                "text": "Publish each person's reasons beside their score",
+                "correct": false
+              },
+              {
+                "text": "Name the group with just one identifiable member",
+                "correct": false
+              },
+              {
+                "text": "Send raw records to other participants",
+                "correct": false
+              },
+              {
+                "text": "Summarise safely at a broad level with identifying details removed",
+                "correct": true
+              }
+            ],
+            "rationale": "Aggregation can prevent unnecessary identification."
+          },
+          {
+            "id": "SWP-141-Q15",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 3,
+            "teaching_point_id": "SWP-141-M3-T5",
+            "question": "What limits a causal comparison between learners who chose paper and app formats?",
+            "options": [
+              {
+                "text": "Participants may differ before choosing their format",
+                "correct": true
+              },
+              {
+                "text": "Percentages can never be calculated for either group",
+                "correct": false
+              },
+              {
+                "text": "Learning outcomes can only be measured nationally",
+                "correct": false
+              },
+              {
+                "text": "A printed worksheet always produces the same result",
+                "correct": false
+              }
+            ],
+            "rationale": "Baseline differences can influence the observed outcomes."
+          }
+        ]
+      }
+    },
+    {
+      "code": "SWP-142",
+      "title": "Mentoring Life Skills and Workplace Readiness",
+      "slug": "mentoring-life-skills-and-workplace-readiness",
+      "cover_title": "Mentoring Life Skills\nand Workplace\nReadiness",
+      "school_code": "YDE",
+      "school_name": "School of Youth Development and Employability",
+      "school_display": "Youth Development\nand Employability",
+      "estimated_minutes": 180,
+      "audience": "Youth workers, school support staff and programme facilitators helping young people navigate education and work transitions.",
+      "study_guidance": "Use fictional Omi Junction records. For actual youth work, follow the applicable safeguarding, accessibility and privacy procedures. Confirm the responsible local referral role before using any route. Complete each practice task before reading the feedback.",
+      "practice_safety_note": "Use fictional Omi Junction records. For actual youth work, follow the applicable safeguarding, accessibility and privacy procedures. Confirm the responsible local referral role before using any route.",
+      "outcome": "Plan a bounded mentoring relationship, coach a transferable skill and use observed evidence to support a workplace transition.",
+      "modules": [
+        {
+          "order": 1,
+          "title": "Set a safe mentoring agreement",
+          "outcome": "Agree a mentoring goal, contact boundaries, supervision and a safe route for concerns.",
+          "paragraphs": [
+            "Mentoring builds a structured relationship around goals chosen with the young person. Explain what help the mentor can offer, what the learner wants to achieve, and how either party can pause or stop. Agree session times, location, contact method and the evidence that would show progress. Make the agreement available in a form the learner can use. [S145] [S149]",
+            "A provider should check suitable mentors and define supervision before matching. Use role-appropriate vetting, training and reporting arrangements. Confirm safeguarding conditions for under-18 participants under applicable local policy, including any necessary permission and assent. A mentor should use authorised channels, avoid private arrangements outside the programme and seek guidance when a concern exceeds their role. [S154]",
+            "Distinguish mentoring from counselling, routine case management or job guarantees. A mentor can rehearse an interview, talk through options and connect a young person to an approved service. Clinical assessment, handling a serious disclosure and certifying occupational competence require the appropriate qualified role and procedure. Prepare those referral routes before sessions begin. [S149] [S154]",
+            "Omi Junction uses a written agreement for a six-session mentoring sequence. Timi chooses a target of being able to give a clear handover. The mentor agrees to use a supervised meeting space and a reviewed contact channel. The programme names a separate safeguarding contact and a coordinator who will resolve access issues promptly.",
+            "Check early whether the match works in practice. Ask the learner privately whether the timetable, language and communication arrangements support the agreed goal. Record concerns factually and protect personal information. A justified rematch or safe close can preserve participation and accountability. Agree how to transfer any useful progress evidence with the learner. [S145] [S152]"
+          ],
+          "example": "Fictional case: Timi wants to practise handovers. A mentor suggests late evening private messages outside the approved channel.",
+          "activity": "Write a six-session agreement covering a learner-led target, contact limits, supervision and an independent concerns route.",
+          "feedback": "Keep the practice goal, use approved contacts and set a date to review fit with Timi.",
+          "sources": [
+            "S145",
+            "S149",
+            "S152",
+            "S154"
+          ]
+        },
+        {
+          "order": 2,
+          "title": "Coach communication and problem solving",
+          "outcome": "Use rehearsal, observation and feedback to teach a transferable workplace skill.",
+          "paragraphs": [
+            "Define the target as observable behaviour. A workplace handover can identify the task, current status, unresolved issue and next action, and confirm who will do it. The learner uses an agreed accessible format and checks the receiver understood. A clear description helps mentors give feedback tied to outcomes instead of assumptions about personality. [S149]",
+            "Model the skill in a short fictional example. Say that three delivery boxes were checked, one count is pending, and the stock lead will verify it before noon. Ask the learner to identify what made that message usable. Then use a different task to test whether the learner can apply the steps without copying the example.",
+            "Provide structured rehearsal and feedback. Identify one action observed, connect it to a criterion and give a manageable next practice step. If a message did not name the next owner, ask the learner to add a name or role and confirm acknowledgement. Reflect their own evaluation before deciding how much guidance is useful. [S149]",
+            "Add problem solving when the first plan cannot work. Suppose the stock lead cannot attend. The learner can name the uncertainty, consult the authorised backup and provide a revised timeline. Require the learner to respect actual role boundaries. Record the work facts and action using only synthetic information during the simulation. [S149] [S152]",
+            "Review transfer using more than one example. A person may memorise a script but have difficulty handling a new role, time pressure or an accessible format. Agree a second observation in a different low-risk situation and compare performance against the same criteria. Give time for practice and preserve the learner’s explanation of what changed."
+          ],
+          "example": "Fictional case: Timi gives an accurate update but leaves the pending count without an owner or time.",
+          "activity": "Write one observation, one actionable feedback sentence and a comparable practice scenario.",
+          "feedback": "Preserve the accurate update and target the missing owner, deadline and acknowledgement in the next rehearsal.",
+          "sources": [
+            "S149",
+            "S152"
+          ]
+        },
+        {
+          "order": 3,
+          "title": "Assess readiness and support early work experiences",
+          "outcome": "Use evidence of transferable skills and available supervision to decide an appropriate next step.",
+          "paragraphs": [
+            "Work readiness depends on the specific tasks and supports available. Define what the learner must demonstrate before starting, who can observe it and what help will continue. Distinguish essential safety or communication performance from preferences about speaking style. Feedback should focus on the demonstrated skill and the work setting. [S149]",
+            "Different work arrangements call for different checks. Verify duties, hours, supervision and onboarding before a work experience begins. Ask how the learner can request an accommodation or report problems. A simulated handover can support readiness evidence, while real occupational practice still requires the responsible site and training arrangements. [S147] [S154]",
+            "Assess with a short anchored observation rather than a single impression. For example, use three criteria for a work update: accurate facts, an action owner, and a confirmed response. Record which were demonstrated and what support was used. Compare the result with the placement’s actual requirements and specify any targeted practice still needed. [S149]",
+            "In fictional Omi Junction, Timi meets two handover criteria but uses an inaccessible message format. The supervisor agrees to an accessible text alternative and observes the rehearsal again. Timi continues with supported duties while the programme verifies that the receiving team can use the new format. The adjustment supports performance without changing what must be understood.",
+            "Check early experience after the start. Agree a review date and ask about workload, supervision, safety and use of the skill. Use the response to adapt support or pause a placement if necessary. The ILO and World Bank synthesis maps several employment interventions and their varied effects. A local work experience needs its own observed and follow-up evidence. [S148]"
+          ],
+          "example": "Fictional case: Timi can convey the correct task details, but the receiving team cannot access the message format.",
+          "activity": "Write three observation criteria, an equivalent accessible alternative and a dated transition review.",
+          "feedback": "Preserve the handover standard while adapting the format and verify acknowledged receipt during practice.",
+          "sources": [
+            "S147",
+            "S148",
+            "S149",
+            "S154"
+          ]
+        }
+      ],
+      "assessment": {
+        "status": "draft_for_review",
+        "assessment_id": null,
+        "version": "0.1.0",
+        "course_code": "SWP-142",
+        "course_slug": "mentoring-life-skills-and-workplace-readiness",
+        "title": "Mentoring Life Skills and Workplace Readiness",
+        "proposed_pass_percent": 70,
+        "minimum_correct": 11,
+        "source_hash_encoding": "canonical-json-sorted-keys-utf8",
+        "authoring_source_sha256": "3f879c138635dc278e73a31457f88f95e58f8292a212cac9637deafd5f106de5",
+        "catalogue_sha256": "f748fe12bb0c0e3f31e27bf1f57cec095dac67f94e0e6e00e087d824f70b841d",
+        "modules": [
+          {
+            "order": 1,
+            "title": "Set a safe mentoring agreement",
+            "outcome": "Agree a mentoring goal, contact boundaries, supervision and a safe route for concerns.",
+            "teaching_points": [
+              {
+                "id": "SWP-142-M1-T1",
+                "text": "Set a learner-owned target."
+              },
+              {
+                "id": "SWP-142-M1-T2",
+                "text": "Verify safe mentor arrangements."
+              },
+              {
+                "id": "SWP-142-M1-T3",
+                "text": "Use approved contact channels."
+              },
+              {
+                "id": "SWP-142-M1-T4",
+                "text": "Refer work beyond the mentor role."
+              },
+              {
+                "id": "SWP-142-M1-T5",
+                "text": "Review fit and provide options."
+              }
+            ]
+          },
+          {
+            "order": 2,
+            "title": "Coach communication and problem solving",
+            "outcome": "Use rehearsal, observation and feedback to teach a transferable workplace skill.",
+            "teaching_points": [
+              {
+                "id": "SWP-142-M2-T1",
+                "text": "Define an observable skill."
+              },
+              {
+                "id": "SWP-142-M2-T2",
+                "text": "Use feedback tied to evidence."
+              },
+              {
+                "id": "SWP-142-M2-T3",
+                "text": "Respect authorised backup routes."
+              },
+              {
+                "id": "SWP-142-M2-T4",
+                "text": "Check transfer to a second setting."
+              },
+              {
+                "id": "SWP-142-M2-T5",
+                "text": "Use protected practice material."
+              }
+            ]
+          },
+          {
+            "order": 3,
+            "title": "Assess readiness and support early work experiences",
+            "outcome": "Use evidence of transferable skills and available supervision to decide an appropriate next step.",
+            "teaching_points": [
+              {
+                "id": "SWP-142-M3-T1",
+                "text": "Define readiness for the proposed tasks."
+              },
+              {
+                "id": "SWP-142-M3-T2",
+                "text": "Check placement conditions."
+              },
+              {
+                "id": "SWP-142-M3-T3",
+                "text": "Keep adjustments equivalent."
+              },
+              {
+                "id": "SWP-142-M3-T4",
+                "text": "Check action comprehension."
+              },
+              {
+                "id": "SWP-142-M3-T5",
+                "text": "Review early participation directly."
+              }
+            ]
+          }
+        ],
+        "questions": [
+          {
+            "id": "SWP-142-Q01",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 1,
+            "teaching_point_id": "SWP-142-M1-T1",
+            "question": "Which objective fits Timi’s mentoring agreement?",
+            "options": [
+              {
+                "text": "Let the mentor choose a career without consultation",
+                "correct": false
+              },
+              {
+                "text": "Attend indefinitely without a learning goal",
+                "correct": false
+              },
+              {
+                "text": "Practise and demonstrate a clear handover by the sixth session",
+                "correct": true
+              },
+              {
+                "text": "Receive a guaranteed employment offer",
+                "correct": false
+              }
+            ],
+            "rationale": "An agreed observable goal guides practice."
+          },
+          {
+            "id": "SWP-142-Q02",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 1,
+            "teaching_point_id": "SWP-142-M1-T2",
+            "question": "What should the programme check before matching a mentor?",
+            "options": [
+              {
+                "text": "Only whether the mentor is popular",
+                "correct": false
+              },
+              {
+                "text": "Only the mentor’s phone model",
+                "correct": false
+              },
+              {
+                "text": "Whether the mentor agrees to keep every concern secret",
+                "correct": false
+              },
+              {
+                "text": "Role suitability, safeguards, supervision and reporting arrangements",
+                "correct": true
+              }
+            ],
+            "rationale": "Selection and supervision protect participants."
+          },
+          {
+            "id": "SWP-142-Q03",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 1,
+            "teaching_point_id": "SWP-142-M1-T3",
+            "question": "How should Timi respond to an invitation to use late private messages outside the programme?",
+            "options": [
+              {
+                "text": "Use the agreed channel and raise the concern with the programme contact",
+                "correct": true
+              },
+              {
+                "text": "Accept the change without telling anyone",
+                "correct": false
+              },
+              {
+                "text": "Share peers’ contact details to make the group larger",
+                "correct": false
+              },
+              {
+                "text": "Delete the mentoring agreement",
+                "correct": false
+              }
+            ],
+            "rationale": "Approved contact protects both learner and mentor."
+          },
+          {
+            "id": "SWP-142-Q04",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 1,
+            "teaching_point_id": "SWP-142-M1-T4",
+            "question": "Which issue needs an appropriate safeguarding or specialist referral?",
+            "options": [
+              {
+                "text": "A request to practise a short work summary",
+                "correct": false
+              },
+              {
+                "text": "A serious protection concern disclosed during a meeting",
+                "correct": true
+              },
+              {
+                "text": "A supervised introduction to a practice template",
+                "correct": false
+              },
+              {
+                "text": "A plan to rehearse an interview",
+                "correct": false
+              }
+            ],
+            "rationale": "Some needs exceed the mentoring role."
+          },
+          {
+            "id": "SWP-142-Q05",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 1,
+            "teaching_point_id": "SWP-142-M1-T5",
+            "question": "What helps when Timi cannot use the current meeting format?",
+            "options": [
+              {
+                "text": "Record the learner as failing automatically",
+                "correct": false
+              },
+              {
+                "text": "Continue unchanged without feedback",
+                "correct": false
+              },
+              {
+                "text": "Discuss an accessible adjustment or authorised rematch",
+                "correct": true
+              },
+              {
+                "text": "Share Timi’s full case record with every mentor",
+                "correct": false
+              }
+            ],
+            "rationale": "Adjustment or rematch can preserve the learning goal safely."
+          },
+          {
+            "id": "SWP-142-Q06",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 2,
+            "teaching_point_id": "SWP-142-M2-T1",
+            "question": "Which behaviour makes a handover understandable to the receiving shift?",
+            "options": [
+              {
+                "text": "It uses the largest font available on the device",
+                "correct": false
+              },
+              {
+                "text": "It praises the outgoing shift without describing work",
+                "correct": false
+              },
+              {
+                "text": "It repeats an entire unrelated procedure",
+                "correct": false
+              },
+              {
+                "text": "It names the unresolved task, action owner and deadline",
+                "correct": true
+              }
+            ],
+            "rationale": "The receiver needs enough information to act and confirm."
+          },
+          {
+            "id": "SWP-142-Q07",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 2,
+            "teaching_point_id": "SWP-142-M2-T2",
+            "question": "Which feedback makes Timi’s next practice step clear?",
+            "options": [
+              {
+                "text": "The update was accurate. Add the name or role responsible for the pending count and by when.",
+                "correct": true
+              },
+              {
+                "text": "Try to be better somehow.",
+                "correct": false
+              },
+              {
+                "text": "Everyone thinks your style should change.",
+                "correct": false
+              },
+              {
+                "text": "Repeat the full class with no specific goal.",
+                "correct": false
+              }
+            ],
+            "rationale": "The observed gap and next action guide improvement."
+          },
+          {
+            "id": "SWP-142-Q08",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 2,
+            "teaching_point_id": "SWP-142-M2-T3",
+            "question": "What should Timi do when the assigned stock lead is unavailable?",
+            "options": [
+              {
+                "text": "Mark the pending count complete without a check",
+                "correct": false
+              },
+              {
+                "text": "Record uncertainty and contact the approved backup role",
+                "correct": true
+              },
+              {
+                "text": "Ask an unrelated person to change the ledger",
+                "correct": false
+              },
+              {
+                "text": "Delete the update",
+                "correct": false
+              }
+            ],
+            "rationale": "The approved backup keeps the work issues traceable."
+          },
+          {
+            "id": "SWP-142-Q09",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 2,
+            "teaching_point_id": "SWP-142-M2-T4",
+            "question": "Which task tests whether Timi can apply the skill beyond the original example?",
+            "options": [
+              {
+                "text": "Repeat the trainer’s exact words from memory",
+                "correct": false
+              },
+              {
+                "text": "Ask if Timi enjoyed practice and assign a score",
+                "correct": false
+              },
+              {
+                "text": "Use the same criteria to hand over a different fictional work issue",
+                "correct": true
+              },
+              {
+                "text": "Offer a certificate after the first session",
+                "correct": false
+              }
+            ],
+            "rationale": "A comparable new task checks application."
+          },
+          {
+            "id": "SWP-142-Q10",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 2,
+            "teaching_point_id": "SWP-142-M2-T5",
+            "question": "What should the mentor supply for the simulation?",
+            "options": [
+              {
+                "text": "A live folder of identifiable customer records",
+                "correct": false
+              },
+              {
+                "text": "Another learner’s private case file",
+                "correct": false
+              },
+              {
+                "text": "Real account credentials for convenience",
+                "correct": false
+              },
+              {
+                "text": "Synthetic records that demonstrate the same decision",
+                "correct": true
+              }
+            ],
+            "rationale": "Fictional evidence supports practice without exposing personal data."
+          },
+          {
+            "id": "SWP-142-Q11",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 3,
+            "teaching_point_id": "SWP-142-M3-T1",
+            "question": "Which evidence supports readiness for a supervised handover duty?",
+            "options": [
+              {
+                "text": "An observed handover that meets agreed criteria with the required support in place",
+                "correct": true
+              },
+              {
+                "text": "A general judgement that a learner has the right personality",
+                "correct": false
+              },
+              {
+                "text": "A complete unrelated certificate",
+                "correct": false
+              },
+              {
+                "text": "A single comment that the host seems enthusiastic",
+                "correct": false
+              }
+            ],
+            "rationale": "Readiness links performance and available support to the task."
+          },
+          {
+            "id": "SWP-142-Q12",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 3,
+            "teaching_point_id": "SWP-142-M3-T2",
+            "question": "What must be verified before assigning a work experience duty?",
+            "options": [
+              {
+                "text": "Only which brand appears on the venue door",
+                "correct": false
+              },
+              {
+                "text": "Duties, safe supervision and an accessible route for concerns",
+                "correct": true
+              },
+              {
+                "text": "Only the date the opportunity first appeared online",
+                "correct": false
+              },
+              {
+                "text": "Whether the course slides look polished",
+                "correct": false
+              }
+            ],
+            "rationale": "Conditions affect safety and the actual learning opportunity."
+          },
+          {
+            "id": "SWP-142-Q13",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 3,
+            "teaching_point_id": "SWP-142-M3-T3",
+            "question": "Which accommodation preserves the handover outcome?",
+            "options": [
+              {
+                "text": "Remove the requirement to identify the new action",
+                "correct": false
+              },
+              {
+                "text": "Skip the confirmation for every message",
+                "correct": false
+              },
+              {
+                "text": "Send verified accessible text with the same facts and action confirmation",
+                "correct": true
+              },
+              {
+                "text": "Replace workplace practice with a slogan competition",
+                "correct": false
+              }
+            ],
+            "rationale": "An accessible format can retain the same criteria."
+          },
+          {
+            "id": "SWP-142-Q14",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 3,
+            "teaching_point_id": "SWP-142-M3-T4",
+            "question": "What evidence demonstrates that receiving staff understood the handover?",
+            "options": [
+              {
+                "text": "The outgoing worker saved a draft",
+                "correct": false
+              },
+              {
+                "text": "The outgoing device issued a notification",
+                "correct": false
+              },
+              {
+                "text": "The team logs a photo of the message",
+                "correct": false
+              },
+              {
+                "text": "They accurately confirm who will act and by when",
+                "correct": true
+              }
+            ],
+            "rationale": "Feedback confirms the receiver understood the next action."
+          },
+          {
+            "id": "SWP-142-Q15",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 3,
+            "teaching_point_id": "SWP-142-M3-T5",
+            "question": "What should the programme check after the first work sessions?",
+            "options": [
+              {
+                "text": "Actual workload, supervision, safety, accessibility and skill use",
+                "correct": true
+              },
+              {
+                "text": "Only the number of certificates printed",
+                "correct": false
+              },
+              {
+                "text": "Only whether the host was nominated last year",
+                "correct": false
+              },
+              {
+                "text": "Whether the form has a decorative header",
+                "correct": false
+              }
+            ],
+            "rationale": "Early feedback can reveal gaps between plan and experience."
+          }
+        ]
+      }
+    },
+    {
+      "code": "SWP-143",
+      "title": "Youth Programme Design and Transition Practicum",
+      "slug": "youth-programme-design-and-transition-practicum",
+      "cover_title": "Youth Programme\nDesign and Transition\nPracticum",
+      "school_code": "YDE",
+      "school_name": "School of Youth Development and Employability",
+      "school_display": "Youth Development\nand Employability",
+      "estimated_minutes": 180,
+      "audience": "Youth workers, school support staff and programme facilitators helping young people navigate education and work transitions.",
+      "study_guidance": "Use fictional Omi Junction records. For actual youth work, follow the applicable safeguarding, accessibility and privacy procedures. Confirm the responsible local referral role before using any route. Complete each practice task before reading the feedback.",
+      "practice_safety_note": "Use fictional Omi Junction records. For actual youth work, follow the applicable safeguarding, accessibility and privacy procedures. Confirm the responsible local referral role before using any route.",
+      "outcome": "Design a bounded transition pilot, assess its delivery and use evidence to decide whether to adapt, continue or pause.",
+      "modules": [
+        {
+          "order": 1,
+          "title": "Design a youth transition pilot",
+          "outcome": "Use learner participation and local evidence to write a focused pilot with a credible change pathway.",
+          "paragraphs": [
+            "Start with a defined group, a transition barrier and the people affected. Invite young people with different access needs to explain the barrier from their position. Distinguish the account from other evidence and agree a decision they can genuinely influence. A dated school record may show interrupted attendance, while direct participants can explain the reasons. [S145] [S150]",
+            "Write a practical change pathway. If hard-to-reach learners can use accessible guidance sessions and a verified referral route, they may make an informed choice and start a suitable programme. List assumptions about transport, provider capacity and safe contact. Check that outputs such as completed conversations connect to outcomes such as a verified start. [S147] [S148]",
+            "Choose a pilot small enough to supervise. Confirm which school support role checks attendance and follows up, which professional handles safeguarding and which coordinator verifies referral receipt. Offer routes for learners inside and outside education. Use age-appropriate permissions and an independent reporting channel. Keep practice records fictional and actual records in approved channels. [S145] [S152] [S154]",
+            "The Omi Junction team has funds for a four-week pilot with twenty places. It proposes two guidance sessions, a mentoring rehearsal and supported referrals. Youth representatives suggest a market-day phone option, while a school worker offers an accessible meeting room. Ask which format reaches people who cannot travel and how staff can offer equivalent practice.",
+            "Separate evidence that informs design from evidence of local effectiveness. A Rivers State descriptive study can inform partnership discussions about youth groups. The ILO and World Bank synthesis supports examining intervention design and effect variation. Ask a local partner and learners to confirm assumptions before treating any intervention as feasible. [R144] [S148]"
+          ],
+          "example": "Fictional case: A four-week pilot has twenty places and may miss learners who cannot attend a school venue.",
+          "activity": "Write a one-page proposal with a specific barrier, change pathway, learner decision role and two testable assumptions.",
+          "feedback": "Use youth input to choose an access option. Assign school, provider and safeguarding roles and verify key assumptions.",
+          "sources": [
+            "R144",
+            "S145",
+            "S147",
+            "S148",
+            "S150",
+            "S152",
+            "S154"
+          ]
+        },
+        {
+          "order": 2,
+          "title": "Deliver and monitor an inclusive transition pathway",
+          "outcome": "Track referrals, starts, retention and barriers using consistent definitions and responsible records.",
+          "paragraphs": [
+            "Translate the proposal into a delivery calendar with a named owner for each activity. Include an accessible invitation, a documented check of host suitability, a safe referral handover and a date for action review. Brief partners on what they need to know and how to protect information. Ask learners to confirm their preferred route for contact. [S147] [S152] [S154]",
+            "Build a funnel with reference dates. Record the number eligible under the agreed definition, reached, offered support, started, and active at the follow-up point. Ask who is missing at each stage and why. Use a consistent measurement window and preserve disagreement or unknown status. Note if a definition changes between cohorts. [S150] [S148]",
+            "In Omi Junction, 20 learners were offered support, 16 started and 11 were verified active after 30 days. The start rate is 80 percent of offers. Confirmed retention is 68.75 percent of starters. If three of the 16 have unknown follow-up status, include those learners in the starter denominator and show the unknown count.",
+            "Monitor protection and youth input alongside counts. A learner can accept a referral while the receiving role remains unconfirmed. Use a protected handover with only required details and an agreed fallback. If a concern indicates immediate risk, use the authorised safeguarding route and limit data access. Give youth partners a response to their recommendations. [S145] [S152] [S154]",
+            "Compare where processes failed and adjust the service. If many potential participants received an offer but could not find child care, check the timing and feasible support before expanding outreach. If safe follow-up contact is unavailable, record it as unknown and decide a justified review process. Assign a person and a date to every operational correction. [S150]"
+          ],
+          "example": "Fictional case: Twenty young people received pilot offers. Sixteen started, eleven are confirmed active at day 30 and three starters have unknown status.",
+          "activity": "Calculate both rates, document the unknowns and propose one protected follow-up and one delivery correction.",
+          "feedback": "Use 16/20 and 11/16 for the named indicators. Keep all starters in the retention denominator and protect individual details.",
+          "sources": [
+            "S145",
+            "S147",
+            "S148",
+            "S150",
+            "S152",
+            "S154"
+          ]
+        },
+        {
+          "order": 3,
+          "title": "Judge outcomes and communicate a decision",
+          "outcome": "Use verified outcomes, limitations and participant feedback to defend a continue, adapt or pause decision.",
+          "paragraphs": [
+            "Choose decision criteria before reviewing the results. Agree what counts as adequate reach, safe delivery, comparable practice evidence and credible outcomes. Specify serious safeguarding or site conditions that require a pause. Give youth representatives a chance to check whether the criteria reflect the outcomes they value. [S145] [S148] [S154]",
+            "Separate outcome monitoring from proving impact. A pilot can show how many participants started or remained active. Changes can also reflect economic conditions, selection or differences in contact rates. A comparison of two self-selected groups needs careful interpretation. Record alternative explanations and collect better evidence when it will change a decision. [S148]",
+            "At fictional Omi Junction, a host claims every learner was safely placed because a referral was accepted. The team compares the offer, start and follow-up registers and asks learners about supervision. The records show several unknown starts and a group that received no promised support. Report the evidence you have and assign an owner to investigate.",
+            "Create a concise decision note with the action, responsible person, time and evidence for revisiting it. Where a site cannot demonstrate safe supervision, arrange alternative learning or pause that route. Where access support worked for an excluded group, document what made it possible and what resources would be needed to repeat it. [S149] [S154]",
+            "Communicate a summary to youth and partners, using plain language, appropriate access and aggregate figures. Invite corrections without collecting unnecessary details. Distinguish the Academy’s learning badges and school certificate from employment or occupational decisions. A badge follows verified course completion. The school certificate also requires completion of the school curriculum, a verified exam pass, moderated written marking and authorised signatures. [S145] [S152]"
+          ],
+          "example": "Fictional case: A host reports that all referrals became placements, but several starts are unverified and learners report missing supervision.",
+          "activity": "Write a decision note using separate referral and start measures, a safety action, a verification owner and a youth feedback route.",
+          "feedback": "Avoid inferring placement from referral. Address supervision promptly and explain the evidence and next review safely.",
+          "sources": [
+            "S145",
+            "S148",
+            "S149",
+            "S152",
+            "S154"
+          ]
+        }
+      ],
+      "assessment": {
+        "status": "draft_for_review",
+        "assessment_id": null,
+        "version": "0.1.0",
+        "course_code": "SWP-143",
+        "course_slug": "youth-programme-design-and-transition-practicum",
+        "title": "Youth Programme Design and Transition Practicum",
+        "proposed_pass_percent": 70,
+        "minimum_correct": 11,
+        "source_hash_encoding": "canonical-json-sorted-keys-utf8",
+        "authoring_source_sha256": "2fd372656ed3bf74b88d5e996d41c67e14e62a3c9d3a722164ec8d4be3768e78",
+        "catalogue_sha256": "83fb59ab6017b95813c7a1967987ba9888315830f7461d98da4947e72c77d43b",
+        "modules": [
+          {
+            "order": 1,
+            "title": "Design a youth transition pilot",
+            "outcome": "Use learner participation and local evidence to write a focused pilot with a credible change pathway.",
+            "teaching_points": [
+              {
+                "id": "SWP-143-M1-T1",
+                "text": "Define a measurable barrier."
+              },
+              {
+                "id": "SWP-143-M1-T2",
+                "text": "Tie activities to the intended outcome."
+              },
+              {
+                "id": "SWP-143-M1-T3",
+                "text": "Make youth influence explicit."
+              },
+              {
+                "id": "SWP-143-M1-T4",
+                "text": "Distinguish complementary partner roles."
+              },
+              {
+                "id": "SWP-143-M1-T5",
+                "text": "Test assumptions at the relevant scale."
+              }
+            ]
+          },
+          {
+            "order": 2,
+            "title": "Deliver and monitor an inclusive transition pathway",
+            "outcome": "Track referrals, starts, retention and barriers using consistent definitions and responsible records.",
+            "teaching_points": [
+              {
+                "id": "SWP-143-M2-T1",
+                "text": "Construct a start-rate indicator."
+              },
+              {
+                "id": "SWP-143-M2-T2",
+                "text": "Use a consistent retention denominator."
+              },
+              {
+                "id": "SWP-143-M2-T3",
+                "text": "Show uncertainty explicitly."
+              },
+              {
+                "id": "SWP-143-M2-T4",
+                "text": "Close a protected referral loop."
+              },
+              {
+                "id": "SWP-143-M2-T5",
+                "text": "Target a documented participation barrier."
+              }
+            ]
+          },
+          {
+            "order": 3,
+            "title": "Judge outcomes and communicate a decision",
+            "outcome": "Use verified outcomes, limitations and participant feedback to defend a continue, adapt or pause decision.",
+            "teaching_points": [
+              {
+                "id": "SWP-143-M3-T1",
+                "text": "Agree thresholds before looking at results."
+              },
+              {
+                "id": "SWP-143-M3-T2",
+                "text": "Separate monitoring and causal evidence."
+              },
+              {
+                "id": "SWP-143-M3-T3",
+                "text": "Test a host's placement claim."
+              },
+              {
+                "id": "SWP-143-M3-T4",
+                "text": "Prioritise safe supervision."
+              },
+              {
+                "id": "SWP-143-M3-T5",
+                "text": "Report with accountability and privacy."
+              }
+            ]
+          }
+        ],
+        "questions": [
+          {
+            "id": "SWP-143-Q01",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 1,
+            "teaching_point_id": "SWP-143-M1-T1",
+            "question": "Which pilot problem is specific enough to test?",
+            "options": [
+              {
+                "text": "Young people need a better future in general",
+                "correct": false
+              },
+              {
+                "text": "The project should have a recognisable logo",
+                "correct": false
+              },
+              {
+                "text": "Interested youth cannot access the current daytime career guidance venue",
+                "correct": true
+              },
+              {
+                "text": "Every transition should be improved at once",
+                "correct": false
+              }
+            ],
+            "rationale": "A defined barrier helps identify feasible changes and evidence."
+          },
+          {
+            "id": "SWP-143-Q02",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 1,
+            "teaching_point_id": "SWP-143-M1-T2",
+            "question": "Which link belongs in a change pathway for supported referrals?",
+            "options": [
+              {
+                "text": "Publishing leaflets itself proves lasting employment",
+                "correct": false
+              },
+              {
+                "text": "Every text message represents a completed course",
+                "correct": false
+              },
+              {
+                "text": "Transport spending alone establishes educational outcomes",
+                "correct": false
+              },
+              {
+                "text": "Verified guidance and access support help learners take up a feasible transition offer",
+                "correct": true
+              }
+            ],
+            "rationale": "A plausible pathway separates activities from outcomes."
+          },
+          {
+            "id": "SWP-143-Q03",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 1,
+            "teaching_point_id": "SWP-143-M1-T3",
+            "question": "Which role gives youth representatives meaningful control within the pilot?",
+            "options": [
+              {
+                "text": "Choose between verified session formats within agreed cost and safety limits",
+                "correct": true
+              },
+              {
+                "text": "Join a photo after all decisions are final",
+                "correct": false
+              },
+              {
+                "text": "Sign an attendance sheet only",
+                "correct": false
+              },
+              {
+                "text": "Hear a report that cannot affect the design",
+                "correct": false
+              }
+            ],
+            "rationale": "A defined decision role lets youth shape delivery."
+          },
+          {
+            "id": "SWP-143-Q04",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 1,
+            "teaching_point_id": "SWP-143-M1-T4",
+            "question": "Which pairing best supports safe follow-up after a school referral?",
+            "options": [
+              {
+                "text": "Every volunteer sees the full referral file",
+                "correct": false
+              },
+              {
+                "text": "School lead checks continuity and receiving provider confirms receipt appropriately",
+                "correct": true
+              },
+              {
+                "text": "Safeguarding concerns are assigned to untrained peers",
+                "correct": false
+              },
+              {
+                "text": "The referrer assumes receipt and closes the case immediately",
+                "correct": false
+              }
+            ],
+            "rationale": "Different partners can own distinct verified steps."
+          },
+          {
+            "id": "SWP-143-Q05",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 1,
+            "teaching_point_id": "SWP-143-M1-T5",
+            "question": "Which check helps validate a phone session proposal?",
+            "options": [
+              {
+                "text": "Assume national employment rates determine phone access",
+                "correct": false
+              },
+              {
+                "text": "Treat every previous school meeting as a representative sample",
+                "correct": false
+              },
+              {
+                "text": "Ask intended participants about safe access and pilot the channel with them",
+                "correct": true
+              },
+              {
+                "text": "Use advice from an unrelated venue without checking",
+                "correct": false
+              }
+            ],
+            "rationale": "Specific users and conditions determine whether the option works."
+          },
+          {
+            "id": "SWP-143-Q06",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 2,
+            "teaching_point_id": "SWP-143-M2-T1",
+            "question": "What is the start rate among twenty offers and sixteen starts?",
+            "options": [
+              {
+                "text": "55 percent",
+                "correct": false
+              },
+              {
+                "text": "68.75 percent",
+                "correct": false
+              },
+              {
+                "text": "125 percent",
+                "correct": false
+              },
+              {
+                "text": "80 percent",
+                "correct": true
+              }
+            ],
+            "rationale": "Divide the number of starts by the number of offers."
+          },
+          {
+            "id": "SWP-143-Q07",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 2,
+            "teaching_point_id": "SWP-143-M2-T2",
+            "question": "For eleven active participants among sixteen starters, what is confirmed retention?",
+            "options": [
+              {
+                "text": "68.75 percent",
+                "correct": true
+              },
+              {
+                "text": "55 percent",
+                "correct": false
+              },
+              {
+                "text": "80 percent",
+                "correct": false
+              },
+              {
+                "text": "48 percent",
+                "correct": false
+              }
+            ],
+            "rationale": "The number confirmed active is divided by all starters."
+          },
+          {
+            "id": "SWP-143-Q08",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 2,
+            "teaching_point_id": "SWP-143-M2-T3",
+            "question": "How should three unverified follow-ups appear in the pilot report?",
+            "options": [
+              {
+                "text": "Present all three as confirmed active",
+                "correct": false
+              },
+              {
+                "text": "Record three as unknown and keep them within the original starter cohort",
+                "correct": true
+              },
+              {
+                "text": "Remove the three to make completion higher",
+                "correct": false
+              },
+              {
+                "text": "Record them as safeguarding incidents without evidence",
+                "correct": false
+              }
+            ],
+            "rationale": "Unknown outcomes require their own category and an agreed check."
+          },
+          {
+            "id": "SWP-143-Q09",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 2,
+            "teaching_point_id": "SWP-143-M2-T4",
+            "question": "When has a referral reached an operational next step?",
+            "options": [
+              {
+                "text": "A message appears in the sender’s outbox only",
+                "correct": false
+              },
+              {
+                "text": "The recipient is guessed from a public list",
+                "correct": false
+              },
+              {
+                "text": "The verified receiver acknowledges it and an appropriate follow-up is agreed",
+                "correct": true
+              },
+              {
+                "text": "A participant’s details appear in a shared chat",
+                "correct": false
+              }
+            ],
+            "rationale": "Receipt and planned follow-up are separate from sending."
+          },
+          {
+            "id": "SWP-143-Q10",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 2,
+            "teaching_point_id": "SWP-143-M2-T5",
+            "question": "What should the team examine when many offered learners cannot start because of care commitments?",
+            "options": [
+              {
+                "text": "Changing the logo without consultation",
+                "correct": false
+              },
+              {
+                "text": "Replacing all non-starters in the data",
+                "correct": false
+              },
+              {
+                "text": "Repeating the same timetable for everyone",
+                "correct": false
+              },
+              {
+                "text": "Timing, care-related support and alternative access with affected learners",
+                "correct": true
+              }
+            ],
+            "rationale": "A verified barrier directs the adjustment."
+          },
+          {
+            "id": "SWP-143-Q11",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 3,
+            "teaching_point_id": "SWP-143-M3-T1",
+            "question": "Which practice makes a continue or pause decision more accountable?",
+            "options": [
+              {
+                "text": "Set decision criteria with youth and staff before reviewing outcomes",
+                "correct": true
+              },
+              {
+                "text": "Choose success criteria after seeing the highest percentage",
+                "correct": false
+              },
+              {
+                "text": "Use staff preference alone",
+                "correct": false
+              },
+              {
+                "text": "Omit any safety condition from the decision",
+                "correct": false
+              }
+            ],
+            "rationale": "Prior criteria reduce selective interpretation."
+          },
+          {
+            "id": "SWP-143-Q12",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 3,
+            "teaching_point_id": "SWP-143-M3-T2",
+            "question": "What can a verified rate of placement starts show directly?",
+            "options": [
+              {
+                "text": "The exact causal effect of the pilot with no comparison",
+                "correct": false
+              },
+              {
+                "text": "The proportion of the defined group that started under the agreed measure",
+                "correct": true
+              },
+              {
+                "text": "That all participants stayed for 30 days",
+                "correct": false
+              },
+              {
+                "text": "That every youth programme would achieve the same result",
+                "correct": false
+              }
+            ],
+            "rationale": "Monitoring supports a defined description rather than a causal estimate."
+          },
+          {
+            "id": "SWP-143-Q13",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 3,
+            "teaching_point_id": "SWP-143-M3-T3",
+            "question": "Which evidence should the team use before confirming a reported start?",
+            "options": [
+              {
+                "text": "A referral acceptance alone",
+                "correct": false
+              },
+              {
+                "text": "A copy of the original invitation",
+                "correct": false
+              },
+              {
+                "text": "Evidence of actual participation from appropriate agreed sources",
+                "correct": true
+              },
+              {
+                "text": "The host’s aggregate goal",
+                "correct": false
+              }
+            ],
+            "rationale": "A start depends on participation in the actual activity."
+          },
+          {
+            "id": "SWP-143-Q14",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 3,
+            "teaching_point_id": "SWP-143-M3-T4",
+            "question": "What action fits a credible report of absent supervision for a high-risk task?",
+            "options": [
+              {
+                "text": "Expand enrolment so the average improves",
+                "correct": false
+              },
+              {
+                "text": "Delete the observation from the log",
+                "correct": false
+              },
+              {
+                "text": "Move the programme to an undocumented location",
+                "correct": false
+              },
+              {
+                "text": "Use the appropriate safety and escalation procedure and pause that route pending verification",
+                "correct": true
+              }
+            ],
+            "rationale": "Safe practice requires verified protection before continuing."
+          },
+          {
+            "id": "SWP-143-Q15",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 3,
+            "teaching_point_id": "SWP-143-M3-T5",
+            "question": "Which summary best supports youth oversight?",
+            "options": [
+              {
+                "text": "Aggregate outcomes, unknowns, reasons for changes and a safe feedback channel",
+                "correct": true
+              },
+              {
+                "text": "An open list with names and confidential case details",
+                "correct": false
+              },
+              {
+                "text": "Only a claim that the pilot succeeded",
+                "correct": false
+              },
+              {
+                "text": "A raw export of every referral and contact number",
+                "correct": false
+              }
+            ],
+            "rationale": "A transparent safe summary supports oversight without unnecessary disclosure."
+          }
+        ]
+      }
+    }
+  ],
+  "evidence_note": "Sources checked 29 November 2026. Frameworks support programme design. Regional and global findings guide questions for local validation. A Nigerian descriptive survey gives local context. All teaching cases and figures are fictional."
+}

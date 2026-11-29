@@ -1,0 +1,15 @@
+{
+  "phase": 24,
+  "school_code": "ADI",
+  "school_name": "School of Aging, Disability and Inclusive Services",
+  "target_courses": 8,
+  "planned_retained_codes": ["SWP-010", "SWP-011", "SWP-012"],
+  "proposed_additions": [
+    "Disability Rights and the Social Model",
+    "Accessible Services Assistive Technology and Inclusion",
+    "Person Centred Integrated Care and Service Coordination",
+    "Caregiver Support Safeguarding and Social Participation",
+    "Inclusive Service Planning Practicum"
+  ],
+  "first_step": "Verify the live inventory, existing CBT bindings and current main before assigning course codes."
+}

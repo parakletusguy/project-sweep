@@ -1,0 +1,112 @@
+{
+  "profile": "pdf_slides",
+  "source_package_sha256": "c332db8f670c06e77cbee834537f277ede9dd72267d15ca12cffdb237edcac5f",
+  "summary": {
+    "assets": 20,
+    "asset_courses": 5
+  },
+  "files": [
+    {
+      "path": "pdf/SWP-139-positive-youth-development-and-youth-participation-learner-guide.pdf",
+      "pages": 6,
+      "sha256": "def044a118f70d089c5f3e02c98ed0dec5788fba62477675dc67c14c75827807"
+    },
+    {
+      "path": "pdf/SWP-139-positive-youth-development-and-youth-participation-practice-worksheet.pdf",
+      "pages": 3,
+      "sha256": "95fe4b5a29f76c5b365289ce2b076a0f088b0cc7ecdaef4ed253ff2f2322fad5"
+    },
+    {
+      "path": "pptx/SWP-139-positive-youth-development-and-youth-participation-course-slides.pptx",
+      "pages": null,
+      "sha256": "878e5330402482ad57afc5a53eddc299e848c18cec41034d6cc296bac591bd86"
+    },
+    {
+      "path": "pdf/SWP-139-positive-youth-development-and-youth-participation-course-slides.pdf",
+      "pages": 16,
+      "sha256": "318e51322306f8ba64aa026c349b717e7b67311fc5b6f66101c573ef98fe9336"
+    },
+    {
+      "path": "pdf/SWP-140-career-guidance-job-search-and-transition-planning-learner-guide.pdf",
+      "pages": 6,
+      "sha256": "b41610fb2fb0649e9c76efc67ca9cff8bbfbb1153dbe8cedeea3f5a96f87fbe3"
+    },
+    {
+      "path": "pdf/SWP-140-career-guidance-job-search-and-transition-planning-practice-worksheet.pdf",
+      "pages": 3,
+      "sha256": "8e6bde9a6698362bb20a92777e80c981f974943fbca4e7f2bc5cee76fb805479"
+    },
+    {
+      "path": "pptx/SWP-140-career-guidance-job-search-and-transition-planning-course-slides.pptx",
+      "pages": null,
+      "sha256": "83d36ec51508572da99481f7d1a931d8bdf23c013ca832d65819a8136656b330"
+    },
+    {
+      "path": "pdf/SWP-140-career-guidance-job-search-and-transition-planning-course-slides.pdf",
+      "pages": 17,
+      "sha256": "f672e52816fa711990718a2c7539b5fcf5817079f44702d6ff8d015f18482ae6"
+    },
+    {
+      "path": "pdf/SWP-141-youth-livelihoods-financial-capability-and-inclusion-learner-guide.pdf",
+      "pages": 7,
+      "sha256": "b15d4a064ed6d11bcc2f4c868491e0e7f192dc601eeaf6bcc9e9466e8c3b9191"
+    },
+    {
+      "path": "pdf/SWP-141-youth-livelihoods-financial-capability-and-inclusion-practice-worksheet.pdf",
+      "pages": 3,
+      "sha256": "8398dc1a3a37eded35d16127271243da73028ce27e1381d1413e00d425d01c69"
+    },
+    {
+      "path": "pptx/SWP-141-youth-livelihoods-financial-capability-and-inclusion-course-slides.pptx",
+      "pages": null,
+      "sha256": "de6e8473ef55a2ec3bb3c1360150137ec9dd0e9f44218bb69edf281e74b23ad3"
+    },
+    {
+      "path": "pdf/SWP-141-youth-livelihoods-financial-capability-and-inclusion-course-slides.pdf",
+      "pages": 18,
+      "sha256": "652ee53f21090585120b11887864d2b3db11d24c0392982f0c7a943f8536a191"
+    },
+    {
+      "path": "pdf/SWP-142-mentoring-life-skills-and-workplace-readiness-learner-guide.pdf",
+      "pages": 6,
+      "sha256": "f90c721957c67638eb36d98c98b8501e649af81dafcd8ab4999982cd027aba32"
+    },
+    {
+      "path": "pdf/SWP-142-mentoring-life-skills-and-workplace-readiness-practice-worksheet.pdf",
+      "pages": 3,
+      "sha256": "869f55c4b9b7a9f6baef1901b14204175117b978f553ebb52e1c035920dac3e9"
+    },
+    {
+      "path": "pptx/SWP-142-mentoring-life-skills-and-workplace-readiness-course-slides.pptx",
+      "pages": null,
+      "sha256": "cc5a7417fe7733f2de07231e64684e2fb3326bee5c68f7977d99750b6fb8706c"
+    },
+    {
+      "path": "pdf/SWP-142-mentoring-life-skills-and-workplace-readiness-course-slides.pdf",
+      "pages": 16,
+      "sha256": "2f6eb52d47e9a0aa2f936fc2b374221161a34ca8a378504ffa5de5c6910c2826"
+    },
+    {
+      "path": "pdf/SWP-143-youth-programme-design-and-transition-practicum-learner-guide.pdf",
+      "pages": 7,
+      "sha256": "591ee2fa4b7c4f7bbf5f3661fa28b48618d4719ed365a667b6b479fee841e081"
+    },
+    {
+      "path": "pdf/SWP-143-youth-programme-design-and-transition-practicum-practice-worksheet.pdf",
+      "pages": 3,
+      "sha256": "4daf554e8906e4b2caa88a26439edf8b44f03e8303f90c501bbaa37b0039abbe"
+    },
+    {
+      "path": "pptx/SWP-143-youth-programme-design-and-transition-practicum-course-slides.pptx",
+      "pages": null,
+      "sha256": "4268c986b16e2daef1ec6af906303c54869545efd9b72bfc921b0f9b2f7fd5cc"
+    },
+    {
+      "path": "pdf/SWP-143-youth-programme-design-and-transition-practicum-course-slides.pdf",
+      "pages": 17,
+      "sha256": "732b05682fd29e8cb992fd28e7a45617d329fe20e0774faa48f12624875b8b1c"
+    }
+  ],
+  "video_status": "not_produced",
+  "academic_review": "pending"
+}

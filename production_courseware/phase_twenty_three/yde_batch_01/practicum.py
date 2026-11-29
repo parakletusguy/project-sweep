@@ -1,0 +1,65 @@
+"""Youth programme design and transition practicum."""
+
+
+def build(course, module):
+    return course(143, 'Youth Programme Design and Transition Practicum',
+                  'Youth Programme\nDesign and Transition\nPracticum',
+                  'Design a bounded transition pilot, assess its delivery and use evidence to decide whether to adapt, continue or pause.', [
+        module('Design a youth transition pilot', 'Use learner participation and local evidence to write a focused pilot with a credible change pathway.', """
+Start with a defined group, a transition barrier and the people affected. Invite young people with different access needs to explain the barrier from their position. Distinguish the account from other evidence and agree a decision they can genuinely influence. A dated school record may show interrupted attendance, while direct participants can explain the reasons. [S145] [S150]
+
+Write a practical change pathway. If hard-to-reach learners can use accessible guidance sessions and a verified referral route, they may make an informed choice and start a suitable programme. List assumptions about transport, provider capacity and safe contact. Check that outputs such as completed conversations connect to outcomes such as a verified start. [S147] [S148]
+
+Choose a pilot small enough to supervise. Confirm which school support role checks attendance and follows up, which professional handles safeguarding and which coordinator verifies referral receipt. Offer routes for learners inside and outside education. Use age-appropriate permissions and an independent reporting channel. Keep practice records fictional and actual records in approved channels. [S145] [S152] [S154]
+
+The Omi Junction team has funds for a four-week pilot with twenty places. It proposes two guidance sessions, a mentoring rehearsal and supported referrals. Youth representatives suggest a market-day phone option, while a school worker offers an accessible meeting room. Ask which format reaches people who cannot travel and how staff can offer equivalent practice.
+
+Separate evidence that informs design from evidence of local effectiveness. A Rivers State descriptive study can inform partnership discussions about youth groups. The ILO and World Bank synthesis supports examining intervention design and effect variation. Ask a local partner and learners to confirm assumptions before treating any intervention as feasible. [R144] [S148]
+""", 'A four-week pilot has twenty places and may miss learners who cannot attend a school venue.',
+             'Write a one-page proposal with a specific barrier, change pathway, learner decision role and two testable assumptions.',
+             'Use youth input to choose an access option. Assign school, provider and safeguarding roles and verify key assumptions.', """
+Define a measurable barrier.|Which pilot problem is specific enough to test?|Interested youth cannot access the current daytime career guidance venue|Young people need a better future in general|The project should have a recognisable logo|Every transition should be improved at once|A defined barrier helps identify feasible changes and evidence.
+Tie activities to the intended outcome.|Which link belongs in a change pathway for supported referrals?|Verified guidance and access support help learners take up a feasible transition offer|Publishing leaflets itself proves lasting employment|Every text message represents a completed course|Transport spending alone establishes educational outcomes|A plausible pathway separates activities from outcomes.
+Make youth influence explicit.|Which role gives youth representatives meaningful control within the pilot?|Choose between verified session formats within agreed cost and safety limits|Join a photo after all decisions are final|Sign an attendance sheet only|Hear a report that cannot affect the design|A defined decision role lets youth shape delivery.
+Distinguish complementary partner roles.|Which pairing best supports safe follow-up after a school referral?|School lead checks continuity and receiving provider confirms receipt appropriately|Every volunteer sees the full referral file|Safeguarding concerns are assigned to untrained peers|The referrer assumes receipt and closes the case immediately|Different partners can own distinct verified steps.
+Test assumptions at the relevant scale.|Which check helps validate a phone session proposal?|Ask intended participants about safe access and pilot the channel with them|Assume national employment rates determine phone access|Treat every previous school meeting as a representative sample|Use advice from an unrelated venue without checking|Specific users and conditions determine whether the option works.
+"""),
+        module('Deliver and monitor an inclusive transition pathway', 'Track referrals, starts, retention and barriers using consistent definitions and responsible records.', """
+Translate the proposal into a delivery calendar with a named owner for each activity. Include an accessible invitation, a documented check of host suitability, a safe referral handover and a date for action review. Brief partners on what they need to know and how to protect information. Ask learners to confirm their preferred route for contact. [S147] [S152] [S154]
+
+Build a funnel with reference dates. Record the number eligible under the agreed definition, reached, offered support, started, and active at the follow-up point. Ask who is missing at each stage and why. Use a consistent measurement window and preserve disagreement or unknown status. Note if a definition changes between cohorts. [S150] [S148]
+
+In Omi Junction, 20 learners were offered support, 16 started and 11 were verified active after 30 days. The start rate is 80 percent of offers. Confirmed retention is 68.75 percent of starters. If three of the 16 have unknown follow-up status, include those learners in the starter denominator and show the unknown count.
+
+Monitor protection and youth input alongside counts. A learner can accept a referral while the receiving role remains unconfirmed. Use a protected handover with only required details and an agreed fallback. If a concern indicates immediate risk, use the authorised safeguarding route and limit data access. Give youth partners a response to their recommendations. [S145] [S152] [S154]
+
+Compare where processes failed and adjust the service. If many potential participants received an offer but could not find child care, check the timing and feasible support before expanding outreach. If safe follow-up contact is unavailable, record it as unknown and decide a justified review process. Assign a person and a date to every operational correction. [S150]
+""", 'Twenty young people received pilot offers. Sixteen started, eleven are confirmed active at day 30 and three starters have unknown status.',
+             'Calculate both rates, document the unknowns and propose one protected follow-up and one delivery correction.',
+             'Use 16/20 and 11/16 for the named indicators. Keep all starters in the retention denominator and protect individual details.', """
+Construct a start-rate indicator.|What is the start rate among twenty offers and sixteen starts?|80 percent|55 percent|68.75 percent|125 percent|Divide the number of starts by the number of offers.
+Use a consistent retention denominator.|For eleven active participants among sixteen starters, what is confirmed retention?|68.75 percent|55 percent|80 percent|48 percent|The number confirmed active is divided by all starters.
+Show uncertainty explicitly.|How should three unverified follow-ups appear in the pilot report?|Record three as unknown and keep them within the original starter cohort|Present all three as confirmed active|Remove the three to make completion higher|Record them as safeguarding incidents without evidence|Unknown outcomes require their own category and an agreed check.
+Close a protected referral loop.|When has a referral reached an operational next step?|The verified receiver acknowledges it and an appropriate follow-up is agreed|A message appears in the sender’s outbox only|The recipient is guessed from a public list|A participant’s details appear in a shared chat|Receipt and planned follow-up are separate from sending.
+Target a documented participation barrier.|What should the team examine when many offered learners cannot start because of care commitments?|Timing, care-related support and alternative access with affected learners|Changing the logo without consultation|Replacing all non-starters in the data|Repeating the same timetable for everyone|A verified barrier directs the adjustment.
+"""),
+        module('Judge outcomes and communicate a decision', 'Use verified outcomes, limitations and participant feedback to defend a continue, adapt or pause decision.', """
+Choose decision criteria before reviewing the results. Agree what counts as adequate reach, safe delivery, comparable practice evidence and credible outcomes. Specify serious safeguarding or site conditions that require a pause. Give youth representatives a chance to check whether the criteria reflect the outcomes they value. [S145] [S148] [S154]
+
+Separate outcome monitoring from proving impact. A pilot can show how many participants started or remained active. Changes can also reflect economic conditions, selection or differences in contact rates. A comparison of two self-selected groups needs careful interpretation. Record alternative explanations and collect better evidence when it will change a decision. [S148]
+
+At fictional Omi Junction, a host claims every learner was safely placed because a referral was accepted. The team compares the offer, start and follow-up registers and asks learners about supervision. The records show several unknown starts and a group that received no promised support. Report the evidence you have and assign an owner to investigate.
+
+Create a concise decision note with the action, responsible person, time and evidence for revisiting it. Where a site cannot demonstrate safe supervision, arrange alternative learning or pause that route. Where access support worked for an excluded group, document what made it possible and what resources would be needed to repeat it. [S149] [S154]
+
+Communicate a summary to youth and partners, using plain language, appropriate access and aggregate figures. Invite corrections without collecting unnecessary details. Distinguish the Academy’s learning badges and school certificate from employment or occupational decisions. A badge follows verified course completion. The school certificate also requires completion of the school curriculum, a verified exam pass, moderated written marking and authorised signatures. [S145] [S152]
+""", 'A host reports that all referrals became placements, but several starts are unverified and learners report missing supervision.',
+             'Write a decision note using separate referral and start measures, a safety action, a verification owner and a youth feedback route.',
+             'Avoid inferring placement from referral. Address supervision promptly and explain the evidence and next review safely.', """
+Agree thresholds before looking at results.|Which practice makes a continue or pause decision more accountable?|Set decision criteria with youth and staff before reviewing outcomes|Choose success criteria after seeing the highest percentage|Use staff preference alone|Omit any safety condition from the decision|Prior criteria reduce selective interpretation.
+Separate monitoring and causal evidence.|What can a verified rate of placement starts show directly?|The proportion of the defined group that started under the agreed measure|The exact causal effect of the pilot with no comparison|That all participants stayed for 30 days|That every youth programme would achieve the same result|Monitoring supports a defined description rather than a causal estimate.
+Test a host's placement claim.|Which evidence should the team use before confirming a reported start?|Evidence of actual participation from appropriate agreed sources|A referral acceptance alone|A copy of the original invitation|The host’s aggregate goal|A start depends on participation in the actual activity.
+Prioritise safe supervision.|What action fits a credible report of absent supervision for a high-risk task?|Use the appropriate safety and escalation procedure and pause that route pending verification|Expand enrolment so the average improves|Delete the observation from the log|Move the programme to an undocumented location|Safe practice requires verified protection before continuing.
+Report with accountability and privacy.|Which summary best supports youth oversight?|Aggregate outcomes, unknowns, reasons for changes and a safe feedback channel|An open list with names and confidential case details|Only a claim that the pilot succeeded|A raw export of every referral and contact number|A transparent safe summary supports oversight without unnecessary disclosure.
+"""),
+    ])
