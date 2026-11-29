@@ -1,0 +1,3151 @@
+{
+  "version": "0.1.0",
+  "status": "draft_for_review",
+  "evidence_checked_on": "2026-11-29",
+  "review": {
+    "subject_matter": "pending",
+    "Nigerian_practice_and_legal": "pending",
+    "accessibility_and_pilot": "pending",
+    "publication": "not_approved",
+    "paralearn_mixed_exam": "unverified"
+  },
+  "references": [
+    {
+      "id": "S155",
+      "author": "United Nations",
+      "year": 2006,
+      "title": "Convention on the Rights of Persons with Disabilities",
+      "url": "https://www.un.org/disabilities/documents/convention/convention_accessible_pdf.pdf",
+      "use": "Apply equality, reasonable accommodation, accessibility, supported decision-making and community inclusion principles.",
+      "appraisal": "The international treaty informs practice. Check the relevant Nigerian law, authority and procedure for an individual case.",
+      "kind": "official_or_contextual_source",
+      "licence": "Open to read at the linked source. Classroom cases and interpretation are original.",
+      "checked_on": "2026-11-29",
+      "slide_title": "UN disability rights convention",
+      "slide_limit": "Verify how domestic procedures apply.",
+      "link_label": "www.un.org"
+    },
+    {
+      "id": "S156",
+      "author": "National Commission for Persons with Disabilities",
+      "year": 2023,
+      "title": "Persons with Disabilities Accessibility Regulations 2023",
+      "url": "https://ncpwd.gov.ng/pdfs/44document.pdf",
+      "use": "Identify the Nigerian accessibility instrument, applicable venue or service requirements and the responsible authority.",
+      "appraisal": "The official gazette includes S.I. No. 51 of 2023. Verify current application and use competent inspection for technical findings.",
+      "kind": "official_or_contextual_source",
+      "licence": "Open to read at the linked source. Classroom cases and interpretation are original.",
+      "checked_on": "2026-11-29",
+      "slide_title": "Nigeria accessibility regulations",
+      "slide_limit": "Confirm scope with the competent authority.",
+      "link_label": "ncpwd.gov.ng"
+    },
+    {
+      "id": "S157",
+      "author": "World Health Organization",
+      "year": 2022,
+      "title": "Global Report on Health Equity for Persons with Disabilities",
+      "url": "https://www.who.int/publications/i/item/9789240063600",
+      "use": "Identify service barriers, structural inequities and participation requirements in health access.",
+      "appraisal": "Global synthesis supports questions and design priorities. It does not measure conditions at individual sites.",
+      "kind": "official_or_contextual_source",
+      "licence": "Open to read at the linked source. Classroom cases and interpretation are original.",
+      "checked_on": "2026-11-29",
+      "slide_title": "Disability and health equity",
+      "slide_limit": "Verify barriers with local users and services.",
+      "link_label": "www.who.int"
+    },
+    {
+      "id": "S158",
+      "author": "World Wide Web Consortium",
+      "year": 2024,
+      "title": "Web Content Accessibility Guidelines 2.2",
+      "url": "https://www.w3.org/TR/WCAG22/",
+      "use": "Use testable digital-access criteria for keyboard access, labels, focus and error recovery.",
+      "appraisal": "The 12 December 2024 recommendation is a web accessibility standard. A limited journey check does not establish site-wide conformance.",
+      "kind": "official_or_contextual_source",
+      "licence": "Open to read at the linked source. Classroom cases and interpretation are original.",
+      "checked_on": "2026-11-29",
+      "slide_title": "WCAG 2.2",
+      "slide_limit": "State the scope and limits of any check.",
+      "link_label": "www.w3.org"
+    },
+    {
+      "id": "S159",
+      "author": "World Health Organization and UNICEF",
+      "year": 2022,
+      "title": "Global Report on Assistive Technology",
+      "url": "https://www.who.int/publications/i/item/9789240049451",
+      "use": "Plan for assessment, access, training, maintenance and follow-up across an assistive technology pathway.",
+      "appraisal": "Use the global report to reason about service pathways. Individual selection and fitting require qualified input.",
+      "kind": "official_or_contextual_source",
+      "licence": "Open to read at the linked source. Classroom cases and interpretation are original.",
+      "checked_on": "2026-11-29",
+      "slide_title": "Assistive technology and access",
+      "slide_limit": "Use qualified assessment and fitting.",
+      "link_label": "www.who.int"
+    },
+    {
+      "id": "S160",
+      "author": "World Health Organization",
+      "year": 2021,
+      "title": "Rehabilitation Competency Framework",
+      "url": "https://www.who.int/publications/i/item/9789240008281",
+      "use": "Map team roles, collaboration and scope of practice in rehabilitation.",
+      "appraisal": "The framework is designed for contextual adaptation. It does not credential a learner or define all Nigerian professional boundaries.",
+      "kind": "official_or_contextual_source",
+      "licence": "Open to read at the linked source. Classroom cases and interpretation are original.",
+      "checked_on": "2026-11-29",
+      "slide_title": "Rehabilitation competencies",
+      "slide_limit": "Verify roles and local scope.",
+      "link_label": "www.who.int"
+    },
+    {
+      "id": "S161",
+      "author": "World Health Organization",
+      "year": 2025,
+      "title": "Integrated Care for Older People Handbook Second Edition",
+      "url": "https://www.who.int/publications/i/item/9789240103726",
+      "use": "Distinguish basic assessment, in-depth assessment, personalised care planning, implementation and monitoring.",
+      "appraisal": "Guidance for health and care workers to adapt locally. The course teaches coordination and referral within role.",
+      "kind": "official_or_contextual_source",
+      "licence": "Open to read at the linked source. Classroom cases and interpretation are original.",
+      "checked_on": "2026-11-29",
+      "slide_title": "ICOPE handbook second edition",
+      "slide_limit": "Use the approved local care pathway.",
+      "link_label": "www.who.int"
+    },
+    {
+      "id": "S162",
+      "author": "National Senior Citizens Centre",
+      "year": 2026,
+      "title": "National Senior Citizens Centre Mandate and Services",
+      "url": "https://nscc.gov.ng/",
+      "use": "Identify Nigerian ageing policy context and types of institutional support to verify.",
+      "appraisal": "Website checked in 2026. Confirm availability, eligibility and scope of a specific local service before referral.",
+      "kind": "official_or_contextual_source",
+      "licence": "Open to read at the linked source. Classroom cases and interpretation are original.",
+      "checked_on": "2026-11-29",
+      "slide_title": "Nigerian ageing policy and services",
+      "slide_limit": "Verify local eligibility and availability.",
+      "link_label": "nscc.gov.ng"
+    },
+    {
+      "id": "S163",
+      "author": "Nigeria Data Protection Commission",
+      "year": 2025,
+      "title": "Nigeria Data Protection Act General Application and Implementation Directive",
+      "url": "https://ndpc.gov.ng/wp-content/uploads/2025/03/NDP-ACT-GAID-2025-MARCH-20TH.pdf",
+      "use": "Apply purpose limitation, minimisation and secure handling to service records.",
+      "appraisal": "Verify the appropriate legal basis, sharing arrangements and local procedure before handling personal information.",
+      "kind": "official_or_contextual_source",
+      "licence": "Open to read at the linked source. Classroom cases and interpretation are original.",
+      "checked_on": "2026-11-29",
+      "slide_title": "Nigeria data protection guidance",
+      "slide_limit": "Use synthetic records in practice activities.",
+      "link_label": "ndpc.gov.ng"
+    },
+    {
+      "id": "S164",
+      "author": "World Health Organization",
+      "year": 2019,
+      "title": "iSupport for Dementia",
+      "url": "https://www.who.int/publications/i/item/9789241515863",
+      "use": "Use the caregiver education and self-support principles to discuss support options.",
+      "appraisal": "A dementia caregiver resource. It does not replace clinical assessment, respite provision or a safeguarding response.",
+      "kind": "official_or_contextual_source",
+      "licence": "Open to read at the linked source. Classroom cases and interpretation are original.",
+      "checked_on": "2026-11-29",
+      "slide_title": "Caregiver education and support",
+      "slide_limit": "Link caregiver needs to verified support.",
+      "link_label": "www.who.int"
+    },
+    {
+      "id": "S165",
+      "author": "World Health Organization",
+      "year": 2024,
+      "title": "Abuse of Older People",
+      "url": "https://www.who.int/news-room/fact-sheets/detail/abuse-of-older-people",
+      "use": "Recognise potential indicators, coordinated response needs and prevention considerations.",
+      "appraisal": "Indicators warrant a safe response and qualified review. Verify emergency, reporting and referral procedures for the actual setting.",
+      "kind": "official_or_contextual_source",
+      "licence": "Open to read at the linked source. Classroom cases and interpretation are original.",
+      "checked_on": "2026-11-29",
+      "slide_title": "Abuse of older people",
+      "slide_limit": "Use verified reporting and response routes.",
+      "link_label": "www.who.int"
+    },
+    {
+      "id": "S166",
+      "author": "World Health Organization",
+      "year": 2025,
+      "title": "From Loneliness to Social Connection",
+      "url": "https://www.who.int/groups/commission-on-social-connection/report",
+      "use": "Distinguish social isolation, loneliness and chosen participation in planning services.",
+      "appraisal": "Global synthesis identifies directions for action. Local interventions require co-design and evaluation.",
+      "kind": "official_or_contextual_source",
+      "licence": "Open to read at the linked source. Classroom cases and interpretation are original.",
+      "checked_on": "2026-11-29",
+      "slide_title": "WHO social connection report",
+      "slide_limit": "Check meaning and access with participants.",
+      "link_label": "www.who.int"
+    },
+    {
+      "id": "R145",
+      "author": "Mobolaji and Akinyemi",
+      "year": 2022,
+      "title": "Complementary Support in Later Life in South-Western Nigeria",
+      "url": "https://link.springer.com/article/10.1186/s12877-022-03393-w",
+      "use": "Ask how family, community and formal networks reach people with different resources.",
+      "appraisal": "Cross-sectional study of 827 adults aged 65 and over in Oyo State. Associations do not establish causation or national coverage.",
+      "kind": "peer_reviewed_research",
+      "licence": "Open to read at the linked source. Classroom cases and interpretation are original.",
+      "checked_on": "2026-11-29",
+      "slide_title": "Older adults and support networks in Oyo",
+      "slide_limit": "Cross-sectional evidence from Oyo State.",
+      "link_label": "link.springer.com",
+      "quartile": "BMC Geriatrics, SCImago 2025 Q1 in Geriatrics and Gerontology. https://www.scimagojr.com/journalsearch.php?q=28558&tip=sid"
+    },
+    {
+      "id": "R146",
+      "author": "Ene, Onyishi and Tanyi",
+      "year": 2026,
+      "title": "Management and Coping with Care for Older Adults in Enugu State",
+      "url": "https://link.springer.com/article/10.1186/s12877-026-07770-7",
+      "use": "Explore contextual caregiver demands, coping and practical support needs.",
+      "appraisal": "Qualitative accounts from family caregivers in Enugu. Use as contextual evidence, with no prevalence or impact inference.",
+      "kind": "peer_reviewed_research",
+      "licence": "Open to read at the linked source. Classroom cases and interpretation are original.",
+      "checked_on": "2026-11-29",
+      "slide_title": "Family caregiving in Enugu State",
+      "slide_limit": "Qualitative evidence in a specific setting.",
+      "link_label": "link.springer.com",
+      "quartile": "BMC Geriatrics, SCImago 2025 Q1 in Geriatrics and Gerontology. https://www.scimagojr.com/journalsearch.php?q=28558&tip=sid"
+    }
+  ],
+  "courses": [
+    {
+      "code": "SWP-144",
+      "title": "Disability Rights and the Social Model",
+      "slug": "disability-rights-and-the-social-model",
+      "cover_title": "Disability Rights\nand the Social Model",
+      "school_code": "ADI",
+      "school_name": "School of Aging, Disability and Inclusive Services",
+      "school_display": "Aging, Disability and\nInclusive Services",
+      "estimated_minutes": 180,
+      "audience": "Social work learners, community practitioners and service coordinators working with older adults, disabled people and caregivers.",
+      "study_guidance": "Use fictional Ajala Ward records. In practice follow approved accessibility, consent, safeguarding and referral procedures. Refer clinical decisions and assistive product fitting to qualified personnel. Complete each practice task before reading the feedback.",
+      "practice_safety_note": "Use fictional Ajala Ward records. In practice follow approved accessibility, consent, safeguarding and referral procedures. Refer clinical decisions and assistive product fitting to qualified personnel.",
+      "outcome": "Identify disabling barriers and formulate a rights-based response with the person affected and the responsible service.",
+      "modules": [
+        {
+          "order": 1,
+          "title": "Identify disabling barriers",
+          "outcome": "Distinguish impairments, barriers and their effects on equal participation.",
+          "paragraphs": [
+            "A rights-based conversation begins with what the person wants to do and what gets in the way. An impairment can affect how somebody perceives, communicates or moves. Barriers in a service can then restrict their participation. An inaccessible sign-up form, a missing interpreter and a rule requiring everyone to travel in person are different problems with different owners. [S155] [S157]",
+            "The social model directs attention to built environments, service rules and attitudes. A person may want clinical treatment, personal support or assistive technology as well as action on those barriers. Ask what assistance they prefer. A service’s first duty is to examine what it controls and how it can change access in partnership with users. [S155]",
+            "Map the steps in the actual service journey. Discovery, booking, arrival, the consultation and follow-up can each exclude people. For every step, record the barrier, the conditions in which it occurred and the consequence for participation. Distinguish an observation from an explanation you still need to verify. Include people with less visible disabilities and intersecting access barriers. [S157]",
+            "At fictional Ajala Ward, Ada uses a wheelchair and wants to speak at a housing meeting. Everyone has to register at an upstairs desk with no accessible route. Ask Ada how they would like to register and attend. The service can provide an accessible option now and plan a permanent change with users and a qualified facilities lead. [S156]",
+            "Finish with a named decision owner and a way to check that the change works. Check both immediate access for the individual and whether later users can complete the same task. Ask the person about the experience before recording a barrier as resolved. Use evidence about the service and protect identifying details. [S155] [S163]"
+          ],
+          "example": "Fictional case: Ada can contribute to a housing meeting but cannot get to its upstairs registration desk.",
+          "activity": "Map the barrier, its consequence, a feasible immediate adjustment and a longer-term correction with an owner.",
+          "feedback": "Consult Ada on the route. Make registration available now and verify the permanent access change with users.",
+          "sources": [
+            "S155",
+            "S156",
+            "S157",
+            "S163"
+          ]
+        },
+        {
+          "order": 2,
+          "title": "Use rights and accessibility instruments responsibly",
+          "outcome": "Connect a barrier to a relevant source and verify a defensible remedy or escalation route.",
+          "paragraphs": [
+            "The Convention on the Rights of Persons with Disabilities provides a framework for equality, accessibility and participation. Article 5 addresses equality and reasonable accommodation, and Article 9 addresses accessibility. Use the Convention to frame the right at stake, then identify the domestic legal or procedural source relevant to the venue and service. [S155]",
+            "Accessibility concerns recurring barriers and can require changes made before any individual request. Accommodation concerns a change needed in a particular situation. A provider can create an accessible booking process for everyone and still need to arrange a specific communication support for a caller. Check the facts and the relevant procedures before making a legal conclusion. [S155] [S156]",
+            "When reading a Nigerian instrument, record its title, issuing authority, date and relevant provision. The Persons with Disabilities Accessibility Regulations appear in the official gazette as S.I. No. 51 of 2023. An official instrument helps identify the issue and responsible authority. Confirm its current scope and seek appropriately qualified advice for questions of interpretation or enforcement. [S156]",
+            "In Ajala Ward, a health desk requests written responses only. A service user asks for an accessible communication option and staff want to know who can approve it. Locate the service lead and consult the person on the adjustment. Confirm any formal complaint route with the responsible authority while agreeing a usable interim service response. [S155] [S157]",
+            "Document the request, agreed action, authority and review date using the minimum necessary information. A practitioner can explain verified options and connect someone with qualified advice. If a request is disputed or urgent, use the established escalation process and confirm whose decision is required. Avoid promises about legal outcomes or enforcement. [S156] [S163]"
+          ],
+          "example": "Fictional case: A health desk accepts only written responses, and a visitor requests another way to complete intake.",
+          "activity": "Prepare a source note and identify a service decision owner, an interim response and a route to verify escalation.",
+          "feedback": "Distinguish the source of the right, the service adjustment and the competent authority for further advice.",
+          "sources": [
+            "S155",
+            "S156",
+            "S157",
+            "S163"
+          ]
+        },
+        {
+          "order": 3,
+          "title": "Support choice and shared decisions",
+          "outcome": "Create a supported decision process that protects the person’s preferences, privacy and ability to influence service design.",
+          "paragraphs": [
+            "Speak directly to the person in a format they choose. Article 12 of the disability rights convention addresses equal recognition before the law and access to support in exercising legal capacity. Practical support may include additional time, a communication aid, accessible information or a supporter chosen by the person. Verify applicable procedures when formal authority is disputed. [S155]",
+            "A person’s need for support can vary by decision and setting. Ask what help they want while preparing the choice. Present realistic options and check understanding by asking them to explain any important consequence in their own way. Provide a private opportunity to speak and record their preference without treating a companion’s opinion as consent. [S155] [S163]",
+            "Build shared decision-making into service design as well. Invite organisations of persons with disabilities and users who might be missed by a single community contact. State which decision is open, what resources are available and how the group will get a reasoned response. Cover practical costs and offer accessible ways to contribute. [S155] [S157]",
+            "In fictional Ajala Ward, an older adult wants telephone follow-up, while a relative wants the service to use a family messaging group. The worker checks whose contact details can be used, asks what time is safe and records the person’s preference. Where a family member may need a role, the team verifies authority and permission. [S163]",
+            "At the review, separate the number of meetings held from the decisions influenced. Ask participants whether the revised process fit their daily lives, and return decisions and reasons in accessible formats. Track which voices are still missing and make a correction where one group repeatedly lacks a usable route to influence services. [S155] [S157]"
+          ],
+          "example": "Fictional case: An adult asks for confidential telephone reminders, while a family member requests a group chat for all updates.",
+          "activity": "Draft a supported decision note and a plan for testing the service’s reminder process with users.",
+          "feedback": "Use the adult’s preferred accessible route, verify authority for any sharing and feed back what changes.",
+          "sources": [
+            "S155",
+            "S157",
+            "S163"
+          ]
+        }
+      ],
+      "assessment": {
+        "status": "draft_for_review",
+        "assessment_id": null,
+        "version": "0.1.0",
+        "course_code": "SWP-144",
+        "course_slug": "disability-rights-and-the-social-model",
+        "title": "Disability Rights and the Social Model",
+        "proposed_pass_percent": 70,
+        "minimum_correct": 11,
+        "source_hash_encoding": "canonical-json-sorted-keys-utf8",
+        "authoring_source_sha256": "b47110477629892ff83e9aaf18a18cb4e057905260c783f518dd960e351ce082",
+        "catalogue_sha256": "1a0c50ed0766da63333e0ebf2889d18a65d923e758cfcb04d6a5f2dce35eb4c8",
+        "modules": [
+          {
+            "order": 1,
+            "title": "Identify disabling barriers",
+            "outcome": "Distinguish impairments, barriers and their effects on equal participation.",
+            "teaching_points": [
+              {
+                "id": "SWP-144-M1-T1",
+                "text": "Start with the person’s participation goal."
+              },
+              {
+                "id": "SWP-144-M1-T2",
+                "text": "Locate the barrier in the service."
+              },
+              {
+                "id": "SWP-144-M1-T3",
+                "text": "Distinguish structural action and individual support."
+              },
+              {
+                "id": "SWP-144-M1-T4",
+                "text": "Document observed effects."
+              },
+              {
+                "id": "SWP-144-M1-T5",
+                "text": "Check the outcome with users."
+              }
+            ]
+          },
+          {
+            "order": 2,
+            "title": "Use rights and accessibility instruments responsibly",
+            "outcome": "Connect a barrier to a relevant source and verify a defensible remedy or escalation route.",
+            "teaching_points": [
+              {
+                "id": "SWP-144-M2-T1",
+                "text": "Choose the right source for the decision."
+              },
+              {
+                "id": "SWP-144-M2-T2",
+                "text": "Distinguish access design from accommodation."
+              },
+              {
+                "id": "SWP-144-M2-T3",
+                "text": "Preserve source provenance."
+              },
+              {
+                "id": "SWP-144-M2-T4",
+                "text": "Identify immediate workable access."
+              },
+              {
+                "id": "SWP-144-M2-T5",
+                "text": "Recognise an interpretation boundary."
+              }
+            ]
+          },
+          {
+            "order": 3,
+            "title": "Support choice and shared decisions",
+            "outcome": "Create a supported decision process that protects the person’s preferences, privacy and ability to influence service design.",
+            "teaching_points": [
+              {
+                "id": "SWP-144-M3-T1",
+                "text": "Respect the person as decision-maker."
+              },
+              {
+                "id": "SWP-144-M3-T2",
+                "text": "Use support to enable decisions."
+              },
+              {
+                "id": "SWP-144-M3-T3",
+                "text": "Verify permission for sharing."
+              },
+              {
+                "id": "SWP-144-M3-T4",
+                "text": "Give a genuine role in service design."
+              },
+              {
+                "id": "SWP-144-M3-T5",
+                "text": "Measure influence beyond attendance."
+              }
+            ]
+          }
+        ],
+        "questions": [
+          {
+            "id": "SWP-144-Q01",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 1,
+            "teaching_point_id": "SWP-144-M1-T1",
+            "question": "What should the coordinator ask Ada first?",
+            "options": [
+              {
+                "text": "Which different meeting should we send you to automatically?",
+                "correct": false
+              },
+              {
+                "text": "Can someone speak for you without asking?",
+                "correct": false
+              },
+              {
+                "text": "Which part of registration or participation would you like help accessing?",
+                "correct": true
+              },
+              {
+                "text": "Which diagnosis should we circulate to organisers?",
+                "correct": false
+              }
+            ],
+            "rationale": "The goal and preferred support guide the response."
+          },
+          {
+            "id": "SWP-144-Q02",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 1,
+            "teaching_point_id": "SWP-144-M1-T2",
+            "question": "Which observation identifies a disabling service barrier?",
+            "options": [
+              {
+                "text": "Ada wants to speak at the meeting",
+                "correct": false
+              },
+              {
+                "text": "The team has three agenda items",
+                "correct": false
+              },
+              {
+                "text": "The meeting is at two o’clock",
+                "correct": false
+              },
+              {
+                "text": "The only registration desk can be reached by stairs",
+                "correct": true
+              }
+            ],
+            "rationale": "The stairs-only route prevents completion of the required step."
+          },
+          {
+            "id": "SWP-144-Q03",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 1,
+            "teaching_point_id": "SWP-144-M1-T3",
+            "question": "Which pair addresses the immediate and recurring registration problem?",
+            "options": [
+              {
+                "text": "Offer accessible registration now and implement a verified accessible route for future meetings",
+                "correct": true
+              },
+              {
+                "text": "Give Ada a new reference number and leave the stairs-only rule in place",
+                "correct": false
+              },
+              {
+                "text": "Ask Ada to arrive earlier without changing access",
+                "correct": false
+              },
+              {
+                "text": "Cancel Ada’s invite while staff review the agenda",
+                "correct": false
+              }
+            ],
+            "rationale": "The same service can act at both levels."
+          },
+          {
+            "id": "SWP-144-Q04",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 1,
+            "teaching_point_id": "SWP-144-M1-T4",
+            "question": "What is a useful record of the barrier’s impact?",
+            "options": [
+              {
+                "text": "Probably lacked motivation to attend",
+                "correct": false
+              },
+              {
+                "text": "Could not complete required registration because the route was stairs-only",
+                "correct": true
+              },
+              {
+                "text": "Room looked crowded from a picture",
+                "correct": false
+              },
+              {
+                "text": "Has a disability so probably cannot contribute",
+                "correct": false
+              }
+            ],
+            "rationale": "The observation links the service condition and its consequence."
+          },
+          {
+            "id": "SWP-144-Q05",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 1,
+            "teaching_point_id": "SWP-144-M1-T5",
+            "question": "When can the team show its access correction worked?",
+            "options": [
+              {
+                "text": "A purchase request for a sign was submitted",
+                "correct": false
+              },
+              {
+                "text": "The team discussed access in an email",
+                "correct": false
+              },
+              {
+                "text": "Users can complete registration and reach the meeting as planned",
+                "correct": true
+              },
+              {
+                "text": "The old desk was renamed",
+                "correct": false
+              }
+            ],
+            "rationale": "Verification requires evidence of usable access."
+          },
+          {
+            "id": "SWP-144-Q06",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 2,
+            "teaching_point_id": "SWP-144-M2-T1",
+            "question": "Which source helps verify an applicable Nigerian built-environment requirement?",
+            "options": [
+              {
+                "text": "An undated social media description",
+                "correct": false
+              },
+              {
+                "text": "The international treaty alone for every local procedure",
+                "correct": false
+              },
+              {
+                "text": "A provider’s advertising leaflet",
+                "correct": false
+              },
+              {
+                "text": "The current Nigerian accessibility regulation and relevant competent authority",
+                "correct": true
+              }
+            ],
+            "rationale": "Use an authoritative source with confirmed local scope."
+          },
+          {
+            "id": "SWP-144-Q07",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 2,
+            "teaching_point_id": "SWP-144-M2-T2",
+            "question": "Which example describes an individual accommodation request?",
+            "options": [
+              {
+                "text": "Arranging the communication format a particular visitor needs for their appointment",
+                "correct": true
+              },
+              {
+                "text": "Publishing an accessible booking form for all future visitors",
+                "correct": false
+              },
+              {
+                "text": "Testing the building entrance for all users",
+                "correct": false
+              },
+              {
+                "text": "Replacing common signage across the site",
+                "correct": false
+              }
+            ],
+            "rationale": "The request addresses one person’s situation."
+          },
+          {
+            "id": "SWP-144-Q08",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 2,
+            "teaching_point_id": "SWP-144-M2-T3",
+            "question": "What should a practitioner record when using a regulation?",
+            "options": [
+              {
+                "text": "Only the first word of its title",
+                "correct": false
+              },
+              {
+                "text": "Provision, issuing authority, date and verified application",
+                "correct": true
+              },
+              {
+                "text": "The name of a person who mentioned it online",
+                "correct": false
+              },
+              {
+                "text": "A screenshot with all dates removed",
+                "correct": false
+              }
+            ],
+            "rationale": "Provenance supports responsible verification."
+          },
+          {
+            "id": "SWP-144-Q09",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 2,
+            "teaching_point_id": "SWP-144-M2-T4",
+            "question": "What can the health desk do while checking a formal complaint route?",
+            "options": [
+              {
+                "text": "Require the person to wait outside until the law is interpreted",
+                "correct": false
+              },
+              {
+                "text": "Assume the person prefers to leave",
+                "correct": false
+              },
+              {
+                "text": "Consult on a usable intake option and assign responsibility for it",
+                "correct": true
+              },
+              {
+                "text": "Promise a remedy before checking authority",
+                "correct": false
+              }
+            ],
+            "rationale": "An interim access response can serve the immediate goal."
+          },
+          {
+            "id": "SWP-144-Q10",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 2,
+            "teaching_point_id": "SWP-144-M2-T5",
+            "question": "Who should resolve a contested legal scope or remedy?",
+            "options": [
+              {
+                "text": "An untrained volunteer using an old notes page",
+                "correct": false
+              },
+              {
+                "text": "The author of a generic recruitment advert",
+                "correct": false
+              },
+              {
+                "text": "A classroom group vote",
+                "correct": false
+              },
+              {
+                "text": "The competent authority or appropriately qualified adviser",
+                "correct": true
+              }
+            ],
+            "rationale": "Learning about rights does not confer authority to decide an individual claim."
+          },
+          {
+            "id": "SWP-144-Q11",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 3,
+            "teaching_point_id": "SWP-144-M3-T1",
+            "question": "Who should be approached about the preferred reminder channel?",
+            "options": [
+              {
+                "text": "The person using the service, with their chosen support if needed",
+                "correct": true
+              },
+              {
+                "text": "Only the family member who arrived first",
+                "correct": false
+              },
+              {
+                "text": "Every member of the existing group chat",
+                "correct": false
+              },
+              {
+                "text": "The worker who chooses the fastest option",
+                "correct": false
+              }
+            ],
+            "rationale": "The person’s own preferences are the starting point."
+          },
+          {
+            "id": "SWP-144-Q12",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 3,
+            "teaching_point_id": "SWP-144-M3-T2",
+            "question": "Which step improves understanding of a meaningful choice?",
+            "options": [
+              {
+                "text": "Ask a companion to decide before discussion",
+                "correct": false
+              },
+              {
+                "text": "Provide accessible options and check understanding in the person’s own preferred way",
+                "correct": true
+              },
+              {
+                "text": "Require answers in only one inaccessible format",
+                "correct": false
+              },
+              {
+                "text": "Read several complicated forms quickly without checking comprehension",
+                "correct": false
+              }
+            ],
+            "rationale": "Effective support enables a person to use information in deciding."
+          },
+          {
+            "id": "SWP-144-Q13",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 3,
+            "teaching_point_id": "SWP-144-M3-T3",
+            "question": "What should happen before adding a family group to confidential updates?",
+            "options": [
+              {
+                "text": "Add everyone because it saves staff time",
+                "correct": false
+              },
+              {
+                "text": "Publish the entire contact record to test access",
+                "correct": false
+              },
+              {
+                "text": "Check the person’s preferences and the applicable sharing authority",
+                "correct": true
+              },
+              {
+                "text": "Make unrelated family attendance a condition of service",
+                "correct": false
+              }
+            ],
+            "rationale": "The setting and purpose govern permission and access."
+          },
+          {
+            "id": "SWP-144-Q14",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 3,
+            "teaching_point_id": "SWP-144-M3-T4",
+            "question": "Which approach lets users influence the reminder process?",
+            "options": [
+              {
+                "text": "Ask users to approve the final wording after implementation only",
+                "correct": false
+              },
+              {
+                "text": "Count attendance at an unrelated staff session",
+                "correct": false
+              },
+              {
+                "text": "Treat all silence as approval",
+                "correct": false
+              },
+              {
+                "text": "Ask users to choose among verified options and report how their input changed the result",
+                "correct": true
+              }
+            ],
+            "rationale": "A real decision and feedback support participation."
+          },
+          {
+            "id": "SWP-144-Q15",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 3,
+            "teaching_point_id": "SWP-144-M3-T5",
+            "question": "Which finding shows users had an effect on the service?",
+            "options": [
+              {
+                "text": "The service adopted or responded with reasons to specific access proposals",
+                "correct": true
+              },
+              {
+                "text": "Five meetings took place",
+                "correct": false
+              },
+              {
+                "text": "Ten printed invitations were distributed",
+                "correct": false
+              },
+              {
+                "text": "A policy document had a new cover",
+                "correct": false
+              }
+            ],
+            "rationale": "Influence can be traced through actions or reasoned responses."
+          }
+        ]
+      }
+    },
+    {
+      "code": "SWP-145",
+      "title": "Accessible Services Assistive Technology and Inclusion",
+      "slug": "accessible-services-assistive-technology-and-inclusion",
+      "cover_title": "Accessible Services\nAssistive Technology\nand Inclusion",
+      "school_code": "ADI",
+      "school_name": "School of Aging, Disability and Inclusive Services",
+      "school_display": "Aging, Disability and\nInclusive Services",
+      "estimated_minutes": 180,
+      "audience": "Social work learners, community practitioners and service coordinators working with older adults, disabled people and caregivers.",
+      "study_guidance": "Use fictional Ajala Ward records. In practice follow approved accessibility, consent, safeguarding and referral procedures. Refer clinical decisions and assistive product fitting to qualified personnel. Complete each practice task before reading the feedback.",
+      "practice_safety_note": "Use fictional Ajala Ward records. In practice follow approved accessibility, consent, safeguarding and referral procedures. Refer clinical decisions and assistive product fitting to qualified personnel.",
+      "outcome": "Audit an access journey and plan an assistive technology referral that follows the person’s goals, use and support needs.",
+      "modules": [
+        {
+          "order": 1,
+          "title": "Audit an inclusive service journey",
+          "outcome": "Document service barriers and test corrective actions across the whole user journey.",
+          "paragraphs": [
+            "Start with a real task a person needs to complete. For a community clinic, trace finding the appointment information, booking, reaching the site, checking in, communicating privately and receiving follow-up instructions. Invite people with different access needs to review the journey safely. Add the steps the service controls and the ones requiring a partner. [S155] [S157]",
+            "At the site, log the feature, location, conditions and consequence. A heavy entrance door may block someone who could otherwise reach the waiting area. A public check-in desk can create difficulty for an interpreter user needing a private conversation. Ask users about the effect and request competent assessment where construction or formal compliance is involved. [S156]",
+            "Distinguish observed function from measurements. A checklist can prompt the team to examine entrances, signage, seating, sanitation and emergency communication. Formal dimensions and compliance conclusions require the applicable standard and a competent assessment. Prioritise barriers that prevent any access or create immediate risk and assign both a temporary measure and a durable correction. [S156] [S157]",
+            "In Ajala Ward, a clinic places a portable sign outside the accessible doorway, while the receptionist directs everyone to the main steps. Test whether the sign, route instruction and staff briefing work together. Include a person who cannot read the sign and confirm that the proposed fix still allows private and independent intake.",
+            "Define an end-to-end measure. For example, count participants who can book and arrive using a chosen route within the observed testing period, and record unresolved steps separately. Record the date, test conditions and owner. Review with users before classifying the service improvement as ready for wider use. [S155] [S157]"
+          ],
+          "example": "Fictional case: An accessible doorway exists, but appointment instructions send users to the main staircase.",
+          "activity": "Map arrival and intake, propose a same-day workaround and state how to verify a lasting correction.",
+          "feedback": "Address the service instructions and staff practice as well as the route. Test from booking to private intake.",
+          "sources": [
+            "S155",
+            "S156",
+            "S157"
+          ]
+        },
+        {
+          "order": 2,
+          "title": "Check digital communication and booking access",
+          "outcome": "Apply selected WCAG checks and offer an equivalent way to complete the service.",
+          "paragraphs": [
+            "Digital accessibility is part of a service journey. Begin with one critical task, such as making an appointment from a mobile page. Identify what must be perceived, operated and understood. A readable invitation alone cannot make a form usable if users cannot identify its controls or recover after an error. [S158]",
+            "Test keyboard access for every interactive step, looking for visible focus and controls that can be reached and operated in order. Check whether fields have meaningful labels, whether instructions describe required entries in text and whether errors can be located and corrected. Use approved test accounts or synthetic inputs in training. [S158] [S163]",
+            "Review alternatives for information. Meaningful images need an appropriate text alternative, and instructional audio or video may need captions or an accessible equivalent under the applicable standard. Check contrast and readability in representative conditions. Arrange user testing with appropriate access support, interpreting automation reports as one source of evidence. [S158]",
+            "An alternate booking route should support equivalent choices and privacy. If the web form is inaccessible, offer a usable telephone or assisted route without charging extra or imposing an unnecessary delay. Ask the person what works instead of assuming that a phone channel serves every caller. Keep work on the primary digital route moving. [S155] [S157]",
+            "In fictional Ajala Ward, an error appears as a red border with no useful text. The team records the field and browser conditions, assigns accessible error feedback and provides a temporary booking path. Test again with keyboard and assistive technology users. Report the checks actually performed without claiming full conformance from limited tests. [S158]"
+          ],
+          "example": "Fictional case: A booking form flags missing fields only by colour and its keyboard focus is hard to see.",
+          "activity": "Write two acceptance checks, an accessible interim route and a note explaining the limits of the review.",
+          "feedback": "Require visible focus and named error feedback. Check completion with representative users and report the scope.",
+          "sources": [
+            "S155",
+            "S157",
+            "S158",
+            "S163"
+          ]
+        },
+        {
+          "order": 3,
+          "title": "Coordinate assistive technology access and follow-up",
+          "outcome": "Plan a qualified referral that covers person goals, fitting, training, maintenance and review.",
+          "paragraphs": [
+            "Assistive technology includes products and related systems and services that support functioning and participation. Begin with the activity a person wants to do and the physical, social and communication context. Devices can prove unusable if they are selected without considering the environment, support preferences or the ongoing cost of supplies and repair. [S159]",
+            "Use a qualified assessment and fitting route for the relevant product and situation. The service coordinator can explain service options, arrange a referral and give the provider the agreed minimum information. Selection, fitting and adjustment require competent staff within scope. Ask what the person has tried before and whether there were problems they want addressed. [S159] [S160]",
+            "Build training and follow-up into the pathway. Ask whether instructions are accessible, who can make repairs, how the person can report discomfort or difficulty, and what happens during a service interruption. A product delivered into storage is an output. Actual use in the intended setting and progress toward the person’s goal are separate observations. [S159]",
+            "In Ajala Ward, a participant wants to hear their weekly cooperative meeting and the room has poor acoustics. A relative wants the service to buy a device immediately. The coordinator discusses interim communication preferences, arranges suitable qualified assessment and asks the meeting organiser to review the room and information format. [S157] [S159]",
+            "At follow-up, ask whether the chosen product or support helps the agreed task and how consistently it can be used. Record difficulties, the action owner and safe alternative arrangements while any issue is resolved. A person may decide to change support or discontinue it. Check their preferences and refer concerns requiring qualified follow-up. [S159] [S163]"
+          ],
+          "example": "Fictional case: A cooperative member wants to participate in discussion, and a relative asks staff to buy a device before an assessment.",
+          "activity": "Draft a goal-led referral and a follow-up that also addresses the room and communication arrangements.",
+          "feedback": "Make qualified assessment, training, maintenance and a usable interim option visible in the plan.",
+          "sources": [
+            "S157",
+            "S159",
+            "S160",
+            "S163"
+          ]
+        }
+      ],
+      "assessment": {
+        "status": "draft_for_review",
+        "assessment_id": null,
+        "version": "0.1.0",
+        "course_code": "SWP-145",
+        "course_slug": "accessible-services-assistive-technology-and-inclusion",
+        "title": "Accessible Services Assistive Technology and Inclusion",
+        "proposed_pass_percent": 70,
+        "minimum_correct": 11,
+        "source_hash_encoding": "canonical-json-sorted-keys-utf8",
+        "authoring_source_sha256": "f3202d745730443c4891882a77f4607831dffe747438f53ce6ce5a422abb4faa",
+        "catalogue_sha256": "43b4dbdf67b1b12bb3d671f0a3bc4fb62ccc2d8a093c44b26bf9af924bedbec7",
+        "modules": [
+          {
+            "order": 1,
+            "title": "Audit an inclusive service journey",
+            "outcome": "Document service barriers and test corrective actions across the whole user journey.",
+            "teaching_points": [
+              {
+                "id": "SWP-145-M1-T1",
+                "text": "Audit the complete task."
+              },
+              {
+                "id": "SWP-145-M1-T2",
+                "text": "Record the practical access effect."
+              },
+              {
+                "id": "SWP-145-M1-T3",
+                "text": "Use competent technical review."
+              },
+              {
+                "id": "SWP-145-M1-T4",
+                "text": "Prioritise service-blocking barriers."
+              },
+              {
+                "id": "SWP-145-M1-T5",
+                "text": "Verify corrective actions together."
+              }
+            ]
+          },
+          {
+            "order": 2,
+            "title": "Check digital communication and booking access",
+            "outcome": "Apply selected WCAG checks and offer an equivalent way to complete the service.",
+            "teaching_points": [
+              {
+                "id": "SWP-145-M2-T1",
+                "text": "Define a critical digital task."
+              },
+              {
+                "id": "SWP-145-M2-T2",
+                "text": "Check visible keyboard focus."
+              },
+              {
+                "id": "SWP-145-M2-T3",
+                "text": "Make errors perceivable."
+              },
+              {
+                "id": "SWP-145-M2-T4",
+                "text": "Preserve equivalent options."
+              },
+              {
+                "id": "SWP-145-M2-T5",
+                "text": "Report a bounded finding."
+              }
+            ]
+          },
+          {
+            "order": 3,
+            "title": "Coordinate assistive technology access and follow-up",
+            "outcome": "Plan a qualified referral that covers person goals, fitting, training, maintenance and review.",
+            "teaching_points": [
+              {
+                "id": "SWP-145-M3-T1",
+                "text": "Start from the desired activity."
+              },
+              {
+                "id": "SWP-145-M3-T2",
+                "text": "Use a qualified fitting pathway."
+              },
+              {
+                "id": "SWP-145-M3-T3",
+                "text": "Include aftercare before delivery."
+              },
+              {
+                "id": "SWP-145-M3-T4",
+                "text": "Record use independently of receipt."
+              },
+              {
+                "id": "SWP-145-M3-T5",
+                "text": "Consider the environment as well."
+              }
+            ]
+          }
+        ],
+        "questions": [
+          {
+            "id": "SWP-145-Q01",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 1,
+            "teaching_point_id": "SWP-145-M1-T1",
+            "question": "What shows whether a selected route actually provides access?",
+            "options": [
+              {
+                "text": "A ramp appears in a photo",
+                "correct": false
+              },
+              {
+                "text": "A leaflet lists a different facility",
+                "correct": false
+              },
+              {
+                "text": "A user can book, arrive, enter and complete private intake along that route",
+                "correct": true
+              },
+              {
+                "text": "A staff member heard complaints last year",
+                "correct": false
+              }
+            ],
+            "rationale": "A whole-journey check reaches the service outcome."
+          },
+          {
+            "id": "SWP-145-Q02",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 1,
+            "teaching_point_id": "SWP-145-M1-T2",
+            "question": "How should the audit describe the doorway problem?",
+            "options": [
+              {
+                "text": "The site feels like it could be modernised sometime",
+                "correct": false
+              },
+              {
+                "text": "Nobody needs access help because the door exists",
+                "correct": false
+              },
+              {
+                "text": "All users have the same expected route",
+                "correct": false
+              },
+              {
+                "text": "The appointment instructions direct users to steps and do not identify the accessible entrance",
+                "correct": true
+              }
+            ],
+            "rationale": "Evidence points to the action the service needs to take."
+          },
+          {
+            "id": "SWP-145-Q03",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 1,
+            "teaching_point_id": "SWP-145-M1-T3",
+            "question": "What should staff do when a construction dimension needs formal assessment?",
+            "options": [
+              {
+                "text": "Check the applicable regulation and ask the qualified facilities or inspection role",
+                "correct": true
+              },
+              {
+                "text": "Estimate it from an image and issue a compliance claim",
+                "correct": false
+              },
+              {
+                "text": "Use a courtesy survey as the official measurement",
+                "correct": false
+              },
+              {
+                "text": "Assume the nearest example applies to every site",
+                "correct": false
+              }
+            ],
+            "rationale": "Formal compliance decisions require competent assessment."
+          },
+          {
+            "id": "SWP-145-Q04",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 1,
+            "teaching_point_id": "SWP-145-M1-T4",
+            "question": "Which issue calls for the fastest interim correction?",
+            "options": [
+              {
+                "text": "A decorative notice has an old colour",
+                "correct": false
+              },
+              {
+                "text": "Users cannot reach the only available intake desk safely",
+                "correct": true
+              },
+              {
+                "text": "The staff badge looks crowded",
+                "correct": false
+              },
+              {
+                "text": "A floor plan has an unrelated spelling concern",
+                "correct": false
+              }
+            ],
+            "rationale": "The issue blocks the ability to enter and receive services."
+          },
+          {
+            "id": "SWP-145-Q05",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 1,
+            "teaching_point_id": "SWP-145-M1-T5",
+            "question": "How can staff test whether signage and instructions work together?",
+            "options": [
+              {
+                "text": "Print a sign without telling booking staff",
+                "correct": false
+              },
+              {
+                "text": "Ask only the facilities manager about the sign purchase",
+                "correct": false
+              },
+              {
+                "text": "Walk the actual booked route with users and check where they are directed",
+                "correct": true
+              },
+              {
+                "text": "Close the action when the label is installed",
+                "correct": false
+              }
+            ],
+            "rationale": "A task-based test checks the interaction between changes."
+          },
+          {
+            "id": "SWP-145-Q06",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 2,
+            "teaching_point_id": "SWP-145-M2-T1",
+            "question": "Which test checks an important barrier in context?",
+            "options": [
+              {
+                "text": "Count how many pictures appear on the home page",
+                "correct": false
+              },
+              {
+                "text": "Inspect the colour of the logo only",
+                "correct": false
+              },
+              {
+                "text": "Check font names without using the form",
+                "correct": false
+              },
+              {
+                "text": "Complete booking, receive a confirmation and recover from an intentional field error",
+                "correct": true
+              }
+            ],
+            "rationale": "A complete task exposes problems that a visual inspection can miss."
+          },
+          {
+            "id": "SWP-145-Q07",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 2,
+            "teaching_point_id": "SWP-145-M2-T2",
+            "question": "What should somebody navigating a booking form by keyboard be able to tell?",
+            "options": [
+              {
+                "text": "Which control will receive the next action",
+                "correct": true
+              },
+              {
+                "text": "How many visitors have booked previously",
+                "correct": false
+              },
+              {
+                "text": "Who built the scheduling tool",
+                "correct": false
+              },
+              {
+                "text": "Which browser the receptionist uses",
+                "correct": false
+              }
+            ],
+            "rationale": "A visible focus indicator helps people follow their position."
+          },
+          {
+            "id": "SWP-145-Q08",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 2,
+            "teaching_point_id": "SWP-145-M2-T3",
+            "question": "What helps a caller using the web form find and correct a missing date?",
+            "options": [
+              {
+                "text": "Only a red outline",
+                "correct": false
+              },
+              {
+                "text": "A clear text error tied to the date field and instructions for correction",
+                "correct": true
+              },
+              {
+                "text": "An unlabelled icon next to the form header",
+                "correct": false
+              },
+              {
+                "text": "An error message that vanishes before it can be read",
+                "correct": false
+              }
+            ],
+            "rationale": "Named and linked feedback supports recovery."
+          },
+          {
+            "id": "SWP-145-Q09",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 2,
+            "teaching_point_id": "SWP-145-M2-T4",
+            "question": "What makes an alternate appointment channel appropriate?",
+            "options": [
+              {
+                "text": "It adds an unexplained service charge",
+                "correct": false
+              },
+              {
+                "text": "It accepts requests only during a narrower period without reason",
+                "correct": false
+              },
+              {
+                "text": "It offers the same usable booking options, timing and confidentiality",
+                "correct": true
+              },
+              {
+                "text": "It requires the caller to disclose a diagnosis publicly",
+                "correct": false
+              }
+            ],
+            "rationale": "Equivalent access preserves practical service choice."
+          },
+          {
+            "id": "SWP-145-Q10",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 2,
+            "teaching_point_id": "SWP-145-M2-T5",
+            "question": "How should a selected accessibility check be described?",
+            "options": [
+              {
+                "text": "Declare full conformance for every part of the site",
+                "correct": false
+              },
+              {
+                "text": "Mark every other page as inaccessible by default",
+                "correct": false
+              },
+              {
+                "text": "Report only the automated scanner score",
+                "correct": false
+              },
+              {
+                "text": "Name the task, conditions and criteria checked and state what requires further review",
+                "correct": true
+              }
+            ],
+            "rationale": "A scoped statement reflects what evidence was collected."
+          },
+          {
+            "id": "SWP-145-Q11",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 3,
+            "teaching_point_id": "SWP-145-M3-T1",
+            "question": "Which question belongs first in the referral conversation?",
+            "options": [
+              {
+                "text": "What part of the weekly meeting would you like to take part in and what support works for you?",
+                "correct": true
+              },
+              {
+                "text": "Which device matches the family’s first suggestion?",
+                "correct": false
+              },
+              {
+                "text": "How quickly can staff dispose of the current equipment?",
+                "correct": false
+              },
+              {
+                "text": "Will the group pay for the most expensive product?",
+                "correct": false
+              }
+            ],
+            "rationale": "The intended task and setting guide a qualified referral."
+          },
+          {
+            "id": "SWP-145-Q12",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 3,
+            "teaching_point_id": "SWP-145-M3-T2",
+            "question": "What should a coordinator do when a new product may require fitting?",
+            "options": [
+              {
+                "text": "Select and adjust the device without training",
+                "correct": false
+              },
+              {
+                "text": "Refer to an appropriate qualified provider with permission and relevant information",
+                "correct": true
+              },
+              {
+                "text": "Copy a product chosen for a different person",
+                "correct": false
+              },
+              {
+                "text": "Ask a family member to certify technical fit",
+                "correct": false
+              }
+            ],
+            "rationale": "The provider assesses and fits the appropriate product within scope."
+          },
+          {
+            "id": "SWP-145-Q13",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 3,
+            "teaching_point_id": "SWP-145-M3-T3",
+            "question": "Which information supports ongoing use of an assistive product?",
+            "options": [
+              {
+                "text": "Only a signed delivery receipt",
+                "correct": false
+              },
+              {
+                "text": "A supplier poster with no contact route",
+                "correct": false
+              },
+              {
+                "text": "Training arrangements, repair route and what to do if use becomes difficult",
+                "correct": true
+              },
+              {
+                "text": "A statement that no further help is available",
+                "correct": false
+              }
+            ],
+            "rationale": "Aftercare is part of useful and sustainable access."
+          },
+          {
+            "id": "SWP-145-Q14",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 3,
+            "teaching_point_id": "SWP-145-M3-T4",
+            "question": "Which measure shows progress toward the person’s meeting goal?",
+            "options": [
+              {
+                "text": "A product was invoiced",
+                "correct": false
+              },
+              {
+                "text": "The referral form was sent",
+                "correct": false
+              },
+              {
+                "text": "The device was delivered unopened",
+                "correct": false
+              },
+              {
+                "text": "The person reports using the agreed support to follow and contribute to discussions",
+                "correct": true
+              }
+            ],
+            "rationale": "Actual use and participation demonstrate different evidence from delivery."
+          },
+          {
+            "id": "SWP-145-Q15",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 3,
+            "teaching_point_id": "SWP-145-M3-T5",
+            "question": "What else should the cooperative consider while a device referral is in progress?",
+            "options": [
+              {
+                "text": "Change meeting communication and the room arrangement in consultation with the person",
+                "correct": true
+              },
+              {
+                "text": "Cancel all discussion",
+                "correct": false
+              },
+              {
+                "text": "Assume a device will fix every barrier",
+                "correct": false
+              },
+              {
+                "text": "Require the person to attend without any support",
+                "correct": false
+              }
+            ],
+            "rationale": "Environmental arrangements can improve access before and after fitting."
+          }
+        ]
+      }
+    },
+    {
+      "code": "SWP-146",
+      "title": "Person Centred Integrated Care and Service Coordination",
+      "slug": "person-centred-integrated-care-and-service-coordination",
+      "cover_title": "Person Centred\nIntegrated Care and\nService Coordination",
+      "school_code": "ADI",
+      "school_name": "School of Aging, Disability and Inclusive Services",
+      "school_display": "Aging, Disability and\nInclusive Services",
+      "estimated_minutes": 180,
+      "audience": "Social work learners, community practitioners and service coordinators working with older adults, disabled people and caregivers.",
+      "study_guidance": "Use fictional Ajala Ward records. In practice follow approved accessibility, consent, safeguarding and referral procedures. Refer clinical decisions and assistive product fitting to qualified personnel. Complete each practice task before reading the feedback.",
+      "practice_safety_note": "Use fictional Ajala Ward records. In practice follow approved accessibility, consent, safeguarding and referral procedures. Refer clinical decisions and assistive product fitting to qualified personnel.",
+      "outcome": "Develop a shared care coordination plan and verify that referrals, transitions and review actions meet the person’s priorities.",
+      "modules": [
+        {
+          "order": 1,
+          "title": "Agree priorities and map the care pathway",
+          "outcome": "Use a person-centred approach to identify goals, supports, service roles and unresolved needs.",
+          "paragraphs": [
+            "Begin with a goal important to the older person. They may wish to return to a social group, manage daily tasks or have fewer separate appointments. Ask how the goal fits their routines and which support they already use. Confirm their preferred language, communication format and whether they want another person involved. [S155] [S161]",
+            "The second edition of the WHO ICOPE handbook presents four care pathway steps, from basic assessment and in-depth assessment to a personalised plan and implementation with monitoring. Each step has a purpose. Confirm which qualified roles do assessments, which staff support access and who oversees follow-up in the applicable local pathway. [S160] [S161]",
+            "A coordinator may document what the person says, check service routes and help different professionals agree next actions. Clinical interpretation, diagnosis and treatment remain with appropriately qualified practitioners. Report a concern through the approved urgent pathway when the situation requires it. Keep the difference between observed facts and a service opinion clear. [S160] [S161]",
+            "At Ajala Ward, an older adult receiving several services wants to visit a weekly reading group. Their transport is uncertain and they are unsure which team can follow up on a new concern. Record the participation goal and two separate needs. Ask the person about safe contact, and identify who can verify transport and who should assess the concern. [S162]",
+            "Write a shared plan with a priority, action owner, expected next step and review date. Ask each responsible team to confirm its part and review the plan directly with the person. Monitor meaningful progress, such as reaching the group comfortably or knowing whom to contact, alongside whether referrals were made. [S161] [S163]"
+          ],
+          "example": "Fictional case: An adult wants to attend a reading group and has both a transport problem and a concern for the health team.",
+          "activity": "Map the two needs, identify the relevant roles and write a goal-led action and review date for each.",
+          "feedback": "Use the person’s own goal. Assign the access task and the qualified assessment separately, then confirm follow-up.",
+          "sources": [
+            "S155",
+            "S160",
+            "S161",
+            "S162",
+            "S163"
+          ]
+        },
+        {
+          "order": 2,
+          "title": "Close referral loops with accountable handovers",
+          "outcome": "Share relevant information, confirm receipt and track next actions without exposing unnecessary details.",
+          "paragraphs": [
+            "A referral should state the person’s goal and the reason for the receiving service to act. Confirm the service accepts that type of request, what information it needs and whether the person can access it. Agree the purpose, contact preference and sharing authority before using the approved channel. Keep sensitive information limited to what is needed. [S161] [S163]",
+            "A closed loop requires more than delivery of a message. An appropriate receiver acknowledges the request, identifies the next action and states who will contact the person and when. Record referral sent, received, accepted, scheduled and completed as distinct states where relevant. Follow unresolved cases through the agreed procedure. [S160] [S161]",
+            "Use a structured handover with the verified facts and their dates, the source of any reported concerns, the person’s access arrangements and the request for action. If a detail is uncertain or disputed, identify the uncertainty clearly. Avoid sharing a full care file with a provider who needs only a limited service request. [S163]",
+            "In fictional Ajala Ward, a social care team sends a transport referral and hears nothing. The person can receive calls only during a nominated period. The coordinator checks the receiving role using the service directory, requests acknowledgement and discusses a fallback with the person. If the route cannot meet the timetable, another verified provider may be appropriate. [S162]",
+            "Track the effect on access and autonomy. Ask whether the person knew what would happen next and could use the agreed channel. A referral can be formally accepted and still fail because the caller cannot understand or reach the service. Record the reason and assign an action to address the barrier before closing the case. [S155] [S161]"
+          ],
+          "example": "Fictional case: A transport request has been sent without acknowledgement, and the person has a limited safe contact window.",
+          "activity": "Write a minimal handover and a follow-up sequence that checks receipt, responsibility, timing and accessible contact.",
+          "feedback": "Verify a receiving role and fallback, preserve the contact preference and distinguish sent from accepted.",
+          "sources": [
+            "S155",
+            "S160",
+            "S161",
+            "S162",
+            "S163"
+          ]
+        },
+        {
+          "order": 3,
+          "title": "Manage transitions and monitor continuity",
+          "outcome": "Develop a transition plan with reviews, contingency routes and meaningful outcome measures.",
+          "paragraphs": [
+            "Transitions can expose gaps when responsibility moves between hospital, community, rehabilitation and family support. Before a move, confirm the person’s priorities, the receiving role and the supports needed at the new setting. Discuss the plan with the person and relevant authorised roles. Name who will confirm each item and at what time. [S160] [S161]",
+            "For planned community support, check the availability of visits, transport, accessible instructions and any qualified follow-up. Keep a contingency for unavailable staff, a missed visit or a communication difficulty. A coordinator can flag gaps and escalate uncertainty within the approved system. Keep clinical decisions with the responsible practitioner. [S160] [S162]",
+            "Mobolaji and Akinyemi found differences in complementary support among older adults in Oyo State. Their cross-sectional study helps teams ask who has practical alternatives when family support is unavailable. It does not predict an individual’s network. Check willingness, availability and the person’s preferences before naming family or community members in a plan. [R145]",
+            "In Ajala Ward, a returning adult has agreed a next-day visit, but the receiving provider cannot confirm staffing. Ask the provider for a revised time and use the agreed escalation route if the uncertainty affects safety. Consider an authorised alternative, review the plan with the adult and protect the details shared across organisations. [S161] [S163]",
+            "At review, record who received the service, whether it happened when arranged, and whether the person could use it. Document outstanding barriers and value the person’s report of continuity. Protect private information and keep unconfirmed outcomes visible. Change the plan when responsibilities or circumstances change, and communicate the change to the relevant people. [S161]"
+          ],
+          "example": "Fictional case: A next-day community visit is expected after a transition, but the receiving provider cannot confirm staffing.",
+          "activity": "Write a transition checklist with owners, a fallback and a check of the adult’s experience of continuity.",
+          "feedback": "Confirm responsibility and timing with the receiver, agree a safe alternative and verify what happened after the move.",
+          "sources": [
+            "R145",
+            "S160",
+            "S161",
+            "S162",
+            "S163"
+          ]
+        }
+      ],
+      "assessment": {
+        "status": "draft_for_review",
+        "assessment_id": null,
+        "version": "0.1.0",
+        "course_code": "SWP-146",
+        "course_slug": "person-centred-integrated-care-and-service-coordination",
+        "title": "Person Centred Integrated Care and Service Coordination",
+        "proposed_pass_percent": 70,
+        "minimum_correct": 11,
+        "source_hash_encoding": "canonical-json-sorted-keys-utf8",
+        "authoring_source_sha256": "2522a1d018e01a3c396a9e85b210699184864be2fe4d450c846d48c21026c8fb",
+        "catalogue_sha256": "5735fe70d064243eadfef0595fba66990149c14ca829b88d60af5c011858c635",
+        "modules": [
+          {
+            "order": 1,
+            "title": "Agree priorities and map the care pathway",
+            "outcome": "Use a person-centred approach to identify goals, supports, service roles and unresolved needs.",
+            "teaching_points": [
+              {
+                "id": "SWP-146-M1-T1",
+                "text": "Start from the person’s goal."
+              },
+              {
+                "id": "SWP-146-M1-T2",
+                "text": "Distinguish ICOPE pathway steps."
+              },
+              {
+                "id": "SWP-146-M1-T3",
+                "text": "Recognise scope boundaries."
+              },
+              {
+                "id": "SWP-146-M1-T4",
+                "text": "Make ownership clear."
+              },
+              {
+                "id": "SWP-146-M1-T5",
+                "text": "Measure progress toward the goal."
+              }
+            ]
+          },
+          {
+            "order": 2,
+            "title": "Close referral loops with accountable handovers",
+            "outcome": "Share relevant information, confirm receipt and track next actions without exposing unnecessary details.",
+            "teaching_points": [
+              {
+                "id": "SWP-146-M2-T1",
+                "text": "Verify the purpose and receiver."
+              },
+              {
+                "id": "SWP-146-M2-T2",
+                "text": "Distinguish sent and accepted."
+              },
+              {
+                "id": "SWP-146-M2-T3",
+                "text": "Handle uncertainty in a handover."
+              },
+              {
+                "id": "SWP-146-M2-T4",
+                "text": "Respect safe contact preferences."
+              },
+              {
+                "id": "SWP-146-M2-T5",
+                "text": "Confirm use before closing."
+              }
+            ]
+          },
+          {
+            "order": 3,
+            "title": "Manage transitions and monitor continuity",
+            "outcome": "Develop a transition plan with reviews, contingency routes and meaningful outcome measures.",
+            "teaching_points": [
+              {
+                "id": "SWP-146-M3-T1",
+                "text": "Identify a transition responsibility."
+              },
+              {
+                "id": "SWP-146-M3-T2",
+                "text": "Create an actionable contingency."
+              },
+              {
+                "id": "SWP-146-M3-T3",
+                "text": "Use local evidence within scope."
+              },
+              {
+                "id": "SWP-146-M3-T4",
+                "text": "Preserve a distinct unknown state."
+              },
+              {
+                "id": "SWP-146-M3-T5",
+                "text": "Check continuity from the user’s perspective."
+              }
+            ]
+          }
+        ],
+        "questions": [
+          {
+            "id": "SWP-146-Q01",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 1,
+            "teaching_point_id": "SWP-146-M1-T1",
+            "question": "Which goal most clearly reflects the adult’s stated priority?",
+            "options": [
+              {
+                "text": "Maximise the number of routine appointments",
+                "correct": false
+              },
+              {
+                "text": "Close all referrals before consultation",
+                "correct": false
+              },
+              {
+                "text": "Take part in the weekly reading group with an agreed accessible route",
+                "correct": true
+              },
+              {
+                "text": "Transfer every decision to a relative",
+                "correct": false
+              }
+            ],
+            "rationale": "A meaningful goal reflects the activity the person wants to do."
+          },
+          {
+            "id": "SWP-146-Q02",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 1,
+            "teaching_point_id": "SWP-146-M1-T2",
+            "question": "Which step follows basic and in-depth assessment in the ICOPE care pathway?",
+            "options": [
+              {
+                "text": "Issue a diagnosis without a qualified review",
+                "correct": false
+              },
+              {
+                "text": "Record every case as completed",
+                "correct": false
+              },
+              {
+                "text": "Move straight to billing",
+                "correct": false
+              },
+              {
+                "text": "Develop a personalised care plan",
+                "correct": true
+              }
+            ],
+            "rationale": "A personalised plan follows assessment and precedes implementation and monitoring."
+          },
+          {
+            "id": "SWP-146-Q03",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 1,
+            "teaching_point_id": "SWP-146-M1-T3",
+            "question": "Which role should assess the clinical concern?",
+            "options": [
+              {
+                "text": "The appropriately qualified practitioner through the verified care pathway",
+                "correct": true
+              },
+              {
+                "text": "A transport scheduler using a public checklist",
+                "correct": false
+              },
+              {
+                "text": "Any participant who has read the handbook",
+                "correct": false
+              },
+              {
+                "text": "A group organiser assigned by seniority only",
+                "correct": false
+              }
+            ],
+            "rationale": "Clinical assessment belongs with the qualified professional."
+          },
+          {
+            "id": "SWP-146-Q04",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 1,
+            "teaching_point_id": "SWP-146-M1-T4",
+            "question": "What should a shared action record include?",
+            "options": [
+              {
+                "text": "Only the title of the referral form",
+                "correct": false
+              },
+              {
+                "text": "Action, named owner, expected next step and review date",
+                "correct": true
+              },
+              {
+                "text": "A list of services without contacts or responsibility",
+                "correct": false
+              },
+              {
+                "text": "A general statement that someone should follow up",
+                "correct": false
+              }
+            ],
+            "rationale": "Specific ownership and timing make a plan operational."
+          },
+          {
+            "id": "SWP-146-Q05",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 1,
+            "teaching_point_id": "SWP-146-M1-T5",
+            "question": "Which evidence supports meaningful improvement for this person?",
+            "options": [
+              {
+                "text": "A referral email was drafted",
+                "correct": false
+              },
+              {
+                "text": "The number of staff at a meeting increased",
+                "correct": false
+              },
+              {
+                "text": "The person reports reaching and participating in the group as planned",
+                "correct": true
+              },
+              {
+                "text": "A new list of standard options was printed",
+                "correct": false
+              }
+            ],
+            "rationale": "The measure observes progress toward the stated goal."
+          },
+          {
+            "id": "SWP-146-Q06",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 2,
+            "teaching_point_id": "SWP-146-M2-T1",
+            "question": "Which question should be answered before sending a transport referral?",
+            "options": [
+              {
+                "text": "Which public group can see the entire care file?",
+                "correct": false
+              },
+              {
+                "text": "What unrelated identifiers could be collected?",
+                "correct": false
+              },
+              {
+                "text": "Who printed the most brochures?",
+                "correct": false
+              },
+              {
+                "text": "Does the receiving service handle this request and what information is necessary?",
+                "correct": true
+              }
+            ],
+            "rationale": "Checking scope and need protects people and supports action."
+          },
+          {
+            "id": "SWP-146-Q07",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 2,
+            "teaching_point_id": "SWP-146-M2-T2",
+            "question": "What evidence supports marking a referral accepted?",
+            "options": [
+              {
+                "text": "An authorised receiver confirms acceptance and gives the next step",
+                "correct": true
+              },
+              {
+                "text": "The referral appears in the sender's outbox",
+                "correct": false
+              },
+              {
+                "text": "A blank checklist was downloaded",
+                "correct": false
+              },
+              {
+                "text": "The coordinator remembers seeing the service name",
+                "correct": false
+              }
+            ],
+            "rationale": "Acceptance requires confirmation from the receiving service."
+          },
+          {
+            "id": "SWP-146-Q08",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 2,
+            "teaching_point_id": "SWP-146-M2-T3",
+            "question": "How should a disputed date appear in the record?",
+            "options": [
+              {
+                "text": "Choose a date at random",
+                "correct": false
+              },
+              {
+                "text": "Attribute the competing accounts and mark the date for verification",
+                "correct": true
+              },
+              {
+                "text": "Remove all evidence of the dispute",
+                "correct": false
+              },
+              {
+                "text": "Treat the first report as an official finding",
+                "correct": false
+              }
+            ],
+            "rationale": "Attribution protects accuracy until a fact is checked."
+          },
+          {
+            "id": "SWP-146-Q09",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 2,
+            "teaching_point_id": "SWP-146-M2-T4",
+            "question": "What should the coordinator do with a limited contact window?",
+            "options": [
+              {
+                "text": "Request confidential calls at arbitrary times",
+                "correct": false
+              },
+              {
+                "text": "Send personal details to everyone at the agency",
+                "correct": false
+              },
+              {
+                "text": "Agree and record the usable contact window in the protected handover",
+                "correct": true
+              },
+              {
+                "text": "Ask the person to abandon safe contact limits",
+                "correct": false
+              }
+            ],
+            "rationale": "Contact arrangements affect both access and safety."
+          },
+          {
+            "id": "SWP-146-Q10",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 2,
+            "teaching_point_id": "SWP-146-M2-T5",
+            "question": "Which result supports closing the transport action?",
+            "options": [
+              {
+                "text": "A form was emailed to an unverified address",
+                "correct": false
+              },
+              {
+                "text": "One coordinator met a submission target",
+                "correct": false
+              },
+              {
+                "text": "The outcome is unknown but a week has passed",
+                "correct": false
+              },
+              {
+                "text": "The person and service confirm the agreed route was usable and any remaining action is owned",
+                "correct": true
+              }
+            ],
+            "rationale": "Closure needs evidence of progress and clear responsibility."
+          },
+          {
+            "id": "SWP-146-Q11",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 3,
+            "teaching_point_id": "SWP-146-M3-T1",
+            "question": "Which question helps prevent an avoidable gap after a move?",
+            "options": [
+              {
+                "text": "Who will confirm the first community visit and when will they contact the person?",
+                "correct": true
+              },
+              {
+                "text": "Which office can file the discharge document fastest?",
+                "correct": false
+              },
+              {
+                "text": "How many unrelated agencies can receive the full record?",
+                "correct": false
+              },
+              {
+                "text": "Which earlier supplier wrote a leaflet?",
+                "correct": false
+              }
+            ],
+            "rationale": "Named receiving responsibility supports continuity."
+          },
+          {
+            "id": "SWP-146-Q12",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 3,
+            "teaching_point_id": "SWP-146-M3-T2",
+            "question": "What belongs in a plan for a missed community visit?",
+            "options": [
+              {
+                "text": "A promise that visits never fail",
+                "correct": false
+              },
+              {
+                "text": "A verified backup and an escalation contact for unresolved safety concerns",
+                "correct": true
+              },
+              {
+                "text": "Automatic closure after one missed visit",
+                "correct": false
+              },
+              {
+                "text": "An unidentified person who might help someday",
+                "correct": false
+              }
+            ],
+            "rationale": "A fallback is useful when it can be activated safely."
+          },
+          {
+            "id": "SWP-146-Q13",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 3,
+            "teaching_point_id": "SWP-146-M3-T3",
+            "question": "How can the Oyo study inform a transition plan?",
+            "options": [
+              {
+                "text": "Assume all families in Nigeria have the same availability",
+                "correct": false
+              },
+              {
+                "text": "Predict exactly which relative will provide care",
+                "correct": false
+              },
+              {
+                "text": "Prompt questions about actual support options and check them with the individual",
+                "correct": true
+              },
+              {
+                "text": "Treat the associations as proof of the effect of a service",
+                "correct": false
+              }
+            ],
+            "rationale": "Contextual associations guide investigation."
+          },
+          {
+            "id": "SWP-146-Q14",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 3,
+            "teaching_point_id": "SWP-146-M3-T4",
+            "question": "How should a visit with no confirmation appear in the review?",
+            "options": [
+              {
+                "text": "Delivered as expected",
+                "correct": false
+              },
+              {
+                "text": "Cancelled with no evidence",
+                "correct": false
+              },
+              {
+                "text": "Removed from every record",
+                "correct": false
+              },
+              {
+                "text": "Unconfirmed with a named follow-up action",
+                "correct": true
+              }
+            ],
+            "rationale": "An unknown status supports outstanding follow-up without misstating outcomes."
+          },
+          {
+            "id": "SWP-146-Q15",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 3,
+            "teaching_point_id": "SWP-146-M3-T5",
+            "question": "What follow-up best establishes whether the plan was usable?",
+            "options": [
+              {
+                "text": "Ask the person whether the visit took place, support fit their goals and the next route is clear",
+                "correct": true
+              },
+              {
+                "text": "Count only the number of discharge forms issued",
+                "correct": false
+              },
+              {
+                "text": "Ask the team if its template was complete",
+                "correct": false
+              },
+              {
+                "text": "Assume no complaint means the goal was met",
+                "correct": false
+              }
+            ],
+            "rationale": "The person’s account checks how coordination worked in practice."
+          }
+        ]
+      }
+    },
+    {
+      "code": "SWP-147",
+      "title": "Caregiver Support Safeguarding and Social Participation",
+      "slug": "caregiver-support-safeguarding-and-social-participation",
+      "cover_title": "Caregiver Support\nSafeguarding and\nSocial Participation",
+      "school_code": "ADI",
+      "school_name": "School of Aging, Disability and Inclusive Services",
+      "school_display": "Aging, Disability and\nInclusive Services",
+      "estimated_minutes": 180,
+      "audience": "Social work learners, community practitioners and service coordinators working with older adults, disabled people and caregivers.",
+      "study_guidance": "Use fictional Ajala Ward records. In practice follow approved accessibility, consent, safeguarding and referral procedures. Refer clinical decisions and assistive product fitting to qualified personnel. Complete each practice task before reading the feedback.",
+      "practice_safety_note": "Use fictional Ajala Ward records. In practice follow approved accessibility, consent, safeguarding and referral procedures. Refer clinical decisions and assistive product fitting to qualified personnel.",
+      "outcome": "Agree practical caregiver support, recognise safeguarding concerns and plan participation that the older person chooses and can use.",
+      "modules": [
+        {
+          "order": 1,
+          "title": "Assess caregiver needs and plan support",
+          "outcome": "Develop a practical caregiver support plan alongside the older person’s own wishes.",
+          "paragraphs": [
+            "Caregivers may be relatives, neighbours, paid workers or older adults themselves. Ask about the tasks they undertake, when the work is most demanding and what support is available. Where appropriate, offer a separate opportunity to speak. Record what the older adult wants and what the caregiver can realistically and willingly provide. [S161] [R146]",
+            "A support plan can address practical training, rest, peer connection, transport and arrangements during an absence. Check the provider and the terms before promising a service. The WHO iSupport programme offers education and exercises for dementia caregivers. Use the resource alongside local referral and support arrangements, with qualified input when required. [S162] [S164]",
+            "Research from Enugu describes how family caregivers manage multiple demands and use different coping strategies. Qualitative accounts can help a team ask better questions about the trade-offs people face. They do not show how often a particular need occurs nationally or that a specific support will work for this person. [R146]",
+            "In fictional Ajala Ward, one older caregiver misses their own appointment because agreed relief support has been unavailable. Discuss a doable plan with both adults and verify whether alternative support is appropriate and available. Name the person confirming the arrangement and identify a safe fallback if the replacement cannot attend. [S161] [S162]",
+            "Review whether the chosen support gives the caregiver time or help and whether the older person feels comfortable with the arrangement. Record a dated review and only the necessary information. Ask about changes in the caregiver’s capacity and whether tasks are shared fairly. When safety or abuse concerns arise, use the applicable safeguarding route. [S163] [S165]"
+          ],
+          "example": "Fictional case: A caregiver misses a health appointment because a promised relief arrangement repeatedly falls through.",
+          "activity": "Prepare a short support plan with preferences, a feasible relief check, contingency and review date.",
+          "feedback": "Hear both adults, verify the replacement arrangement and record how the team will check it was useful.",
+          "sources": [
+            "R146",
+            "S161",
+            "S162",
+            "S163",
+            "S164",
+            "S165"
+          ]
+        },
+        {
+          "order": 2,
+          "title": "Recognise and respond to adult safeguarding concerns",
+          "outcome": "Use safe contact, factual recording and authorised routes when an older person may be at risk.",
+          "paragraphs": [
+            "A safeguarding concern can arise from an observation, the person’s own account or a report by someone else. WHO describes abuse of older people as harmful acts or omissions within a relationship involving an expectation of trust. Relevant concerns can include physical, sexual, psychological or financial abuse and neglect. Treat signs as a reason for safe action and qualified review. [S165]",
+            "Begin by checking immediate safety and using the applicable urgent response procedure for immediate danger. Listen calmly in a setting the person can use privately and safely. Explain limits to confidentiality and ask about a safe way to communicate. Avoid promises to keep a report secret and avoid confronting the person who may be causing harm. [S155] [S165]",
+            "Record observations, the source of any report, timing, actions taken and unresolved information. Use the approved record and share only what the responsible role requires under the applicable procedure. Report promptly through the verified route and confirm receipt and next action. A practitioner should avoid attempting to establish liability or conducting an unapproved investigation. [S163] [S165]",
+            "In Ajala Ward, an adult says someone takes their money and asks staff to avoid calling the household line. The coordinator listens privately, identifies a safe contact route and refers the concern through the designated safeguarding process. No financial conclusion is entered as verified merely because the concern has been reported. [S155] [S162]",
+            "At follow-up, verify that the responsible role received the report and that the agreed safety response is in place. If the usual receiving contact is implicated or unavailable, follow the independent escalation path. Keep the person informed through the agreed accessible channel and revisit decisions when facts or risks change. [S155] [S165]"
+          ],
+          "example": "Fictional case: An adult reports a possible financial concern and says calls to the shared household line are unsafe.",
+          "activity": "Brief the safeguarding lead with minimum relevant facts, a safe contact approach and a dated follow-up check.",
+          "feedback": "Address immediate risk, attribute the concern accurately, and use the verified route without independent investigation.",
+          "sources": [
+            "S155",
+            "S162",
+            "S163",
+            "S165"
+          ]
+        },
+        {
+          "order": 3,
+          "title": "Support chosen social participation",
+          "outcome": "Co-design an accessible social participation option and evaluate whether it serves the person’s goals.",
+          "paragraphs": [
+            "Social isolation can describe the extent of someone’s social contacts. Loneliness concerns a subjective gap between desired and actual connection. A person may prefer limited contact, while another may feel lonely even when they attend a group. Ask about meaningful relationships and activities and avoid assuming that a larger group is always helpful. [S166]",
+            "Map options the person values, including individual, small group, community and remote opportunities. Consider travel, affordability, communication preferences and whether the setting feels welcoming. Invite community partners and disabled people’s organisations to test access. Keep a person’s choice to decline or change the arrangement visible throughout the process. [S155] [S162]",
+            "Evidence from Oyo State suggests asking about the breadth and reliability of support networks and how access differs within a community. Findings are context-specific and observational. Reach out beyond familiar groups and verify who can actually use the option. Contact frequency and quality can be described separately in a review. [R145] [S166]",
+            "In fictional Ajala Ward, a person misses an intergenerational reading group after a venue change and would prefer a small discussion over a large event. Review the reason the previous group was meaningful and offer an accessible meeting route or regular equivalent phone discussion if it fits their preferences. Verify the arrangement and transport before relying on it.",
+            "Evaluate more than attendance. Ask whether people felt welcome, could participate in the way they wished, and would choose to continue. Record outcomes against the agreed goals and keep contact preferences private. Follow up with people who could not attend using agreed channels and revisit venue, timing or support where practical barriers persist. [S163] [S166]"
+          ],
+          "example": "Fictional case: A venue change cuts access to a reading group, and an adult prefers a small conversation to the replacement event.",
+          "activity": "Propose a chosen and accessible option, then identify one practical measure and one experience question.",
+          "feedback": "Confirm what matters to the person, test accessibility and distinguish attendance from the quality of participation.",
+          "sources": [
+            "R145",
+            "S155",
+            "S162",
+            "S163",
+            "S166"
+          ]
+        }
+      ],
+      "assessment": {
+        "status": "draft_for_review",
+        "assessment_id": null,
+        "version": "0.1.0",
+        "course_code": "SWP-147",
+        "course_slug": "caregiver-support-safeguarding-and-social-participation",
+        "title": "Caregiver Support Safeguarding and Social Participation",
+        "proposed_pass_percent": 70,
+        "minimum_correct": 11,
+        "source_hash_encoding": "canonical-json-sorted-keys-utf8",
+        "authoring_source_sha256": "55e6cc560019258b2a8e4413725c340e1276e50c83131d3b3c9e03da73f8a2a2",
+        "catalogue_sha256": "3d21e8655f5c9a2892ecc0e4605fe552ae4e0b1d4eb6f435387d60f4823cb41c",
+        "modules": [
+          {
+            "order": 1,
+            "title": "Assess caregiver needs and plan support",
+            "outcome": "Develop a practical caregiver support plan alongside the older person’s own wishes.",
+            "teaching_points": [
+              {
+                "id": "SWP-147-M1-T1",
+                "text": "Assess care demands directly."
+              },
+              {
+                "id": "SWP-147-M1-T2",
+                "text": "Use iSupport within scope."
+              },
+              {
+                "id": "SWP-147-M1-T3",
+                "text": "Interpret qualitative findings."
+              },
+              {
+                "id": "SWP-147-M1-T4",
+                "text": "Verify relief arrangements."
+              },
+              {
+                "id": "SWP-147-M1-T5",
+                "text": "Check benefits for both people."
+              }
+            ]
+          },
+          {
+            "order": 2,
+            "title": "Recognise and respond to adult safeguarding concerns",
+            "outcome": "Use safe contact, factual recording and authorised routes when an older person may be at risk.",
+            "teaching_points": [
+              {
+                "id": "SWP-147-M2-T1",
+                "text": "Respond promptly to immediate risk."
+              },
+              {
+                "id": "SWP-147-M2-T2",
+                "text": "Respect confidentiality boundaries."
+              },
+              {
+                "id": "SWP-147-M2-T3",
+                "text": "Record a concern without treating it as a finding."
+              },
+              {
+                "id": "SWP-147-M2-T4",
+                "text": "Use a safe contact route."
+              },
+              {
+                "id": "SWP-147-M2-T5",
+                "text": "Escalate around a conflict."
+              }
+            ]
+          },
+          {
+            "order": 3,
+            "title": "Support chosen social participation",
+            "outcome": "Co-design an accessible social participation option and evaluate whether it serves the person’s goals.",
+            "teaching_points": [
+              {
+                "id": "SWP-147-M3-T1",
+                "text": "Distinguish loneliness from contact frequency."
+              },
+              {
+                "id": "SWP-147-M3-T2",
+                "text": "Offer meaningful choices."
+              },
+              {
+                "id": "SWP-147-M3-T3",
+                "text": "Review access after changes."
+              },
+              {
+                "id": "SWP-147-M3-T4",
+                "text": "Measure the quality of participation."
+              },
+              {
+                "id": "SWP-147-M3-T5",
+                "text": "Retain control over follow-up."
+              }
+            ]
+          }
+        ],
+        "questions": [
+          {
+            "id": "SWP-147-Q01",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 1,
+            "teaching_point_id": "SWP-147-M1-T1",
+            "question": "What should the worker ask when a caregiver repeatedly misses their own appointments?",
+            "options": [
+              {
+                "text": "Why are you unwilling to provide any help?",
+                "correct": false
+              },
+              {
+                "text": "Can a relative decide for both adults by default?",
+                "correct": false
+              },
+              {
+                "text": "Which responsibilities, timing and supports affect your ability to attend?",
+                "correct": true
+              },
+              {
+                "text": "Which service should we promise without checking eligibility?",
+                "correct": false
+              }
+            ],
+            "rationale": "Specific demands and support conditions guide the response."
+          },
+          {
+            "id": "SWP-147-Q02",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 1,
+            "teaching_point_id": "SWP-147-M1-T2",
+            "question": "Which use fits the WHO caregiver resource?",
+            "options": [
+              {
+                "text": "Use it to certify clinical competence",
+                "correct": false
+              },
+              {
+                "text": "Substitute it for an urgent safeguarding response",
+                "correct": false
+              },
+              {
+                "text": "Treat completing it as proof that respite is available",
+                "correct": false
+              },
+              {
+                "text": "Use education and exercises alongside the appropriate support and referral pathway",
+                "correct": true
+              }
+            ],
+            "rationale": "The resource supports learning and does not deliver other services."
+          },
+          {
+            "id": "SWP-147-Q03",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 1,
+            "teaching_point_id": "SWP-147-M1-T3",
+            "question": "What can the Enugu study contribute to a caregiver conversation?",
+            "options": [
+              {
+                "text": "Questions to ask about practical pressures and coping options",
+                "correct": true
+              },
+              {
+                "text": "A precise national prevalence of every pressure",
+                "correct": false
+              },
+              {
+                "text": "Proof that one service will work for all caregivers",
+                "correct": false
+              },
+              {
+                "text": "A forecast for the person without consultation",
+                "correct": false
+              }
+            ],
+            "rationale": "Context-specific accounts help frame relevant questions."
+          },
+          {
+            "id": "SWP-147-Q04",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 1,
+            "teaching_point_id": "SWP-147-M1-T4",
+            "question": "Which evidence supports relying on a proposed replacement caregiver?",
+            "options": [
+              {
+                "text": "A provider advert lists many services",
+                "correct": false
+              },
+              {
+                "text": "The authorised arrangement is agreed, available at the relevant time and acceptable to those involved",
+                "correct": true
+              },
+              {
+                "text": "A volunteer says they might be free sometime",
+                "correct": false
+              },
+              {
+                "text": "The previous arrangement was mentioned in a report",
+                "correct": false
+              }
+            ],
+            "rationale": "Reliable support depends on verified availability and preferences."
+          },
+          {
+            "id": "SWP-147-Q05",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 1,
+            "teaching_point_id": "SWP-147-M1-T5",
+            "question": "What belongs in the follow-up after the support begins?",
+            "options": [
+              {
+                "text": "Only the number of messages sent",
+                "correct": false
+              },
+              {
+                "text": "Whether a rota exists regardless of use",
+                "correct": false
+              },
+              {
+                "text": "Whether the caregiver obtained useful relief and the older adult found the arrangement acceptable",
+                "correct": true
+              },
+              {
+                "text": "How many unrelated programmes are active",
+                "correct": false
+              }
+            ],
+            "rationale": "Review effects on both people and reconsider if needs change."
+          },
+          {
+            "id": "SWP-147-Q06",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 2,
+            "teaching_point_id": "SWP-147-M2-T1",
+            "question": "Which action has priority if the adult is in immediate danger?",
+            "options": [
+              {
+                "text": "Wait for the regular survey",
+                "correct": false
+              },
+              {
+                "text": "Ask untrained peers to investigate first",
+                "correct": false
+              },
+              {
+                "text": "Record a closing decision from the classroom example",
+                "correct": false
+              },
+              {
+                "text": "Follow the applicable urgent response procedure and contact the responsible role",
+                "correct": true
+              }
+            ],
+            "rationale": "Immediate safety takes priority over routine processing."
+          },
+          {
+            "id": "SWP-147-Q07",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 2,
+            "teaching_point_id": "SWP-147-M2-T2",
+            "question": "What should a worker explain while listening to a concern?",
+            "options": [
+              {
+                "text": "How information will be protected and when the approved procedure requires sharing",
+                "correct": true
+              },
+              {
+                "text": "That every detail will remain secret under all circumstances",
+                "correct": false
+              },
+              {
+                "text": "That the report will be distributed to the full organisation",
+                "correct": false
+              },
+              {
+                "text": "That the alleged person has the only right to see the report",
+                "correct": false
+              }
+            ],
+            "rationale": "Clear limits support informed and safe participation."
+          },
+          {
+            "id": "SWP-147-Q08",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 2,
+            "teaching_point_id": "SWP-147-M2-T3",
+            "question": "How should the adult’s financial concern be documented initially?",
+            "options": [
+              {
+                "text": "As a conclusive legal finding",
+                "correct": false
+              },
+              {
+                "text": "As an attributed report with the date, relevant observations and the action taken",
+                "correct": true
+              },
+              {
+                "text": "As an unverified accusation copied into a public report",
+                "correct": false
+              },
+              {
+                "text": "As an assumed misunderstanding with the details removed",
+                "correct": false
+              }
+            ],
+            "rationale": "Attribution separates the report from a determination."
+          },
+          {
+            "id": "SWP-147-Q09",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 2,
+            "teaching_point_id": "SWP-147-M2-T4",
+            "question": "What should staff do about the shared household telephone?",
+            "options": [
+              {
+                "text": "Call it repeatedly to test who replies",
+                "correct": false
+              },
+              {
+                "text": "Send a detailed voicemail disclosing the concern",
+                "correct": false
+              },
+              {
+                "text": "Use the adult’s agreed safe alternative within the applicable procedure",
+                "correct": true
+              },
+              {
+                "text": "Make use of the unsafe line a condition of follow-up",
+                "correct": false
+              }
+            ],
+            "rationale": "A verified safe channel reduces exposure."
+          },
+          {
+            "id": "SWP-147-Q10",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 2,
+            "teaching_point_id": "SWP-147-M2-T5",
+            "question": "Which action fits a case where the usual reporting recipient is implicated?",
+            "options": [
+              {
+                "text": "Send the report only to that recipient",
+                "correct": false
+              },
+              {
+                "text": "Hold a public group vote on the facts",
+                "correct": false
+              },
+              {
+                "text": "Delete the original report",
+                "correct": false
+              },
+              {
+                "text": "Use the approved independent escalation path and check acknowledgement",
+                "correct": true
+              }
+            ],
+            "rationale": "An independent route allows a protected response."
+          },
+          {
+            "id": "SWP-147-Q11",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 3,
+            "teaching_point_id": "SWP-147-M3-T1",
+            "question": "Which question helps explore loneliness without assuming the answer?",
+            "options": [
+              {
+                "text": "Is the connection you have different from the connection you would like?",
+                "correct": true
+              },
+              {
+                "text": "How many contacts are required to avoid loneliness for everyone?",
+                "correct": false
+              },
+              {
+                "text": "Which diagnosis is implied by missing a meeting?",
+                "correct": false
+              },
+              {
+                "text": "Can a group organiser estimate preferences without asking?",
+                "correct": false
+              }
+            ],
+            "rationale": "Loneliness concerns a subjective difference in desired connection."
+          },
+          {
+            "id": "SWP-147-Q12",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 3,
+            "teaching_point_id": "SWP-147-M3-T2",
+            "question": "What should the worker do if the person prefers small sessions?",
+            "options": [
+              {
+                "text": "Register the person for the largest event automatically",
+                "correct": false
+              },
+              {
+                "text": "Explore accessible small-group or individual options that fit the stated goal",
+                "correct": true
+              },
+              {
+                "text": "Treat their preference as a refusal of all support",
+                "correct": false
+              },
+              {
+                "text": "Require participation before discussing the venue",
+                "correct": false
+              }
+            ],
+            "rationale": "The type of connection should fit the person’s wishes."
+          },
+          {
+            "id": "SWP-147-Q13",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 3,
+            "teaching_point_id": "SWP-147-M3-T3",
+            "question": "What should be checked after the group changes venue?",
+            "options": [
+              {
+                "text": "Only the number of brochures printed",
+                "correct": false
+              },
+              {
+                "text": "Only whether the old venue appears on a map",
+                "correct": false
+              },
+              {
+                "text": "Whether the chosen transport and entrance let the person join the activity",
+                "correct": true
+              },
+              {
+                "text": "The size of the organising committee",
+                "correct": false
+              }
+            ],
+            "rationale": "Access conditions can change when delivery changes."
+          },
+          {
+            "id": "SWP-147-Q14",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 3,
+            "teaching_point_id": "SWP-147-M3-T4",
+            "question": "Which question goes beyond attendance?",
+            "options": [
+              {
+                "text": "How many invitations did staff send?",
+                "correct": false
+              },
+              {
+                "text": "How much paper was purchased?",
+                "correct": false
+              },
+              {
+                "text": "What time did the organiser print the list?",
+                "correct": false
+              },
+              {
+                "text": "Were you able to take part in the way you wanted and feel included?",
+                "correct": true
+              }
+            ],
+            "rationale": "An experience question checks whether attendance served the person’s goal."
+          },
+          {
+            "id": "SWP-147-Q15",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 3,
+            "teaching_point_id": "SWP-147-M3-T5",
+            "question": "What is appropriate if the person chooses to stop participating?",
+            "options": [
+              {
+                "text": "Respect the decision and agree whether any optional follow-up is wanted",
+                "correct": true
+              },
+              {
+                "text": "Mark their preference as a safeguarding diagnosis",
+                "correct": false
+              },
+              {
+                "text": "Publicise the reasons without permission",
+                "correct": false
+              },
+              {
+                "text": "Require continued attendance to keep unrelated help",
+                "correct": false
+              }
+            ],
+            "rationale": "Chosen participation includes the option to stop."
+          }
+        ]
+      }
+    },
+    {
+      "code": "SWP-148",
+      "title": "Inclusive Service Planning Practicum",
+      "slug": "inclusive-service-planning-practicum",
+      "cover_title": "Inclusive Service\nPlanning Practicum",
+      "school_code": "ADI",
+      "school_name": "School of Aging, Disability and Inclusive Services",
+      "school_display": "Aging, Disability and\nInclusive Services",
+      "estimated_minutes": 180,
+      "audience": "Social work learners, community practitioners and service coordinators working with older adults, disabled people and caregivers.",
+      "study_guidance": "Use fictional Ajala Ward records. In practice follow approved accessibility, consent, safeguarding and referral procedures. Refer clinical decisions and assistive product fitting to qualified personnel. Complete each practice task before reading the feedback.",
+      "practice_safety_note": "Use fictional Ajala Ward records. In practice follow approved accessibility, consent, safeguarding and referral procedures. Refer clinical decisions and assistive product fitting to qualified personnel.",
+      "outcome": "Co-design a bounded inclusive service change and use credible evidence to decide whether it should continue, adapt or pause.",
+      "modules": [
+        {
+          "order": 1,
+          "title": "Co-design an inclusive service brief",
+          "outcome": "Turn an observed access problem into a small service change with agreed participation and ownership.",
+          "paragraphs": [
+            "Define a service outcome that matters to people who use it. At Ajala Ward, a service may want people to book and attend a joint advice appointment through a usable route. Start by asking affected users where the process breaks down and what a meaningful resolution would look like. Include both access to the service and participation in its redesign. [S155] [S157]",
+            "Choose a group whose views would otherwise be missed. Use appropriate partners, including organisations of persons with disabilities and older people’s groups, to reach different needs. Explain the decision they can influence, available time and resources, and how their input will be used. Budget for access supports and provide a private feedback option. [S155]",
+            "Distinguish a broad goal from the practical assumptions that connect the change to an outcome. Providing large-print booking information may help people find a usable route. It only works if the chosen contact channel is also accessible and the receiving team can confirm appointments. State the assumptions and who will check them. [S157] [S158]",
+            "At fictional Ajala Ward, a pilot can fund either an accessible callback window or improvements to the booking page. User testing reveals that both actions can be started in a limited form. The team gives participants the choice among verified options, then names the staff responsible for handling callbacks and maintaining the revised page.",
+            "Prepare a one-page brief with the goal, observed barriers, affected users, proposed actions, constraints and review date. Assign actions to accountable roles and note the applicable accessibility and data protections. Agree how feedback will be returned in usable formats. Keep personal details unnecessary for the pilot out of the working document. [S156] [S163]"
+          ],
+          "example": "Fictional case: A joint advice service has one month to improve booking for people who cannot use the standard form.",
+          "activity": "Write a brief with an agreed access outcome, genuine user decision, two assumptions and an accountable owner.",
+          "feedback": "Co-design feasible changes with affected users and define how the team will verify use and return feedback.",
+          "sources": [
+            "S155",
+            "S156",
+            "S157",
+            "S158",
+            "S163"
+          ]
+        },
+        {
+          "order": 2,
+          "title": "Run a bounded pilot with safeguards",
+          "outcome": "Define safe implementation checks and record use and unresolved cases consistently.",
+          "paragraphs": [
+            "Specify the service conditions under which the pilot can run. Confirm qualified roles, communication supports, safe escalation contacts and the actual power of each partner to act. If a service step depends on assistive equipment, confirm training and follow-up with the appropriate provider. Verify usable alternatives if a route becomes unavailable. [S159] [S160]",
+            "Use a small set of shared measures. An expressed need, accepted booking, appointment attendance and verified access outcome represent different stages. Define the denominator and period for each rate. Record unknown, declined and confirmed outcomes distinctly. Make the measures meaningful to participants and feasible for staff to collect. [S157] [S161]",
+            "In Ajala Ward, 24 participants requested a supported appointment. Eighteen received a confirmed booking, and 14 were verified to have attended using their agreed route. Confirmed booking was 18 out of 24, or 75 percent. Verified attendance among confirmed bookings was 14 out of 18, or about 77.8 percent. Two booked outcomes were unknown. Retain them in the booking cohort denominator.",
+            "Track whether participation is equitable. Ask who is not represented by the reporting channels and whether an apparent difference reflects access, different needs or missing follow-up. Avoid exposing identifying details in a small subgroup. Use personal information only for the approved purpose and store any follow-up record where access is appropriately restricted. [S155] [S163]",
+            "Review regularly. If an unsafe sharing route or serious access problem is discovered, follow the appropriate process and agree an interim option. Log the change, owner and timing, then confirm with users whether it addressed the concern. The pilot can adapt while keeping a trace of which conditions applied when the data were collected. [S156] [S163]"
+          ],
+          "example": "Fictional case: Twenty-four people requested support, eighteen had confirmed bookings and fourteen are verified to have attended. Two booked outcomes are unknown.",
+          "activity": "Calculate both rates, preserve uncertainty and define a safe review for people whose outcomes are missing.",
+          "feedback": "Use the stated denominators. Protect contact details and name the owner of accessible follow-up.",
+          "sources": [
+            "S155",
+            "S156",
+            "S157",
+            "S159",
+            "S160",
+            "S161",
+            "S163"
+          ]
+        },
+        {
+          "order": 3,
+          "title": "Justify improvement and sustainability decisions",
+          "outcome": "Evaluate service evidence and agree action owners and conditions for maintaining a useful change.",
+          "paragraphs": [
+            "Compare the pilot with its agreed criteria. Ask whether people could use the service, whether they experienced it as useful and whether staffing and safeguards worked. A rise in booked appointments can coexist with an inaccessible reception process or additional work for caregivers. Review more than one measure before deciding what to continue. [S157] [S161]",
+            "Use different evidence sources for different questions. A dated log describes the recorded service steps, and participant feedback explains how the experience worked. An observational pilot may not establish what caused a change. State potential explanations such as different referral patterns and participation barriers. Invite people excluded by the pilot to challenge the interpretation. [S155] [R145]",
+            "Estimate what will be needed if the service continues. Identify staff time, repair and maintenance obligations, training and verification dates. Include the organisation or role able to sustain an accessible route. Where support relies heavily on unpaid carers, ask about workload and choice rather than assuming everyone can absorb additional responsibilities. [S159] [R146]",
+            "In Ajala Ward, online bookings increase but some notices still direct users to stairs and appointments appear complete despite unresolved access concerns. Log the discrepancy, protect the affected users’ information and define what must be corrected. Check an accessible interim route and test the permanent change with people who were affected. [S156] [S163]",
+            "Communicate a decision with reasons, an accountable owner and a date to reconsider. Give participants a usable summary and explain which actions they influenced. In Academy assessment, a course badge requires verified course completion. A school certificate requires the complete eight-course programme, a verified exam pass, moderated written marking and authorised signatures. Progress in the practicum can be recognised through evidence-based feedback. [S155]"
+          ],
+          "example": "Fictional case: Booking counts increased, yet a portion of instructions remain inaccessible and some completion entries are unresolved.",
+          "activity": "Write a decision note with a bounded finding, corrective action, maintenance obligation and review date.",
+          "feedback": "Keep outcomes and unknowns visible. Tie any expansion to evidence of usable access and sustainable ownership.",
+          "sources": [
+            "R145",
+            "R146",
+            "S155",
+            "S156",
+            "S157",
+            "S159",
+            "S161",
+            "S163"
+          ]
+        }
+      ],
+      "assessment": {
+        "status": "draft_for_review",
+        "assessment_id": null,
+        "version": "0.1.0",
+        "course_code": "SWP-148",
+        "course_slug": "inclusive-service-planning-practicum",
+        "title": "Inclusive Service Planning Practicum",
+        "proposed_pass_percent": 70,
+        "minimum_correct": 11,
+        "source_hash_encoding": "canonical-json-sorted-keys-utf8",
+        "authoring_source_sha256": "259aa670f73b01a37593848223368e0ff3a337d79973a8bf2644869e743f4677",
+        "catalogue_sha256": "7f31b553e7ff5210e720b1e40875f64b3bde2d66c06be7b1a2d6fd5bc56ac52c",
+        "modules": [
+          {
+            "order": 1,
+            "title": "Co-design an inclusive service brief",
+            "outcome": "Turn an observed access problem into a small service change with agreed participation and ownership.",
+            "teaching_points": [
+              {
+                "id": "SWP-148-M1-T1",
+                "text": "Set a service outcome that can be tested."
+              },
+              {
+                "id": "SWP-148-M1-T2",
+                "text": "Reach people who are missed."
+              },
+              {
+                "id": "SWP-148-M1-T3",
+                "text": "Identify a critical assumption."
+              },
+              {
+                "id": "SWP-148-M1-T4",
+                "text": "Make participation consequential."
+              },
+              {
+                "id": "SWP-148-M1-T5",
+                "text": "Name responsibility for maintenance."
+              }
+            ]
+          },
+          {
+            "order": 2,
+            "title": "Run a bounded pilot with safeguards",
+            "outcome": "Define safe implementation checks and record use and unresolved cases consistently.",
+            "teaching_points": [
+              {
+                "id": "SWP-148-M2-T1",
+                "text": "Verify readiness to run the pilot."
+              },
+              {
+                "id": "SWP-148-M2-T2",
+                "text": "Measure confirmed booking."
+              },
+              {
+                "id": "SWP-148-M2-T3",
+                "text": "Measure verified attendance among bookings."
+              },
+              {
+                "id": "SWP-148-M2-T4",
+                "text": "Preserve unknowns in the cohort."
+              },
+              {
+                "id": "SWP-148-M2-T5",
+                "text": "Use protected reporting."
+              }
+            ]
+          },
+          {
+            "order": 3,
+            "title": "Justify improvement and sustainability decisions",
+            "outcome": "Evaluate service evidence and agree action owners and conditions for maintaining a useful change.",
+            "teaching_points": [
+              {
+                "id": "SWP-148-M3-T1",
+                "text": "Compare measures before making a decision."
+              },
+              {
+                "id": "SWP-148-M3-T2",
+                "text": "Limit causal claims."
+              },
+              {
+                "id": "SWP-148-M3-T3",
+                "text": "Verify sustainability obligations."
+              },
+              {
+                "id": "SWP-148-M3-T4",
+                "text": "Address unreliable completion evidence."
+              },
+              {
+                "id": "SWP-148-M3-T5",
+                "text": "Return reasons to participants."
+              }
+            ]
+          }
+        ],
+        "questions": [
+          {
+            "id": "SWP-148-Q01",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 1,
+            "teaching_point_id": "SWP-148-M1-T1",
+            "question": "Which goal is specific enough for an inclusive booking pilot?",
+            "options": [
+              {
+                "text": "Make the service attractive to everyone at some future date",
+                "correct": false
+              },
+              {
+                "text": "Deliver as many leaflets as possible",
+                "correct": false
+              },
+              {
+                "text": "Eligible users can book the advice appointment through an accessible route they can use",
+                "correct": true
+              },
+              {
+                "text": "Review the office's general appearance",
+                "correct": false
+              }
+            ],
+            "rationale": "The goal describes the service task and who should be able to use it."
+          },
+          {
+            "id": "SWP-148-Q02",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 1,
+            "teaching_point_id": "SWP-148-M1-T2",
+            "question": "How can the team avoid hearing only from people who already book online?",
+            "options": [
+              {
+                "text": "Use responses only from the existing form",
+                "correct": false
+              },
+              {
+                "text": "Ask staff to infer every missing perspective",
+                "correct": false
+              },
+              {
+                "text": "Recruit solely through one digital notice",
+                "correct": false
+              },
+              {
+                "text": "Invite users through appropriate community partners and offer different accessible formats",
+                "correct": true
+              }
+            ],
+            "rationale": "Multiple genuinely usable routes broaden participation."
+          },
+          {
+            "id": "SWP-148-Q03",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 1,
+            "teaching_point_id": "SWP-148-M1-T3",
+            "question": "What must hold for readable appointment instructions to improve bookings?",
+            "options": [
+              {
+                "text": "The route they describe can actually be used and a responsible team confirms bookings",
+                "correct": true
+              },
+              {
+                "text": "The leaflets must have more images than last time",
+                "correct": false
+              },
+              {
+                "text": "All visitors must own the same device",
+                "correct": false
+              },
+              {
+                "text": "Only current staff can participate in testing",
+                "correct": false
+              }
+            ],
+            "rationale": "Comprehensible information needs to lead to a working service."
+          },
+          {
+            "id": "SWP-148-Q04",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 1,
+            "teaching_point_id": "SWP-148-M1-T4",
+            "question": "What decision can users genuinely influence?",
+            "options": [
+              {
+                "text": "Select a title for a decision already made without scope for change",
+                "correct": false
+              },
+              {
+                "text": "Choose among funded and verified improvements and receive reasons for the final plan",
+                "correct": true
+              },
+              {
+                "text": "Wait to see an internal report after implementation",
+                "correct": false
+              },
+              {
+                "text": "Confirm that attendance alone means approval",
+                "correct": false
+              }
+            ],
+            "rationale": "A decision with scope and feedback gives users a meaningful role."
+          },
+          {
+            "id": "SWP-148-Q05",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 1,
+            "teaching_point_id": "SWP-148-M1-T5",
+            "question": "Which owner can connect the new web booking changes to daily service?",
+            "options": [
+              {
+                "text": "Any volunteer who saw the first draft",
+                "correct": false
+              },
+              {
+                "text": "An unnamed team responsible someday",
+                "correct": false
+              },
+              {
+                "text": "A designated service lead who can verify updates, staff instructions and follow-up",
+                "correct": true
+              },
+              {
+                "text": "A survey respondent with no operational role",
+                "correct": false
+              }
+            ],
+            "rationale": "Maintenance needs a person or role with authority."
+          },
+          {
+            "id": "SWP-148-Q06",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 2,
+            "teaching_point_id": "SWP-148-M2-T1",
+            "question": "Which item is necessary before active implementation?",
+            "options": [
+              {
+                "text": "A headline describing success in advance",
+                "correct": false
+              },
+              {
+                "text": "A requirement for every person to use one access route",
+                "correct": false
+              },
+              {
+                "text": "Permission to use unreviewed equipment independently",
+                "correct": false
+              },
+              {
+                "text": "Named responsible roles and a checked safeguarding and access pathway",
+                "correct": true
+              }
+            ],
+            "rationale": "Operational readiness includes appropriate responsibilities and safeguards."
+          },
+          {
+            "id": "SWP-148-Q07",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 2,
+            "teaching_point_id": "SWP-148-M2-T2",
+            "question": "What proportion of the 24 requesters had confirmed bookings?",
+            "options": [
+              {
+                "text": "75 percent",
+                "correct": true
+              },
+              {
+                "text": "58.3 percent",
+                "correct": false
+              },
+              {
+                "text": "77.8 percent",
+                "correct": false
+              },
+              {
+                "text": "33.3 percent",
+                "correct": false
+              }
+            ],
+            "rationale": "Eighteen confirmed bookings divided by 24 requests equals 75 percent."
+          },
+          {
+            "id": "SWP-148-Q08",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 2,
+            "teaching_point_id": "SWP-148-M2-T3",
+            "question": "What is the verified attendance rate among the 18 confirmed bookings?",
+            "options": [
+              {
+                "text": "75 percent",
+                "correct": false
+              },
+              {
+                "text": "About 77.8 percent",
+                "correct": true
+              },
+              {
+                "text": "58.3 percent",
+                "correct": false
+              },
+              {
+                "text": "87.5 percent",
+                "correct": false
+              }
+            ],
+            "rationale": "The measure uses 14 divided by 18, with the denominator named."
+          },
+          {
+            "id": "SWP-148-Q09",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 2,
+            "teaching_point_id": "SWP-148-M2-T4",
+            "question": "How should the two booked records with unknown attendance appear?",
+            "options": [
+              {
+                "text": "As attended without further evidence",
+                "correct": false
+              },
+              {
+                "text": "As confirmed absence without making contact",
+                "correct": false
+              },
+              {
+                "text": "As unknown within the original 18 bookings, with a defined follow-up route",
+                "correct": true
+              },
+              {
+                "text": "As removed from the denominator without a note",
+                "correct": false
+              }
+            ],
+            "rationale": "Preserving unknowns keeps the report interpretable."
+          },
+          {
+            "id": "SWP-148-Q10",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 2,
+            "teaching_point_id": "SWP-148-M2-T5",
+            "question": "How should the team handle results for a subgroup so small people could be identified?",
+            "options": [
+              {
+                "text": "Publish names with the group’s figures",
+                "correct": false
+              },
+              {
+                "text": "Post individual records to explain the numbers",
+                "correct": false
+              },
+              {
+                "text": "Send information to unauthorised partners",
+                "correct": false
+              },
+              {
+                "text": "Share a broad aggregate or withhold identifying detail as appropriate",
+                "correct": true
+              }
+            ],
+            "rationale": "Privacy matters even if a report does not explicitly list names."
+          },
+          {
+            "id": "SWP-148-Q11",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 3,
+            "teaching_point_id": "SWP-148-M3-T1",
+            "question": "What should a team check alongside increased booking totals?",
+            "options": [
+              {
+                "text": "Whether people reached the service and could participate as intended",
+                "correct": true
+              },
+              {
+                "text": "Only the design of the booking confirmation",
+                "correct": false
+              },
+              {
+                "text": "The number of pens at reception",
+                "correct": false
+              },
+              {
+                "text": "Only whether another programme was promoted",
+                "correct": false
+              }
+            ],
+            "rationale": "More bookings can coexist with downstream access problems."
+          },
+          {
+            "id": "SWP-148-Q12",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 3,
+            "teaching_point_id": "SWP-148-M3-T2",
+            "question": "What can an observational pilot show directly?",
+            "options": [
+              {
+                "text": "The intervention’s exact effect without considering alternative explanations",
+                "correct": false
+              },
+              {
+                "text": "Documented service use and experience under the observed conditions",
+                "correct": true
+              },
+              {
+                "text": "That uptake will be the same in every ward",
+                "correct": false
+              },
+              {
+                "text": "That all unresolved cases are successes",
+                "correct": false
+              }
+            ],
+            "rationale": "Observed outcomes do not by themselves identify a causal effect."
+          },
+          {
+            "id": "SWP-148-Q13",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 3,
+            "teaching_point_id": "SWP-148-M3-T3",
+            "question": "Which cost or resource should be reviewed before continuing the pilot?",
+            "options": [
+              {
+                "text": "Only the launch banner budget",
+                "correct": false
+              },
+              {
+                "text": "Only the number of people who attended training last year",
+                "correct": false
+              },
+              {
+                "text": "Staff follow-up time, maintenance ownership and funds for recurring access support",
+                "correct": true
+              },
+              {
+                "text": "No costs after the first successful booking",
+                "correct": false
+              }
+            ],
+            "rationale": "Sustainable delivery requires ongoing responsibility and resources."
+          },
+          {
+            "id": "SWP-148-Q14",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 3,
+            "teaching_point_id": "SWP-148-M3-T4",
+            "question": "What action fits a discrepancy between reported completion and unresolved access concerns?",
+            "options": [
+              {
+                "text": "Treat all closed entries as successful without checking",
+                "correct": false
+              },
+              {
+                "text": "Delete the concerns from the file",
+                "correct": false
+              },
+              {
+                "text": "Change every entry to the same status automatically",
+                "correct": false
+              },
+              {
+                "text": "Review the records with the appropriate people and correct status after verification",
+                "correct": true
+              }
+            ],
+            "rationale": "Verification links the record to what happened."
+          },
+          {
+            "id": "SWP-148-Q15",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 3,
+            "teaching_point_id": "SWP-148-M3-T5",
+            "question": "What should users receive after the pilot decision?",
+            "options": [
+              {
+                "text": "An accessible summary of the decision, reasons, actions and feedback route",
+                "correct": true
+              },
+              {
+                "text": "Only an inaccessible attendance spreadsheet",
+                "correct": false
+              },
+              {
+                "text": "A complete list of other participants’ care details",
+                "correct": false
+              },
+              {
+                "text": "No response if the team chose a different option",
+                "correct": false
+              }
+            ],
+            "rationale": "Accountable participation includes reporting back how decisions were made."
+          }
+        ]
+      }
+    }
+  ],
+  "evidence_note": "Sources checked 29 November 2026. International frameworks inform service design. Verify Nigerian legal and local referral routes for actual cases. Nigerian studies inform local inquiry and do not establish outcomes for a particular service. All teaching cases and figures are fictional."
+}

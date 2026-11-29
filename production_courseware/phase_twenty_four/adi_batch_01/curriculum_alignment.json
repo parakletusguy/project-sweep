@@ -1,0 +1,327 @@
+{
+  "school_code": "ADI",
+  "evidence_checked_on": "2026-11-29",
+  "retained_courses": [
+    "SWP-010",
+    "SWP-011",
+    "SWP-012"
+  ],
+  "curriculum_scope": "Disability rights, accessibility and coordinated support, retaining the three gerontology courses and their prior CBT bindings.",
+  "courses": [
+    {
+      "course_code": "SWP-010",
+      "title": "Aging in Place & Independent Living",
+      "retained": true,
+      "modules": [
+        {
+          "order": 1,
+          "title": "Person-centred ageing",
+          "school_exam_mcq_slots": 1
+        },
+        {
+          "order": 2,
+          "title": "Home and community assessment",
+          "school_exam_mcq_slots": 2
+        },
+        {
+          "order": 3,
+          "title": "Coordinated ageing-in-place plan",
+          "school_exam_mcq_slots": 2
+        }
+      ]
+    },
+    {
+      "course_code": "SWP-011",
+      "title": "Dementia Care & Caregiver Support",
+      "retained": true,
+      "modules": [
+        {
+          "order": 1,
+          "title": "Understanding dementia",
+          "school_exam_mcq_slots": 1
+        },
+        {
+          "order": 2,
+          "title": "Daily support and responsive care",
+          "school_exam_mcq_slots": 2
+        },
+        {
+          "order": 3,
+          "title": "Caregiver support",
+          "school_exam_mcq_slots": 2
+        }
+      ]
+    },
+    {
+      "course_code": "SWP-012",
+      "title": "Elder Abuse Prevention & Long-Term Care Advocacy",
+      "retained": true,
+      "modules": [
+        {
+          "order": 1,
+          "title": "Forms and indicators of abuse",
+          "school_exam_mcq_slots": 1
+        },
+        {
+          "order": 2,
+          "title": "Safe response",
+          "school_exam_mcq_slots": 2
+        },
+        {
+          "order": 3,
+          "title": "Advocacy in long-term care",
+          "school_exam_mcq_slots": 2
+        }
+      ]
+    },
+    {
+      "course_code": "SWP-144",
+      "title": "Disability Rights and the Social Model",
+      "retained": false,
+      "modules": [
+        {
+          "order": 1,
+          "title": "Identify disabling barriers",
+          "outcome": "Distinguish impairments, barriers and their effects on equal participation.",
+          "evidence_sources": [
+            "S155",
+            "S156",
+            "S157",
+            "S163"
+          ],
+          "practice_evidence": "Map the barrier, its consequence, a feasible immediate adjustment and a longer-term correction with an owner.",
+          "school_exam_mcq_slots": 1
+        },
+        {
+          "order": 2,
+          "title": "Use rights and accessibility instruments responsibly",
+          "outcome": "Connect a barrier to a relevant source and verify a defensible remedy or escalation route.",
+          "evidence_sources": [
+            "S155",
+            "S156",
+            "S157",
+            "S163"
+          ],
+          "practice_evidence": "Prepare a source note and identify a service decision owner, an interim response and a route to verify escalation.",
+          "school_exam_mcq_slots": 2
+        },
+        {
+          "order": 3,
+          "title": "Support choice and shared decisions",
+          "outcome": "Create a supported decision process that protects the person’s preferences, privacy and ability to influence service design.",
+          "evidence_sources": [
+            "S155",
+            "S157",
+            "S163"
+          ],
+          "practice_evidence": "Draft a supported decision note and a plan for testing the service’s reminder process with users.",
+          "school_exam_mcq_slots": 2
+        }
+      ]
+    },
+    {
+      "course_code": "SWP-145",
+      "title": "Accessible Services Assistive Technology and Inclusion",
+      "retained": false,
+      "modules": [
+        {
+          "order": 1,
+          "title": "Audit an inclusive service journey",
+          "outcome": "Document service barriers and test corrective actions across the whole user journey.",
+          "evidence_sources": [
+            "S155",
+            "S156",
+            "S157"
+          ],
+          "practice_evidence": "Map arrival and intake, propose a same-day workaround and state how to verify a lasting correction.",
+          "school_exam_mcq_slots": 1
+        },
+        {
+          "order": 2,
+          "title": "Check digital communication and booking access",
+          "outcome": "Apply selected WCAG checks and offer an equivalent way to complete the service.",
+          "evidence_sources": [
+            "S155",
+            "S157",
+            "S158",
+            "S163"
+          ],
+          "practice_evidence": "Write two acceptance checks, an accessible interim route and a note explaining the limits of the review.",
+          "school_exam_mcq_slots": 2
+        },
+        {
+          "order": 3,
+          "title": "Coordinate assistive technology access and follow-up",
+          "outcome": "Plan a qualified referral that covers person goals, fitting, training, maintenance and review.",
+          "evidence_sources": [
+            "S157",
+            "S159",
+            "S160",
+            "S163"
+          ],
+          "practice_evidence": "Draft a goal-led referral and a follow-up that also addresses the room and communication arrangements.",
+          "school_exam_mcq_slots": 2
+        }
+      ]
+    },
+    {
+      "course_code": "SWP-146",
+      "title": "Person Centred Integrated Care and Service Coordination",
+      "retained": false,
+      "modules": [
+        {
+          "order": 1,
+          "title": "Agree priorities and map the care pathway",
+          "outcome": "Use a person-centred approach to identify goals, supports, service roles and unresolved needs.",
+          "evidence_sources": [
+            "S155",
+            "S160",
+            "S161",
+            "S162",
+            "S163"
+          ],
+          "practice_evidence": "Map the two needs, identify the relevant roles and write a goal-led action and review date for each.",
+          "school_exam_mcq_slots": 1
+        },
+        {
+          "order": 2,
+          "title": "Close referral loops with accountable handovers",
+          "outcome": "Share relevant information, confirm receipt and track next actions without exposing unnecessary details.",
+          "evidence_sources": [
+            "S155",
+            "S160",
+            "S161",
+            "S162",
+            "S163"
+          ],
+          "practice_evidence": "Write a minimal handover and a follow-up sequence that checks receipt, responsibility, timing and accessible contact.",
+          "school_exam_mcq_slots": 2
+        },
+        {
+          "order": 3,
+          "title": "Manage transitions and monitor continuity",
+          "outcome": "Develop a transition plan with reviews, contingency routes and meaningful outcome measures.",
+          "evidence_sources": [
+            "R145",
+            "S160",
+            "S161",
+            "S162",
+            "S163"
+          ],
+          "practice_evidence": "Write a transition checklist with owners, a fallback and a check of the adult’s experience of continuity.",
+          "school_exam_mcq_slots": 2
+        }
+      ]
+    },
+    {
+      "course_code": "SWP-147",
+      "title": "Caregiver Support Safeguarding and Social Participation",
+      "retained": false,
+      "modules": [
+        {
+          "order": 1,
+          "title": "Assess caregiver needs and plan support",
+          "outcome": "Develop a practical caregiver support plan alongside the older person’s own wishes.",
+          "evidence_sources": [
+            "R146",
+            "S161",
+            "S162",
+            "S163",
+            "S164",
+            "S165"
+          ],
+          "practice_evidence": "Prepare a short support plan with preferences, a feasible relief check, contingency and review date.",
+          "school_exam_mcq_slots": 1
+        },
+        {
+          "order": 2,
+          "title": "Recognise and respond to adult safeguarding concerns",
+          "outcome": "Use safe contact, factual recording and authorised routes when an older person may be at risk.",
+          "evidence_sources": [
+            "S155",
+            "S162",
+            "S163",
+            "S165"
+          ],
+          "practice_evidence": "Brief the safeguarding lead with minimum relevant facts, a safe contact approach and a dated follow-up check.",
+          "school_exam_mcq_slots": 2
+        },
+        {
+          "order": 3,
+          "title": "Support chosen social participation",
+          "outcome": "Co-design an accessible social participation option and evaluate whether it serves the person’s goals.",
+          "evidence_sources": [
+            "R145",
+            "S155",
+            "S162",
+            "S163",
+            "S166"
+          ],
+          "practice_evidence": "Propose a chosen and accessible option, then identify one practical measure and one experience question.",
+          "school_exam_mcq_slots": 2
+        }
+      ]
+    },
+    {
+      "course_code": "SWP-148",
+      "title": "Inclusive Service Planning Practicum",
+      "retained": false,
+      "modules": [
+        {
+          "order": 1,
+          "title": "Co-design an inclusive service brief",
+          "outcome": "Turn an observed access problem into a small service change with agreed participation and ownership.",
+          "evidence_sources": [
+            "S155",
+            "S156",
+            "S157",
+            "S158",
+            "S163"
+          ],
+          "practice_evidence": "Write a brief with an agreed access outcome, genuine user decision, two assumptions and an accountable owner.",
+          "school_exam_mcq_slots": 1
+        },
+        {
+          "order": 2,
+          "title": "Run a bounded pilot with safeguards",
+          "outcome": "Define safe implementation checks and record use and unresolved cases consistently.",
+          "evidence_sources": [
+            "S155",
+            "S156",
+            "S157",
+            "S159",
+            "S160",
+            "S161",
+            "S163"
+          ],
+          "practice_evidence": "Calculate both rates, preserve uncertainty and define a safe review for people whose outcomes are missing.",
+          "school_exam_mcq_slots": 2
+        },
+        {
+          "order": 3,
+          "title": "Justify improvement and sustainability decisions",
+          "outcome": "Evaluate service evidence and agree action owners and conditions for maintaining a useful change.",
+          "evidence_sources": [
+            "R145",
+            "R146",
+            "S155",
+            "S156",
+            "S157",
+            "S159",
+            "S161",
+            "S163"
+          ],
+          "practice_evidence": "Write a decision note with a bounded finding, corrective action, maintenance obligation and review date.",
+          "school_exam_mcq_slots": 2
+        }
+      ]
+    }
+  ],
+  "school_exam": {
+    "courses": 8,
+    "items": 48,
+    "marks": 100,
+    "unbound_mcqs": 40,
+    "ready_for_launch": false
+  }
+}

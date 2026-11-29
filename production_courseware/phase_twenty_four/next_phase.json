@@ -1,0 +1,16 @@
+{
+  "phase": 25,
+  "school_code": "GPS",
+  "school_name": "School of Global Partnerships, Ethics and Professional Standards",
+  "target_courses": 6,
+  "planned_retained_codes": [],
+  "proposed_additions": [
+    "Global Social Work Ethics and Professional Standards",
+    "Equitable Partnerships and Localization",
+    "Intercultural Practice and Power Accountability",
+    "Partnership Governance Agreements and Due Diligence",
+    "Professional Quality Assurance and Continuing Development",
+    "Global Partnership Design Practicum"
+  ],
+  "first_step": "Verify the live inventory, existing CBT bindings and current main before assigning course codes."
+}

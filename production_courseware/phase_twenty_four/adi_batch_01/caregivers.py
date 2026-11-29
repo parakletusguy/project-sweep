@@ -1,0 +1,65 @@
+"""Caregiver support, safeguarding and social participation."""
+
+
+def build(course, module):
+    return course(147, 'Caregiver Support Safeguarding and Social Participation',
+                  'Caregiver Support\nSafeguarding and\nSocial Participation',
+                  'Agree practical caregiver support, recognise safeguarding concerns and plan participation that the older person chooses and can use.', [
+        module('Assess caregiver needs and plan support', 'Develop a practical caregiver support plan alongside the older person’s own wishes.', """
+Caregivers may be relatives, neighbours, paid workers or older adults themselves. Ask about the tasks they undertake, when the work is most demanding and what support is available. Where appropriate, offer a separate opportunity to speak. Record what the older adult wants and what the caregiver can realistically and willingly provide. [S161] [R146]
+
+A support plan can address practical training, rest, peer connection, transport and arrangements during an absence. Check the provider and the terms before promising a service. The WHO iSupport programme offers education and exercises for dementia caregivers. Use the resource alongside local referral and support arrangements, with qualified input when required. [S162] [S164]
+
+Research from Enugu describes how family caregivers manage multiple demands and use different coping strategies. Qualitative accounts can help a team ask better questions about the trade-offs people face. They do not show how often a particular need occurs nationally or that a specific support will work for this person. [R146]
+
+In fictional Ajala Ward, one older caregiver misses their own appointment because agreed relief support has been unavailable. Discuss a doable plan with both adults and verify whether alternative support is appropriate and available. Name the person confirming the arrangement and identify a safe fallback if the replacement cannot attend. [S161] [S162]
+
+Review whether the chosen support gives the caregiver time or help and whether the older person feels comfortable with the arrangement. Record a dated review and only the necessary information. Ask about changes in the caregiver’s capacity and whether tasks are shared fairly. When safety or abuse concerns arise, use the applicable safeguarding route. [S163] [S165]
+""", 'A caregiver misses a health appointment because a promised relief arrangement repeatedly falls through.',
+             'Prepare a short support plan with preferences, a feasible relief check, contingency and review date.',
+             'Hear both adults, verify the replacement arrangement and record how the team will check it was useful.', """
+Assess care demands directly.|What should the worker ask when a caregiver repeatedly misses their own appointments?|Which responsibilities, timing and supports affect your ability to attend?|Why are you unwilling to provide any help?|Can a relative decide for both adults by default?|Which service should we promise without checking eligibility?|Specific demands and support conditions guide the response.
+Use iSupport within scope.|Which use fits the WHO caregiver resource?|Use education and exercises alongside the appropriate support and referral pathway|Use it to certify clinical competence|Substitute it for an urgent safeguarding response|Treat completing it as proof that respite is available|The resource supports learning and does not deliver other services.
+Interpret qualitative findings.|What can the Enugu study contribute to a caregiver conversation?|Questions to ask about practical pressures and coping options|A precise national prevalence of every pressure|Proof that one service will work for all caregivers|A forecast for the person without consultation|Context-specific accounts help frame relevant questions.
+Verify relief arrangements.|Which evidence supports relying on a proposed replacement caregiver?|The authorised arrangement is agreed, available at the relevant time and acceptable to those involved|A provider advert lists many services|A volunteer says they might be free sometime|The previous arrangement was mentioned in a report|Reliable support depends on verified availability and preferences.
+Check benefits for both people.|What belongs in the follow-up after the support begins?|Whether the caregiver obtained useful relief and the older adult found the arrangement acceptable|Only the number of messages sent|Whether a rota exists regardless of use|How many unrelated programmes are active|Review effects on both people and reconsider if needs change.
+"""),
+        module('Recognise and respond to adult safeguarding concerns', 'Use safe contact, factual recording and authorised routes when an older person may be at risk.', """
+A safeguarding concern can arise from an observation, the person’s own account or a report by someone else. WHO describes abuse of older people as harmful acts or omissions within a relationship involving an expectation of trust. Relevant concerns can include physical, sexual, psychological or financial abuse and neglect. Treat signs as a reason for safe action and qualified review. [S165]
+
+Begin by checking immediate safety and using the applicable urgent response procedure for immediate danger. Listen calmly in a setting the person can use privately and safely. Explain limits to confidentiality and ask about a safe way to communicate. Avoid promises to keep a report secret and avoid confronting the person who may be causing harm. [S155] [S165]
+
+Record observations, the source of any report, timing, actions taken and unresolved information. Use the approved record and share only what the responsible role requires under the applicable procedure. Report promptly through the verified route and confirm receipt and next action. A practitioner should avoid attempting to establish liability or conducting an unapproved investigation. [S163] [S165]
+
+In Ajala Ward, an adult says someone takes their money and asks staff to avoid calling the household line. The coordinator listens privately, identifies a safe contact route and refers the concern through the designated safeguarding process. No financial conclusion is entered as verified merely because the concern has been reported. [S155] [S162]
+
+At follow-up, verify that the responsible role received the report and that the agreed safety response is in place. If the usual receiving contact is implicated or unavailable, follow the independent escalation path. Keep the person informed through the agreed accessible channel and revisit decisions when facts or risks change. [S155] [S165]
+""", 'An adult reports a possible financial concern and says calls to the shared household line are unsafe.',
+             'Brief the safeguarding lead with minimum relevant facts, a safe contact approach and a dated follow-up check.',
+             'Address immediate risk, attribute the concern accurately, and use the verified route without independent investigation.', """
+Respond promptly to immediate risk.|Which action has priority if the adult is in immediate danger?|Follow the applicable urgent response procedure and contact the responsible role|Wait for the regular survey|Ask untrained peers to investigate first|Record a closing decision from the classroom example|Immediate safety takes priority over routine processing.
+Respect confidentiality boundaries.|What should a worker explain while listening to a concern?|How information will be protected and when the approved procedure requires sharing|That every detail will remain secret under all circumstances|That the report will be distributed to the full organisation|That the alleged person has the only right to see the report|Clear limits support informed and safe participation.
+Record a concern without treating it as a finding.|How should the adult’s financial concern be documented initially?|As an attributed report with the date, relevant observations and the action taken|As a conclusive legal finding|As an unverified accusation copied into a public report|As an assumed misunderstanding with the details removed|Attribution separates the report from a determination.
+Use a safe contact route.|What should staff do about the shared household telephone?|Use the adult’s agreed safe alternative within the applicable procedure|Call it repeatedly to test who replies|Send a detailed voicemail disclosing the concern|Make use of the unsafe line a condition of follow-up|A verified safe channel reduces exposure.
+Escalate around a conflict.|Which action fits a case where the usual reporting recipient is implicated?|Use the approved independent escalation path and check acknowledgement|Send the report only to that recipient|Hold a public group vote on the facts|Delete the original report|An independent route allows a protected response.
+"""),
+        module('Support chosen social participation', 'Co-design an accessible social participation option and evaluate whether it serves the person’s goals.', """
+Social isolation can describe the extent of someone’s social contacts. Loneliness concerns a subjective gap between desired and actual connection. A person may prefer limited contact, while another may feel lonely even when they attend a group. Ask about meaningful relationships and activities and avoid assuming that a larger group is always helpful. [S166]
+
+Map options the person values, including individual, small group, community and remote opportunities. Consider travel, affordability, communication preferences and whether the setting feels welcoming. Invite community partners and disabled people’s organisations to test access. Keep a person’s choice to decline or change the arrangement visible throughout the process. [S155] [S162]
+
+Evidence from Oyo State suggests asking about the breadth and reliability of support networks and how access differs within a community. Findings are context-specific and observational. Reach out beyond familiar groups and verify who can actually use the option. Contact frequency and quality can be described separately in a review. [R145] [S166]
+
+In fictional Ajala Ward, a person misses an intergenerational reading group after a venue change and would prefer a small discussion over a large event. Review the reason the previous group was meaningful and offer an accessible meeting route or regular equivalent phone discussion if it fits their preferences. Verify the arrangement and transport before relying on it.
+
+Evaluate more than attendance. Ask whether people felt welcome, could participate in the way they wished, and would choose to continue. Record outcomes against the agreed goals and keep contact preferences private. Follow up with people who could not attend using agreed channels and revisit venue, timing or support where practical barriers persist. [S163] [S166]
+""", 'A venue change cuts access to a reading group, and an adult prefers a small conversation to the replacement event.',
+             'Propose a chosen and accessible option, then identify one practical measure and one experience question.',
+             'Confirm what matters to the person, test accessibility and distinguish attendance from the quality of participation.', """
+Distinguish loneliness from contact frequency.|Which question helps explore loneliness without assuming the answer?|Is the connection you have different from the connection you would like?|How many contacts are required to avoid loneliness for everyone?|Which diagnosis is implied by missing a meeting?|Can a group organiser estimate preferences without asking?|Loneliness concerns a subjective difference in desired connection.
+Offer meaningful choices.|What should the worker do if the person prefers small sessions?|Explore accessible small-group or individual options that fit the stated goal|Register the person for the largest event automatically|Treat their preference as a refusal of all support|Require participation before discussing the venue|The type of connection should fit the person’s wishes.
+Review access after changes.|What should be checked after the group changes venue?|Whether the chosen transport and entrance let the person join the activity|Only the number of brochures printed|Only whether the old venue appears on a map|The size of the organising committee|Access conditions can change when delivery changes.
+Measure the quality of participation.|Which question goes beyond attendance?|Were you able to take part in the way you wanted and feel included?|How many invitations did staff send?|How much paper was purchased?|What time did the organiser print the list?|An experience question checks whether attendance served the person’s goal.
+Retain control over follow-up.|What is appropriate if the person chooses to stop participating?|Respect the decision and agree whether any optional follow-up is wanted|Mark their preference as a safeguarding diagnosis|Publicise the reasons without permission|Require continued attendance to keep unrelated help|Chosen participation includes the option to stop.
+"""),
+    ])
