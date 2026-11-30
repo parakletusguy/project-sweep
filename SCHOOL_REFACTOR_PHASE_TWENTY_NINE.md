@@ -24,3 +24,15 @@ Badges follow verified course completion. The SPIA certificate requires completi
 ## Build
 
 Run `scripts/build_spia_source.py`, `scripts/build_spia_six_course_exam.py` with its local private written-items input, and `scripts/build_spia_media.py`. Run Django tests against isolated SQLite. The established LMS workflow uses `spia-2026-11-30`. [Phase 30 checkpoint for the School of Social Work in Disasters and Conflict](production_courseware/phase_twenty_nine/next_phase.json)
+
+## Verified release
+
+Phase 29 was approved and published through the production LMS on 30 November 2026. Both Academy domains served the 178-course catalogue and all six SPIA pages. The production audit counted 848 published resources and verified all 24 new file checksums and guest download guards. Existing Academy course records and all 34 CBT bindings matched the live baseline. All 25 school-level enrolment settings remain closed.
+
+The local build passed 235 isolated Django tests and the SPIA release smoke test. Visual review covered 156 PDF pages, including 102 slides. The editable PowerPoints passed structural checks. The slide PDFs were exported through LibreOffice.
+
+The six new courses are asset-only. Live verification covered the LMS, private storage and guest access. Signed-in learner downloads, the ParaLearn workspace and native PowerPoint rendering remain unverified. The comprehensive exam remains a private draft for academic review and moderation.
+
+The verified source build was pushed to main as `6fce98e1cab0c3e6a552383df46fbd1df9610d8f`. GitHub Actions could not start because of the account billing lock. [GitHub Actions run](https://github.com/remikeks/project-sweep/actions/runs/46389676482)
+
+[One-page report for Prof. Mina](production_courseware/phase_twenty_nine/SWEEP_Phase_29_Report_Prof_Mina.pdf) · [Release record](production_courseware/phase_twenty_nine/build_summary.json)
