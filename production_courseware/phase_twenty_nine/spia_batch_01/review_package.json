@@ -1,0 +1,3617 @@
+{
+  "version": "0.1.0",
+  "status": "draft_for_review",
+  "evidence_checked_on": "2026-11-30",
+  "review": {
+    "subject_matter": "pending",
+    "Nigerian_practice_and_legal": "pending",
+    "accessibility_and_pilot": "pending",
+    "publication": "not_approved",
+    "paralearn_mixed_exam": "unverified"
+  },
+  "references": [
+    {
+      "id": "S199",
+      "author": "Federal Republic of Nigeria",
+      "year": 2021,
+      "title": "Petroleum Industry Act 2021, Act No. 6, Chapter 3",
+      "url": "https://br2025.nuprc.gov.ng/media/ggwk4wxe/petroleum-industry-act-2021.pdf",
+      "use": "Read sections 234–257 for settlor, governance, funding, planning, audit and reporting provisions.",
+      "appraisal": "Use the operative text and current project-specific instruments. The legal examples do not settle eligibility, liability or approvals.",
+      "kind": "official_or_contextual_source",
+      "checked_on": "2026-11-30",
+      "slide_title": "Petroleum Industry Act, Chapter 3",
+      "link_label": "br2025.nuprc.gov.ng",
+      "slide_limit": "See the learner guide for the source's scope and limitations.",
+      "licence": "Free to read at source. Teaching cases and commentary are original."
+    },
+    {
+      "id": "S200",
+      "author": "Federal Republic of Nigeria and NUPRC",
+      "year": 2022,
+      "title": "Nigeria Upstream Petroleum Host Communities Development Regulations, S.I. No. 45 of 2022",
+      "url": "https://nuprc.gov.ng/upload/nuprc_laws/Nigerian_Upstream_Petroleum_Host_Regulations_2022_2945d71fdcd59de817ea7224.pdf",
+      "use": "Identify the gazetted upstream implementation framework and check the current regulator register.",
+      "appraisal": "Gazetted instrument linked from the current NUPRC register. Verify the applicable version and current regulator procedure for the case.",
+      "kind": "official_or_contextual_source",
+      "checked_on": "2026-11-30",
+      "slide_title": "Gazetted upstream regulations",
+      "link_label": "nuprc.gov.ng",
+      "slide_limit": "See the learner guide for the source's scope and limitations.",
+      "licence": "Free to read at source. Teaching cases and commentary are original."
+    },
+    {
+      "id": "S201",
+      "author": "NUPRC",
+      "year": 2026,
+      "title": "NUPRC Draft Regulations register",
+      "url": "https://nuprc.gov.ng/laws/regulations/draft",
+      "use": "Compare draft notices with the gazetted register before applying a proposed rule.",
+      "appraisal": "The register lists consultation texts and may change. Use the gazetted register to verify an operative instrument.",
+      "kind": "official_or_contextual_source",
+      "checked_on": "2026-11-30",
+      "slide_title": "Consultation draft for source screening",
+      "link_label": "nuprc.gov.ng",
+      "slide_limit": "See the learner guide for the source's scope and limitations.",
+      "licence": "Free to read at source. Teaching cases and commentary are original."
+    },
+    {
+      "id": "S202",
+      "author": "NUPRC",
+      "year": 2026,
+      "title": "HostComply Public Registry and Community Project Tracker",
+      "url": "https://hostcomply.nuprc.gov.ng/",
+      "use": "Locate public upstream trust and project records and verify their coverage, status and dates.",
+      "appraisal": "Live registry consulted in 2026. A registry entry, missing record or progress label is not a substitute for authorised records or field verification.",
+      "kind": "official_or_contextual_source",
+      "checked_on": "2026-11-30",
+      "slide_title": "NUPRC trust and project registry",
+      "link_label": "hostcomply.nuprc.gov.ng",
+      "slide_limit": "See the learner guide for the source's scope and limitations.",
+      "licence": "Free to read at source. Teaching cases and commentary are original."
+    },
+    {
+      "id": "S203",
+      "author": "EITI",
+      "year": 2023,
+      "title": "EITI Standard 2023",
+      "url": "https://eiti.org/eiti-standard",
+      "use": "Use extractive disclosure concepts, including social expenditures, to compare reporting scope and evidence.",
+      "appraisal": "Transparency benchmark. It does not authorise spending or replace the PIA reporting chain.",
+      "kind": "official_or_contextual_source",
+      "checked_on": "2026-11-30",
+      "slide_title": "EITI transparency benchmark",
+      "link_label": "eiti.org",
+      "slide_limit": "See the learner guide for the source's scope and limitations.",
+      "licence": "Free to read at source. Teaching cases and commentary are original."
+    },
+    {
+      "id": "S204",
+      "author": "OHCHR",
+      "year": 2011,
+      "title": "Guiding Principles on Business and Human Rights",
+      "url": "https://digitallibrary.un.org/record/720245?ln=en",
+      "use": "Use Principle 31 to examine accessibility, predictability, equity and dialogue in grievance systems.",
+      "appraisal": "International benchmark. Use authorised procedures, emergency contacts and competent routes in actual cases.",
+      "kind": "official_or_contextual_source",
+      "checked_on": "2026-11-30",
+      "slide_title": "OHCHR grievance effectiveness principles",
+      "link_label": "digitallibrary.un.org",
+      "slide_limit": "See the learner guide for the source's scope and limitations.",
+      "licence": "Free to read at source. Teaching cases and commentary are original."
+    },
+    {
+      "id": "R158",
+      "author": "Egbon, Idemudia and Amaeshi",
+      "year": 2018,
+      "title": "Shell Nigeria's Global Memorandum of Understanding and Corporate-Community Accountability Relations",
+      "url": "https://www.pure.ed.ac.uk/ws/portalfiles/portal/29017282/Egbon_etal_2016_AAAJ_Shell_Nigerias_Global_Memorandum.pdf",
+      "use": "Compare upward reporting and accountability to residents in a pre-PIA corporate-community arrangement.",
+      "appraisal": "Historical qualitative case. It does not evaluate current statutory trusts or estimate the effect of the PIA.",
+      "kind": "peer_reviewed_research",
+      "checked_on": "2026-11-30",
+      "slide_title": "Niger Delta accountability case",
+      "link_label": "www.pure.ed.ac.uk",
+      "slide_limit": "See the learner guide for the source's scope and limitations.",
+      "licence": "Free to read in the University of Edinburgh repository.",
+      "quartile": "Accounting, Auditing & Accountability Journal, SCImago 2025 Q1 in Accounting. https://www.scimagojr.com/journalsearch.php?clean=0&q=130105&tip=sid"
+    },
+    {
+      "id": "R159",
+      "author": "Babatunde and Oyemakinde",
+      "year": 2026,
+      "title": "Rethinking the Effectiveness of Statutory Resource Allocation to Drive Sustainable Development in Nigeria",
+      "url": "https://oaulj.oauife.edu.ng/index.php/oaulj/article/download/168/76/664",
+      "use": "Use a recent Nigerian legal analysis to identify questions about governance, resources and local outcomes.",
+      "appraisal": "Legal analysis. Its assessment should be tested against audited receipts, direct field evidence and community feedback.",
+      "kind": "peer_reviewed_research",
+      "checked_on": "2026-11-30",
+      "slide_title": "Recent HCDT legal analysis",
+      "link_label": "oaulj.oauife.edu.ng",
+      "slide_limit": "See the learner guide for the source's scope and limitations.",
+      "licence": "Free to read at source. Teaching cases and commentary are original."
+    },
+    {
+      "id": "R160",
+      "author": "Obuzor and Emeodu",
+      "year": 2025,
+      "title": "Oil Resource Crisis and Social Work Intervention in Emohua Local Government Area, Rivers State, Nigeria",
+      "url": "https://www.ijsds.org/papers/e343acde-7d37-4abc-bfb2-21a4bb21e9f2",
+      "use": "Use the IJSDS abstract to frame social work, livelihoods, participation and referral questions.",
+      "appraisal": "The public abstract describes qualitative secondary-data analysis and does not establish a causal intervention effect.",
+      "kind": "peer_reviewed_research",
+      "checked_on": "2026-11-30",
+      "slide_title": "IJSDS Emohua social work context",
+      "link_label": "www.ijsds.org",
+      "slide_limit": "See the learner guide for the source's scope and limitations.",
+      "licence": "Free to read at source. Teaching cases and commentary are original."
+    }
+  ],
+  "courses": [
+    {
+      "code": "SWP-173",
+      "title": "Petroleum Industry Act and Social Work Practice Boundaries",
+      "slug": "petroleum-industry-act-and-social-work-practice-boundaries",
+      "cover_title": "Petroleum Industry Act\nand Social Work\nPractice Boundaries",
+      "school_code": "SPIA",
+      "school_name": "School of Social Work and the Petroleum Industry Act",
+      "school_display": "Social Work and the\nPetroleum Industry Act",
+      "estimated_minutes": 180,
+      "audience": "Social work learners, community facilitators and development planning staff in upstream petroleum host communities.",
+      "study_guidance": "Use fictional Orumi Creek records. Refer statutory decisions, financial approvals, urgent hazards and disputes through the authorised trust, regulator or qualified service. Complete each practice exercise before reading the feedback.",
+      "practice_safety_note": "Use fictional Orumi Creek records. Refer statutory decisions, financial approvals, urgent hazards and disputes through the authorised trust, regulator or qualified service.",
+      "outcome": "Use a checked source and role map to route an upstream host community issue safely and accurately.",
+      "modules": [
+        {
+          "order": 1,
+          "title": "Read the law and verify which instrument applies",
+          "outcome": "Build a source record that distinguishes operative law, regulator guidance and consultation text.",
+          "paragraphs": [
+            "Start with the legal question, the petroleum activity and the body responsible for the decision. Chapter 3 of the Petroleum Industry Act describes purposes, funding, oversight and duties relating to host communities development trusts. The Act uses the Commission or Authority as appropriate. This learning case concerns upstream petroleum, so use the Nigerian Upstream Petroleum Regulatory Commission as the regulator in the worked examples. Do not reuse upstream procedures for a midstream case without checking the applicable instruments and authority. [S199] [S200]",
+            "Read the gazette identity, commencement information, scope and exact provision. Keep a source note with the title, instrument number, check date and the part that answers the question. Record whether the text is an Act, gazetted regulation, a published implementation tool or a consultation document. A draft amendment can show proposals under consideration. It supplies no operative duty unless the final instrument is verified. A regulator's registry can locate a trust or project but does not itself determine a legal entitlement or establish that a proposed change is in force. [S201] [S202]",
+            "In Orumi Creek, an officer forwards an unsigned extract titled Amendment and tells residents to use a new complaint deadline. Identify its source, check the current rule with the responsible regulator or qualified adviser, and keep the uncertainty explicit in the briefing. Preserve an accessible contact for people with an urgent problem while the check proceeds. Avoid delaying a safeguarding response while resolving a jurisdiction question. Put the exact question and source of the answer in the case record so another practitioner can explain the decision. [S204]"
+          ],
+          "example": "Fictional case: An unsigned extract is circulated as if it imposed a new deadline for grievances.",
+          "activity": "Build a five-field source note and write a response that explains which version and authority must be checked.",
+          "feedback": "Record the instrument identity and publication status, then verify the current process with the competent route.",
+          "sources": [
+            "S199",
+            "S200",
+            "S201",
+            "S202",
+            "S204"
+          ]
+        },
+        {
+          "order": 2,
+          "title": "Separate trust questions from other community issues",
+          "outcome": "Classify a trust project request, environmental concern and supplier matter by decision authority.",
+          "paragraphs": [
+            "Listen for the action the person wants, rather than assuming that every concern in a host community belongs to a development trust. A project proposal needs the route for needs evidence, advice, planning and authorisation. A suspected hazardous condition needs the appropriate incident, health or regulatory response. A local supplier dispute requires the responsible contracting route and applicable Nigerian content checks. Trust resources do not replace other applicable legal duties or qualify every community enterprise to receive a contract. [S199] [S200]",
+            "Orumi Creek residents report that a waterside route became unsafe and request both a drinking water project and an immediate inspection. Protect access to urgent reporting and route the inspection to competent responders. Record the project request through the trust planning and assessment route if applicable. Do not ask residents or learners to enter a hazardous site for photographs or collect samples. Keep evidential questions such as cause, responsibility and lawful remedy with people who can determine them under the relevant process.",
+            "Build a sorting sheet with the requested decision, issue type, urgency, likely authority, minimum information, receiving role and follow-up date. Explain what support is available while each issue is considered. Share information only for the agreed purpose and use approved referral arrangements. The IJSDS account of Emohua describes how livelihoods, environmental concerns and service needs can overlap. Use it to anticipate intersecting barriers and ask what local evidence is needed. Separate participants' reports from verified observations and avoid claiming that one programme solves unrelated needs. A shared meeting can improve coordination when each decision remains traceable to a responsible role. [R160] [S204]"
+          ],
+          "example": "Fictional case: Residents raise an unsafe route, a water project and a contract question in the same meeting.",
+          "activity": "Produce a three-row routing note that identifies urgency, decision authority, minimum data and a review date.",
+          "feedback": "Separate immediate protection, statutory planning and procurement. Keep safe feedback available for each issue.",
+          "sources": [
+            "R160",
+            "S199",
+            "S200",
+            "S204"
+          ]
+        },
+        {
+          "order": 3,
+          "title": "Define a supervised and accountable practice contribution",
+          "outcome": "Explain informed participation, minimum-data referral and professional scope in a trust context.",
+          "paragraphs": [
+            "Social work contributions can include accessible information, inclusive facilitation, support to participate, safe referral and feedback to decision-makers. State what the practitioner can and cannot decide under their role. Explain which planning decisions remain open, what happens to participants' input, who can access records and how a person may raise a concern. A practitioner does not certify trust accounts, approve projects, establish statutory membership or determine liability unless separately empowered and qualified for the function. [S199]",
+            "Orumi appoints a facilitator to consult remote settlements. The facilitator uses accessible notices, considers transport and language, invites people whose views are missing and gives protected ways to decline or disagree. Record broad themes and what remains contested. Keep identifying details out of public minutes and use the minimum information needed for any referral. Verify the lawful and organisational basis for recording or sharing sensitive material before collecting it. Make the limits of confidentiality clear and refer urgent matters through approved routes. [S204]",
+            "Record what the consultation changed. For example, the planning group may add an access requirement and move a session time in response to input. Check which proposals were referred, what the authorised role decided and how that answer reached affected people. Avoid presenting a signature on an attendance sheet as consent to all proposals. Historical accountability research about a Niger Delta corporate-community agreement shows how formal reporting can coexist with weak power to challenge decisions. Use that as a prompt to test whether Orumi residents can actually get a response, correct an error and participate without losing service. [R158] [R160]"
+          ],
+          "example": "Fictional case: An attendance sheet is described as approval of a project that residents have not discussed.",
+          "activity": "Draft a briefing that explains the decision, participation options, privacy and the response or correction route.",
+          "feedback": "Show which role decides, how input is considered and how people can follow up safely.",
+          "sources": [
+            "R158",
+            "R160",
+            "S199",
+            "S204"
+          ]
+        }
+      ],
+      "assessment": {
+        "status": "draft_for_review",
+        "assessment_id": null,
+        "version": "0.1.0",
+        "course_code": "SWP-173",
+        "course_slug": "petroleum-industry-act-and-social-work-practice-boundaries",
+        "title": "Petroleum Industry Act and Social Work Practice Boundaries",
+        "proposed_pass_percent": 70,
+        "minimum_correct": 11,
+        "source_hash_encoding": "canonical-json-sorted-keys-utf8",
+        "authoring_source_sha256": "1f9a213f7950842b791ab56f8dc6eb4ed013ae96a0ac89b78dd569fef19a2528",
+        "catalogue_sha256": "0120683d16ed11ae27e32704292588dcf373e32bc62e80a1c109342268652e78",
+        "modules": [
+          {
+            "order": 1,
+            "title": "Read the law and verify which instrument applies",
+            "outcome": "Build a source record that distinguishes operative law, regulator guidance and consultation text.",
+            "teaching_points": [
+              {
+                "id": "SWP-173-M1-T1",
+                "text": "Identify an operative source."
+              },
+              {
+                "id": "SWP-173-M1-T2",
+                "text": "Choose the sector boundary."
+              },
+              {
+                "id": "SWP-173-M1-T3",
+                "text": "Use a public registry carefully."
+              },
+              {
+                "id": "SWP-173-M1-T4",
+                "text": "Document legal provenance."
+              },
+              {
+                "id": "SWP-173-M1-T5",
+                "text": "Handle urgent needs."
+              }
+            ]
+          },
+          {
+            "order": 2,
+            "title": "Separate trust questions from other community issues",
+            "outcome": "Classify a trust project request, environmental concern and supplier matter by decision authority.",
+            "teaching_points": [
+              {
+                "id": "SWP-173-M2-T1",
+                "text": "Classify a trust project suggestion."
+              },
+              {
+                "id": "SWP-173-M2-T2",
+                "text": "Prioritise a hazard report."
+              },
+              {
+                "id": "SWP-173-M2-T3",
+                "text": "Identify the appropriate contract route."
+              },
+              {
+                "id": "SWP-173-M2-T4",
+                "text": "Protect evidence integrity."
+              },
+              {
+                "id": "SWP-173-M2-T5",
+                "text": "Track multiple decisions."
+              }
+            ]
+          },
+          {
+            "order": 3,
+            "title": "Define a supervised and accountable practice contribution",
+            "outcome": "Explain informed participation, minimum-data referral and professional scope in a trust context.",
+            "teaching_points": [
+              {
+                "id": "SWP-173-M3-T1",
+                "text": "Define the facilitator role."
+              },
+              {
+                "id": "SWP-173-M3-T2",
+                "text": "Interpret attendance accurately."
+              },
+              {
+                "id": "SWP-173-M3-T3",
+                "text": "Minimise transferred information."
+              },
+              {
+                "id": "SWP-173-M3-T4",
+                "text": "Test influence."
+              },
+              {
+                "id": "SWP-173-M3-T5",
+                "text": "Recognise accountability limits."
+              }
+            ]
+          }
+        ],
+        "questions": [
+          {
+            "id": "SWP-173-Q01",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 1,
+            "teaching_point_id": "SWP-173-M1-T1",
+            "question": "What evidence supports treating a proposed upstream regulatory change as operative?",
+            "options": [
+              {
+                "text": "An unsigned slide labelled amendment",
+                "correct": false
+              },
+              {
+                "text": "A consultation invitation with no promulgated text",
+                "correct": false
+              },
+              {
+                "text": "The authenticated final instrument, its publication and commencement information",
+                "correct": true
+              },
+              {
+                "text": "A voice note quoting part of a draft",
+                "correct": false
+              }
+            ],
+            "rationale": "Operative status requires checking the final text and when it applies."
+          },
+          {
+            "id": "SWP-173-Q02",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 1,
+            "teaching_point_id": "SWP-173-M1-T2",
+            "question": "Why should the team identify whether the activity is upstream at the start?",
+            "options": [
+              {
+                "text": "Every petroleum operation follows the same workflow",
+                "correct": false
+              },
+              {
+                "text": "The choice makes every community eligible",
+                "correct": false
+              },
+              {
+                "text": "It replaces the need to read applicable provisions",
+                "correct": false
+              },
+              {
+                "text": "The regulator and applicable procedures can depend on the activity and jurisdiction",
+                "correct": true
+              }
+            ],
+            "rationale": "The correct mandate depends on the actual activity and rule."
+          },
+          {
+            "id": "SWP-173-Q03",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 1,
+            "teaching_point_id": "SWP-173-M1-T3",
+            "question": "Which claim can a public trust entry support by itself?",
+            "options": [
+              {
+                "text": "That information with a stated status appears in the registry as checked",
+                "correct": true
+              },
+              {
+                "text": "That all funds have cleared and all projects have been accepted",
+                "correct": false
+              },
+              {
+                "text": "That a person is automatically entitled to a payment",
+                "correct": false
+              },
+              {
+                "text": "That a draft amendment has commenced",
+                "correct": false
+              }
+            ],
+            "rationale": "A registry entry has a limited evidential scope."
+          },
+          {
+            "id": "SWP-173-Q04",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 1,
+            "teaching_point_id": "SWP-173-M1-T4",
+            "question": "What belongs in an instrument check record?",
+            "options": [
+              {
+                "text": "The editor's name and preferred font",
+                "correct": false
+              },
+              {
+                "text": "Title, number, version or check date, provision, scope and responsible verification role",
+                "correct": true
+              },
+              {
+                "text": "Only the page where the claim was shared",
+                "correct": false
+              },
+              {
+                "text": "A statement that the matter seems routine",
+                "correct": false
+              }
+            ],
+            "rationale": "Another reviewer needs provenance and the remaining verification question."
+          },
+          {
+            "id": "SWP-173-Q05",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 1,
+            "teaching_point_id": "SWP-173-M1-T5",
+            "question": "What action fits a credible urgent concern while a procedural question is being checked?",
+            "options": [
+              {
+                "text": "Hold all urgent support until every document has been reconciled",
+                "correct": false
+              },
+              {
+                "text": "Ask residents to publish personal information",
+                "correct": false
+              },
+              {
+                "text": "Use the approved urgent referral route and separately verify the procedural question",
+                "correct": true
+              },
+              {
+                "text": "Promise a legal remedy outside the role",
+                "correct": false
+              }
+            ],
+            "rationale": "Urgent protection and legal-source checking can require different actions."
+          },
+          {
+            "id": "SWP-173-Q06",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 2,
+            "teaching_point_id": "SWP-173-M2-T1",
+            "question": "Which first route fits a proposed long-term community water project under an applicable trust?",
+            "options": [
+              {
+                "text": "Treat it as a confirmed procurement award",
+                "correct": false
+              },
+              {
+                "text": "Classify it as evidence of an emergency inspection",
+                "correct": false
+              },
+              {
+                "text": "Send the entire request to a private vendor to decide",
+                "correct": false
+              },
+              {
+                "text": "Record it through the community advisory and authorised planning process",
+                "correct": true
+              }
+            ],
+            "rationale": "A project suggestion needs assessment and the applicable planning and approval route."
+          },
+          {
+            "id": "SWP-173-Q07",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 2,
+            "teaching_point_id": "SWP-173-M2-T2",
+            "question": "What comes first when a resident reports an immediate hazard near the proposed route?",
+            "options": [
+              {
+                "text": "Use the approved urgent referral and qualified response route",
+                "correct": true
+              },
+              {
+                "text": "Send learners to investigate the site independently",
+                "correct": false
+              },
+              {
+                "text": "Wait for the next annual trust audit",
+                "correct": false
+              },
+              {
+                "text": "Set a contract price to fix it without authority",
+                "correct": false
+              }
+            ],
+            "rationale": "Protect people and use verified incident arrangements."
+          },
+          {
+            "id": "SWP-173-Q08",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 2,
+            "teaching_point_id": "SWP-173-M2-T3",
+            "question": "Who should verify requirements for a specific supplier opportunity?",
+            "options": [
+              {
+                "text": "An unrelated community volunteer as sole approver",
+                "correct": false
+              },
+              {
+                "text": "The authorised contracting and compliance functions",
+                "correct": true
+              },
+              {
+                "text": "A person who attended the previous workshop",
+                "correct": false
+              },
+              {
+                "text": "The health desk acting as procurement office",
+                "correct": false
+              }
+            ],
+            "rationale": "Supplier criteria and decisions require competent review."
+          },
+          {
+            "id": "SWP-173-Q09",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 2,
+            "teaching_point_id": "SWP-173-M2-T4",
+            "question": "How should an unverified report of environmental damage appear in the record?",
+            "options": [
+              {
+                "text": "As a final finding of fault",
+                "correct": false
+              },
+              {
+                "text": "As a reason to publish unrelated case identities",
+                "correct": false
+              },
+              {
+                "text": "As a reported concern with source, urgency and verification status",
+                "correct": true
+              },
+              {
+                "text": "As a confirmed project outcome",
+                "correct": false
+              }
+            ],
+            "rationale": "A report and a verified finding carry different evidential weight."
+          },
+          {
+            "id": "SWP-173-Q10",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 2,
+            "teaching_point_id": "SWP-173-M2-T5",
+            "question": "What helps keep overlapping requests distinct after one meeting?",
+            "options": [
+              {
+                "text": "A single undefined action assigned to everyone",
+                "correct": false
+              },
+              {
+                "text": "A shared press statement promising every result",
+                "correct": false
+              },
+              {
+                "text": "One referral with no receiving role or due date",
+                "correct": false
+              },
+              {
+                "text": "A separate owner and follow-up record for each requested decision",
+                "correct": true
+              }
+            ],
+            "rationale": "Separate records prevent unresolved authority and handoff gaps."
+          },
+          {
+            "id": "SWP-173-Q11",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 3,
+            "teaching_point_id": "SWP-173-M3-T1",
+            "question": "Which action fits a social worker facilitating a trust consultation?",
+            "options": [
+              {
+                "text": "Make participation accessible and route proposals and concerns to authorised roles",
+                "correct": true
+              },
+              {
+                "text": "Sign the audited accounts as a community facilitator",
+                "correct": false
+              },
+              {
+                "text": "Approve a contractor on behalf of the trustees",
+                "correct": false
+              },
+              {
+                "text": "Determine legal liability for an operational incident",
+                "correct": false
+              }
+            ],
+            "rationale": "Facilitation supports informed input and appropriate referral."
+          },
+          {
+            "id": "SWP-173-Q12",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 3,
+            "teaching_point_id": "SWP-173-M3-T2",
+            "question": "What does an attendance signature establish on its own?",
+            "options": [
+              {
+                "text": "Consent to every proposed project",
+                "correct": false
+              },
+              {
+                "text": "The recorded attendance under the stated collection method",
+                "correct": true
+              },
+              {
+                "text": "An approved allocation to the person's settlement",
+                "correct": false
+              },
+              {
+                "text": "Agreement to public sharing of personal information",
+                "correct": false
+              }
+            ],
+            "rationale": "Attendance is distinct from informed agreement to a decision."
+          },
+          {
+            "id": "SWP-173-Q13",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 3,
+            "teaching_point_id": "SWP-173-M3-T3",
+            "question": "What should be included in an agreed referral?",
+            "options": [
+              {
+                "text": "The person's entire household history for all partners",
+                "correct": false
+              },
+              {
+                "text": "All private comments from other residents",
+                "correct": false
+              },
+              {
+                "text": "Minimum relevant information for the stated purpose, recipient and safe follow-up",
+                "correct": true
+              },
+              {
+                "text": "Only a public photo of the person concerned",
+                "correct": false
+              }
+            ],
+            "rationale": "Purpose and necessity guide proportionate referral records."
+          },
+          {
+            "id": "SWP-173-Q14",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 3,
+            "teaching_point_id": "SWP-173-M3-T4",
+            "question": "Which record helps show that engagement had a practical effect?",
+            "options": [
+              {
+                "text": "Only the number of chairs used",
+                "correct": false
+              },
+              {
+                "text": "A list of attendees with contact details",
+                "correct": false
+              },
+              {
+                "text": "An unsigned statement that all concerns were closed",
+                "correct": false
+              },
+              {
+                "text": "A dated log of input, response, authorised decision and how it was communicated",
+                "correct": true
+              }
+            ],
+            "rationale": "The decision trail shows influence and accountability."
+          },
+          {
+            "id": "SWP-173-Q15",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 3,
+            "teaching_point_id": "SWP-173-M3-T5",
+            "question": "What question can the historical Niger Delta study help frame?",
+            "options": [
+              {
+                "text": "Can affected people challenge decisions and receive a response despite routine reporting?",
+                "correct": true
+              },
+              {
+                "text": "Does the present trust satisfy every PIA obligation?",
+                "correct": false
+              },
+              {
+                "text": "Which trustee is legally liable in the fictional case?",
+                "correct": false
+              },
+              {
+                "text": "How much must the current regulator disburse?",
+                "correct": false
+              }
+            ],
+            "rationale": "Historical research points to questions that require current local evidence."
+          }
+        ]
+      }
+    },
+    {
+      "code": "SWP-174",
+      "title": "Host Community Trust Structures and Governance",
+      "slug": "host-community-trust-structures-and-governance",
+      "cover_title": "Host Community Trust\nStructures and Governance",
+      "school_code": "SPIA",
+      "school_name": "School of Social Work and the Petroleum Industry Act",
+      "school_display": "Social Work and the\nPetroleum Industry Act",
+      "estimated_minutes": 180,
+      "audience": "Social work learners, community facilitators and development planning staff in upstream petroleum host communities.",
+      "study_guidance": "Use fictional Orumi Creek records. Refer statutory decisions, financial approvals, urgent hazards and disputes through the authorised trust, regulator or qualified service. Complete each practice exercise before reading the feedback.",
+      "practice_safety_note": "Use fictional Orumi Creek records. Refer statutory decisions, financial approvals, urgent hazards and disputes through the authorised trust, regulator or qualified service.",
+      "outcome": "Trace a trust decision from community advice through authorised governance and documented oversight.",
+      "modules": [
+        {
+          "order": 1,
+          "title": "Map the settlor, trustees and committees",
+          "outcome": "Allocate distinct formation, approval, administration, advice and reporting duties under Chapter 3.",
+          "paragraphs": [
+            "The settlor's duties include establishing the trust under section 235 and conducting the needs assessment under section 251. Read section 242 to distinguish the settlor's role in constituting the Board of Trustees, in consultation with host communities as specified, from the applicable regulator's approval of Board membership. Check the current trust constitution and approval record before assigning a decision to a person. An operator contact may facilitate a process without replacing trustees as the trust's governance body. [S199] [S200]",
+            "Under sections 243, 247 and 248, trustees oversee trust administration, approve projects and establish the management committee. The management committee prepares the budget, manages contracting and project execution within the statutory arrangements and reports to trustees. Under sections 249 and 250, the advisory committee gives communities a route to articulate projects, monitor progress and send advice to management. It does not hold the same authority as the trustees. The roles may meet together, but the record must still show which body acted in which capacity. [S199]",
+            "In Orumi, a village delegate calls a community recommendation an approved award. Trace the actual route from proposal, evidence and advisory input to management review and the appropriate trustee decision. Record the recommending body, deciding body, verification evidence, handoff and review date. Use the regulator registry to locate relevant public records and the approved constitution and minutes to substantiate the decision. Check the authorised route before contacting a project officer on behalf of residents. For any undecided matter, agree who will confirm the status and when the community will receive a correction. [S202] [R159]"
+          ],
+          "example": "Fictional case: A delegate announces that an advisory committee recommendation is a signed contract.",
+          "activity": "Draw a responsibility map for formation, advice, budget preparation, project approval and supervision.",
+          "feedback": "Keep recommendations distinct from approval. Verify the operative constitution, roles and records for the project.",
+          "sources": [
+            "R159",
+            "S199",
+            "S200",
+            "S202"
+          ]
+        },
+        {
+          "order": 2,
+          "title": "Support representation and control conflicts",
+          "outcome": "Test whether participation, nominations and decisions reflect the verified governance process.",
+          "paragraphs": [
+            "Representation involves both formal nomination and ongoing ability to raise concerns. Read the requirements for each governance body instead of assuming they are identical. Under section 247, the management committee includes a representative nominated by each host community as a non-executive member, alongside executive members selected by the trustees. Check the exact nomination records, approvals and constitution. Verify which groups a representative heard, which views differed and how people can participate outside a formal meeting. [S199]",
+            "Oruoma and Bekiri, two fictional settlements in Orumi Creek, disagree about who was heard in a nomination meeting. Show the verified process, provide accessible records where permitted, and ask households excluded from the meeting how they can raise a concern. Verify the agenda, nomination authority and response route. Avoid inferring consent from attendance. Where roles overlap, document who spoke for the community and who made the decision. A change in membership requires the appropriate process, review and record.",
+            "Another issue arises when a member has a close interest in a project bidder. Make the interest visible through the approved process and confirm whether the member must abstain, leave the evaluation or take other action. Do not publish unnecessary personal information or independently decide a disputed disqualification. Record the authorised response, meeting status and review route. Egbon and colleagues' historical Niger Delta case shows why producing reports does not guarantee effective downward accountability. Ask whether an excluded group can question a decision and receive an answer in a format it can use. Measurable correction and participation are more informative than the number of meetings alone. [R158] [S204]"
+          ],
+          "example": "Fictional case: One settlement disputes who took part in a nomination. A committee member also has a disclosed interest in a bidder.",
+          "activity": "Write separate governance entries for the representation concern and the conflict, with records and an authorised response.",
+          "feedback": "Trace nominations and consultation, handle the interest through the applicable procedure and provide a safe response route.",
+          "sources": [
+            "R158",
+            "S199",
+            "S204"
+          ]
+        },
+        {
+          "order": 3,
+          "title": "Trace oversight, reporting and corrective action",
+          "outcome": "Prepare a trust oversight calendar that ties evidence, sign-off and follow-up to the responsible bodies.",
+          "paragraphs": [
+            "A trust oversight calendar should include monitoring, finance reconciliation, project progress, statutory reporting and responses to issues. Sections 254 and 255 address account and reporting duties. Section 255 identifies a mid-year management committee report to the trustees and a chain for annual reports with audited accounts from management to trustees, trustees to the settlor and the settlor to the competent regulator. Verify current applicability, actual dates and authorised submission routes before using the calendar for real operations. [S199] [S200]",
+            "Oruoma's water-point dashboard shows a facility marked complete. The team needs the relevant milestone, signed inspection and service availability evidence, outstanding defects and the accountable response. The registry helps locate public project records but does not certify that the facility is usable. Compare documents with qualified verification and protected community feedback. Record which dates reflect reporting and which represent actual events. An old status label may describe progress at the time rather than the current situation. [S202]",
+            "Preserve copies of original evidence in the approved record system. A correction should show the original entry, what changed, why, which source substantiates the change, who approved it and when it was communicated. Escalate unresolved or significant discrepancies through the appropriate oversight channel. Use a public summary with objectives, milestones and safe status information alongside the statutory chain. EITI guidance offers reporting concepts for social expenditure, but does not define Orumi's trust duties. Historical community-accountability research can inform questions about whether affected people can ask for, interpret and challenge the evidence. Give each unresolved action a named role and due date. [S203] [R158]"
+          ],
+          "example": "Fictional case: A project is labelled complete online, but the facility has no verified inspection and residents report it is unavailable.",
+          "activity": "Build a calendar row for evidence reconciliation, status correction, responsible review and feedback.",
+          "feedback": "Verify actual project status with responsible records and users. Keep the statutory reporting chain and public feedback distinct.",
+          "sources": [
+            "R158",
+            "S199",
+            "S200",
+            "S202",
+            "S203"
+          ]
+        }
+      ],
+      "assessment": {
+        "status": "draft_for_review",
+        "assessment_id": null,
+        "version": "0.1.0",
+        "course_code": "SWP-174",
+        "course_slug": "host-community-trust-structures-and-governance",
+        "title": "Host Community Trust Structures and Governance",
+        "proposed_pass_percent": 70,
+        "minimum_correct": 11,
+        "source_hash_encoding": "canonical-json-sorted-keys-utf8",
+        "authoring_source_sha256": "11c5e26ec51a601102e587b528407f1379973b390c7c9987a2dd0bc271a9eb01",
+        "catalogue_sha256": "4af1553705623d1919e28e295a7384b1a12b39100a3071c54a1b1d0de89408a8",
+        "modules": [
+          {
+            "order": 1,
+            "title": "Map the settlor, trustees and committees",
+            "outcome": "Allocate distinct formation, approval, administration, advice and reporting duties under Chapter 3.",
+            "teaching_points": [
+              {
+                "id": "SWP-174-M1-T1",
+                "text": "Locate the formation duty."
+              },
+              {
+                "id": "SWP-174-M1-T2",
+                "text": "Verify Board membership."
+              },
+              {
+                "id": "SWP-174-M1-T3",
+                "text": "Assign project approval."
+              },
+              {
+                "id": "SWP-174-M1-T4",
+                "text": "Assign supervision."
+              },
+              {
+                "id": "SWP-174-M1-T5",
+                "text": "Route an advisory proposal."
+              }
+            ]
+          },
+          {
+            "order": 2,
+            "title": "Support representation and control conflicts",
+            "outcome": "Test whether participation, nominations and decisions reflect the verified governance process.",
+            "teaching_points": [
+              {
+                "id": "SWP-174-M2-T1",
+                "text": "Verify a management nomination."
+              },
+              {
+                "id": "SWP-174-M2-T2",
+                "text": "Distinguish attendance and representation."
+              },
+              {
+                "id": "SWP-174-M2-T3",
+                "text": "Handle a bidder conflict."
+              },
+              {
+                "id": "SWP-174-M2-T4",
+                "text": "Create an accessible decision record."
+              },
+              {
+                "id": "SWP-174-M2-T5",
+                "text": "Review meaningful participation."
+              }
+            ]
+          },
+          {
+            "order": 3,
+            "title": "Trace oversight, reporting and corrective action",
+            "outcome": "Prepare a trust oversight calendar that ties evidence, sign-off and follow-up to the responsible bodies.",
+            "teaching_points": [
+              {
+                "id": "SWP-174-M3-T1",
+                "text": "Follow the statutory report chain."
+              },
+              {
+                "id": "SWP-174-M3-T2",
+                "text": "Verify a public label."
+              },
+              {
+                "id": "SWP-174-M3-T3",
+                "text": "Record a correction."
+              },
+              {
+                "id": "SWP-174-M3-T4",
+                "text": "Distinguish reporting regimes."
+              },
+              {
+                "id": "SWP-174-M3-T5",
+                "text": "Make oversight actionable."
+              }
+            ]
+          }
+        ],
+        "questions": [
+          {
+            "id": "SWP-174-Q01",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 1,
+            "teaching_point_id": "SWP-174-M1-T1",
+            "question": "Which role has the statutory trust establishment duty under section 235?",
+            "options": [
+              {
+                "text": "The community social worker acting independently",
+                "correct": false
+              },
+              {
+                "text": "The lowest bidder for a potential project",
+                "correct": false
+              },
+              {
+                "text": "The settlor within the applicable requirements",
+                "correct": true
+              },
+              {
+                "text": "The project's external evaluator",
+                "correct": false
+              }
+            ],
+            "rationale": "The settlor has formation duties that cannot pass to an informal facilitator."
+          },
+          {
+            "id": "SWP-174-Q02",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 1,
+            "teaching_point_id": "SWP-174-M1-T2",
+            "question": "What should be checked before treating Board appointments as authorised?",
+            "options": [
+              {
+                "text": "An attendance sheet from a local meeting alone",
+                "correct": false
+              },
+              {
+                "text": "The nomination made in an informal message",
+                "correct": false
+              },
+              {
+                "text": "An unauthorised consultant's preferred list",
+                "correct": false
+              },
+              {
+                "text": "The applicable consultation, selection and regulator approval records",
+                "correct": true
+              }
+            ],
+            "rationale": "Distinguish nominations and consultation from the final verified procedure."
+          },
+          {
+            "id": "SWP-174-Q03",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 1,
+            "teaching_point_id": "SWP-174-M1-T3",
+            "question": "Which body approves projects for use of the trust fund under section 243?",
+            "options": [
+              {
+                "text": "The Board of Trustees",
+                "correct": true
+              },
+              {
+                "text": "The advisory committee acting alone",
+                "correct": false
+              },
+              {
+                "text": "The training provider",
+                "correct": false
+              },
+              {
+                "text": "An individual community delegate",
+                "correct": false
+              }
+            ],
+            "rationale": "Project approval is a trustee responsibility within the Act."
+          },
+          {
+            "id": "SWP-174-Q04",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 1,
+            "teaching_point_id": "SWP-174-M1-T4",
+            "question": "What can the management committee do under section 248?",
+            "options": [
+              {
+                "text": "Replace the commercial court in a contractor dispute",
+                "correct": false
+              },
+              {
+                "text": "Supervise project execution and report to trustees",
+                "correct": true
+              },
+              {
+                "text": "Approve itself as the regulator",
+                "correct": false
+              },
+              {
+                "text": "Alter the statute by its meeting vote",
+                "correct": false
+              }
+            ],
+            "rationale": "The Act gives management administrative and supervision duties."
+          },
+          {
+            "id": "SWP-174-Q05",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 1,
+            "teaching_point_id": "SWP-174-M1-T5",
+            "question": "What record should follow a community project articulated through the advisory committee?",
+            "options": [
+              {
+                "text": "A signed invoice classified as an approved project",
+                "correct": false
+              },
+              {
+                "text": "An undefined task assigned to all groups",
+                "correct": false
+              },
+              {
+                "text": "A traceable recommendation to management followed by the required review and decision",
+                "correct": true
+              },
+              {
+                "text": "Immediate spending without a decision",
+                "correct": false
+              }
+            ],
+            "rationale": "Advice has a documented route before spending or contracting."
+          },
+          {
+            "id": "SWP-174-Q06",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 2,
+            "teaching_point_id": "SWP-174-M2-T1",
+            "question": "What establishes the source of the non-executive representative's nomination under section 247?",
+            "options": [
+              {
+                "text": "The bidder's supplier-registration form",
+                "correct": false
+              },
+              {
+                "text": "The fund manager's investment report",
+                "correct": false
+              },
+              {
+                "text": "An unrelated provider's attendance register",
+                "correct": false
+              },
+              {
+                "text": "The appropriate host community nomination record",
+                "correct": true
+              }
+            ],
+            "rationale": "Nomination provenance should match the statutory role."
+          },
+          {
+            "id": "SWP-174-Q07",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 2,
+            "teaching_point_id": "SWP-174-M2-T2",
+            "question": "What extra check helps assess whether the nomination consultation reached affected residents?",
+            "options": [
+              {
+                "text": "Ask which settlements and groups could participate, how dissent was handled and how to follow up",
+                "correct": true
+              },
+              {
+                "text": "Count signatures as proof every view was included",
+                "correct": false
+              },
+              {
+                "text": "Assume people absent from the meeting supported it",
+                "correct": false
+              },
+              {
+                "text": "Measure only how long the meeting lasted",
+                "correct": false
+              }
+            ],
+            "rationale": "Representation needs practical access and a response."
+          },
+          {
+            "id": "SWP-174-Q08",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 2,
+            "teaching_point_id": "SWP-174-M2-T3",
+            "question": "What should a committee do after a member discloses a bidder interest?",
+            "options": [
+              {
+                "text": "Give the member exclusive control to avoid delay",
+                "correct": false
+              },
+              {
+                "text": "Follow the authorised conflict procedure and record the decision on participation",
+                "correct": true
+              },
+              {
+                "text": "Delete the disclosure once a shortlist exists",
+                "correct": false
+              },
+              {
+                "text": "Share competitors' documents with the member privately",
+                "correct": false
+              }
+            ],
+            "rationale": "An authorised and recorded response protects fair decisions."
+          },
+          {
+            "id": "SWP-174-Q09",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 2,
+            "teaching_point_id": "SWP-174-M2-T4",
+            "question": "What public detail best supports accountability without exposing private data?",
+            "options": [
+              {
+                "text": "Personal case files and telephone numbers",
+                "correct": false
+              },
+              {
+                "text": "Protected bid details unrelated to the concern",
+                "correct": false
+              },
+              {
+                "text": "The decision, reasons, responsible body and safe correction route",
+                "correct": true
+              },
+              {
+                "text": "Only an unsigned agenda with no outcome",
+                "correct": false
+              }
+            ],
+            "rationale": "Proportionate disclosure can support informed review."
+          },
+          {
+            "id": "SWP-174-Q10",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 2,
+            "teaching_point_id": "SWP-174-M2-T5",
+            "question": "Which result best shows a group's concern could influence the process?",
+            "options": [
+              {
+                "text": "More general circulars sent to already represented groups",
+                "correct": false
+              },
+              {
+                "text": "A count of chairs in the nomination meeting",
+                "correct": false
+              },
+              {
+                "text": "A headline summary issued without a response route",
+                "correct": false
+              },
+              {
+                "text": "A documented response and a verified correction or reasoned decision shared with that group",
+                "correct": true
+              }
+            ],
+            "rationale": "An accessible feedback loop links input to action."
+          },
+          {
+            "id": "SWP-174-Q11",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 3,
+            "teaching_point_id": "SWP-174-M3-T1",
+            "question": "Which sequence reflects the annual reporting direction in section 255?",
+            "options": [
+              {
+                "text": "Management committee, trustees, settlor, competent regulator",
+                "correct": true
+              },
+              {
+                "text": "Community facilitator, bidder, project vendor, social media group",
+                "correct": false
+              },
+              {
+                "text": "Regulator, contractor, residents, fund manager",
+                "correct": false
+              },
+              {
+                "text": "Advisory committee pays and files accounts on behalf of all bodies",
+                "correct": false
+              }
+            ],
+            "rationale": "The annual reports with audited accounts follow the prescribed chain."
+          },
+          {
+            "id": "SWP-174-Q12",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 3,
+            "teaching_point_id": "SWP-174-M3-T2",
+            "question": "What additional evidence helps establish that the completed water point serves its intended users?",
+            "options": [
+              {
+                "text": "A second copy of the same dashboard label",
+                "correct": false
+              },
+              {
+                "text": "Acceptance and operating evidence plus appropriate confirmation of practical access",
+                "correct": true
+              },
+              {
+                "text": "A promotional launch photo with no date",
+                "correct": false
+              },
+              {
+                "text": "An unsigned project wish list",
+                "correct": false
+              }
+            ],
+            "rationale": "Physical acceptance and useful service require distinct evidence."
+          },
+          {
+            "id": "SWP-174-Q13",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 3,
+            "teaching_point_id": "SWP-174-M3-T3",
+            "question": "Which information belongs in a dated change entry?",
+            "options": [
+              {
+                "text": "A revised status with the earlier record erased",
+                "correct": false
+              },
+              {
+                "text": "Only the name of the person who noticed the error",
+                "correct": false
+              },
+              {
+                "text": "Earlier status, corrected status, reason, supporting evidence and accountable approval",
+                "correct": true
+              },
+              {
+                "text": "An informal assurance that future reports will be accurate",
+                "correct": false
+              }
+            ],
+            "rationale": "A correction should be reproducible and traceable."
+          },
+          {
+            "id": "SWP-174-Q14",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 3,
+            "teaching_point_id": "SWP-174-M3-T4",
+            "question": "What is a suitable role for the EITI Standard in this exercise?",
+            "options": [
+              {
+                "text": "An authority to approve expenditure from a trust account",
+                "correct": false
+              },
+              {
+                "text": "A replacement for the entire PIA reporting chain",
+                "correct": false
+              },
+              {
+                "text": "A guarantee of project completion",
+                "correct": false
+              },
+              {
+                "text": "A transparency benchmark for discussing disclosure scope and evidence",
+                "correct": true
+              }
+            ],
+            "rationale": "External benchmarks can improve transparency without changing statutory authority."
+          },
+          {
+            "id": "SWP-174-Q15",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 3,
+            "teaching_point_id": "SWP-174-M3-T5",
+            "question": "Which follow-up helps prevent an unresolved defect disappearing from the record?",
+            "options": [
+              {
+                "text": "Assign a responsible role, due date, verification evidence and escalation route",
+                "correct": true
+              },
+              {
+                "text": "Mark the defect resolved when a meeting ends",
+                "correct": false
+              },
+              {
+                "text": "Retain only a number without an owner",
+                "correct": false
+              },
+              {
+                "text": "Wait for next year with no service check",
+                "correct": false
+              }
+            ],
+            "rationale": "A dated, owned response enables review."
+          }
+        ]
+      }
+    },
+    {
+      "code": "SWP-175",
+      "title": "Participatory Needs Assessment and Development Plans",
+      "slug": "participatory-needs-assessment-and-development-plans",
+      "cover_title": "Participatory Needs\nAssessment and\nDevelopment Plans",
+      "school_code": "SPIA",
+      "school_name": "School of Social Work and the Petroleum Industry Act",
+      "school_display": "Social Work and the\nPetroleum Industry Act",
+      "estimated_minutes": 180,
+      "audience": "Social work learners, community facilitators and development planning staff in upstream petroleum host communities.",
+      "study_guidance": "Use fictional Orumi Creek records. Refer statutory decisions, financial approvals, urgent hazards and disputes through the authorised trust, regulator or qualified service. Complete each practice exercise before reading the feedback.",
+      "practice_safety_note": "Use fictional Orumi Creek records. Refer statutory decisions, financial approvals, urgent hazards and disputes through the authorised trust, regulator or qualified service.",
+      "outcome": "Produce a needs-to-project trace that shows participation, evidence, feasibility and statutory review.",
+      "modules": [
+        {
+          "order": 1,
+          "title": "Define the needs assessment and its evidence",
+          "outcome": "Identify the statutory assessment responsibility and assemble a defensible community evidence plan.",
+          "paragraphs": [
+            "Section 251 places the needs assessment duty with the settlor and requires attention to social, environmental and economic conditions, effects of proposed petroleum operations and a strategy responding to identified needs and effects. Make a scope note for each affected host community. Check the actual trust and licence or lease records and the current upstream procedures. An assessment can use skilled facilitators and technical advisers. The duty and approval arrangement remain with the responsible bodies. [S199] [S200]",
+            "At Orumi Creek, reported needs include interruptions to primary care access and unreliable water collection. Start with questions about who is affected, where and when. Gather service logs, accessible observations, household accounts and qualified evidence for environmental or infrastructure questions. Record a collection method, source and limitation for each finding. Distinguish the problem experienced from any claim about its cause. For potentially hazardous conditions, use competent inspection and approved incident processes. Learners should not gather samples or enter restricted areas.",
+            "Construct a map of residents and institutions with relevant knowledge, including groups likely to be missed by official records. Compare women working away from meetings, youth, disability groups, residents with limited transport and community leaders. Check dissent against additional evidence and preserve proportionate privacy. Ask participants to confirm whether the draft interpretation reflects what they told the team. IJSDS context from Emohua illustrates how livelihood and service issues can intersect, but each proposed decision needs evidence from the relevant population and period. Keep conflicting observations visible and identify the accountable verification owner. [R160] [S204]"
+          ],
+          "example": "Fictional case: A clinic log suggests low use. Residents report seasonal transport problems and ask for a new facility.",
+          "activity": "Draft a scope and source matrix for two settlements, including one question for a qualified specialist and one group missing from service records.",
+          "feedback": "Use complementary evidence, record whose experience is missing and distinguish observed barriers from unverified causes.",
+          "sources": [
+            "R160",
+            "S199",
+            "S200",
+            "S204"
+          ]
+        },
+        {
+          "order": 2,
+          "title": "Consult each community and document influence",
+          "outcome": "Plan accessible participation with a reviewable record of concerns and proposed responses.",
+          "paragraphs": [
+            "Chapter 3 requires evidence of engagement with affected communities, attention to reasonable concerns of women, youth and community leaders, and engagement on the response strategy. Plan participation before deciding what infrastructure to propose. Give each community information about the decision, available choices, timetable, responsibility and privacy. Offer more than one way to contribute, and record who was heard without exposing sensitive details in collective records. [S199]",
+            "Orumi's riverside settlement cannot reliably reach the central meeting. Compare a local session, short interviews and assisted written submissions. Check travel, timing, language and disability access. Do not treat a resident's decision to decline as opposition or support. Use a protected route for dissatisfaction and preserve relevant alternatives when people fear loss of benefits or retaliation. Explain why a proposal fits or does not fit the mandate and which questions can be referred elsewhere. [S204]",
+            "Summarise input by affected settlement and group only where reporting is proportionate. A response matrix can connect the concern, source, disposition, reason, receiving role and date. Show whether planners changed the proposal, explained a constraint or referred the issue. Confirm that the response reached the relevant people in a usable format and allow corrections. Egbon and colleagues' historical case raises questions about who controls reporting and decisions. Use it to check whether Orumi's participation includes actual influence and an accessible response route. Keep collection and analysis evidence available through the appropriate approved process. [R158] [R160]\n Before reporting a consensus, invite each group to check the record and identify any differences lost in translation. Preserve material discrepancies for the plan reviewer."
+          ],
+          "example": "Fictional case: The central meeting reaches several leaders, but women working at river markets and residents with mobility barriers are absent.",
+          "activity": "Design two complementary consultation routes and a response matrix with one decision or referral for each recorded concern.",
+          "feedback": "Check who can participate and whether responses reach them. Explain how decisions changed and how people can challenge errors.",
+          "sources": [
+            "R158",
+            "R160",
+            "S199",
+            "S204"
+          ]
+        },
+        {
+          "order": 3,
+          "title": "Trace each planned project to evidence and review",
+          "outcome": "Write a project entry that links the needs assessment, lawful planning basis, cost, timeline and verification.",
+          "paragraphs": [
+            "Under sections 251 and 252, the development plan is tied to the needs assessment and the section 245 matrix, with projects, timing, budget, reasons, objectives and ongoing review. The settlor develops and submits the plan under the applicable arrangements described in the Act. Review the required roles, sector procedures and Nigerian content provision in the Act with the responsible functions. Trace each project row to the assessed need and to an authorised decision. A ranked community suggestion has value but still needs formal review before it enters a release or procurement decision. [S199] [S200]",
+            "At Orumi, a proposed clinic outreach service responds to repeated access interruptions. Define the target group, baseline, scope, costs, staffing, access requirements and longer-term operator. Compare a mobile service with rehabilitating an existing facility. Set dates for readiness, implementation and review. Record which partners are committed and which approvals or technical checks remain open. Separate the output of holding a session from outcomes such as more reliable use by intended groups.",
+            "Connect project selection to a verification and feedback plan. An approved facility may be inaccessible during the wet season. Monitor availability and practical access under relevant conditions and report trade-offs with authorised evidence. Give a named role responsibility for answering complaints, recording deviations and reviewing the choice. A recent Nigerian legal study can guide questions about governance and benefit distribution, while the assessment and actual records provide evidence for this decision. Store findings and changes in a versioned record so a reviewer can trace why a project was added, revised or set aside. [R159] [S202]"
+          ],
+          "example": "Fictional case: Residents propose both a new building and mobile outreach. Existing records describe a service-access gap but lack maintenance commitments.",
+          "activity": "Draft a project entry with evidence, objectives, option comparison, budget, access conditions, owner and review date.",
+          "feedback": "Show how the option responds to assessed needs and the plan. Confirm the service operator and keep unresolved conditions visible.",
+          "sources": [
+            "R159",
+            "S199",
+            "S200",
+            "S202"
+          ]
+        }
+      ],
+      "assessment": {
+        "status": "draft_for_review",
+        "assessment_id": null,
+        "version": "0.1.0",
+        "course_code": "SWP-175",
+        "course_slug": "participatory-needs-assessment-and-development-plans",
+        "title": "Participatory Needs Assessment and Development Plans",
+        "proposed_pass_percent": 70,
+        "minimum_correct": 11,
+        "source_hash_encoding": "canonical-json-sorted-keys-utf8",
+        "authoring_source_sha256": "2ebb695e4d1e1887dc64e0647849495e829dcbef53bd19433fb8ed553801b029",
+        "catalogue_sha256": "62311d1e3693ca45d0bd1e817ea46e29f01339b24c6f71953334cb449aa41e35",
+        "modules": [
+          {
+            "order": 1,
+            "title": "Define the needs assessment and its evidence",
+            "outcome": "Identify the statutory assessment responsibility and assemble a defensible community evidence plan.",
+            "teaching_points": [
+              {
+                "id": "SWP-175-M1-T1",
+                "text": "Locate the assessment duty."
+              },
+              {
+                "id": "SWP-175-M1-T2",
+                "text": "Cover the prescribed perspectives."
+              },
+              {
+                "id": "SWP-175-M1-T3",
+                "text": "Test a competing explanation."
+              },
+              {
+                "id": "SWP-175-M1-T4",
+                "text": "Refer a technical question."
+              },
+              {
+                "id": "SWP-175-M1-T5",
+                "text": "Record an unresolved finding."
+              }
+            ]
+          },
+          {
+            "order": 2,
+            "title": "Consult each community and document influence",
+            "outcome": "Plan accessible participation with a reviewable record of concerns and proposed responses.",
+            "teaching_points": [
+              {
+                "id": "SWP-175-M2-T1",
+                "text": "Align with section 251."
+              },
+              {
+                "id": "SWP-175-M2-T2",
+                "text": "Offer a suitable alternative."
+              },
+              {
+                "id": "SWP-175-M2-T3",
+                "text": "Handle a decline fairly."
+              },
+              {
+                "id": "SWP-175-M2-T4",
+                "text": "Show consultation influence."
+              },
+              {
+                "id": "SWP-175-M2-T5",
+                "text": "Verify communication."
+              }
+            ]
+          },
+          {
+            "order": 3,
+            "title": "Trace each planned project to evidence and review",
+            "outcome": "Write a project entry that links the needs assessment, lawful planning basis, cost, timeline and verification.",
+            "teaching_points": [
+              {
+                "id": "SWP-175-M3-T1",
+                "text": "Link project selection to evidence."
+              },
+              {
+                "id": "SWP-175-M3-T2",
+                "text": "Use the development plan matrix."
+              },
+              {
+                "id": "SWP-175-M3-T3",
+                "text": "Check a maintenance dependency."
+              },
+              {
+                "id": "SWP-175-M3-T4",
+                "text": "Choose an outcome indicator."
+              },
+              {
+                "id": "SWP-175-M3-T5",
+                "text": "Version a planning decision."
+              }
+            ]
+          }
+        ],
+        "questions": [
+          {
+            "id": "SWP-175-Q01",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 1,
+            "teaching_point_id": "SWP-175-M1-T1",
+            "question": "Who is assigned the needs assessment duty under section 251?",
+            "options": [
+              {
+                "text": "A contractor solely because it submitted a bid",
+                "correct": false
+              },
+              {
+                "text": "A community social worker independently of the settlor",
+                "correct": false
+              },
+              {
+                "text": "The settlor under the applicable Act and regulations",
+                "correct": true
+              },
+              {
+                "text": "The fund manager acting on the reserve account",
+                "correct": false
+              }
+            ],
+            "rationale": "Facilitators can support the assessment while the statutory duty remains assigned."
+          },
+          {
+            "id": "SWP-175-Q02",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 1,
+            "teaching_point_id": "SWP-175-M1-T2",
+            "question": "Which combination helps meet the needs assessment's stated scope?",
+            "options": [
+              {
+                "text": "Only the community's preferred building design",
+                "correct": false
+              },
+              {
+                "text": "Only a complete record of tender prices",
+                "correct": false
+              },
+              {
+                "text": "A single unverified assumption about public opinion",
+                "correct": false
+              },
+              {
+                "text": "Social, environmental and economic perspectives on needs and effects",
+                "correct": true
+              }
+            ],
+            "rationale": "The Act specifies multiple perspectives and a response strategy."
+          },
+          {
+            "id": "SWP-175-Q03",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 1,
+            "teaching_point_id": "SWP-175-M1-T3",
+            "question": "How should the team handle low use and reported transport difficulties?",
+            "options": [
+              {
+                "text": "Check service hours, seasonal travel and user experiences before attributing the pattern",
+                "correct": true
+              },
+              {
+                "text": "Assume demand is absent because the clinic log shows low use",
+                "correct": false
+              },
+              {
+                "text": "Treat a new building as proven effective before comparison",
+                "correct": false
+              },
+              {
+                "text": "Publish residents' names to explain low turnout",
+                "correct": false
+              }
+            ],
+            "rationale": "Independent and complementary sources help test plausible causes."
+          },
+          {
+            "id": "SWP-175-Q04",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 1,
+            "teaching_point_id": "SWP-175-M1-T4",
+            "question": "Who should verify a suspected environmental condition outside the facilitator's scope?",
+            "options": [
+              {
+                "text": "A participant asked to sample a restricted site",
+                "correct": false
+              },
+              {
+                "text": "The applicable qualified function or regulator through an authorised route",
+                "correct": true
+              },
+              {
+                "text": "The person who posts the meeting agenda",
+                "correct": false
+              },
+              {
+                "text": "An untrained volunteer using an informal test",
+                "correct": false
+              }
+            ],
+            "rationale": "Use qualified technical evidence and protect participants."
+          },
+          {
+            "id": "SWP-175-Q05",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 1,
+            "teaching_point_id": "SWP-175-M1-T5",
+            "question": "What should appear next to a contested finding?",
+            "options": [
+              {
+                "text": "A statement of universal agreement",
+                "correct": false
+              },
+              {
+                "text": "A recommendation to delete every conflicting view",
+                "correct": false
+              },
+              {
+                "text": "Its evidence, limits, different accounts and who will verify it by when",
+                "correct": true
+              },
+              {
+                "text": "A final legal claim without verification",
+                "correct": false
+              }
+            ],
+            "rationale": "An open issue needs provenance and an accountable next check."
+          },
+          {
+            "id": "SWP-175-Q06",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 2,
+            "teaching_point_id": "SWP-175-M2-T1",
+            "question": "Which evidence best supports substantive engagement with each community?",
+            "options": [
+              {
+                "text": "Only a joint photograph of leaders at the central meeting",
+                "correct": false
+              },
+              {
+                "text": "An untitled list of signatures with no account of discussion",
+                "correct": false
+              },
+              {
+                "text": "A final decision published before seeking input",
+                "correct": false
+              },
+              {
+                "text": "Dated input, accessible consultation methods, recorded concerns and a traceable response strategy",
+                "correct": true
+              }
+            ],
+            "rationale": "Evidence should show affected groups were heard and how input was considered."
+          },
+          {
+            "id": "SWP-175-Q07",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 2,
+            "teaching_point_id": "SWP-175-M2-T2",
+            "question": "What can help river-market workers who cannot attend the central session?",
+            "options": [
+              {
+                "text": "A verified local or flexible accessible channel before priorities are decided",
+                "correct": true
+              },
+              {
+                "text": "A notice after the decision is complete",
+                "correct": false
+              },
+              {
+                "text": "A requirement to travel regardless of work responsibilities",
+                "correct": false
+              },
+              {
+                "text": "A digital form without an alternative for connectivity barriers",
+                "correct": false
+              }
+            ],
+            "rationale": "Meaningful access requires a practical opportunity to influence the decision."
+          },
+          {
+            "id": "SWP-175-Q08",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 2,
+            "teaching_point_id": "SWP-175-M2-T3",
+            "question": "How should a person's decision to decline an interview be recorded?",
+            "options": [
+              {
+                "text": "As their approval of the majority decision",
+                "correct": false
+              },
+              {
+                "text": "As a choice without assigning them a preference about the project",
+                "correct": true
+              },
+              {
+                "text": "As a reason to remove access to services",
+                "correct": false
+              },
+              {
+                "text": "As evidence that they have no concerns",
+                "correct": false
+              }
+            ],
+            "rationale": "Nonparticipation does not establish agreement or opposition."
+          },
+          {
+            "id": "SWP-175-Q09",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 2,
+            "teaching_point_id": "SWP-175-M2-T4",
+            "question": "What belongs in the response matrix?",
+            "options": [
+              {
+                "text": "Only participant totals by loudness of response",
+                "correct": false
+              },
+              {
+                "text": "Full private histories beside each issue",
+                "correct": false
+              },
+              {
+                "text": "Concern, decision or referral, reason, owner and review date",
+                "correct": true
+              },
+              {
+                "text": "A final choice with no recorded reasons",
+                "correct": false
+              }
+            ],
+            "rationale": "A response matrix records how evidence and comments were handled."
+          },
+          {
+            "id": "SWP-175-Q10",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 2,
+            "teaching_point_id": "SWP-175-M2-T5",
+            "question": "Which post-meeting check supports accountability?",
+            "options": [
+              {
+                "text": "Confirm that only the organiser can read the minutes",
+                "correct": false
+              },
+              {
+                "text": "Delete feedback so the plan cannot be challenged",
+                "correct": false
+              },
+              {
+                "text": "Collect another attendance signature and treat the issue closed",
+                "correct": false
+              },
+              {
+                "text": "Confirm that the affected group can receive and correct the recorded response",
+                "correct": true
+              }
+            ],
+            "rationale": "Feedback needs a route back to the people affected."
+          },
+          {
+            "id": "SWP-175-Q11",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 3,
+            "teaching_point_id": "SWP-175-M3-T1",
+            "question": "Which entry makes a project traceable to the needs assessment?",
+            "options": [
+              {
+                "text": "An identified finding, its supporting records, intended result and reason for selecting the project",
+                "correct": true
+              },
+              {
+                "text": "A list of contractor advertisements",
+                "correct": false
+              },
+              {
+                "text": "A project copied from another community with no documented rationale",
+                "correct": false
+              },
+              {
+                "text": "A priority assigned without assessment or approval",
+                "correct": false
+              }
+            ],
+            "rationale": "The record connects project rationale to the verified need."
+          },
+          {
+            "id": "SWP-175-Q12",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 3,
+            "teaching_point_id": "SWP-175-M3-T2",
+            "question": "What role does section 245's matrix have in the planning exercise?",
+            "options": [
+              {
+                "text": "Treat it as a community attendance form",
+                "correct": false
+              },
+              {
+                "text": "Use the applicable allocation matrix as part of the statutory planning basis",
+                "correct": true
+              },
+              {
+                "text": "Use it to bypass project review",
+                "correct": false
+              },
+              {
+                "text": "Replace it with personal preference when funds are limited",
+                "correct": false
+              }
+            ],
+            "rationale": "Section 252 links the plan to the statutory matrix."
+          },
+          {
+            "id": "SWP-175-Q13",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 3,
+            "teaching_point_id": "SWP-175-M3-T3",
+            "question": "What evidence should the plan seek before treating a new facility as sustainable?",
+            "options": [
+              {
+                "text": "A building design without a service owner",
+                "correct": false
+              },
+              {
+                "text": "A launch date proposed before planning",
+                "correct": false
+              },
+              {
+                "text": "An authorised operator, realistic upkeep costs and verified responsibility for ongoing service",
+                "correct": true
+              },
+              {
+                "text": "Only a photograph of the potential site",
+                "correct": false
+              }
+            ],
+            "rationale": "Maintenance and operating capacity affect whether the project delivers a benefit."
+          },
+          {
+            "id": "SWP-175-Q14",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 3,
+            "teaching_point_id": "SWP-175-M3-T4",
+            "question": "Which measure goes beyond counting clinic sessions?",
+            "options": [
+              {
+                "text": "Number of project posters distributed",
+                "correct": false
+              },
+              {
+                "text": "Number of chairs ordered",
+                "correct": false
+              },
+              {
+                "text": "A count of budget headings",
+                "correct": false
+              },
+              {
+                "text": "Verified ability of intended users to access the service in relevant periods",
+                "correct": true
+              }
+            ],
+            "rationale": "Practical use is an outcome distinct from activity or procurement."
+          },
+          {
+            "id": "SWP-175-Q15",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 3,
+            "teaching_point_id": "SWP-175-M3-T5",
+            "question": "How should the team document an approved change to the selected project?",
+            "options": [
+              {
+                "text": "Record previous scope, reason, evidence, approval and the next review",
+                "correct": true
+              },
+              {
+                "text": "Replace all project records without keeping the earlier decision",
+                "correct": false
+              },
+              {
+                "text": "Mark the original project complete automatically",
+                "correct": false
+              },
+              {
+                "text": "Omit the affected settlement and update only the title",
+                "correct": false
+              }
+            ],
+            "rationale": "A version history makes decisions reproducible and accountable."
+          }
+        ]
+      }
+    },
+    {
+      "code": "SWP-176",
+      "title": "Trust Project Selection Budgets and Accountability",
+      "slug": "trust-project-selection-budgets-and-accountability",
+      "cover_title": "Trust Project Selection\nBudgets and Accountability",
+      "school_code": "SPIA",
+      "school_name": "School of Social Work and the Petroleum Industry Act",
+      "school_display": "Social Work and the\nPetroleum Industry Act",
+      "estimated_minutes": 180,
+      "audience": "Social work learners, community facilitators and development planning staff in upstream petroleum host communities.",
+      "study_guidance": "Use fictional Orumi Creek records. Refer statutory decisions, financial approvals, urgent hazards and disputes through the authorised trust, regulator or qualified service. Complete each practice exercise before reading the feedback.",
+      "practice_safety_note": "Use fictional Orumi Creek records. Refer statutory decisions, financial approvals, urgent hazards and disputes through the authorised trust, regulator or qualified service.",
+      "outcome": "Explain a funding calculation, compare eligible project options and design an evidence trail from commitment to delivery.",
+      "modules": [
+        {
+          "order": 1,
+          "title": "Read the annual contribution and fund allocations",
+          "outcome": "Compute an illustrative annual contribution and allocate it using the Chapter 3 rules.",
+          "paragraphs": [
+            "Section 240(2) uses three per cent of actual annual operating expenditure in the preceding financial year on the relevant upstream operations affecting the host communities. Begin with the reporting year, the source financial records and the applicable upstream perimeter. Ask the qualified finance function to confirm what is included and reconcile its calculation to the supporting records. Distinguish the annual remittance from the amount actually received by a trust on a given date. The statutory rate is not applied to revenue, profit, capital spending or an estimated current-year operating budget. [S199] [S200]",
+            "For an illustrative preceding-year base of NGN 800 million, the contribution is NGN 24 million. Section 244 apportions 75 per cent to capital projects, or NGN 18 million in the example, and 20 per cent to reserve, or NGN 4.8 million. The administrative and special-project provision is capped at five per cent, or NGN 1.2 million on that base. Track the unused capital balance across years and check the Act's treatment of an unused administrative balance at year end. These figures are examples. A learner calculation does not authorise a transfer or establish what has actually been remitted. [S199]",
+            "The section 245 allocation matrix is a distinct decision instrument supplied by the settlor for use by the board. Ask for the authorised version, its effective date and the records that substantiate the inputs before attributing any sum to a settlement. In Orumi Creek, suppose a meeting note claims that each of two settlements automatically receives half of the capital allocation. Log the claim and compare it against the applicable matrix and approved records. Keep the explanatory summary accessible while protecting appropriately restricted commercial or personal information. [S199] [R159]"
+          ],
+          "example": "Fictional case: Orumi Creek receives a summary that mixes a prior-year actual operating cost with this year's approved spending plan.",
+          "activity": "Prepare a one-page reconciliation showing the calculation base, annual contribution, fund allocations and questions for the finance function.",
+          "feedback": "Show the prior-year base, every calculation, the source of the matrix and the limits of the example.",
+          "sources": [
+            "R159",
+            "S199",
+            "S200"
+          ]
+        },
+        {
+          "order": 2,
+          "title": "Compare projects and document the decision",
+          "outcome": "Produce a transparent comparison linked to the development plan, cost assumptions and decision roles.",
+          "paragraphs": [
+            "Start from the needs evidence and the approved development plan. Confirm the proposed population, location, budget timing, authority and major constraints before scoring. A proposal lacking essential land access, operational clearance, maintenance responsibility or a credible cost estimate should carry a documented condition or stay in feasibility review. Tell participants which choices are open to discussion, who takes the decision and how they will hear the outcome. Record the reason for exclusions so that an apparently clean scorecard does not conceal eligibility decisions. [S199] [R159]",
+            "For options that pass the initial check, compare reach among underserved groups, expected benefit, feasibility, delivery risk, lifetime cost and the named arrangements for maintenance. Agree how the criteria and weights will be applied before reviewing submissions. Label estimates, list their assumptions and test whether plausible changes would reverse the ranking. Keep the separate views of groups who would benefit differently. At Orumi Creek, a raised walkway and a seasonal transport arrangement may address similar barriers over different timescales. A small difference in weighted scores can mask a major assumption about who will maintain the chosen option. [S199] [R158]",
+            "Section 248 gives the management committee functions that include preparing the budget for trustees' approval and determining contract winners subject to board approval. Use the trust's current authorised procurement process. Document declarations of interest, recusals, evaluation criteria and reasons for the decision. A facilitator can structure participation and present evidence while preserving the relevant body’s role. Separate technical estimates, tender records and the public rationale. Publish an accessible summary with the decision date, reasons, next review point and a channel for feedback. Where the record is incomplete, secure the missing evidence before claiming the decision is final. [S199] [S203]"
+          ],
+          "example": "Fictional case: The cheapest walkway proposal omits drainage and assigns no maintenance owner.",
+          "activity": "Compare a walkway and a seasonal service, then state what evidence would change the ranking and who reviews the recommendation.",
+          "feedback": "Record unresolved costs, compare whole-life delivery, show conflicts and preserve the required decision authority.",
+          "sources": [
+            "R158",
+            "R159",
+            "S199",
+            "S203"
+          ]
+        },
+        {
+          "order": 3,
+          "title": "Monitor delivery and reconcile accounts",
+          "outcome": "Build a monitoring register that links approvals, expenditures, outputs and evidence of benefit.",
+          "paragraphs": [
+            "Create a project identifier shared by the development plan, approved budget, contract, milestones and monitoring records. Track the original and revised commitments, authorisation dates, evidence of payment, delivery verification and unresolved exceptions. Keep commitments, payments and physical progress distinct. A signed payment request is evidence of a financial event, while a dated observation or acceptance record supports physical completion. For a technical asset, arrange appropriately qualified verification and safe access. Where evidence is missing, use a visible pending status and an accountable follow-up date. [S199] [S203]",
+            "A project can meet its construction milestone without delivering a usable service. At Orumi Creek, a water collection point marked complete may have restricted access, an unfilled maintenance role or unreliable supply. Ask separate questions about acceptance, accessibility and sustained function. Record observations from different locations, times and users. Use denominators and dates for any indicators, and compare those results against the administrative data. Collect the minimum information needed and decide which evidence can be safely disclosed. Historical accountability research from the Niger Delta helps frame the difference between reporting upwards and answering to affected communities. [R158] [R160]",
+            "Section 255 describes the reporting sequence from management to trustees, then to the settlor and onward to the competent regulator. Trace the finance and delivery evidence behind a report and use current forms and deadlines. A public dashboard may help communities find records, but verify its coverage, dates and definitions before relying on a status. Make the summary understandable and give people a practical route to raise a discrepancy. Track each discrepancy to resolution, including approval of any corrective action and a dated communication back to the affected users. [S199] [S202]"
+          ],
+          "example": "Fictional case: A public dashboard calls a project complete. Field logs show it is usable on only two of five observed service days.",
+          "activity": "Design a monitoring register with one spending check, one acceptance check and one measure of consistent service use.",
+          "feedback": "Use dated evidence, a clear denominator and an owner for the difference between dashboard and field observations.",
+          "sources": [
+            "R158",
+            "R160",
+            "S199",
+            "S202",
+            "S203"
+          ]
+        }
+      ],
+      "assessment": {
+        "status": "draft_for_review",
+        "assessment_id": null,
+        "version": "0.1.0",
+        "course_code": "SWP-176",
+        "course_slug": "trust-project-selection-budgets-and-accountability",
+        "title": "Trust Project Selection Budgets and Accountability",
+        "proposed_pass_percent": 70,
+        "minimum_correct": 11,
+        "source_hash_encoding": "canonical-json-sorted-keys-utf8",
+        "authoring_source_sha256": "4aa6d41c9b4f64be7a198abe9f751375e9c258aa9119dd3d459fabc469491fd4",
+        "catalogue_sha256": "b1585be375be9cd74486681fcfb8d48bdc844a9848bdf8a7865d7e57caaaf7f7",
+        "modules": [
+          {
+            "order": 1,
+            "title": "Read the annual contribution and fund allocations",
+            "outcome": "Compute an illustrative annual contribution and allocate it using the Chapter 3 rules.",
+            "teaching_points": [
+              {
+                "id": "SWP-176-M1-T1",
+                "text": "Identify the contribution base."
+              },
+              {
+                "id": "SWP-176-M1-T2",
+                "text": "Compute an illustration."
+              },
+              {
+                "id": "SWP-176-M1-T3",
+                "text": "Identify the capital allocation."
+              },
+              {
+                "id": "SWP-176-M1-T4",
+                "text": "Distinguish an allocation cap."
+              },
+              {
+                "id": "SWP-176-M1-T5",
+                "text": "Check a settlement claim."
+              }
+            ]
+          },
+          {
+            "order": 2,
+            "title": "Compare projects and document the decision",
+            "outcome": "Produce a transparent comparison linked to the development plan, cost assumptions and decision roles.",
+            "teaching_points": [
+              {
+                "id": "SWP-176-M2-T1",
+                "text": "Compare whole-life cost."
+              },
+              {
+                "id": "SWP-176-M2-T2",
+                "text": "Check feasibility first."
+              },
+              {
+                "id": "SWP-176-M2-T3",
+                "text": "Test the ranking."
+              },
+              {
+                "id": "SWP-176-M2-T4",
+                "text": "Preserve approval roles."
+              },
+              {
+                "id": "SWP-176-M2-T5",
+                "text": "Manage a disclosed interest."
+              }
+            ]
+          },
+          {
+            "order": 3,
+            "title": "Monitor delivery and reconcile accounts",
+            "outcome": "Build a monitoring register that links approvals, expenditures, outputs and evidence of benefit.",
+            "teaching_points": [
+              {
+                "id": "SWP-176-M3-T1",
+                "text": "Distinguish financial events and delivery."
+              },
+              {
+                "id": "SWP-176-M3-T2",
+                "text": "Measure sustained service."
+              },
+              {
+                "id": "SWP-176-M3-T3",
+                "text": "Handle an unverified status."
+              },
+              {
+                "id": "SWP-176-M3-T4",
+                "text": "Route reports correctly."
+              },
+              {
+                "id": "SWP-176-M3-T5",
+                "text": "Protect transparency and privacy."
+              }
+            ]
+          }
+        ],
+        "questions": [
+          {
+            "id": "SWP-176-Q01",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 1,
+            "teaching_point_id": "SWP-176-M1-T1",
+            "question": "Which input belongs in the section 240(2) calculation?",
+            "options": [
+              {
+                "text": "Gross petroleum revenue for the preceding financial year",
+                "correct": false
+              },
+              {
+                "text": "The approved cost of new capital works",
+                "correct": false
+              },
+              {
+                "text": "Relevant actual upstream operating expenditure for the preceding financial year",
+                "correct": true
+              },
+              {
+                "text": "Current-year projected operating profit",
+                "correct": false
+              }
+            ],
+            "rationale": "The Act specifies the relevant actual expenditure and period."
+          },
+          {
+            "id": "SWP-176-Q02",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 1,
+            "teaching_point_id": "SWP-176-M1-T2",
+            "question": "If the relevant base is NGN 800 million, what is three per cent?",
+            "options": [
+              {
+                "text": "NGN 18 million",
+                "correct": false
+              },
+              {
+                "text": "NGN 4.8 million",
+                "correct": false
+              },
+              {
+                "text": "NGN 1.2 million",
+                "correct": false
+              },
+              {
+                "text": "NGN 24 million",
+                "correct": true
+              }
+            ],
+            "rationale": "Multiply NGN 800 million by 0.03 before applying fund allocations."
+          },
+          {
+            "id": "SWP-176-Q03",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 1,
+            "teaching_point_id": "SWP-176-M1-T3",
+            "question": "What is 75 per cent of the NGN 24 million example?",
+            "options": [
+              {
+                "text": "NGN 18 million",
+                "correct": true
+              },
+              {
+                "text": "NGN 4.8 million",
+                "correct": false
+              },
+              {
+                "text": "NGN 12 million",
+                "correct": false
+              },
+              {
+                "text": "NGN 24 million",
+                "correct": false
+              }
+            ],
+            "rationale": "Section 244 sets the capital share at 75 per cent."
+          },
+          {
+            "id": "SWP-176-Q04",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 1,
+            "teaching_point_id": "SWP-176-M1-T4",
+            "question": "What is the maximum illustrative administrative and special-project allocation on NGN 24 million?",
+            "options": [
+              {
+                "text": "NGN 4.8 million",
+                "correct": false
+              },
+              {
+                "text": "NGN 1.2 million",
+                "correct": true
+              },
+              {
+                "text": "NGN 18 million",
+                "correct": false
+              },
+              {
+                "text": "NGN 24 million",
+                "correct": false
+              }
+            ],
+            "rationale": "Five per cent is a cap and does not itself authorise a transaction."
+          },
+          {
+            "id": "SWP-176-Q05",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 1,
+            "teaching_point_id": "SWP-176-M1-T5",
+            "question": "What should the team obtain before confirming a settlement share?",
+            "options": [
+              {
+                "text": "Only the attendance count at the most recent meeting",
+                "correct": false
+              },
+              {
+                "text": "Only last year's newspaper coverage",
+                "correct": false
+              },
+              {
+                "text": "The applicable settlor-provided allocation matrix and approved records",
+                "correct": true
+              },
+              {
+                "text": "Only the number of tender bids",
+                "correct": false
+              }
+            ],
+            "rationale": "The matrix governs the distribution question under section 245."
+          },
+          {
+            "id": "SWP-176-Q06",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 2,
+            "teaching_point_id": "SWP-176-M2-T1",
+            "question": "Why should the options comparison include maintenance?",
+            "options": [
+              {
+                "text": "Maintenance proves the tender price is always excessive",
+                "correct": false
+              },
+              {
+                "text": "A low capital estimate guarantees a low total cost",
+                "correct": false
+              },
+              {
+                "text": "The comparison can rely solely on depreciation figures",
+                "correct": false
+              },
+              {
+                "text": "A project may cease to provide its intended service if ongoing costs and responsibilities are unfunded",
+                "correct": true
+              }
+            ],
+            "rationale": "Benefits depend on continued use and support."
+          },
+          {
+            "id": "SWP-176-Q07",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 2,
+            "teaching_point_id": "SWP-176-M2-T2",
+            "question": "What is the best treatment of an option with unconfirmed land access?",
+            "options": [
+              {
+                "text": "Record a feasibility condition and assign verification before approval",
+                "correct": true
+              },
+              {
+                "text": "Assume approval will create legal access",
+                "correct": false
+              },
+              {
+                "text": "Remove the access question from the decision record",
+                "correct": false
+              },
+              {
+                "text": "Award points for speed and ignore access",
+                "correct": false
+              }
+            ],
+            "rationale": "Eligibility and delivery constraints belong in the decision record."
+          },
+          {
+            "id": "SWP-176-Q08",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 2,
+            "teaching_point_id": "SWP-176-M2-T3",
+            "question": "What does a sensitivity check do in a project comparison?",
+            "options": [
+              {
+                "text": "Turns an estimate into an audited cost",
+                "correct": false
+              },
+              {
+                "text": "Shows whether plausible changes to assumptions would alter the ranking",
+                "correct": true
+              },
+              {
+                "text": "Replaces discussion with a final approval",
+                "correct": false
+              },
+              {
+                "text": "Satisfies statutory reporting on its own",
+                "correct": false
+              }
+            ],
+            "rationale": "Sensitivity analysis reveals decisions that depend on uncertain assumptions."
+          },
+          {
+            "id": "SWP-176-Q09",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 2,
+            "teaching_point_id": "SWP-176-M2-T4",
+            "question": "Who approves the management committee's budget under section 248?",
+            "options": [
+              {
+                "text": "The tender bidder",
+                "correct": false
+              },
+              {
+                "text": "The meeting facilitator",
+                "correct": false
+              },
+              {
+                "text": "The board of trustees",
+                "correct": true
+              },
+              {
+                "text": "The most frequent service user",
+                "correct": false
+              }
+            ],
+            "rationale": "The management committee prepares the budget for board approval."
+          },
+          {
+            "id": "SWP-176-Q10",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 2,
+            "teaching_point_id": "SWP-176-M2-T5",
+            "question": "What belongs in the decision record when an evaluator has a relevant interest?",
+            "options": [
+              {
+                "text": "Only the evaluator's preferred selection",
+                "correct": false
+              },
+              {
+                "text": "A new scoring rule written after the award",
+                "correct": false
+              },
+              {
+                "text": "All unrelated personal details about the evaluator",
+                "correct": false
+              },
+              {
+                "text": "The declaration and how it was managed under the applicable procedure",
+                "correct": true
+              }
+            ],
+            "rationale": "A traceable disclosure and procedure support fair review."
+          },
+          {
+            "id": "SWP-176-Q11",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 3,
+            "teaching_point_id": "SWP-176-M3-T1",
+            "question": "Which pair supplies evidence of payment and evidence of physical acceptance respectively?",
+            "options": [
+              {
+                "text": "A payment record and a signed acceptance record supported by inspection",
+                "correct": true
+              },
+              {
+                "text": "A delivery photo and a project title",
+                "correct": false
+              },
+              {
+                "text": "A forecast and an agenda",
+                "correct": false
+              },
+              {
+                "text": "An estimate and a meeting invitation",
+                "correct": false
+              }
+            ],
+            "rationale": "Use evidence suited to each claim."
+          },
+          {
+            "id": "SWP-176-Q12",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 3,
+            "teaching_point_id": "SWP-176-M3-T2",
+            "question": "Which indicator helps show whether the water point stays functional?",
+            "options": [
+              {
+                "text": "The number of copies of the tender notice printed",
+                "correct": false
+              },
+              {
+                "text": "A dated count of functional days over days observed",
+                "correct": true
+              },
+              {
+                "text": "Total payments alone",
+                "correct": false
+              },
+              {
+                "text": "The date the budget file was created",
+                "correct": false
+              }
+            ],
+            "rationale": "A numerator, denominator and period make service performance interpretable."
+          },
+          {
+            "id": "SWP-176-Q13",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 3,
+            "teaching_point_id": "SWP-176-M3-T3",
+            "question": "How should the team record a dashboard conflict with field evidence?",
+            "options": [
+              {
+                "text": "Overwrite both records with an undated estimate",
+                "correct": false
+              },
+              {
+                "text": "Mark the field observations permanently invalid",
+                "correct": false
+              },
+              {
+                "text": "Log the difference, capture the date and assign verification",
+                "correct": true
+              },
+              {
+                "text": "Assume the sponsor must be liable",
+                "correct": false
+              }
+            ],
+            "rationale": "Reconciling different sources requires evidence and ownership."
+          },
+          {
+            "id": "SWP-176-Q14",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 3,
+            "teaching_point_id": "SWP-176-M3-T4",
+            "question": "What is the broad section 255 reporting sequence?",
+            "options": [
+              {
+                "text": "Regulator directly to bidders to residents",
+                "correct": false
+              },
+              {
+                "text": "Contractor to fund manager to tender committee only",
+                "correct": false
+              },
+              {
+                "text": "Community volunteers directly to all federal agencies",
+                "correct": false
+              },
+              {
+                "text": "Management to trustees to settlor to competent regulator",
+                "correct": true
+              }
+            ],
+            "rationale": "Follow the reporting chain and applicable current forms."
+          },
+          {
+            "id": "SWP-176-Q15",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 3,
+            "teaching_point_id": "SWP-176-M3-T5",
+            "question": "What belongs in the public monitoring summary?",
+            "options": [
+              {
+                "text": "Verifiable status, spending or delivery measures and a feedback route with protected details withheld",
+                "correct": true
+              },
+              {
+                "text": "Personal case files of residents who complained",
+                "correct": false
+              },
+              {
+                "text": "The bank details of each affected resident",
+                "correct": false
+              },
+              {
+                "text": "Private witness contact details",
+                "correct": false
+              }
+            ],
+            "rationale": "Explain the status and enable feedback while limiting sensitive disclosure."
+          }
+        ]
+      }
+    },
+    {
+      "code": "SWP-177",
+      "title": "Grievance Handling Inclusion and Conflict Prevention",
+      "slug": "grievance-handling-inclusion-and-conflict-prevention",
+      "cover_title": "Grievance Handling\nInclusion and Conflict\nPrevention",
+      "school_code": "SPIA",
+      "school_name": "School of Social Work and the Petroleum Industry Act",
+      "school_display": "Social Work and the\nPetroleum Industry Act",
+      "estimated_minutes": 180,
+      "audience": "Social work learners, community facilitators and development planning staff in upstream petroleum host communities.",
+      "study_guidance": "Use fictional Orumi Creek records. Refer statutory decisions, financial approvals, urgent hazards and disputes through the authorised trust, regulator or qualified service. Complete each practice exercise before reading the feedback.",
+      "practice_safety_note": "Use fictional Orumi Creek records. Refer statutory decisions, financial approvals, urgent hazards and disputes through the authorised trust, regulator or qualified service.",
+      "outcome": "Design an accessible intake and referral process and document proportionate actions in a disputed community case.",
+      "modules": [
+        {
+          "order": 1,
+          "title": "Receive concerns safely and explain the route",
+          "outcome": "Record a concern, assess urgency and select a proportionate first response.",
+          "paragraphs": [
+            "Give people a choice of accessible ways to raise a concern. Test whether the channel works for someone who has no smartphone, cannot attend a public meeting or wants to report through a trusted support person. Explain what will be recorded, how it will be used, who will see it and how escalation works. Offer a safe method and time for contact. Record only what supports response, with restricted access to identifying information. Use a case reference and a plain-language receipt with the next expected update. Acknowledge the report before asking a resident to repeat it. [S204] [R160]",
+            "At intake, distinguish four questions: whether anybody is in immediate danger, whether the issue falls within the trust's process, what evidence can be collected safely, and which authority can act. A procurement complaint may require records preservation and a finance or compliance referral. An urgent health or environmental report calls for the appropriate emergency or technical route promptly, alongside a limited case note. Establish the currently authorised contact details before delivery. Avoid conducting technical investigations, handling hazardous substances or asking participants to repeat sensitive information to multiple people. [S199] [S200]",
+            "At Orumi Creek, a resident complains that the water point is inaccessible and asks for a confidential call. Record the access issue and contact preference separately from the public project status. Ask what outcome the person wants and whether there is a safe alternative if the usual owner is named in the report. Note when an update is due and track whether the handoff was received. Publish patterns and service improvements only when the information can be shared safely. Test each channel with people who use it, and adjust if the pilot reveals language, access or cost barriers. [S202] [S204]"
+          ],
+          "example": "Fictional case: A resident reports unsafe conditions near a worksite during a meeting about access to the water point.",
+          "activity": "Draft a short intake record with an urgency decision, competent referral, a privacy control and a promised update.",
+          "feedback": "Preserve the emergency route, confirm the handoff and give the resident a way to check progress privately.",
+          "sources": [
+            "R160",
+            "S199",
+            "S200",
+            "S202",
+            "S204"
+          ]
+        },
+        {
+          "order": 2,
+          "title": "Distinguish feedback, formal grievance and referral",
+          "outcome": "Explain when to use a trust procedure, a regulated route or independent advice.",
+          "paragraphs": [
+            "An operational feedback channel can resolve ordinary service problems but some disputes fall within a formal procedure, and urgent protection or environmental issues may have a separate mandatory route. Check the applicable PIA provisions, gazetted upstream regulations, trust procedure and current NUPRC instructions. Regulation 39 sets out written dispute notice and a staged route for disputes between host communities or between a community and a settlor. Where the internal step does not resolve the matter, it provides for mediation through the designated oil and gas dispute resolution centre and a route to the Commission in specified circumstances. Verify notice, dates and any further referral against the current instrument and competent advice. Explain the distinction to participants and record the route considered, the case owner and any external handoff. [S199] [S200] [S202]",
+            "A grievance process can create pressure to agree. Use the OHCHR effectiveness criteria to review whether it is legitimate, accessible, predictable, equitable, transparent, rights-compatible and open to learning, and whether engagement and dialogue inform its operation. Ask how the complainant can obtain proportionate support, submit an account without intimidation, receive reasons and challenge an unresolved issue. Offer independent advice or the applicable referral where a party requests it or the risks warrant it. Avoid describing any local meeting or voluntary dialogue as a waiver of rights. [S204] [R158]",
+            "Section 257 is especially sensitive. The section describes specified circumstances and a forfeiture related to repair costs in the financial year, with a proviso on technical or natural causes. A social work facilitator should document relevant reports and uncertainty, preserve the records and refer statutory interpretation or a formal dispute to competent decision makers. At Orumi Creek, a radio claim that all projects must stop for a year should be recorded as an unverified statement. Publish a neutral update about who is reviewing the matter and when the next information will be available. [S199] [R159]"
+          ],
+          "example": "Fictional case: A reopened service complaint conflicts with an account that a dialogue session settled every claim.",
+          "activity": "Create a referral map for routine service feedback, an unresolved formal trust dispute and an urgent environmental report.",
+          "feedback": "Give each route conditions, a verified receiver, access support and a record of follow-through.",
+          "sources": [
+            "R158",
+            "R159",
+            "S199",
+            "S200",
+            "S202",
+            "S204"
+          ]
+        },
+        {
+          "order": 3,
+          "title": "Facilitate an inclusive remedy and prevent recurrence",
+          "outcome": "Use conflict-sensitive facilitation, delineate disputed issues and measure improvements over time.",
+          "paragraphs": [
+            "Before bringing people together, consult separately about risks, access and desired outcomes. Consider language, location, transport, attendance costs, exposure to retaliation and unequal access to records. Arrange interpretation or alternative participation when needed. Ask permission before disclosing a person's presence or words, and document how participants can challenge the meeting record. Agree on a facilitator without a disqualifying interest, clear discussion boundaries and a practical way to pause when risk increases. Refer safeguarding or serious misconduct through the appropriate separate channel. [S204] [R160]",
+            "At Orumi Creek, users in Bekiri and Oruoma disagree about repairs and access. Enter the dialogue with a summary of what the records support, what residents have said and which questions remain open. Introduce options that reduce immediate barriers while the authorised parties verify the original decision. Test how each option distributes time, cost and benefit across different users. Check that stated agreements are voluntary and that participants understand who can actually approve proposed actions. Preserve dissent and the rights and safety of people who did not attend. [R158] [S199]",
+            "For an agreed action, assign an owner, a date and an observable test. Notify affected groups using the channels they can access. Recheck results after the relevant service period and ask people whether the action addressed the problem. A lower complaint count may mean the channel has become harder to reach. Examine use, reopening, satisfaction and barriers together before declaring improvement. Track cumulative risks and recurring patterns across cases using data with appropriate protection. Discuss those patterns with the decision body so that lessons translate into supervised revisions to policy, training or delivery. [S202] [S204]"
+          ],
+          "example": "Fictional case: After an access meeting, both branches say they accepted a trial service, but residents in Bekiri say the new times still exclude them.",
+          "activity": "Prepare a neutral outcome note with evidence, an interim action, a check-in and a safe way to disagree.",
+          "feedback": "Record both accounts, preserve voluntary participation, and verify whether the remedy actually improves access.",
+          "sources": [
+            "R158",
+            "R160",
+            "S199",
+            "S202",
+            "S204"
+          ]
+        }
+      ],
+      "assessment": {
+        "status": "draft_for_review",
+        "assessment_id": null,
+        "version": "0.1.0",
+        "course_code": "SWP-177",
+        "course_slug": "grievance-handling-inclusion-and-conflict-prevention",
+        "title": "Grievance Handling Inclusion and Conflict Prevention",
+        "proposed_pass_percent": 70,
+        "minimum_correct": 11,
+        "source_hash_encoding": "canonical-json-sorted-keys-utf8",
+        "authoring_source_sha256": "2b4472574f9d6f8da7f7e7d78e40dd4ef7c84243def44266815177fb63c7918f",
+        "catalogue_sha256": "0c7b52a2ad63aa043d259f2c68c5f2cb3b1ab120a238bd46dfa2fbc3e3907768",
+        "modules": [
+          {
+            "order": 1,
+            "title": "Receive concerns safely and explain the route",
+            "outcome": "Record a concern, assess urgency and select a proportionate first response.",
+            "teaching_points": [
+              {
+                "id": "SWP-177-M1-T1",
+                "text": "Offer accessible intake."
+              },
+              {
+                "id": "SWP-177-M1-T2",
+                "text": "Prioritise immediate danger."
+              },
+              {
+                "id": "SWP-177-M1-T3",
+                "text": "Collect proportionate information."
+              },
+              {
+                "id": "SWP-177-M1-T4",
+                "text": "Acknowledge access preferences."
+              },
+              {
+                "id": "SWP-177-M1-T5",
+                "text": "Separate allegation and determination."
+              }
+            ]
+          },
+          {
+            "order": 2,
+            "title": "Distinguish feedback, formal grievance and referral",
+            "outcome": "Explain when to use a trust procedure, a regulated route or independent advice.",
+            "teaching_points": [
+              {
+                "id": "SWP-177-M2-T1",
+                "text": "Distinguish lawful routes."
+              },
+              {
+                "id": "SWP-177-M2-T2",
+                "text": "Describe a dialogue outcome accurately."
+              },
+              {
+                "id": "SWP-177-M2-T3",
+                "text": "Support equitable use."
+              },
+              {
+                "id": "SWP-177-M2-T4",
+                "text": "Handle a section 257 claim."
+              },
+              {
+                "id": "SWP-177-M2-T5",
+                "text": "Verify timing."
+              }
+            ]
+          },
+          {
+            "order": 3,
+            "title": "Facilitate an inclusive remedy and prevent recurrence",
+            "outcome": "Use conflict-sensitive facilitation, delineate disputed issues and measure improvements over time.",
+            "teaching_points": [
+              {
+                "id": "SWP-177-M3-T1",
+                "text": "Reduce exposure to retaliation."
+              },
+              {
+                "id": "SWP-177-M3-T2",
+                "text": "Preserve uncertainty."
+              },
+              {
+                "id": "SWP-177-M3-T3",
+                "text": "Plan an observable remedy."
+              },
+              {
+                "id": "SWP-177-M3-T4",
+                "text": "Interpret complaint trends."
+              },
+              {
+                "id": "SWP-177-M3-T5",
+                "text": "Preserve unresolved positions."
+              }
+            ]
+          }
+        ],
+        "questions": [
+          {
+            "id": "SWP-177-Q01",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 1,
+            "teaching_point_id": "SWP-177-M1-T1",
+            "question": "What improves access for residents without internet service?",
+            "options": [
+              {
+                "text": "A web form as the sole channel",
+                "correct": false
+              },
+              {
+                "text": "A rule requiring all witnesses to speak at a public meeting",
+                "correct": false
+              },
+              {
+                "text": "A staffed offline option with a private follow-up arrangement",
+                "correct": true
+              },
+              {
+                "text": "A requirement to bring a printed email confirmation",
+                "correct": false
+              }
+            ],
+            "rationale": "Access depends on alternatives people can use safely."
+          },
+          {
+            "id": "SWP-177-Q02",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 1,
+            "teaching_point_id": "SWP-177-M1-T2",
+            "question": "What should happen first when a report describes immediate danger?",
+            "options": [
+              {
+                "text": "Hold the report until the next monthly meeting",
+                "correct": false
+              },
+              {
+                "text": "Ask the resident to enter the worksite for evidence",
+                "correct": false
+              },
+              {
+                "text": "Ask the finance officer to adjudicate liability",
+                "correct": false
+              },
+              {
+                "text": "Use the competent urgent response route and record the limited handoff safely",
+                "correct": true
+              }
+            ],
+            "rationale": "The urgent safety response takes priority over ordinary processing."
+          },
+          {
+            "id": "SWP-177-Q03",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 1,
+            "teaching_point_id": "SWP-177-M1-T3",
+            "question": "What is appropriate for a public grievance dashboard?",
+            "options": [
+              {
+                "text": "Aggregated volumes and status with re-identification risks checked",
+                "correct": true
+              },
+              {
+                "text": "Names, addresses and personal case histories",
+                "correct": false
+              },
+              {
+                "text": "Witness statements indexed by phone number",
+                "correct": false
+              },
+              {
+                "text": "A complete export of protected intake data",
+                "correct": false
+              }
+            ],
+            "rationale": "A public update can explain patterns without exposing participants."
+          },
+          {
+            "id": "SWP-177-Q04",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 1,
+            "teaching_point_id": "SWP-177-M1-T4",
+            "question": "What should a receipt include after a private access complaint?",
+            "options": [
+              {
+                "text": "A direction to post the complaint online",
+                "correct": false
+              },
+              {
+                "text": "A reference, safe contact method and next update",
+                "correct": true
+              },
+              {
+                "text": "A guarantee of the requested outcome",
+                "correct": false
+              },
+              {
+                "text": "The names of everybody who may have complained",
+                "correct": false
+              }
+            ],
+            "rationale": "Clear acknowledgement makes the process predictable."
+          },
+          {
+            "id": "SWP-177-Q05",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 1,
+            "teaching_point_id": "SWP-177-M1-T5",
+            "question": "How should the intake worker describe a disputed allegation?",
+            "options": [
+              {
+                "text": "Publish it as an established finding",
+                "correct": false
+              },
+              {
+                "text": "Delete it if staff disagree",
+                "correct": false
+              },
+              {
+                "text": "Record it as reported and distinguish the evidence still required",
+                "correct": true
+              },
+              {
+                "text": "Conclude no issue exists because there is no prior report",
+                "correct": false
+              }
+            ],
+            "rationale": "Label the status so later review can keep the evidence straight."
+          },
+          {
+            "id": "SWP-177-Q06",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 2,
+            "teaching_point_id": "SWP-177-M2-T1",
+            "question": "What should a facilitator check before advising on a formal upstream trust dispute?",
+            "options": [
+              {
+                "text": "Only the settlement's social media discussion",
+                "correct": false
+              },
+              {
+                "text": "A consultation draft assumed to be in force",
+                "correct": false
+              },
+              {
+                "text": "A procedure taken from an unrelated industry",
+                "correct": false
+              },
+              {
+                "text": "Current gazetted provisions, the trust procedure and competent NUPRC instructions",
+                "correct": true
+              }
+            ],
+            "rationale": "Formal processes depend on the applicable instruments and current route."
+          },
+          {
+            "id": "SWP-177-Q07",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 2,
+            "teaching_point_id": "SWP-177-M2-T2",
+            "question": "What should follow a dialogue meeting when an issue remains unresolved?",
+            "options": [
+              {
+                "text": "A written status explaining the open issue and applicable next route",
+                "correct": true
+              },
+              {
+                "text": "An announcement that all rights ended at the meeting",
+                "correct": false
+              },
+              {
+                "text": "A declaration that attendance proves agreement",
+                "correct": false
+              },
+              {
+                "text": "A deletion of every previous record",
+                "correct": false
+              }
+            ],
+            "rationale": "Document agreement and unresolved questions with their distinct statuses."
+          },
+          {
+            "id": "SWP-177-Q08",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 2,
+            "teaching_point_id": "SWP-177-M2-T3",
+            "question": "Which measure helps correct an imbalance between the parties?",
+            "options": [
+              {
+                "text": "Allowing one interested party to suppress the record",
+                "correct": false
+              },
+              {
+                "text": "Equitable access to information and proportionate independent support",
+                "correct": true
+              },
+              {
+                "text": "Giving the complainant no explanation of the process",
+                "correct": false
+              },
+              {
+                "text": "Requiring agreement before the issue can be heard",
+                "correct": false
+              }
+            ],
+            "rationale": "Equitable access to information and support improves meaningful participation."
+          },
+          {
+            "id": "SWP-177-Q09",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 2,
+            "teaching_point_id": "SWP-177-M2-T4",
+            "question": "How should a facilitator respond to unverified claims of blanket forfeiture?",
+            "options": [
+              {
+                "text": "Confirm all trust funds are automatically frozen",
+                "correct": false
+              },
+              {
+                "text": "Set the amount based on a community vote",
+                "correct": false
+              },
+              {
+                "text": "Record the claim and refer the legal and factual questions for qualified review",
+                "correct": true
+              },
+              {
+                "text": "Promise a decision before reviewing the applicable facts",
+                "correct": false
+              }
+            ],
+            "rationale": "Section 257 presents legal and factual conditions that require competent determination."
+          },
+          {
+            "id": "SWP-177-Q10",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 2,
+            "teaching_point_id": "SWP-177-M2-T5",
+            "question": "Where should the team confirm a deadline for an unresolved formal matter?",
+            "options": [
+              {
+                "text": "An undated post from a different region",
+                "correct": false
+              },
+              {
+                "text": "The timeline used by a voluntary service survey",
+                "correct": false
+              },
+              {
+                "text": "The time most convenient for a facilitator",
+                "correct": false
+              },
+              {
+                "text": "The operative instrument, applicable procedure and documented dates in the case",
+                "correct": true
+              }
+            ],
+            "rationale": "Deadlines depend on the applicable route and triggering event."
+          },
+          {
+            "id": "SWP-177-Q11",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 3,
+            "teaching_point_id": "SWP-177-M3-T1",
+            "question": "Which step belongs before a joint meeting on a sensitive complaint?",
+            "options": [
+              {
+                "text": "Check risk and contact preferences separately with participants",
+                "correct": true
+              },
+              {
+                "text": "Require everybody to share their name in advance publicly",
+                "correct": false
+              },
+              {
+                "text": "Send all complaints to every attendee",
+                "correct": false
+              },
+              {
+                "text": "Publish confidential interviews as preparatory reading",
+                "correct": false
+              }
+            ],
+            "rationale": "Separate consultation helps identify and reduce participation risks."
+          },
+          {
+            "id": "SWP-177-Q12",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 3,
+            "teaching_point_id": "SWP-177-M3-T2",
+            "question": "What belongs in the facilitator's issue summary?",
+            "options": [
+              {
+                "text": "Only the most senior attendee's view",
+                "correct": false
+              },
+              {
+                "text": "Agreed facts, attributed concerns and points still requiring verification",
+                "correct": true
+              },
+              {
+                "text": "A forced statement of consensus",
+                "correct": false
+              },
+              {
+                "text": "Predictions phrased as recorded findings",
+                "correct": false
+              }
+            ],
+            "rationale": "A clear summary helps the group work with disagreements."
+          },
+          {
+            "id": "SWP-177-Q13",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 3,
+            "teaching_point_id": "SWP-177-M3-T3",
+            "question": "Which commitment can be checked after a one-month trial?",
+            "options": [
+              {
+                "text": "Participants will feel satisfied indefinitely",
+                "correct": false
+              },
+              {
+                "text": "Trust will improve with no measure or date",
+                "correct": false
+              },
+              {
+                "text": "The service coordinator will log availability at agreed times and report verified access issues",
+                "correct": true
+              },
+              {
+                "text": "Problems will be solved by a person to be identified later",
+                "correct": false
+              }
+            ],
+            "rationale": "An owner, period and observable result support follow-up."
+          },
+          {
+            "id": "SWP-177-Q14",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 3,
+            "teaching_point_id": "SWP-177-M3-T4",
+            "question": "What can a fall in recorded complaints mean?",
+            "options": [
+              {
+                "text": "Every case was resolved fairly",
+                "correct": false
+              },
+              {
+                "text": "There are no further risks to monitor",
+                "correct": false
+              },
+              {
+                "text": "External referral routes are obsolete",
+                "correct": false
+              },
+              {
+                "text": "It may reflect improvement or reduced access to the reporting channel",
+                "correct": true
+              }
+            ],
+            "rationale": "Review access, recurrence and outcomes before interpreting counts."
+          },
+          {
+            "id": "SWP-177-Q15",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 3,
+            "teaching_point_id": "SWP-177-M3-T5",
+            "question": "What should the outcome record say if Bekiri disputes the trial timetable?",
+            "options": [
+              {
+                "text": "It should state the disputed point, the reply and next review date",
+                "correct": true
+              },
+              {
+                "text": "It should remove the timetable question because attendance was high",
+                "correct": false
+              },
+              {
+                "text": "It should name dissenters in a public register without consent",
+                "correct": false
+              },
+              {
+                "text": "It should mark the issue closed on behalf of all participants",
+                "correct": false
+              }
+            ],
+            "rationale": "Clear dissent and follow-up preserve accountability."
+          }
+        ]
+      }
+    },
+    {
+      "code": "SWP-178",
+      "title": "Host Community Development Planning Practicum",
+      "slug": "host-community-development-planning-practicum",
+      "cover_title": "Host Community\nDevelopment Planning\nPracticum",
+      "school_code": "SPIA",
+      "school_name": "School of Social Work and the Petroleum Industry Act",
+      "school_display": "Social Work and the\nPetroleum Industry Act",
+      "estimated_minutes": 180,
+      "audience": "Social work learners, community facilitators and development planning staff in upstream petroleum host communities.",
+      "study_guidance": "Use fictional Orumi Creek records. Refer statutory decisions, financial approvals, urgent hazards and disputes through the authorised trust, regulator or qualified service. Complete each practice exercise before reading the feedback.",
+      "practice_safety_note": "Use fictional Orumi Creek records. Refer statutory decisions, financial approvals, urgent hazards and disputes through the authorised trust, regulator or qualified service.",
+      "outcome": "Defend and revise an evidence-backed host community project recommendation with role checks, controls and inclusive follow-up.",
+      "modules": [
+        {
+          "order": 1,
+          "title": "Assemble the fictional case file",
+          "outcome": "Build a traceable source pack and identify the gaps that constrain a recommendation.",
+          "paragraphs": [
+            "Read the Orumi Creek case as a provisional record for two fictional settlements. Clinic registers show 68 visits in two sampled dry-season months and 36 in two sampled wet-season months. The registers omit opening hours and the size of the service population. Interviews suggest travel delays, while an undated meeting note attributes all differences to distance. The trust has received an indicative NGN 24 million annual contribution for the exercise, and the file includes an unapproved NGN 11 million walkway estimate. A seasonal transport option remains uncosted. The allocation matrix and technical reports are absent. [S199] [S202]",
+            "Make an inventory of the documents. For each entry record a date or explicitly state that it is missing, the source, status, problem it can help explain, and permission to use it. Group the records by statutory authority, approved decisions, implementation records, participant accounts and questions to verify. Reconcile versions of the plan and seek the source of the current proposal. The historical accountability study suggests questions to ask about who receives reports and how community responses are heard. It does not tell you whether a trust in this fictional case has performed well. [S199] [R158]",
+            "Find gaps by examining whose views and what conditions are absent. Interviews limited to people who already use the clinic can miss residents who never obtained care. Request opening-hours and transport records and identify which users are needed for a fuller picture. Establish who may safely check technical and access questions, and what record will confirm that a handoff occurred. Add an unresolved-issues log with impact, verification owner and a deadline. Your sponsor needs to know which conclusions are provisional and which are supported by more than one traceable source. [S204] [R160]"
+          ],
+          "example": "Fictional case: A donor requests a final project recommendation based on the observed visit counts and one undated note.",
+          "activity": "Create a source inventory and an issues log with at least three gaps, responsible roles and decision effects.",
+          "feedback": "Show what the records support and specify what evidence could change your interpretation.",
+          "sources": [
+            "R158",
+            "R160",
+            "S199",
+            "S202",
+            "S204"
+          ]
+        },
+        {
+          "order": 2,
+          "title": "Draft a costed and reviewable recommendation",
+          "outcome": "Link a preferred option to feasible delivery, lawful roles, uncertainty and inclusive consultation.",
+          "paragraphs": [
+            "Prepare a recommendation that starts with the documented service problem and the groups most affected. Compare an immediate service adjustment, a seasonal transport option and a capital option such as the walkway. Show which evidence links each option to timely clinic access, and list the actions still needed to confirm land, safety, maintenance and recurrent costs. Mark each action and cost as verified, estimated or missing. Use available findings to justify a provisional option, a phased approach or more feasibility work. Avoid making a definitive ranking from unsupported assumptions. [S199] [R159]",
+            "For this exercise, a contribution of NGN 24 million would illustrate a capital allocation of NGN 18 million, a reserve allocation of NGN 4.8 million and an administrative and special-project cap of NGN 1.2 million under the section 244 framing. A NGN 11 million estimate would leave NGN 7 million of the illustrative capital envelope before other commitments or uncovered costs. An apparent balance does not determine the community share, permissible funding for a service option or procurement readiness. Check the current plan, matrix, approved commitments, available cash and operating rules with the responsible parties. [S199] [S200]",
+            "Explain how the advisory committee's proposals and monitoring, the management committee's preparation and implementation, the trustees' approval and oversight, and the settlor's statutory planning and reporting duties connect to the case. Make separate versions of the decision brief for the responsible bodies and for community feedback. Preserve a trace from participation to decisions and keep protected records appropriately restricted. State which disputes have been referred and which contingencies prevent a final commitment. A named milestone and an accessible report-back date help participants see how the recommendation will advance. [S199] [S203] [S204]"
+          ],
+          "example": "Fictional case: The proposed walkway appears to fit the illustrative capital amount, but a land condition and future maintenance are unresolved.",
+          "activity": "Write a conditional project recommendation with indicative calculations, responsible roles and an inclusive account of trade-offs.",
+          "feedback": "Show a defensible condition for reconsideration, separate the commitment from the estimate and state who reviews the decision.",
+          "sources": [
+            "R159",
+            "S199",
+            "S200",
+            "S203",
+            "S204"
+          ]
+        },
+        {
+          "order": 3,
+          "title": "Defend decisions and close the feedback loop",
+          "outcome": "Respond to a challenge using the evidence record, update controls and assign verifiable follow-up.",
+          "paragraphs": [
+            "Present your recommendation in plain language. Give the underlying observation, the way it was measured, the proposed action and the conditions that would change your position. Invite the panel to challenge both the evidence and the distribution of benefits. If new wet-season travel records show the greatest barrier is late opening, revise the problem definition and compare options again. Keep earlier versions of the brief with a date and a change record. Tell participants what the new evidence changes, which decision is pending and who will receive the revised submission. [S199] [R158]",
+            "Propose a compact monitoring plan. A deliverable measure might be the number of agreed sessions operated over the sessions scheduled in a defined month. An outcome measure might examine the share of people in an appropriately sampled group who reached timely care during that period. Compare differences across the two settlements while protecting individual records. Select a baseline, a method, an owner and a review date. Explain why a change in visits could reflect hours, demand or reporting conditions, as well as an actual improvement in access. [S202] [S203]",
+            "Close the practicum with a packet containing the case inventory, participation summary, needs-to-project trace, cost and assumptions sheet, decision record, monitoring measures and referral plan. Reconcile each material claim against current records and log findings the panel could not resolve. Affected groups need a chance to check the summary in a channel they can access and to raise disagreement safely. Put an owner and a dated follow-up on proposed corrections. In real practice, use the appropriate authorised procedures and specialist support before making legal, technical or procurement determinations. [S199] [S204]"
+          ],
+          "example": "Fictional case: The panel receives dated logs showing the clinic opened late during several of the sampled wet-season weeks.",
+          "activity": "Revise your recommendation, defend one measure of access and write the closing feedback message for both settlements.",
+          "feedback": "Update the source trail, show uncertainty, provide thresholds for reviewing the recommendation and verify that residents can reply.",
+          "sources": [
+            "R158",
+            "S199",
+            "S202",
+            "S203",
+            "S204"
+          ]
+        }
+      ],
+      "assessment": {
+        "status": "draft_for_review",
+        "assessment_id": null,
+        "version": "0.1.0",
+        "course_code": "SWP-178",
+        "course_slug": "host-community-development-planning-practicum",
+        "title": "Host Community Development Planning Practicum",
+        "proposed_pass_percent": 70,
+        "minimum_correct": 11,
+        "source_hash_encoding": "canonical-json-sorted-keys-utf8",
+        "authoring_source_sha256": "a415492bc9496c092c582eb8f25dfc64ea0ba7440c0cbf06e6c5ca90ef619c16",
+        "catalogue_sha256": "c62875be3babd694d7dc476981bbd223c38e9f6fe8a94a3c97bbfe41e57a68f4",
+        "modules": [
+          {
+            "order": 1,
+            "title": "Assemble the fictional case file",
+            "outcome": "Build a traceable source pack and identify the gaps that constrain a recommendation.",
+            "teaching_points": [
+              {
+                "id": "SWP-178-M1-T1",
+                "text": "Identify an evidence limitation."
+              },
+              {
+                "id": "SWP-178-M1-T2",
+                "text": "Find missing participants."
+              },
+              {
+                "id": "SWP-178-M1-T3",
+                "text": "Verify status."
+              },
+              {
+                "id": "SWP-178-M1-T4",
+                "text": "Constrain an allocation claim."
+              },
+              {
+                "id": "SWP-178-M1-T5",
+                "text": "Assign unresolved questions."
+              }
+            ]
+          },
+          {
+            "order": 2,
+            "title": "Draft a costed and reviewable recommendation",
+            "outcome": "Link a preferred option to feasible delivery, lawful roles, uncertainty and inclusive consultation.",
+            "teaching_points": [
+              {
+                "id": "SWP-178-M2-T1",
+                "text": "Compute the illustrative remainder."
+              },
+              {
+                "id": "SWP-178-M2-T2",
+                "text": "Address a material feasibility gap."
+              },
+              {
+                "id": "SWP-178-M2-T3",
+                "text": "Consider a delivery alternative."
+              },
+              {
+                "id": "SWP-178-M2-T4",
+                "text": "Preserve statutory responsibilities."
+              },
+              {
+                "id": "SWP-178-M2-T5",
+                "text": "Make feedback useful."
+              }
+            ]
+          },
+          {
+            "order": 3,
+            "title": "Defend decisions and close the feedback loop",
+            "outcome": "Respond to a challenge using the evidence record, update controls and assign verifiable follow-up.",
+            "teaching_points": [
+              {
+                "id": "SWP-178-M3-T1",
+                "text": "Respond to new evidence."
+              },
+              {
+                "id": "SWP-178-M3-T2",
+                "text": "Choose an interpretable measure."
+              },
+              {
+                "id": "SWP-178-M3-T3",
+                "text": "Separate delivery and outcome."
+              },
+              {
+                "id": "SWP-178-M3-T4",
+                "text": "Close a correction."
+              },
+              {
+                "id": "SWP-178-M3-T5",
+                "text": "Provide a safe reply route."
+              }
+            ]
+          }
+        ],
+        "questions": [
+          {
+            "id": "SWP-178-Q01",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 1,
+            "teaching_point_id": "SWP-178-M1-T1",
+            "question": "What important information is missing from the four months of clinic counts?",
+            "options": [
+              {
+                "text": "The title of the source register",
+                "correct": false
+              },
+              {
+                "text": "A label distinguishing wet and dry months",
+                "correct": false
+              },
+              {
+                "text": "Opening hours and the size of the service population",
+                "correct": true
+              },
+              {
+                "text": "All numerical entries",
+                "correct": false
+              }
+            ],
+            "rationale": "Counts alone cannot distinguish service access, availability and population changes."
+          },
+          {
+            "id": "SWP-178-Q02",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 1,
+            "teaching_point_id": "SWP-178-M1-T2",
+            "question": "Who should the next outreach reach to avoid a service-use sampling bias?",
+            "options": [
+              {
+                "text": "Only the most frequent clinic users",
+                "correct": false
+              },
+              {
+                "text": "Only the designer of the register",
+                "correct": false
+              },
+              {
+                "text": "Only attendees at the previous meeting",
+                "correct": false
+              },
+              {
+                "text": "Residents who needed care but could not use the clinic",
+                "correct": true
+              }
+            ],
+            "rationale": "People excluded by barriers leave little trace in use records."
+          },
+          {
+            "id": "SWP-178-Q03",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 1,
+            "teaching_point_id": "SWP-178-M1-T3",
+            "question": "How should the walkway estimate appear in the inventory?",
+            "options": [
+              {
+                "text": "As an indicative unapproved estimate with unresolved assumptions",
+                "correct": true
+              },
+              {
+                "text": "As an approved contract because it lists a price",
+                "correct": false
+              },
+              {
+                "text": "As a verified payment",
+                "correct": false
+              },
+              {
+                "text": "As proof that the walkway will be cheaper over its life",
+                "correct": false
+              }
+            ],
+            "rationale": "Record the estimate's status and what is needed to validate it."
+          },
+          {
+            "id": "SWP-178-Q04",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 1,
+            "teaching_point_id": "SWP-178-M1-T4",
+            "question": "What should the learner obtain before assigning a settlement's share?",
+            "options": [
+              {
+                "text": "A photograph of the clinic entrance",
+                "correct": false
+              },
+              {
+                "text": "The current applicable allocation matrix and supporting approved records",
+                "correct": true
+              },
+              {
+                "text": "An unverified meeting note about equal shares",
+                "correct": false
+              },
+              {
+                "text": "The total contribution alone",
+                "correct": false
+              }
+            ],
+            "rationale": "The total does not specify how much is attributable to each community."
+          },
+          {
+            "id": "SWP-178-Q05",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 1,
+            "teaching_point_id": "SWP-178-M1-T5",
+            "question": "What should each significant gap have in the issues log?",
+            "options": [
+              {
+                "text": "Only an automatically assigned colour",
+                "correct": false
+              },
+              {
+                "text": "A public list of resident contact numbers",
+                "correct": false
+              },
+              {
+                "text": "An effect on the recommendation, owner and due date",
+                "correct": true
+              },
+              {
+                "text": "A mandatory consensus vote",
+                "correct": false
+              }
+            ],
+            "rationale": "Closeable issues require accountability and a clear consequence."
+          },
+          {
+            "id": "SWP-178-Q06",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 2,
+            "teaching_point_id": "SWP-178-M2-T1",
+            "question": "What is the illustrative capital balance after subtracting NGN 11 million from NGN 18 million?",
+            "options": [
+              {
+                "text": "NGN 13 million",
+                "correct": false
+              },
+              {
+                "text": "NGN 4.8 million",
+                "correct": false
+              },
+              {
+                "text": "NGN 24 million",
+                "correct": false
+              },
+              {
+                "text": "NGN 7 million",
+                "correct": true
+              }
+            ],
+            "rationale": "The calculation excludes other commitments and does not establish spending authority."
+          },
+          {
+            "id": "SWP-178-Q07",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 2,
+            "teaching_point_id": "SWP-178-M2-T2",
+            "question": "What should the recommendation say while safe land access is unresolved?",
+            "options": [
+              {
+                "text": "Make the capital decision conditional on verified access and record who will check it",
+                "correct": true
+              },
+              {
+                "text": "Approve the contract without conditions",
+                "correct": false
+              },
+              {
+                "text": "Remove the question and treat the project as eligible",
+                "correct": false
+              },
+              {
+                "text": "Substitute an unrelated consultation for verification",
+                "correct": false
+              }
+            ],
+            "rationale": "Conditional recommendations keep missing prerequisites visible."
+          },
+          {
+            "id": "SWP-178-Q08",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 2,
+            "teaching_point_id": "SWP-178-M2-T3",
+            "question": "How can the service option be compared fairly with the walkway?",
+            "options": [
+              {
+                "text": "Give the service option a cost of zero because no estimate exists",
+                "correct": false
+              },
+              {
+                "text": "Use comparable access outcomes, recurrent and capital costs, feasibility and user burden",
+                "correct": true
+              },
+              {
+                "text": "Exclude the perspectives of users with the highest barriers",
+                "correct": false
+              },
+              {
+                "text": "Assume the alternatives require identical approvals",
+                "correct": false
+              }
+            ],
+            "rationale": "A fair comparison identifies differences and unresolved estimates."
+          },
+          {
+            "id": "SWP-178-Q09",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 2,
+            "teaching_point_id": "SWP-178-M2-T4",
+            "question": "Who should receive the management committee's budget recommendation for approval?",
+            "options": [
+              {
+                "text": "A resident chosen from the most recent focus group",
+                "correct": false
+              },
+              {
+                "text": "The transport bidder",
+                "correct": false
+              },
+              {
+                "text": "The board of trustees",
+                "correct": true
+              },
+              {
+                "text": "The external facilitator acting alone",
+                "correct": false
+              }
+            ],
+            "rationale": "The approval step belongs with the board."
+          },
+          {
+            "id": "SWP-178-Q10",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 2,
+            "teaching_point_id": "SWP-178-M2-T5",
+            "question": "What should the community decision summary include?",
+            "options": [
+              {
+                "text": "Only a confidential estimate with no explanation",
+                "correct": false
+              },
+              {
+                "text": "People's identifying details without a relevant purpose",
+                "correct": false
+              },
+              {
+                "text": "A guarantee that all proposed works will proceed",
+                "correct": false
+              },
+              {
+                "text": "The decisions and conditions, why they were made and how to comment or seek an update",
+                "correct": true
+              }
+            ],
+            "rationale": "A clear public rationale supports informed follow-up."
+          },
+          {
+            "id": "SWP-178-Q11",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 3,
+            "teaching_point_id": "SWP-178-M3-T1",
+            "question": "What is the right response to newly verified opening-hours records?",
+            "options": [
+              {
+                "text": "Update the problem analysis and options while logging the change",
+                "correct": true
+              },
+              {
+                "text": "Delete the source to preserve the original ranking",
+                "correct": false
+              },
+              {
+                "text": "Change the recommendation without documenting why",
+                "correct": false
+              },
+              {
+                "text": "Treat the records as proof of the manager's motives",
+                "correct": false
+              }
+            ],
+            "rationale": "Record what the evidence changes and what remains open."
+          },
+          {
+            "id": "SWP-178-Q12",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 3,
+            "teaching_point_id": "SWP-178-M3-T2",
+            "question": "What makes the service-session measure interpretable?",
+            "options": [
+              {
+                "text": "Only the date the metric was proposed",
+                "correct": false
+              },
+              {
+                "text": "A count of sessions held, the number scheduled and the stated period",
+                "correct": true
+              },
+              {
+                "text": "A list of contractor names",
+                "correct": false
+              },
+              {
+                "text": "A report that says many sessions occurred",
+                "correct": false
+              }
+            ],
+            "rationale": "The numerator, denominator and period define the measure."
+          },
+          {
+            "id": "SWP-178-Q13",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 3,
+            "teaching_point_id": "SWP-178-M3-T3",
+            "question": "Which observation most directly measures timely access?",
+            "options": [
+              {
+                "text": "The amount paid on a contract",
+                "correct": false
+              },
+              {
+                "text": "The number of briefing pages",
+                "correct": false
+              },
+              {
+                "text": "The proportion of sampled intended users who reached care within the defined time",
+                "correct": true
+              },
+              {
+                "text": "The number of invitations printed",
+                "correct": false
+              }
+            ],
+            "rationale": "Measure the experience the project is intended to improve."
+          },
+          {
+            "id": "SWP-178-Q14",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 3,
+            "teaching_point_id": "SWP-178-M3-T4",
+            "question": "What is required for an agreed correction in the decision brief?",
+            "options": [
+              {
+                "text": "Only a promise to return to the matter",
+                "correct": false
+              },
+              {
+                "text": "The deletion of all earlier versions",
+                "correct": false
+              },
+              {
+                "text": "A note thanking participants without identifying the issue",
+                "correct": false
+              },
+              {
+                "text": "A responsible role, date, action and verification",
+                "correct": true
+              }
+            ],
+            "rationale": "Follow-through requires an observable check."
+          },
+          {
+            "id": "SWP-178-Q15",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 3,
+            "teaching_point_id": "SWP-178-M3-T5",
+            "question": "How should residents be able to challenge the final public summary?",
+            "options": [
+              {
+                "text": "Through accessible routes with private options where needed and a clear next update",
+                "correct": true
+              },
+              {
+                "text": "Only in public using identifying details",
+                "correct": false
+              },
+              {
+                "text": "Only through the successful bidder",
+                "correct": false
+              },
+              {
+                "text": "Only before publication of the first draft and never after",
+                "correct": false
+              }
+            ],
+            "rationale": "Accessible feedback remains available after the summary is released."
+          }
+        ]
+      }
+    }
+  ],
+  "evidence_note": "Sources checked 30 November 2026. Orumi Creek and its records are fictional. The legal examples concern upstream host communities. Verify current instruments and authority before practice."
+}

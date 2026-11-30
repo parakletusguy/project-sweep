@@ -1,0 +1,299 @@
+{
+  "school_code": "SPIA",
+  "evidence_checked_on": "2026-11-30",
+  "retained_courses": [],
+  "curriculum_scope": "Petroleum Industry Act roles, trust governance, needs assessment, budgeting, grievance response and integrated practice.",
+  "courses": [
+    {
+      "course_code": "SWP-173",
+      "title": "Petroleum Industry Act and Social Work Practice Boundaries",
+      "retained": false,
+      "modules": [
+        {
+          "order": 1,
+          "title": "Read the law and verify which instrument applies",
+          "outcome": "Build a source record that distinguishes operative law, regulator guidance and consultation text.",
+          "evidence_sources": [
+            "S199",
+            "S200",
+            "S201",
+            "S202",
+            "S204"
+          ],
+          "practice_evidence": "Build a five-field source note and write a response that explains which version and authority must be checked.",
+          "school_exam_mcq_slots": 2
+        },
+        {
+          "order": 2,
+          "title": "Separate trust questions from other community issues",
+          "outcome": "Classify a trust project request, environmental concern and supplier matter by decision authority.",
+          "evidence_sources": [
+            "R160",
+            "S199",
+            "S200",
+            "S204"
+          ],
+          "practice_evidence": "Produce a three-row routing note that identifies urgency, decision authority, minimum data and a review date.",
+          "school_exam_mcq_slots": 3
+        },
+        {
+          "order": 3,
+          "title": "Define a supervised and accountable practice contribution",
+          "outcome": "Explain informed participation, minimum-data referral and professional scope in a trust context.",
+          "evidence_sources": [
+            "R158",
+            "R160",
+            "S199",
+            "S204"
+          ],
+          "practice_evidence": "Draft a briefing that explains the decision, participation options, privacy and the response or correction route.",
+          "school_exam_mcq_slots": 2
+        }
+      ]
+    },
+    {
+      "course_code": "SWP-174",
+      "title": "Host Community Trust Structures and Governance",
+      "retained": false,
+      "modules": [
+        {
+          "order": 1,
+          "title": "Map the settlor, trustees and committees",
+          "outcome": "Allocate distinct formation, approval, administration, advice and reporting duties under Chapter 3.",
+          "evidence_sources": [
+            "R159",
+            "S199",
+            "S200",
+            "S202"
+          ],
+          "practice_evidence": "Draw a responsibility map for formation, advice, budget preparation, project approval and supervision.",
+          "school_exam_mcq_slots": 3
+        },
+        {
+          "order": 2,
+          "title": "Support representation and control conflicts",
+          "outcome": "Test whether participation, nominations and decisions reflect the verified governance process.",
+          "evidence_sources": [
+            "R158",
+            "S199",
+            "S204"
+          ],
+          "practice_evidence": "Write separate governance entries for the representation concern and the conflict, with records and an authorised response.",
+          "school_exam_mcq_slots": 2
+        },
+        {
+          "order": 3,
+          "title": "Trace oversight, reporting and corrective action",
+          "outcome": "Prepare a trust oversight calendar that ties evidence, sign-off and follow-up to the responsible bodies.",
+          "evidence_sources": [
+            "R158",
+            "S199",
+            "S200",
+            "S202",
+            "S203"
+          ],
+          "practice_evidence": "Build a calendar row for evidence reconciliation, status correction, responsible review and feedback.",
+          "school_exam_mcq_slots": 2
+        }
+      ]
+    },
+    {
+      "course_code": "SWP-175",
+      "title": "Participatory Needs Assessment and Development Plans",
+      "retained": false,
+      "modules": [
+        {
+          "order": 1,
+          "title": "Define the needs assessment and its evidence",
+          "outcome": "Identify the statutory assessment responsibility and assemble a defensible community evidence plan.",
+          "evidence_sources": [
+            "R160",
+            "S199",
+            "S200",
+            "S204"
+          ],
+          "practice_evidence": "Draft a scope and source matrix for two settlements, including one question for a qualified specialist and one group missing from service records.",
+          "school_exam_mcq_slots": 2
+        },
+        {
+          "order": 2,
+          "title": "Consult each community and document influence",
+          "outcome": "Plan accessible participation with a reviewable record of concerns and proposed responses.",
+          "evidence_sources": [
+            "R158",
+            "R160",
+            "S199",
+            "S204"
+          ],
+          "practice_evidence": "Design two complementary consultation routes and a response matrix with one decision or referral for each recorded concern.",
+          "school_exam_mcq_slots": 2
+        },
+        {
+          "order": 3,
+          "title": "Trace each planned project to evidence and review",
+          "outcome": "Write a project entry that links the needs assessment, lawful planning basis, cost, timeline and verification.",
+          "evidence_sources": [
+            "R159",
+            "S199",
+            "S200",
+            "S202"
+          ],
+          "practice_evidence": "Draft a project entry with evidence, objectives, option comparison, budget, access conditions, owner and review date.",
+          "school_exam_mcq_slots": 2
+        }
+      ]
+    },
+    {
+      "course_code": "SWP-176",
+      "title": "Trust Project Selection Budgets and Accountability",
+      "retained": false,
+      "modules": [
+        {
+          "order": 1,
+          "title": "Read the annual contribution and fund allocations",
+          "outcome": "Compute an illustrative annual contribution and allocate it using the Chapter 3 rules.",
+          "evidence_sources": [
+            "R159",
+            "S199",
+            "S200"
+          ],
+          "practice_evidence": "Prepare a one-page reconciliation showing the calculation base, annual contribution, fund allocations and questions for the finance function.",
+          "school_exam_mcq_slots": 2
+        },
+        {
+          "order": 2,
+          "title": "Compare projects and document the decision",
+          "outcome": "Produce a transparent comparison linked to the development plan, cost assumptions and decision roles.",
+          "evidence_sources": [
+            "R158",
+            "R159",
+            "S199",
+            "S203"
+          ],
+          "practice_evidence": "Compare a walkway and a seasonal service, then state what evidence would change the ranking and who reviews the recommendation.",
+          "school_exam_mcq_slots": 3
+        },
+        {
+          "order": 3,
+          "title": "Monitor delivery and reconcile accounts",
+          "outcome": "Build a monitoring register that links approvals, expenditures, outputs and evidence of benefit.",
+          "evidence_sources": [
+            "R158",
+            "R160",
+            "S199",
+            "S202",
+            "S203"
+          ],
+          "practice_evidence": "Design a monitoring register with one spending check, one acceptance check and one measure of consistent service use.",
+          "school_exam_mcq_slots": 2
+        }
+      ]
+    },
+    {
+      "course_code": "SWP-177",
+      "title": "Grievance Handling Inclusion and Conflict Prevention",
+      "retained": false,
+      "modules": [
+        {
+          "order": 1,
+          "title": "Receive concerns safely and explain the route",
+          "outcome": "Record a concern, assess urgency and select a proportionate first response.",
+          "evidence_sources": [
+            "R160",
+            "S199",
+            "S200",
+            "S202",
+            "S204"
+          ],
+          "practice_evidence": "Draft a short intake record with an urgency decision, competent referral, a privacy control and a promised update.",
+          "school_exam_mcq_slots": 2
+        },
+        {
+          "order": 2,
+          "title": "Distinguish feedback, formal grievance and referral",
+          "outcome": "Explain when to use a trust procedure, a regulated route or independent advice.",
+          "evidence_sources": [
+            "R158",
+            "R159",
+            "S199",
+            "S200",
+            "S202",
+            "S204"
+          ],
+          "practice_evidence": "Create a referral map for routine service feedback, an unresolved formal trust dispute and an urgent environmental report.",
+          "school_exam_mcq_slots": 2
+        },
+        {
+          "order": 3,
+          "title": "Facilitate an inclusive remedy and prevent recurrence",
+          "outcome": "Use conflict-sensitive facilitation, delineate disputed issues and measure improvements over time.",
+          "evidence_sources": [
+            "R158",
+            "R160",
+            "S199",
+            "S202",
+            "S204"
+          ],
+          "practice_evidence": "Prepare a neutral outcome note with evidence, an interim action, a check-in and a safe way to disagree.",
+          "school_exam_mcq_slots": 2
+        }
+      ]
+    },
+    {
+      "course_code": "SWP-178",
+      "title": "Host Community Development Planning Practicum",
+      "retained": false,
+      "modules": [
+        {
+          "order": 1,
+          "title": "Assemble the fictional case file",
+          "outcome": "Build a traceable source pack and identify the gaps that constrain a recommendation.",
+          "evidence_sources": [
+            "R158",
+            "R160",
+            "S199",
+            "S202",
+            "S204"
+          ],
+          "practice_evidence": "Create a source inventory and an issues log with at least three gaps, responsible roles and decision effects.",
+          "school_exam_mcq_slots": 2
+        },
+        {
+          "order": 2,
+          "title": "Draft a costed and reviewable recommendation",
+          "outcome": "Link a preferred option to feasible delivery, lawful roles, uncertainty and inclusive consultation.",
+          "evidence_sources": [
+            "R159",
+            "S199",
+            "S200",
+            "S203",
+            "S204"
+          ],
+          "practice_evidence": "Write a conditional project recommendation with indicative calculations, responsible roles and an inclusive account of trade-offs.",
+          "school_exam_mcq_slots": 2
+        },
+        {
+          "order": 3,
+          "title": "Defend decisions and close the feedback loop",
+          "outcome": "Respond to a challenge using the evidence record, update controls and assign verifiable follow-up.",
+          "evidence_sources": [
+            "R158",
+            "S199",
+            "S202",
+            "S203",
+            "S204"
+          ],
+          "practice_evidence": "Revise your recommendation, defend one measure of access and write the closing feedback message for both settlements.",
+          "school_exam_mcq_slots": 3
+        }
+      ]
+    }
+  ],
+  "school_exam": {
+    "courses": 6,
+    "items": 48,
+    "marks": 100,
+    "unbound_mcqs": 40,
+    "ready_for_launch": false
+  }
+}
