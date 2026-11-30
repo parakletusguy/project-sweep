@@ -1,0 +1,3730 @@
+{
+  "version": "0.1.0",
+  "status": "draft_for_review",
+  "evidence_checked_on": "2026-11-30",
+  "review": {
+    "subject_matter": "pending",
+    "Nigerian_practice_and_legal": "pending",
+    "accessibility_and_pilot": "pending",
+    "publication": "not_approved",
+    "paralearn_mixed_exam": "unverified"
+  },
+  "references": [
+    {
+      "id": "S205",
+      "author": "CDA Collaborative Learning Projects",
+      "year": 2016,
+      "title": "Do No Harm Workshop Participant's Manual",
+      "url": "https://www.cdacollaborative.org/publication/no-harm-workshop-participants-manual-2016/",
+      "use": "Use the context, dividers and connectors, programme effects and alternative design exercises.",
+      "appraisal": "Practice framework. Dividers and connectors depend on local evidence, behaviour and time.",
+      "kind": "official_or_contextual_source",
+      "checked_on": "2026-11-30",
+      "slide_title": "Do No Harm practice manual",
+      "link_label": "www.cdacollaborative.org",
+      "slide_limit": "See the learner guide for the source's scope and limitations.",
+      "licence": "Free to read at source. Teaching cases and commentary are original."
+    },
+    {
+      "id": "S206",
+      "author": "United Nations",
+      "year": 1998,
+      "title": "Guiding Principles on Internal Displacement, E/CN.4/1998/53/Add.2",
+      "url": "https://www.unhcr.org/ua/sites/ua/files/legacy-pdf/Guiding-Principles-EN.pdf",
+      "use": "Apply non-discrimination, protection during displacement and voluntary choice in safety and dignity.",
+      "appraisal": "International guiding principles. Verify national procedures and responsibility for individual cases.",
+      "kind": "official_or_contextual_source",
+      "checked_on": "2026-11-30",
+      "slide_title": "UN Guiding Principles on Internal Displacement",
+      "link_label": "www.unhcr.org",
+      "slide_limit": "See the learner guide for the source's scope and limitations.",
+      "licence": "Free to read at source. Teaching cases and commentary are original."
+    },
+    {
+      "id": "S207",
+      "author": "Inter-Agency Standing Committee",
+      "year": 2010,
+      "title": "IASC Framework on Durable Solutions for Internally Displaced Persons",
+      "url": "https://www.unhcr.org/media/iasc-framework-durable-solutions-internally-displaced-persons-april-2010",
+      "use": "Compare three durable-solutions pathways and assess progress using eight criteria.",
+      "appraisal": "Criteria organise assessment. A move or centre closure is insufficient evidence of a durable solution.",
+      "kind": "official_or_contextual_source",
+      "checked_on": "2026-11-30",
+      "slide_title": "IASC durable-solutions framework",
+      "link_label": "www.unhcr.org",
+      "slide_limit": "See the learner guide for the source's scope and limitations.",
+      "licence": "Free to read at source. Teaching cases and commentary are original."
+    },
+    {
+      "id": "S208",
+      "author": "United Nations Department of Political Affairs",
+      "year": 2012,
+      "title": "United Nations Guidance for Effective Mediation",
+      "url": "https://peacemaker.un.org/en/documents/united-nations-guidance-effective-mediation-0",
+      "use": "Use the guidance on consent, preparedness, impartiality and inclusive engagement to appraise dialogue design.",
+      "appraisal": "Guidance developed for mediation processes. Apply proportionately and use safeguarding referrals when required.",
+      "kind": "official_or_contextual_source",
+      "checked_on": "2026-11-30",
+      "slide_title": "UN standards for effective mediation",
+      "link_label": "peacemaker.un.org",
+      "slide_limit": "See the learner guide for the source's scope and limitations.",
+      "licence": "Free to read at source. Teaching cases and commentary are original."
+    },
+    {
+      "id": "S209",
+      "author": "WHO, War Trauma Foundation and World Vision International",
+      "year": 2011,
+      "title": "Psychological First Aid: Guide for Field Workers",
+      "url": "https://www.who.int/publications-detail-redirect/9789241548205",
+      "use": "Use the action principles for humane, practical support and safe links to appropriate services.",
+      "appraisal": "Practice guidance. Clinical assessment and treatment require appropriately qualified professionals.",
+      "kind": "official_or_contextual_source",
+      "checked_on": "2026-11-30",
+      "slide_title": "WHO psychological first aid guide",
+      "link_label": "www.who.int",
+      "slide_limit": "See the learner guide for the source's scope and limitations.",
+      "licence": "Free to read at source. Teaching cases and commentary are original."
+    },
+    {
+      "id": "S210",
+      "author": "Inter-Agency Standing Committee",
+      "year": 2022,
+      "title": "The Mental Health and Psychosocial Support Minimum Service Package",
+      "url": "https://emergency.unhcr.org/sites/default/files/2024-01/3.%20Minimum%20Service%20Package%20MHPSS%202022%20ENGLISH.pdf",
+      "use": "Review coordination, accessible support, referral and supervision across services.",
+      "appraisal": "Intersectoral service guidance. Verify local capacity, protocols and routes.",
+      "kind": "official_or_contextual_source",
+      "checked_on": "2026-11-30",
+      "slide_title": "IASC psychosocial support service package",
+      "link_label": "emergency.unhcr.org",
+      "slide_limit": "See the learner guide for the source's scope and limitations.",
+      "licence": "Public IASC edition, CC BY-NC-SA 3.0 IGO. Original course commentary."
+    },
+    {
+      "id": "S211",
+      "author": "UN Office for Disaster Risk Reduction",
+      "year": 2015,
+      "title": "Sendai Framework for Disaster Risk Reduction 2015–2030",
+      "url": "https://www.undrr.org/publication/sendai-framework-disaster-risk-reduction-2015-2030",
+      "use": "Use risk understanding and risk reduction in recovery, particularly Priority 4.",
+      "appraisal": "Global framework. Technical safety, permissions and implementation must be verified locally.",
+      "kind": "official_or_contextual_source",
+      "checked_on": "2026-11-30",
+      "slide_title": "Sendai disaster risk reduction framework",
+      "link_label": "www.undrr.org",
+      "slide_limit": "See the learner guide for the source's scope and limitations.",
+      "licence": "Free to read at source. Teaching cases and commentary are original."
+    },
+    {
+      "id": "S212",
+      "author": "OECD Development Assistance Committee",
+      "year": 2019,
+      "title": "Recommendation on the Humanitarian-Development-Peace Nexus, OECD/LEGAL/5019",
+      "url": "https://legalinstruments.oecd.org/en/instruments/OECD-LEGAL-5019",
+      "use": "Design measurable collective outcomes while respecting distinct mandates and needs-based humanitarian action.",
+      "appraisal": "Recommendation to adherents. It does not confer authority or permissions to share case data.",
+      "kind": "official_or_contextual_source",
+      "checked_on": "2026-11-30",
+      "slide_title": "OECD humanitarian–development–peace nexus",
+      "link_label": "legalinstruments.oecd.org",
+      "slide_limit": "See the learner guide for the source's scope and limitations.",
+      "licence": "Free to read at source. Teaching cases and commentary are original."
+    },
+    {
+      "id": "S213",
+      "author": "International Committee of the Red Cross",
+      "year": 2024,
+      "title": "Professional Standards for Protection Work, fourth edition",
+      "url": "https://www.icrc.org/en/article/professional-standards-protection-work-fourth-edition",
+      "use": "Appraise protection risks, community engagement, informed decisions and responsible information handling.",
+      "appraisal": "Minimum standards for protection actors. Use local safeguarding procedures and competent supervision.",
+      "kind": "official_or_contextual_source",
+      "checked_on": "2026-11-30",
+      "slide_title": "ICRC professional protection standards",
+      "link_label": "www.icrc.org",
+      "slide_limit": "See the learner guide for the source's scope and limitations.",
+      "licence": "Free to read at source. Teaching cases and commentary are original."
+    },
+    {
+      "id": "S214",
+      "author": "United Nations Sustainable Development Group",
+      "year": 2025,
+      "title": "Guidance on Solutions to Internal Displacement",
+      "url": "https://unsdg.un.org/sites/default/files/2025-04/15Apr%20Guidance%20on%20Solutions%20to%20Internal%20Displacement-7.pdf",
+      "use": "Connect displacement-specific comparisons, collective planning and monitoring to durable solutions.",
+      "appraisal": "United Nations operational guidance. Adapt comparisons and follow-up to actual context and mandate.",
+      "kind": "official_or_contextual_source",
+      "checked_on": "2026-11-30",
+      "slide_title": "UN guidance on solutions to displacement",
+      "link_label": "unsdg.un.org",
+      "slide_limit": "See the learner guide for the source's scope and limitations.",
+      "licence": "Free to read at source. Teaching cases and commentary are original."
+    },
+    {
+      "id": "S215",
+      "author": "Federal Republic of Nigeria",
+      "year": 2021,
+      "title": "National Policy on Internally Displaced Persons",
+      "url": "https://www.refworld.org/sites/default/files/legacy-pdf/en/2021-9/632af49b4.pdf",
+      "use": "Place internal displacement protection and durable solutions in Nigerian policy context.",
+      "appraisal": "Policy text hosted by UNHCR Refworld. Verify current procedures, service routes and responsibilities with competent actors.",
+      "kind": "official_or_contextual_source",
+      "checked_on": "2026-11-30",
+      "slide_title": "Nigeria national internal displacement policy",
+      "link_label": "www.refworld.org",
+      "slide_limit": "See the learner guide for the source's scope and limitations.",
+      "licence": "Free to read at source. Teaching cases and commentary are original."
+    },
+    {
+      "id": "S216",
+      "author": "UN Office for Disaster Risk Reduction",
+      "year": 2026,
+      "title": "UNDRR Strategic Framework 2026–2030",
+      "url": "https://www.undrr.org/strategic-framework-2026-2030",
+      "use": "Use the current strategy's emphasis on risk knowledge, local leadership and readiness for recovery.",
+      "appraisal": "UNDRR strategy. It does not replace local technical assessment or authorisation.",
+      "kind": "official_or_contextual_source",
+      "checked_on": "2026-11-30",
+      "slide_title": "UNDRR strategy and recovery readiness",
+      "link_label": "www.undrr.org",
+      "slide_limit": "See the learner guide for the source's scope and limitations.",
+      "licence": "Free to read at source. Teaching cases and commentary are original."
+    },
+    {
+      "id": "R161",
+      "author": "Cilliers, Dube and Siddiqi",
+      "year": 2016,
+      "title": "Reconciling after Civil Conflict Increases Social Capital but Decreases Individual Well-Being",
+      "url": "https://bilalsiddiqi.com/wp-content/uploads/2019/01/cilliers-dube-siddiqi-2016-science-reconciling-after-civil-conflict.pdf",
+      "use": "Use the Sierra Leone evaluation to distinguish gains in social ties from possible harm to individual wellbeing.",
+      "appraisal": "Evidence from one reconciliation programme and setting. It does not estimate effects of all dialogue or mediation.",
+      "kind": "peer_reviewed_research",
+      "checked_on": "2026-11-30",
+      "slide_title": "Sierra Leone reconciliation evaluation",
+      "link_label": "bilalsiddiqi.com",
+      "slide_limit": "See the learner guide for the source's scope and limitations.",
+      "licence": "Free to read at source. Teaching cases and commentary are original.",
+      "quartile": "Science, SCImago 2025 Q1 in Multidisciplinary. https://www.scimagojr.com/journalrank.php?category=1000"
+    },
+    {
+      "id": "R162",
+      "author": "Hermosilla and colleagues",
+      "year": 2023,
+      "title": "We Need to Build the Evidence: A Systematic Review of Psychological First Aid on Mental Health and Well-Being",
+      "url": "https://doi.org/10.1002/jts.22888",
+      "use": "Distinguish a practical support protocol from claims about clinical effectiveness.",
+      "appraisal": "Twelve included studies, one randomised trial and generally high risk of bias. Outcome evidence is limited.",
+      "kind": "peer_reviewed_research",
+      "checked_on": "2026-11-30",
+      "slide_title": "Review of psychological first aid evidence",
+      "link_label": "doi.org",
+      "slide_limit": "See the learner guide for the source's scope and limitations.",
+      "licence": "Free to read at source. Teaching cases and commentary are original."
+    },
+    {
+      "id": "R163",
+      "author": "Thalheimer, Schwarz and Pretis",
+      "year": 2023,
+      "title": "Large Weather and Conflict Effects on Internal Displacement in Somalia with Little Evidence of Feedback onto Conflict",
+      "url": "https://dspace.library.uvic.ca/server/api/core/bitstreams/fdae0c51-dbd8-43d6-886b-4935792da5e3/content",
+      "use": "Compare how multiple drivers of displacement can be studied without presuming displacement drives conflict.",
+      "appraisal": "Somalia 2016–2018. Estimates and data limitations are context-specific.",
+      "kind": "peer_reviewed_research",
+      "checked_on": "2026-11-30",
+      "slide_title": "Weather, conflict and displacement in Somalia",
+      "link_label": "dspace.library.uvic.ca",
+      "slide_limit": "See the learner guide for the source's scope and limitations.",
+      "licence": "Open access, CC BY 4.0.",
+      "quartile": "Global Environmental Change, SCImago 2025 Q1 in Geography, Planning and Development. https://www.scimagojr.com/journalsearch.php?q=36483&tip=sid"
+    },
+    {
+      "id": "R164",
+      "author": "Ogbanga Mina Margaret",
+      "year": 2025,
+      "title": "Post-Conflict Resettlement in North-Eastern Nigeria: Social Workers’ Role in Safeguarding and Psychosocial Support",
+      "url": "https://www.ijsds.org/papers",
+      "use": "Locate DOI 10.67007/ijsds-2025-0700026 in the published IJSDS index for regional social work context.",
+      "appraisal": "Teaching uses the public abstract. Literature-based context does not validate a particular referral or estimate a causal effect.",
+      "kind": "peer_reviewed_research",
+      "checked_on": "2026-11-30",
+      "slide_title": "IJSDS safeguarding and resettlement context",
+      "link_label": "www.ijsds.org",
+      "slide_limit": "See the learner guide for the source's scope and limitations.",
+      "licence": "Free to read at source. Teaching cases and commentary are original."
+    }
+  ],
+  "courses": [
+    {
+      "code": "SWP-179",
+      "title": "Conflict Analysis Sensitivity and Do No Harm",
+      "slug": "conflict-analysis-sensitivity-and-do-no-harm",
+      "cover_title": "Conflict Analysis\nSensitivity and\nDo No Harm",
+      "school_code": "DCS",
+      "school_name": "School of Social Work in Disasters and Conflict",
+      "school_display": "Social Work in\nDisasters and Conflict",
+      "estimated_minutes": 180,
+      "audience": "Social work learners, community practitioners and recovery staff supporting people affected by disasters, displacement or conflict.",
+      "study_guidance": "Use fictional records only. Use competent local routes for urgent protection, clinical and technical issues. Practise referral and dialogue in supervised simulation. Complete each practice exercise before reading the feedback.",
+      "practice_safety_note": "Use fictional records only. Use competent local routes for urgent protection, clinical and technical issues. Practise referral and dialogue in supervised simulation.",
+      "outcome": "Assess how a social work intervention could affect local tensions and redesign it to reduce harm.",
+      "modules": [
+        {
+          "order": 1,
+          "title": "Read the context with multiple perspectives",
+          "outcome": "Distinguish structural pressures, triggers and capacities for cooperation in a limited, evidence-based context analysis.",
+          "paragraphs": [
+            "Begin with a specific decision, place and period. In fictional Kalo River District, debate about a water point intensified after flooding interrupted access and families moved from Nadi to Lemara. Separate longer-running pressures, such as unequal service access and unresolved land claims, from the immediate event that changed behaviour. Note which groups have described the situation, how they know and which accounts differ. Record confidence and the practical effect of uncertainty. Frame a report of unfair treatment as a report until tested. A place label or group membership does not explain an individual's actions. [S205] [S213]",
+            "The Do No Harm approach asks which features divide people and which sustain cooperation in this particular setting. A joint maintenance team may preserve a working relationship while still excluding people with mobility barriers. A venue may be neutral to one group and unsafe to another. Describe who experiences each factor, what evidence supports it and under which conditions it may change. Use voluntary, separate and accessible consultations where a shared meeting would suppress testimony. Verify important findings using multiple kinds of evidence, including service records and people who failed to reach the service. [S205]",
+            "Write the context note with the least detail needed to inform the decision. Include service access patterns, an unresolved issue and the person responsible for checking it. Protect household movement details and details that could identify people in a small group. In the research from Somalia, both weather and conflict shocks were associated with displacement in that setting, while evidence of a feedback effect onto conflict was limited. Use that finding to ask which mechanisms matter in Kalo River, where a local causal claim still needs local evidence. [R163] [S213]"
+          ],
+          "example": "Fictional case: A report blames all water-point tensions on the arrival of displaced families. Earlier records show that some residents already struggled to collect water.",
+          "activity": "Produce a context note with two differing accounts, one structural pressure, one immediate trigger and one capacity for cooperation.",
+          "feedback": "Describe mechanisms and access conditions, date the evidence and state who will verify an unresolved interpretation.",
+          "sources": [
+            "R163",
+            "S205",
+            "S213"
+          ]
+        },
+        {
+          "order": 2,
+          "title": "Assess how programme choices affect tensions",
+          "outcome": "Trace how service design and staff conduct can change perceived fairness, resource access and relationships.",
+          "paragraphs": [
+            "Map the proposed programme in concrete terms. Identify who decides eligibility, where people register, what information is required, which provider supplies materials and how complaints are reviewed. Then ask how those choices affect existing dividers and connectors. A service that requires a letter from the same committee currently disputing access could give the committee greater power. A provider chosen through an opaque process can damage confidence even when its price is reasonable. Specify who could gain or lose actual access and which group would bear extra cost or exposure. [S205]",
+            "Consider resources, messages and behaviour together. Directing a mobile desk to the larger settlement may improve throughput while signalling that the other community's needs can wait. A staff member who dismisses a language accommodation may reinforce an existing barrier. Compare the original proposal with feasible alternatives: rotating access times, outreach to isolated households, equivalent evidence for eligibility and an independent channel for appeals. For each option, specify the likely benefit, the residual risk and what you need to verify. Use the same needs-based standard across sites and document the reason when a reasonable accommodation changes the delivery method. [S205] [S213]",
+            "At Kalo River, a returnee asks whether using the desk will expose their previous address. Explain what information the desk needs and how staff will handle it. Consult the protection lead on the minimum dataset, secure access and the retention period. Confirm the eligibility and complaints routes before announcing them, and use accessible formats and languages. Build early feedback into the plan so recipients can report staff conduct and access barriers without risking their eligibility. Keep a written decision trail showing how the feedback changed a design choice and how you will verify its effect. [S213] [S214]"
+          ],
+          "example": "Fictional case: The proposed registration desk gives one settlement committee sole responsibility for certifying every household.",
+          "activity": "Compare two lawful options for collecting minimum eligibility evidence. For each, explain its effect on access, staff conduct and trust.",
+          "feedback": "Keep needs-based criteria and explain how alternate evidence, accessible locations and an independent review would work.",
+          "sources": [
+            "S205",
+            "S213",
+            "S214"
+          ]
+        },
+        {
+          "order": 3,
+          "title": "Monitor and adapt a conflict-sensitive design",
+          "outcome": "Set indicators, feedback channels and escalation triggers that can change a programme decision.",
+          "paragraphs": [
+            "Use a small set of measures that link directly to the identified risk. If the concern is exclusion at the water desk, compare waiting time, completion rates and reports from people who never completed registration. Define the population, denominator and period. Consider scheduling and travel conditions when interpreting differences. Aggregate observations where individuals could be identified and arrange a safe channel for qualitative feedback. Invite residents to check the interpretation of the aggregate evidence, and give staff a place to record unexpected effects. [S205] [S213]",
+            "Set explicit triggers before the pilot starts. One credible indication that confidential details were exposed should go promptly through the agreed protection process under the organisation's policy. Repeated verified reports that a desk is inaccessible can trigger schedule changes or an alternative site. Describe who receives an alert, which actions they may authorise and how service continuity is protected. If the team pauses one part of a programme, the responsible actors should maintain a safe route to essential services while reviewing the issue. Explain decisions without disclosing a reporter's identity or a sensitive detail that would make them identifiable. [S205] [S213]",
+            "Hold a short review at a named date. Compare observed results with the baseline and distinguish activities delivered from access and relationship outcomes. In Kalo River, lower complaint numbers may reflect fewer problems, an unusable telephone line or fear of consequences. Verify channel function and compare the count with observations and listening sessions before closing a concern. Write a dated revision with the evidence, decision and next check. Share what changed with affected residents in a form they can use and make clear how to request another review. [S205] [S212]"
+          ],
+          "example": "Fictional case: Complaint counts decline after outreach moves to a new venue, but unregistered households say the contact number has stopped working.",
+          "activity": "Set an access indicator, a privacy trigger and a review date. Include continuity of the service if one registration channel must pause.",
+          "feedback": "Verify the channel before interpreting counts, assign authorised responders and retain a dated feedback trail.",
+          "sources": [
+            "S205",
+            "S212",
+            "S213"
+          ]
+        }
+      ],
+      "assessment": {
+        "status": "draft_for_review",
+        "assessment_id": null,
+        "version": "0.1.0",
+        "course_code": "SWP-179",
+        "course_slug": "conflict-analysis-sensitivity-and-do-no-harm",
+        "title": "Conflict Analysis Sensitivity and Do No Harm",
+        "proposed_pass_percent": 70,
+        "minimum_correct": 11,
+        "source_hash_encoding": "canonical-json-sorted-keys-utf8",
+        "authoring_source_sha256": "84a8fef67d331dd0cdaa5fd751baa9be64ae054b3d0e86d385b7d39f8f224d3d",
+        "catalogue_sha256": "bc5ca8e58acc7d877e3c37e4a136e12fb6e5390d134f6c5bad299697ae712499",
+        "modules": [
+          {
+            "order": 1,
+            "title": "Read the context with multiple perspectives",
+            "outcome": "Distinguish structural pressures, triggers and capacities for cooperation in a limited, evidence-based context analysis.",
+            "teaching_points": [
+              {
+                "id": "SWP-179-M1-T1",
+                "text": "Separate structural pressure from trigger."
+              },
+              {
+                "id": "SWP-179-M1-T2",
+                "text": "Locate a connector with conditions."
+              },
+              {
+                "id": "SWP-179-M1-T3",
+                "text": "Treat attribution with care."
+              },
+              {
+                "id": "SWP-179-M1-T4",
+                "text": "Hear missing perspectives."
+              },
+              {
+                "id": "SWP-179-M1-T5",
+                "text": "Interpret external evidence locally."
+              }
+            ]
+          },
+          {
+            "order": 2,
+            "title": "Assess how programme choices affect tensions",
+            "outcome": "Trace how service design and staff conduct can change perceived fairness, resource access and relationships.",
+            "teaching_points": [
+              {
+                "id": "SWP-179-M2-T1",
+                "text": "Trace a programme effect."
+              },
+              {
+                "id": "SWP-179-M2-T2",
+                "text": "Identify an implicit message."
+              },
+              {
+                "id": "SWP-179-M2-T3",
+                "text": "Compare a mitigation."
+              },
+              {
+                "id": "SWP-179-M2-T4",
+                "text": "Minimise harmful exposure."
+              },
+              {
+                "id": "SWP-179-M2-T5",
+                "text": "Review staff conduct safely."
+              }
+            ]
+          },
+          {
+            "order": 3,
+            "title": "Monitor and adapt a conflict-sensitive design",
+            "outcome": "Set indicators, feedback channels and escalation triggers that can change a programme decision.",
+            "teaching_points": [
+              {
+                "id": "SWP-179-M3-T1",
+                "text": "Choose a fair access measure."
+              },
+              {
+                "id": "SWP-179-M3-T2",
+                "text": "Act on a privacy concern."
+              },
+              {
+                "id": "SWP-179-M3-T3",
+                "text": "Protect continuity."
+              },
+              {
+                "id": "SWP-179-M3-T4",
+                "text": "Test a falling complaint count."
+              },
+              {
+                "id": "SWP-179-M3-T5",
+                "text": "Document adaptation."
+              }
+            ]
+          }
+        ],
+        "questions": [
+          {
+            "id": "SWP-179-Q01",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 1,
+            "teaching_point_id": "SWP-179-M1-T1",
+            "question": "Which factor is a plausible structural pressure in the Kalo River water-point dispute?",
+            "options": [
+              {
+                "text": "The date of one flood warning by itself",
+                "correct": false
+              },
+              {
+                "text": "A single late start at one consultation",
+                "correct": false
+              },
+              {
+                "text": "Years of uneven service access across settlements",
+                "correct": true
+              },
+              {
+                "text": "A newly printed attendance list",
+                "correct": false
+              }
+            ],
+            "rationale": "A structural pressure precedes and shapes the immediate dispute."
+          },
+          {
+            "id": "SWP-179-Q02",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 1,
+            "teaching_point_id": "SWP-179-M1-T2",
+            "question": "What evidence would support calling the maintenance team a connector?",
+            "options": [
+              {
+                "text": "Both settlements appear on an undated membership sheet",
+                "correct": false
+              },
+              {
+                "text": "The facilitator assumes cooperation because the meeting was quiet",
+                "correct": false
+              },
+              {
+                "text": "The contractor calls the team representative without checking participation",
+                "correct": false
+              },
+              {
+                "text": "Members from both settlements solve specific access problems together and users describe how they benefit",
+                "correct": true
+              }
+            ],
+            "rationale": "Use evidence of working relationships and their actual reach."
+          },
+          {
+            "id": "SWP-179-Q03",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 1,
+            "teaching_point_id": "SWP-179-M1-T3",
+            "question": "How should a disputed account of intentional exclusion appear in a context note?",
+            "options": [
+              {
+                "text": "As an attributed report with corroboration and an outstanding verification step",
+                "correct": true
+              },
+              {
+                "text": "As a definitive finding against an entire settlement",
+                "correct": false
+              },
+              {
+                "text": "As proof of agreement because two people repeated it",
+                "correct": false
+              },
+              {
+                "text": "As a rumour that must be circulated with names",
+                "correct": false
+              }
+            ],
+            "rationale": "The note should distinguish allegation, corroboration and determination."
+          },
+          {
+            "id": "SWP-179-Q04",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 1,
+            "teaching_point_id": "SWP-179-M1-T4",
+            "question": "Which approach best reaches residents excluded by the main venue?",
+            "options": [
+              {
+                "text": "Count absentees as having approved the meeting conclusions",
+                "correct": false
+              },
+              {
+                "text": "Offer separate accessible conversations or another safe channel and compare the evidence",
+                "correct": true
+              },
+              {
+                "text": "Interview only those who could travel to the venue",
+                "correct": false
+              },
+              {
+                "text": "Collect addresses in the public attendance record",
+                "correct": false
+              }
+            ],
+            "rationale": "Adapt the method to include perspectives that the venue filters out."
+          },
+          {
+            "id": "SWP-179-Q05",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 1,
+            "teaching_point_id": "SWP-179-M1-T5",
+            "question": "How should the team use the Somalia study when analysing Kalo River?",
+            "options": [
+              {
+                "text": "Apply its estimates directly as a local forecast",
+                "correct": false
+              },
+              {
+                "text": "Assume relocation causes violence in every setting",
+                "correct": false
+              },
+              {
+                "text": "Use it to develop hypotheses and test those against local evidence",
+                "correct": true
+              },
+              {
+                "text": "Replace protection consultations with the study results",
+                "correct": false
+              }
+            ],
+            "rationale": "An empirical finding from one setting cannot determine a different case."
+          },
+          {
+            "id": "SWP-179-Q06",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 2,
+            "teaching_point_id": "SWP-179-M2-T1",
+            "question": "What is the immediate concern with one disputed committee certifying all applicants?",
+            "options": [
+              {
+                "text": "Its existence proves every application is fraudulent",
+                "correct": false
+              },
+              {
+                "text": "Its letter makes alternative evidence impossible by definition",
+                "correct": false
+              },
+              {
+                "text": "Its approval prevents all later disagreements",
+                "correct": false
+              },
+              {
+                "text": "It can control access for residents who lack a relationship with that committee",
+                "correct": true
+              }
+            ],
+            "rationale": "Control over a required document can change access and local power."
+          },
+          {
+            "id": "SWP-179-Q07",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 2,
+            "teaching_point_id": "SWP-179-M2-T2",
+            "question": "Which practice may communicate that one settlement's needs count less?",
+            "options": [
+              {
+                "text": "Repeatedly cancelling its outreach without reasons or alternatives",
+                "correct": true
+              },
+              {
+                "text": "Publishing the same accessible eligibility criteria in both locations",
+                "correct": false
+              },
+              {
+                "text": "Offering private service information through agreed channels",
+                "correct": false
+              },
+              {
+                "text": "Testing commute times before selecting locations",
+                "correct": false
+              }
+            ],
+            "rationale": "Staff behaviour and choices about time and place influence perceptions."
+          },
+          {
+            "id": "SWP-179-Q08",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 2,
+            "teaching_point_id": "SWP-179-M2-T3",
+            "question": "Which change addresses exclusion from a documentation requirement?",
+            "options": [
+              {
+                "text": "Waive the criteria for the loudest applicants",
+                "correct": false
+              },
+              {
+                "text": "Accept equivalent verified evidence under the same eligibility rules",
+                "correct": true
+              },
+              {
+                "text": "Ask people to post their personal documents online",
+                "correct": false
+              },
+              {
+                "text": "Stop recording the rationale for eligibility decisions",
+                "correct": false
+              }
+            ],
+            "rationale": "Equivalent evidence keeps the criterion while reducing avoidable barriers."
+          },
+          {
+            "id": "SWP-179-Q09",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 2,
+            "teaching_point_id": "SWP-179-M2-T4",
+            "question": "Why should an address history be omitted if it is irrelevant to an eligibility decision?",
+            "options": [
+              {
+                "text": "Keeping fewer fields removes all obligations to protect records",
+                "correct": false
+              },
+              {
+                "text": "Every provider must reject all personal information",
+                "correct": false
+              },
+              {
+                "text": "Collecting unnecessary details can expose people without improving the decision",
+                "correct": true
+              },
+              {
+                "text": "Available addresses are automatically public records",
+                "correct": false
+              }
+            ],
+            "rationale": "Collect only the details necessary for the stated purpose."
+          },
+          {
+            "id": "SWP-179-Q10",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 2,
+            "teaching_point_id": "SWP-179-M2-T5",
+            "question": "What helps applicants raise a concern about the registration team?",
+            "options": [
+              {
+                "text": "A rule that staff must see named public complaints before receiving them",
+                "correct": false
+              },
+              {
+                "text": "A requirement to surrender eligibility before complaining",
+                "correct": false
+              },
+              {
+                "text": "An invitation to give only positive feedback at enrolment",
+                "correct": false
+              },
+              {
+                "text": "An accessible independent route with safe follow-up and a clear review period",
+                "correct": true
+              }
+            ],
+            "rationale": "A safe complaints route increases the chance of detecting harms."
+          },
+          {
+            "id": "SWP-179-Q11",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 3,
+            "teaching_point_id": "SWP-179-M3-T1",
+            "question": "What helps compare registration completion across locations?",
+            "options": [
+              {
+                "text": "Completed eligible applications over eligible applications started, by period and with coverage limits",
+                "correct": true
+              },
+              {
+                "text": "Completed applications alone without dates",
+                "correct": false
+              },
+              {
+                "text": "The total number of outreach flyers printed",
+                "correct": false
+              },
+              {
+                "text": "The number of staff assigned to process all applications",
+                "correct": false
+              }
+            ],
+            "rationale": "A denominator and period improve interpretation of completion data."
+          },
+          {
+            "id": "SWP-179-Q12",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 3,
+            "teaching_point_id": "SWP-179-M3-T2",
+            "question": "What is the next step after a credible report that intake details were exposed?",
+            "options": [
+              {
+                "text": "Post the exposed details to solicit confirmation",
+                "correct": false
+              },
+              {
+                "text": "Use the designated protection or incident route promptly and restrict further sharing",
+                "correct": true
+              },
+              {
+                "text": "Wait for a change in aggregate satisfaction",
+                "correct": false
+              },
+              {
+                "text": "Ask the person to repeat sensitive information in a public meeting",
+                "correct": false
+              }
+            ],
+            "rationale": "A credible exposure is a specific trigger for the authorised route."
+          },
+          {
+            "id": "SWP-179-Q13",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 3,
+            "teaching_point_id": "SWP-179-M3-T3",
+            "question": "What belongs in a plan to pause an unsafe registration point?",
+            "options": [
+              {
+                "text": "A promise to suspend every service indefinitely",
+                "correct": false
+              },
+              {
+                "text": "The names of complainants at the entrance",
+                "correct": false
+              },
+              {
+                "text": "A safe alternative for essential access and an authorised review timeline",
+                "correct": true
+              },
+              {
+                "text": "A transfer of authority to the nearest service user",
+                "correct": false
+              }
+            ],
+            "rationale": "Address the specific unsafe channel while protecting access."
+          },
+          {
+            "id": "SWP-179-Q14",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 3,
+            "teaching_point_id": "SWP-179-M3-T4",
+            "question": "Which check helps explain fewer complaints after an outreach move?",
+            "options": [
+              {
+                "text": "Assume silence confirms the absence of harm",
+                "correct": false
+              },
+              {
+                "text": "Compare only the original budget",
+                "correct": false
+              },
+              {
+                "text": "Ask staff to withdraw unverified reports from the baseline",
+                "correct": false
+              },
+              {
+                "text": "Test the reporting routes and listen to households who stopped using them",
+                "correct": true
+              }
+            ],
+            "rationale": "Complaint volume is sensitive to access and reporting conditions."
+          },
+          {
+            "id": "SWP-179-Q15",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 3,
+            "teaching_point_id": "SWP-179-M3-T5",
+            "question": "What belongs in a record of a revised schedule?",
+            "options": [
+              {
+                "text": "The evidence, authorised decision, effective date and next check",
+                "correct": true
+              },
+              {
+                "text": "Only a photograph of the announcement",
+                "correct": false
+              },
+              {
+                "text": "An undated conclusion that everyone agreed",
+                "correct": false
+              },
+              {
+                "text": "Names of protected reporters in the public summary",
+                "correct": false
+              }
+            ],
+            "rationale": "A traceable revision supports follow-up and informed feedback."
+          }
+        ]
+      }
+    },
+    {
+      "code": "SWP-180",
+      "title": "Displacement Protection and Durable Solutions",
+      "slug": "displacement-protection-and-durable-solutions",
+      "cover_title": "Displacement Protection\nand Durable Solutions",
+      "school_code": "DCS",
+      "school_name": "School of Social Work in Disasters and Conflict",
+      "school_display": "Social Work in\nDisasters and Conflict",
+      "estimated_minutes": 180,
+      "audience": "Social work learners, community practitioners and recovery staff supporting people affected by disasters, displacement or conflict.",
+      "study_guidance": "Use fictional records only. Use competent local routes for urgent protection, clinical and technical issues. Practise referral and dialogue in supervised simulation. Complete each practice exercise before reading the feedback.",
+      "practice_safety_note": "Use fictional records only. Use competent local routes for urgent protection, clinical and technical issues. Practise referral and dialogue in supervised simulation.",
+      "outcome": "Compare voluntary solutions to internal displacement and design a safe, rights-based case and monitoring pathway.",
+      "modules": [
+        {
+          "order": 1,
+          "title": "Identify displacement-related protection needs",
+          "outcome": "Assess immediate barriers and route protection issues with participation and safe information handling.",
+          "paragraphs": [
+            "Internal displacement describes forced or obliged movement from homes or habitual residence while people remain within their country. Some families leave after a hazard, some after violence and many after overlapping pressures. Temporary accommodation, an informal address or missing documents can make people invisible to service systems. A social worker can clarify barriers, help residents understand options and connect them to competent support. Determine current local procedures and the organisation's mandate before committing a service or giving an answer about legal entitlements. In Nigeria, the national policy gives context for institutional responsibilities and durable solutions. Use current official procedures for an actual case. [S206] [S215]",
+            "In Kalo River, families live in host households, a temporary centre and dispersed rented rooms. Start with what each person says they need and pay attention to disability access, language, dependence on a caregiver, child protection and concerns about loss of housing. Offer safe private contact choices. Explain what can be kept confidential and which protection or emergency procedures may require sharing. Confirm that the receiving service is operational and that the person can use it. Record informed choices, the minimum information required and a practical follow-up time. [S213] [S214]",
+            "Build a service map with purpose, verification date, access requirements, safe contact route and responder. Keep identifying records separate from service planning data. A shared directory can list clinic hours and legal support without naming the families who use them. Ask how the proposed information might identify someone in a small population or expose a private contact. If the case presents an immediate safety concern, use the designated urgent route and consult supervision as appropriate. A scheduled planning discussion can take place after immediate support is arranged. [S206] [S213]"
+          ],
+          "example": "Fictional case: A person staying with relatives has no registration card and cannot safely receive a call on the family's shared phone.",
+          "activity": "Draft a minimal intake and referral plan with two safe contact options and one verified source for the service requirements.",
+          "feedback": "Identify the immediate need, separate consent and data access, and check the handoff through a safe route.",
+          "sources": [
+            "S206",
+            "S213",
+            "S214",
+            "S215"
+          ]
+        },
+        {
+          "order": 2,
+          "title": "Support informed and voluntary choices",
+          "outcome": "Compare return, local integration and settlement elsewhere in the country using credible options and safeguards.",
+          "paragraphs": [
+            "A durable solution is reached when displacement-specific protection and assistance needs have been resolved and people can exercise their rights without displacement-based discrimination. The IASC framework describes sustainable reintegration at the place of origin, sustainable local integration where people took refuge, and sustainable integration elsewhere in the country. Ending residence in a centre, changing address or accepting one package does not establish that people have attained a durable solution. Explain the available options and what is verified about safety, housing, services and livelihoods. Ask which information people need to decide and who should provide it. [S206] [S207]",
+            "Households can differ in their preferences and members may have reasons to disagree. Conduct separate, accessible consultations where one person speaking for a group could conceal another member's wishes. Ensure people can ask questions before they decide, and describe the status of missing evidence. Consult competent actors about current conditions and legal issues such as documentation, tenure and remedies. Do not treat an aid deadline, threats of exclusion or the availability of a vehicle as evidence of choice. Review safety, dignity and voluntariness at follow-up because conditions and informed preferences can change. [S206] [S213] [S214]",
+            "In Kalo River, a family considering return needs reliable information about flood exposure, schooling and access to previous housing. Other families prefer to stay near work in Lemara. Keep a dated comparison of options with the source and limits stated for each assurance. Offer a safe channel for residents to correct the information and ask for support. A case plan should describe the person's choice and services still required, including a safe interim plan if a longer-term option depends on checks that are pending. Explain which decision belongs with the person and which approvals belong with competent authorities. [S207] [S214]"
+          ],
+          "example": "Fictional case: The temporary centre will close soon. A programme officer interprets transport sign-ups as consent to permanent return.",
+          "activity": "Prepare a neutral options comparison and an outreach note that helps households understand what they can decide and when.",
+          "feedback": "Distinguish a transport registration from informed choice, verify conditions and provide a safe way to revisit the decision.",
+          "sources": [
+            "S206",
+            "S207",
+            "S213",
+            "S214"
+          ]
+        },
+        {
+          "order": 3,
+          "title": "Measure progress without erasing unequal outcomes",
+          "outcome": "Use displacement-specific evidence, comparison groups and protected follow-up to assess whether options are working.",
+          "paragraphs": [
+            "The IASC framework identifies eight areas to assess when seeking durable solutions. They concern longer-term safety and freedom of movement, an adequate living standard, access to livelihoods, restoration of housing or property or compensation mechanisms, access to documentation, family reunification, participation in public affairs and effective remedies. Interpret each area with residents and choose practical measures. Compare displaced people with relevant non-displaced people where comparison can reveal barriers tied to displacement. The comparison requires care because both groups may face poverty, inaccessible services and flood exposure. [S207] [S214]",
+            "At Kalo River, a school reopens after flooding but enrolment is harder for children whose records were lost. Count completed enrolments among children who sought a place during the same period and separately check whether families could apply in the first place. Consider a size threshold, working with the responsible data lead, before reporting results by small group. Provide a space where people can explain barriers that an attendance list cannot reveal. Follow up each authorised referral while ensuring aggregate figures cannot be traced back to a household. [S207] [S213]",
+            "Set a baseline and a review window for at least three dimensions relevant to the case. Record the population, source, denominator, known bias and responsible organisation. Keep administrative indicators, such as documents issued, alongside evidence of whether people can use the documents for services. A high average can hide continuing exclusion. Ask whose experience has changed, whose remains unresolved and what intervention will address the residual barrier. Explain which issues are outside the team's authority and confirm their referral. Report aggregate progress with a next review date and keep protected case details in the authorised system. [S207] [S214]"
+          ],
+          "example": "Fictional case: A district report describes every child in the area as served because the school reopened. Some displaced children still lack documents needed to apply.",
+          "activity": "Choose three durable-solutions indicators and a safe method to test whether a hidden access gap persists.",
+          "feedback": "Use comparison where informative, distinguish application from completion and choose a protected method for identifying barriers.",
+          "sources": [
+            "S207",
+            "S213",
+            "S214"
+          ]
+        }
+      ],
+      "assessment": {
+        "status": "draft_for_review",
+        "assessment_id": null,
+        "version": "0.1.0",
+        "course_code": "SWP-180",
+        "course_slug": "displacement-protection-and-durable-solutions",
+        "title": "Displacement Protection and Durable Solutions",
+        "proposed_pass_percent": 70,
+        "minimum_correct": 11,
+        "source_hash_encoding": "canonical-json-sorted-keys-utf8",
+        "authoring_source_sha256": "0794eb82e178778f34d46a92b5cdcaf208688bbdfbe942a261647e3fb5cc5fa6",
+        "catalogue_sha256": "794c0ac8cb83a569cbe4eb5943a30a5b95168801396a0feb4461bfa0d1a3ab72",
+        "modules": [
+          {
+            "order": 1,
+            "title": "Identify displacement-related protection needs",
+            "outcome": "Assess immediate barriers and route protection issues with participation and safe information handling.",
+            "teaching_points": [
+              {
+                "id": "SWP-180-M1-T1",
+                "text": "Recognise internal displacement."
+              },
+              {
+                "id": "SWP-180-M1-T2",
+                "text": "Find overlooked households."
+              },
+              {
+                "id": "SWP-180-M1-T3",
+                "text": "Verify a handoff."
+              },
+              {
+                "id": "SWP-180-M1-T4",
+                "text": "Protect privacy in contact."
+              },
+              {
+                "id": "SWP-180-M1-T5",
+                "text": "Act on an urgent concern."
+              }
+            ]
+          },
+          {
+            "order": 2,
+            "title": "Support informed and voluntary choices",
+            "outcome": "Compare return, local integration and settlement elsewhere in the country using credible options and safeguards.",
+            "teaching_points": [
+              {
+                "id": "SWP-180-M2-T1",
+                "text": "Define progress to a solution."
+              },
+              {
+                "id": "SWP-180-M2-T2",
+                "text": "Recognise the available pathways."
+              },
+              {
+                "id": "SWP-180-M2-T3",
+                "text": "Give useful choice information."
+              },
+              {
+                "id": "SWP-180-M2-T4",
+                "text": "Recognise pressure."
+              },
+              {
+                "id": "SWP-180-M2-T5",
+                "text": "Provide an interim option."
+              }
+            ]
+          },
+          {
+            "order": 3,
+            "title": "Measure progress without erasing unequal outcomes",
+            "outcome": "Use displacement-specific evidence, comparison groups and protected follow-up to assess whether options are working.",
+            "teaching_points": [
+              {
+                "id": "SWP-180-M3-T1",
+                "text": "Connect criteria to evidence."
+              },
+              {
+                "id": "SWP-180-M3-T2",
+                "text": "Measure exclusion before intake."
+              },
+              {
+                "id": "SWP-180-M3-T3",
+                "text": "Use a comparison carefully."
+              },
+              {
+                "id": "SWP-180-M3-T4",
+                "text": "Protect small groups."
+              },
+              {
+                "id": "SWP-180-M3-T5",
+                "text": "Turn evidence into action."
+              }
+            ]
+          }
+        ],
+        "questions": [
+          {
+            "id": "SWP-180-Q01",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 1,
+            "teaching_point_id": "SWP-180-M1-T1",
+            "question": "Which example fits internal displacement in the Kalo River exercise?",
+            "options": [
+              {
+                "text": "A worker voluntarily changing offices on the same street",
+                "correct": false
+              },
+              {
+                "text": "A household travelling abroad for a planned holiday",
+                "correct": false
+              },
+              {
+                "text": "Families forced to leave Nadi who settle elsewhere within the same country",
+                "correct": true
+              },
+              {
+                "text": "A family commuting to the same home each evening",
+                "correct": false
+              }
+            ],
+            "rationale": "Forced or obliged movement within national borders fits the definition."
+          },
+          {
+            "id": "SWP-180-Q02",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 1,
+            "teaching_point_id": "SWP-180-M1-T2",
+            "question": "Who could disappear from a service inventory based only on a temporary centre register?",
+            "options": [
+              {
+                "text": "Every person on the centre's current list",
+                "correct": false
+              },
+              {
+                "text": "The staff who maintain the list only",
+                "correct": false
+              },
+              {
+                "text": "Only households who never moved",
+                "correct": false
+              },
+              {
+                "text": "Families dispersed among host households and rentals",
+                "correct": true
+              }
+            ],
+            "rationale": "Use multiple safe outreach channels to reach households outside centres."
+          },
+          {
+            "id": "SWP-180-Q03",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 1,
+            "teaching_point_id": "SWP-180-M1-T3",
+            "question": "Which detail makes a referral directory usable?",
+            "options": [
+              {
+                "text": "A checked service contact with current hours, access criteria and verification date",
+                "correct": true
+              },
+              {
+                "text": "An old organisation name with no route",
+                "correct": false
+              },
+              {
+                "text": "A list of recipients and their case histories",
+                "correct": false
+              },
+              {
+                "text": "A duplicate of the incident record for all partners",
+                "correct": false
+              }
+            ],
+            "rationale": "Verify that the service is accessible and operational."
+          },
+          {
+            "id": "SWP-180-Q04",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 1,
+            "teaching_point_id": "SWP-180-M1-T4",
+            "question": "How should the worker respond to concern about a shared phone?",
+            "options": [
+              {
+                "text": "Leave a detailed voice message on that phone",
+                "correct": false
+              },
+              {
+                "text": "Agree another safe channel or time and record the choice securely",
+                "correct": true
+              },
+              {
+                "text": "Notify all relatives without asking",
+                "correct": false
+              },
+              {
+                "text": "Make a public post asking the person to reply",
+                "correct": false
+              }
+            ],
+            "rationale": "Follow-up must respect the person's communication safety."
+          },
+          {
+            "id": "SWP-180-Q05",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 1,
+            "teaching_point_id": "SWP-180-M1-T5",
+            "question": "What takes priority if immediate danger emerges during a planning conversation?",
+            "options": [
+              {
+                "text": "Schedule the next group meeting first",
+                "correct": false
+              },
+              {
+                "text": "Wait for the programme's next intake cycle",
+                "correct": false
+              },
+              {
+                "text": "Use the designated urgent protection process and record the minimum needed",
+                "correct": true
+              },
+              {
+                "text": "Ask for a complete public narrative before referral",
+                "correct": false
+              }
+            ],
+            "rationale": "An immediate safety issue needs the competent urgent route."
+          },
+          {
+            "id": "SWP-180-Q06",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 2,
+            "teaching_point_id": "SWP-180-M2-T1",
+            "question": "Which change most directly supports the IASC definition of a durable solution?",
+            "options": [
+              {
+                "text": "All transport seats to the place of origin were reserved",
+                "correct": false
+              },
+              {
+                "text": "The temporary centre removed people from its register",
+                "correct": false
+              },
+              {
+                "text": "One relocation payment was processed",
+                "correct": false
+              },
+              {
+                "text": "Displacement-specific barriers have resolved so people can exercise rights without displacement-based discrimination",
+                "correct": true
+              }
+            ],
+            "rationale": "An administrative event alone cannot demonstrate sustainable access and rights."
+          },
+          {
+            "id": "SWP-180-Q07",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 2,
+            "teaching_point_id": "SWP-180-M2-T2",
+            "question": "Which set reflects the three pathways in the IASC framework?",
+            "options": [
+              {
+                "text": "Return, local integration, or integration elsewhere in the country",
+                "correct": true
+              },
+              {
+                "text": "Return, foreign visitor status, or camp closure",
+                "correct": false
+              },
+              {
+                "text": "Registration, emergency relief, or de-registration",
+                "correct": false
+              },
+              {
+                "text": "Cross-border emigration, temporary shelter, or transport booking",
+                "correct": false
+              }
+            ],
+            "rationale": "The three solutions concern where sustainable integration is possible within the country."
+          },
+          {
+            "id": "SWP-180-Q08",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 2,
+            "teaching_point_id": "SWP-180-M2-T3",
+            "question": "Which information should the family receive before a possible return decision?",
+            "options": [
+              {
+                "text": "A guarantee that every former home is usable",
+                "correct": false
+              },
+              {
+                "text": "Current evidence on safety, housing, services and unresolved questions about each option",
+                "correct": true
+              },
+              {
+                "text": "An instruction to decide based on the transport schedule",
+                "correct": false
+              },
+              {
+                "text": "Only the views of residents who already returned",
+                "correct": false
+              }
+            ],
+            "rationale": "An informed choice uses credible information about conditions."
+          },
+          {
+            "id": "SWP-180-Q09",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 2,
+            "teaching_point_id": "SWP-180-M2-T4",
+            "question": "Which situation most clearly undermines voluntariness?",
+            "options": [
+              {
+                "text": "A worker offers to explain several options in private",
+                "correct": false
+              },
+              {
+                "text": "Municipal staff provide verified school reopening dates",
+                "correct": false
+              },
+              {
+                "text": "A family is told it will lose essential assistance if it declines permanent return",
+                "correct": true
+              },
+              {
+                "text": "A parent requests time to review the options",
+                "correct": false
+              }
+            ],
+            "rationale": "Threatening loss of essential support can coerce a choice."
+          },
+          {
+            "id": "SWP-180-Q10",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 2,
+            "teaching_point_id": "SWP-180-M2-T5",
+            "question": "What should an outstanding tenure question change in the case plan?",
+            "options": [
+              {
+                "text": "Record title as resolved through the transport sign-up",
+                "correct": false
+              },
+              {
+                "text": "End all assistance until a title deed is produced",
+                "correct": false
+              },
+              {
+                "text": "Post the identifying details of the family for public debate",
+                "correct": false
+              },
+              {
+                "text": "Keep the question open with a competent referral and arrange safe interim support",
+                "correct": true
+              }
+            ],
+            "rationale": "Interim support can continue while an authorised referral checks tenure."
+          },
+          {
+            "id": "SWP-180-Q11",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 3,
+            "teaching_point_id": "SWP-180-M3-T1",
+            "question": "Which observation directly addresses access to documentation?",
+            "options": [
+              {
+                "text": "Whether eligible people can obtain replacement documents and use them for a needed service",
+                "correct": true
+              },
+              {
+                "text": "How many beds a temporary centre contains",
+                "correct": false
+              },
+              {
+                "text": "The number of road signs near the district office",
+                "correct": false
+              },
+              {
+                "text": "The count of all municipal meetings",
+                "correct": false
+              }
+            ],
+            "rationale": "The criterion concerns obtaining and using necessary documents."
+          },
+          {
+            "id": "SWP-180-Q12",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 3,
+            "teaching_point_id": "SWP-180-M3-T2",
+            "question": "What does a successful-enrolment rate among applicants omit?",
+            "options": [
+              {
+                "text": "The number of submitted applications",
+                "correct": false
+              },
+              {
+                "text": "Children deterred or blocked before they could submit an application",
+                "correct": true
+              },
+              {
+                "text": "The denominator used in the rate",
+                "correct": false
+              },
+              {
+                "text": "The exact dates of all completed enrolments",
+                "correct": false
+              }
+            ],
+            "rationale": "Measure reach and completion separately to reveal access barriers."
+          },
+          {
+            "id": "SWP-180-Q13",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 3,
+            "teaching_point_id": "SWP-180-M3-T3",
+            "question": "Why compare with relevant residents who were not displaced?",
+            "options": [
+              {
+                "text": "It automatically establishes that all unequal outcomes are discriminatory",
+                "correct": false
+              },
+              {
+                "text": "It makes consent and privacy checks unnecessary",
+                "correct": false
+              },
+              {
+                "text": "It can help distinguish displacement-related barriers from challenges shared more broadly",
+                "correct": true
+              },
+              {
+                "text": "It confirms which individual caused the difference",
+                "correct": false
+              }
+            ],
+            "rationale": "A comparison informs interpretation but still needs context and further evidence."
+          },
+          {
+            "id": "SWP-180-Q14",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 3,
+            "teaching_point_id": "SWP-180-M3-T4",
+            "question": "How should a public report handle a subgroup whose figures could reveal one family's identity?",
+            "options": [
+              {
+                "text": "Publish the exact subgroup count and contact details",
+                "correct": false
+              },
+              {
+                "text": "Share only family names as a substitute for figures",
+                "correct": false
+              },
+              {
+                "text": "Delete the issue from all internal follow-up",
+                "correct": false
+              },
+              {
+                "text": "Suppress or combine those figures while retaining protected case follow-up",
+                "correct": true
+              }
+            ],
+            "rationale": "Aggregate disclosure can be limited without losing case support."
+          },
+          {
+            "id": "SWP-180-Q15",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 3,
+            "teaching_point_id": "SWP-180-M3-T5",
+            "question": "What should follow a verified school documentation gap?",
+            "options": [
+              {
+                "text": "Assign a competent partner and deadline to check changes in actual access",
+                "correct": true
+              },
+              {
+                "text": "Declare success because the building is open",
+                "correct": false
+              },
+              {
+                "text": "End monitoring when the first document is issued",
+                "correct": false
+              },
+              {
+                "text": "Use a different attendance period for each group to hide the gap",
+                "correct": false
+              }
+            ],
+            "rationale": "Assign a response and measure whether the barrier falls."
+          }
+        ]
+      }
+    },
+    {
+      "code": "SWP-181",
+      "title": "Peacebuilding Mediation and Community Dialogue",
+      "slug": "peacebuilding-mediation-and-community-dialogue",
+      "cover_title": "Peacebuilding\nMediation and\nCommunity Dialogue",
+      "school_code": "DCS",
+      "school_name": "School of Social Work in Disasters and Conflict",
+      "school_display": "Social Work in\nDisasters and Conflict",
+      "estimated_minutes": 180,
+      "audience": "Social work learners, community practitioners and recovery staff supporting people affected by disasters, displacement or conflict.",
+      "study_guidance": "Use fictional records only. Use competent local routes for urgent protection, clinical and technical issues. Practise referral and dialogue in supervised simulation. Complete each practice exercise before reading the feedback.",
+      "practice_safety_note": "Use fictional records only. Use competent local routes for urgent protection, clinical and technical issues. Practise referral and dialogue in supervised simulation.",
+      "outcome": "Plan and evaluate a voluntary, inclusive dialogue with appropriate referral and follow-through.",
+      "modules": [
+        {
+          "order": 1,
+          "title": "Decide whether dialogue is appropriate",
+          "outcome": "Screen for purpose, consent, safety and the limits of a facilitator's authority.",
+          "paragraphs": [
+            "Start with what the people affected want to address. A dialogue creates space to hear different experiences and explore options. Mediation typically involves a third party helping disputants seek an acceptable agreement. A facilitator may have neither authority nor competence to resolve legal claims, abuse or imminent harm. Check the referral protocol and whether specialist support or an alternative process is required. Consent is specific to the purpose, can change and cannot be inferred from attendance. Participants need to understand who is convening the process, what will be recorded and how they can stop. [S208] [S213]",
+            "At Kalo River, one user group asks to discuss water scheduling, while another reports threats linked to complaints. Consult separately and privately about risks, practical barriers and desired outcomes. A joint meeting can expose people if powerful participants control access or retaliation is possible. Ask what support would make participation safe. Options include an accessible individual contribution, separate listening sessions, a representative chosen by the participants or postponing the joint session. Refer a report of serious harm to the competent protection route. Participation in discussions must never be a condition for essential services. [S205] [S208] [S213]",
+            "Assess who should facilitate and who may decide or approve any agreement. Identify an interest that could compromise impartiality and arrange a suitable facilitator or supervision. Explain practical limits to confidentiality and preserve separate records for safeguarding. Before inviting participants, draft a short readiness decision and a date to revisit it. Record conditions for proceeding and conditions for a pause. The Sierra Leone evaluation found both social gains and psychological harms from a particular reconciliation programme. That combination makes participant wellbeing a distinct measure when weighing a dialogue design. [R161] [S210]"
+          ],
+          "example": "Fictional case: A committee asks a social worker to include an unresolved private protection complaint in a joint discussion of opening hours.",
+          "activity": "Write a readiness decision for the opening-hours dialogue and a separate protected response to the complaint.",
+          "feedback": "Check voluntary consent, safe alternatives and competence before proceeding, and assign the relevant protection referral.",
+          "sources": [
+            "R161",
+            "S205",
+            "S208",
+            "S210",
+            "S213"
+          ]
+        },
+        {
+          "order": 2,
+          "title": "Facilitate inclusive discussion around interests",
+          "outcome": "Structure a listening process that identifies shared needs, unequal burdens and feasible options.",
+          "paragraphs": [
+            "Agree simple discussion boundaries with participants. Explain turn taking, interpretation, the purpose of the notes, how a pause works and the situations in which a referral is required. Offer plain-language and accessible explanations. Participants may prefer to raise an issue through a trusted representative, a private conversation or another route. Check whether the chooser can give or withhold permission freely. Confirm that representations are accurate before carrying them into another forum. Keep the public record focused on issues and decisions rather than sensitive stories. [S208] [S213]",
+            "When a participant states a position, ask what experience or practical requirement is behind it. For example, a demand for early access to the Kalo River water point could reflect work hours, travel safety or a caregiving timetable. Reflect the concern without implying that one group's explanation is confirmed for everyone. Identify shared needs such as safe access and predictable opening, while recording which concerns remain distinct. Develop options, such as testing two time windows, arranging an accessible collection point or publishing changes through a source residents can verify. Ask who would be burdened by each option. [S205] [S208]",
+            "Use a short summary to confirm understanding. Distinguish agreed facts, disputed claims, candidate options and issues that require separate authority. Ask each group whether the summary reflects its view and whether anyone has used a private channel. Allow time for participants to consult their constituencies if that is how representation works. An agreement reached under pressure is fragile. If a person becomes distressed or signals discomfort, offer a private pause or an exit and follow the appropriate support protocol. Keep decisions provisional until consent and authority are confirmed. [S208] [S209] [R161]"
+          ],
+          "example": "Fictional case: Both settlements want reliable water collection but advocate different opening times. Caregivers who use an accessible side entrance were absent.",
+          "activity": "Facilitate a fictional discussion in which each group names an interest, checks the other's account and generates a testable option.",
+          "feedback": "Protect confidential input, include the missing users and check how any option distributes practical costs.",
+          "sources": [
+            "R161",
+            "S205",
+            "S208",
+            "S209",
+            "S213"
+          ]
+        },
+        {
+          "order": 3,
+          "title": "Review agreements and track effects",
+          "outcome": "Document a feasible agreement, an accessible challenge route and indicators of change and unintended harm.",
+          "paragraphs": [
+            "An agreement should state each action in verifiable terms. Identify the responsible actor, date, required authority and method of checking completion. Clarify what the parties agreed to test, what is still disputed and what requires confirmation from a provider or public authority. A discussion group can recommend a service change but may need the operator to confirm staffing, technical feasibility and monitoring. Let people and their chosen representatives verify the record and obtain a copy in a format they can use. Make a clear route for corrections and concerns. [S208] [S213]",
+            "In Kalo River, the parties propose testing two water collection windows for a month. A useful agreement specifies an operator, times, the notice procedure, accessibility checks and a meeting after the trial. Measure how often each window operated as planned and what proportion of intended users could access it. Include a safe way to raise adverse experiences, including retaliation or exclusion. Agree in advance who can pause the trial and how essential water access will continue during any change. Keep operational records separate from private case or wellbeing records. [S205] [S208]",
+            "Review effects at the agreed date using source records and confidential feedback. A calmer meeting and successful delivery are different measures. Examine whether the agreement addressed the relevant access gap, whether it shifted burden to a less visible group, and whether users now find it easier to cooperate. The trial evaluated in Sierra Leone showed why gains in social ties cannot stand in for individual wellbeing. If the outcome is mixed, document the evidence and revisit the option with participants. Communicate changes, unresolved matters and the next review date without revealing sensitive details. [R161] [S213]"
+          ],
+          "example": "Fictional case: The agreed trial opened on schedule, but people using the accessible side entrance report that it stayed locked at two sessions.",
+          "activity": "Write an agreement and a review note that include authority, access, wellbeing, a safe complaint route and one follow-up decision.",
+          "feedback": "Connect the review to observable commitments and preserve a way to challenge a mixed or harmful outcome.",
+          "sources": [
+            "R161",
+            "S205",
+            "S208",
+            "S213"
+          ]
+        }
+      ],
+      "assessment": {
+        "status": "draft_for_review",
+        "assessment_id": null,
+        "version": "0.1.0",
+        "course_code": "SWP-181",
+        "course_slug": "peacebuilding-mediation-and-community-dialogue",
+        "title": "Peacebuilding Mediation and Community Dialogue",
+        "proposed_pass_percent": 70,
+        "minimum_correct": 11,
+        "source_hash_encoding": "canonical-json-sorted-keys-utf8",
+        "authoring_source_sha256": "2e7d5d48cc8c80b57397c4f8dcfccdf0d999142db85e9fb54b6faadd94df6174",
+        "catalogue_sha256": "86378fc675bbcbefe592060665673d371a711b2972c8e71835162d05f23c0fe2",
+        "modules": [
+          {
+            "order": 1,
+            "title": "Decide whether dialogue is appropriate",
+            "outcome": "Screen for purpose, consent, safety and the limits of a facilitator's authority.",
+            "teaching_points": [
+              {
+                "id": "SWP-181-M1-T1",
+                "text": "Distinguish purposes."
+              },
+              {
+                "id": "SWP-181-M1-T2",
+                "text": "Check consent continuously."
+              },
+              {
+                "id": "SWP-181-M1-T3",
+                "text": "Respond to threats."
+              },
+              {
+                "id": "SWP-181-M1-T4",
+                "text": "Identify impaired impartiality."
+              },
+              {
+                "id": "SWP-181-M1-T5",
+                "text": "Learn from the reconciliation study."
+              }
+            ]
+          },
+          {
+            "order": 2,
+            "title": "Facilitate inclusive discussion around interests",
+            "outcome": "Structure a listening process that identifies shared needs, unequal burdens and feasible options.",
+            "teaching_points": [
+              {
+                "id": "SWP-181-M2-T1",
+                "text": "Translate positions into interests."
+              },
+              {
+                "id": "SWP-181-M2-T2",
+                "text": "Handle representation."
+              },
+              {
+                "id": "SWP-181-M2-T3",
+                "text": "Identify option burdens."
+              },
+              {
+                "id": "SWP-181-M2-T4",
+                "text": "Represent the record faithfully."
+              },
+              {
+                "id": "SWP-181-M2-T5",
+                "text": "Respond to a request for a pause."
+              }
+            ]
+          },
+          {
+            "order": 3,
+            "title": "Review agreements and track effects",
+            "outcome": "Document a feasible agreement, an accessible challenge route and indicators of change and unintended harm.",
+            "teaching_points": [
+              {
+                "id": "SWP-181-M3-T1",
+                "text": "Write an observable commitment."
+              },
+              {
+                "id": "SWP-181-M3-T2",
+                "text": "Confirm legal and practical authority."
+              },
+              {
+                "id": "SWP-181-M3-T3",
+                "text": "Distinguish compliance and outcome."
+              },
+              {
+                "id": "SWP-181-M3-T4",
+                "text": "Monitor for harmful effects."
+              },
+              {
+                "id": "SWP-181-M3-T5",
+                "text": "Close the feedback loop."
+              }
+            ]
+          }
+        ],
+        "questions": [
+          {
+            "id": "SWP-181-Q01",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 1,
+            "teaching_point_id": "SWP-181-M1-T1",
+            "question": "Which objective fits a facilitated community dialogue?",
+            "options": [
+              {
+                "text": "Determine criminal liability outside the facilitator's mandate",
+                "correct": false
+              },
+              {
+                "text": "Require admissions about a protected incident",
+                "correct": false
+              },
+              {
+                "text": "Understand different access experiences and explore mutually acceptable service changes",
+                "correct": true
+              },
+              {
+                "text": "Predetermine a settlement before hearing affected users",
+                "correct": false
+              }
+            ],
+            "rationale": "Dialogue can build understanding and explore workable changes."
+          },
+          {
+            "id": "SWP-181-Q02",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 1,
+            "teaching_point_id": "SWP-181-M1-T2",
+            "question": "What does a signature on a meeting attendance sheet establish?",
+            "options": [
+              {
+                "text": "A binding commitment to all later decisions",
+                "correct": false
+              },
+              {
+                "text": "Consent to release personal information publicly",
+                "correct": false
+              },
+              {
+                "text": "Consent to mediation of every related dispute",
+                "correct": false
+              },
+              {
+                "text": "Attendance alone and no agreement to every purpose or decision",
+                "correct": true
+              }
+            ],
+            "rationale": "Consent is specific, informed and can change."
+          },
+          {
+            "id": "SWP-181-Q03",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 1,
+            "teaching_point_id": "SWP-181-M1-T3",
+            "question": "What should the team do before convening after a credible concern about retaliation?",
+            "options": [
+              {
+                "text": "Assess risk separately, use the competent protection route and reconsider the format",
+                "correct": true
+              },
+              {
+                "text": "Publish names so everyone can explain their account",
+                "correct": false
+              },
+              {
+                "text": "Require the concerned group to attend jointly",
+                "correct": false
+              },
+              {
+                "text": "Assume a signed agenda eliminates the danger",
+                "correct": false
+              }
+            ],
+            "rationale": "A safer process requires assessment and appropriate referral."
+          },
+          {
+            "id": "SWP-181-Q04",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 1,
+            "teaching_point_id": "SWP-181-M1-T4",
+            "question": "Which situation warrants reviewing the proposed facilitator?",
+            "options": [
+              {
+                "text": "The facilitator can provide language access",
+                "correct": false
+              },
+              {
+                "text": "The facilitator's organisation is bidding to operate the disputed service",
+                "correct": true
+              },
+              {
+                "text": "The facilitator asks how consent will be checked",
+                "correct": false
+              },
+              {
+                "text": "The facilitator knows which process forms are current",
+                "correct": false
+              }
+            ],
+            "rationale": "An interest in the outcome can undermine impartiality."
+          },
+          {
+            "id": "SWP-181-Q05",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 1,
+            "teaching_point_id": "SWP-181-M1-T5",
+            "question": "What should the team monitor alongside cooperation?",
+            "options": [
+              {
+                "text": "Only the number of signed attendance sheets",
+                "correct": false
+              },
+              {
+                "text": "Only the total value of the project",
+                "correct": false
+              },
+              {
+                "text": "Participant wellbeing, adverse experiences and whether people can decline",
+                "correct": true
+              },
+              {
+                "text": "Only social invitations issued by facilitators",
+                "correct": false
+              }
+            ],
+            "rationale": "Social gains and individual distress can move in different directions."
+          },
+          {
+            "id": "SWP-181-Q06",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 2,
+            "teaching_point_id": "SWP-181-M2-T1",
+            "question": "What is a plausible interest behind asking for an earlier opening time?",
+            "options": [
+              {
+                "text": "Winning every decision in the case by default",
+                "correct": false
+              },
+              {
+                "text": "Obtaining proof that the other settlement is wrong",
+                "correct": false
+              },
+              {
+                "text": "Making all previous meeting records public",
+                "correct": false
+              },
+              {
+                "text": "Being able to collect water before a work or caregiving commitment",
+                "correct": true
+              }
+            ],
+            "rationale": "An interest explains why a position matters in practice."
+          },
+          {
+            "id": "SWP-181-Q07",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 2,
+            "teaching_point_id": "SWP-181-M2-T2",
+            "question": "How should the facilitator use a statement given privately for a specific purpose?",
+            "options": [
+              {
+                "text": "Confirm what may be shared and communicate only the agreed substance",
+                "correct": true
+              },
+              {
+                "text": "Read the full statement with its author named to the room",
+                "correct": false
+              },
+              {
+                "text": "Assume private sharing implies permission to publish",
+                "correct": false
+              },
+              {
+                "text": "Record the author's family history in the minutes",
+                "correct": false
+              }
+            ],
+            "rationale": "Respect the permissions and purpose of the original statement."
+          },
+          {
+            "id": "SWP-181-Q08",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 2,
+            "teaching_point_id": "SWP-181-M2-T3",
+            "question": "Which question improves the review of rotating opening times?",
+            "options": [
+              {
+                "text": "Which option is easiest to write on a poster?",
+                "correct": false
+              },
+              {
+                "text": "Who faces greater travel, accessibility or work burdens under each schedule?",
+                "correct": true
+              },
+              {
+                "text": "Who speaks first at the next event?",
+                "correct": false
+              },
+              {
+                "text": "Which group has the most committee seats?",
+                "correct": false
+              }
+            ],
+            "rationale": "A fair review considers who can benefit and who would have to bear extra costs."
+          },
+          {
+            "id": "SWP-181-Q09",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 2,
+            "teaching_point_id": "SWP-181-M2-T4",
+            "question": "How should a factual disagreement appear in the working summary?",
+            "options": [
+              {
+                "text": "As proof the parties cannot cooperate",
+                "correct": false
+              },
+              {
+                "text": "As a final shared finding written without review",
+                "correct": false
+              },
+              {
+                "text": "As a disputed point with a verification step",
+                "correct": true
+              },
+              {
+                "text": "As a list of attributed private narratives for public release",
+                "correct": false
+              }
+            ],
+            "rationale": "Separate disputes from confirmed facts and protect contributors."
+          },
+          {
+            "id": "SWP-181-Q10",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 2,
+            "teaching_point_id": "SWP-181-M2-T5",
+            "question": "What is an appropriate response when a participant asks to step out?",
+            "options": [
+              {
+                "text": "Require a public explanation before the person can leave",
+                "correct": false
+              },
+              {
+                "text": "Count the absence as approval of a proposal",
+                "correct": false
+              },
+              {
+                "text": "Publish the person's reason for leaving without consent",
+                "correct": false
+              },
+              {
+                "text": "Respect the pause, offer safe support and confirm preferences before continuing their participation",
+                "correct": true
+              }
+            ],
+            "rationale": "Participation and support remain voluntary and confidential within applicable limits."
+          },
+          {
+            "id": "SWP-181-Q11",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 3,
+            "teaching_point_id": "SWP-181-M3-T1",
+            "question": "Which line is most suitable for a trial agreement?",
+            "options": [
+              {
+                "text": "The operator will open both entrances during scheduled sessions and log any closures weekly",
+                "correct": true
+              },
+              {
+                "text": "All residents will trust each other by the end of the trial",
+                "correct": false
+              },
+              {
+                "text": "Volunteers will eventually solve any problem that emerges",
+                "correct": false
+              },
+              {
+                "text": "The group will guarantee access without naming a decision role",
+                "correct": false
+              }
+            ],
+            "rationale": "A specific action, owner and review method can be checked."
+          },
+          {
+            "id": "SWP-181-Q12",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 3,
+            "teaching_point_id": "SWP-181-M3-T2",
+            "question": "What should happen before saying a committee's trial can start?",
+            "options": [
+              {
+                "text": "Treat the group discussion as binding on every provider",
+                "correct": false
+              },
+              {
+                "text": "Confirm operator approval, access checks and resources for support",
+                "correct": true
+              },
+              {
+                "text": "Publish it as completed before the first session",
+                "correct": false
+              },
+              {
+                "text": "Ask a participant to sign on behalf of the operator without authority",
+                "correct": false
+              }
+            ],
+            "rationale": "Implementation depends on the relevant authority and capacity."
+          },
+          {
+            "id": "SWP-181-Q13",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 3,
+            "teaching_point_id": "SWP-181-M3-T3",
+            "question": "What can a complete opening log fail to reveal?",
+            "options": [
+              {
+                "text": "Whether every recorded scheduled session had an entry",
+                "correct": false
+              },
+              {
+                "text": "Which period the log covers",
+                "correct": false
+              },
+              {
+                "text": "Whether people using an accessible entrance were actually able to collect water",
+                "correct": true
+              },
+              {
+                "text": "The number of recorded closures in the log",
+                "correct": false
+              }
+            ],
+            "rationale": "Evidence of operating hours alone cannot establish equitable access."
+          },
+          {
+            "id": "SWP-181-Q14",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 3,
+            "teaching_point_id": "SWP-181-M3-T4",
+            "question": "How should a concern about retaliation during a trial be handled?",
+            "options": [
+              {
+                "text": "Wait until the final evaluation and publish the names then",
+                "correct": false
+              },
+              {
+                "text": "Encourage a public confrontation without assessing risk",
+                "correct": false
+              },
+              {
+                "text": "Record the allegation as resolved because the trial is fully staffed",
+                "correct": false
+              },
+              {
+                "text": "Provide a safe reporting route and trigger a competent protection review",
+                "correct": true
+              }
+            ],
+            "rationale": "Safety concerns must be addressed separately and promptly."
+          },
+          {
+            "id": "SWP-181-Q15",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 3,
+            "teaching_point_id": "SWP-181-M3-T5",
+            "question": "What should a useful report-back include after the review?",
+            "options": [
+              {
+                "text": "Evidence of what worked, remaining issues, the next action and how users can respond",
+                "correct": true
+              },
+              {
+                "text": "Only the facilitator's conclusion that the meeting went well",
+                "correct": false
+              },
+              {
+                "text": "Unrestricted copies of personal case information",
+                "correct": false
+              },
+              {
+                "text": "A message saying earlier participation prevents feedback",
+                "correct": false
+              }
+            ],
+            "rationale": "A report-back lets people see how their evidence affected the decision."
+          }
+        ]
+      }
+    },
+    {
+      "code": "SWP-182",
+      "title": "Trauma Informed Support in Conflict Affected Communities",
+      "slug": "trauma-informed-support-in-conflict-affected-communities",
+      "cover_title": "Trauma Informed Support\nin Conflict Affected\nCommunities",
+      "school_code": "DCS",
+      "school_name": "School of Social Work in Disasters and Conflict",
+      "school_display": "Social Work in\nDisasters and Conflict",
+      "estimated_minutes": 180,
+      "audience": "Social work learners, community practitioners and recovery staff supporting people affected by disasters, displacement or conflict.",
+      "study_guidance": "Use fictional records only. Use competent local routes for urgent protection, clinical and technical issues. Practise referral and dialogue in supervised simulation. Complete each practice exercise before reading the feedback.",
+      "practice_safety_note": "Use fictional records only. Use competent local routes for urgent protection, clinical and technical issues. Practise referral and dialogue in supervised simulation.",
+      "outcome": "Offer supervised, practical psychosocial support, make a safe referral and review whether services preserve choice and dignity.",
+      "modules": [
+        {
+          "order": 1,
+          "title": "Offer practical support with choice and dignity",
+          "outcome": "Use the WHO look, listen and link principles in a supervised non-clinical interaction.",
+          "paragraphs": [
+            "Psychological first aid is a way to offer supportive, practical help to people affected by a serious crisis. In the WHO framework, looking includes checking the surroundings, urgent basic needs and who may need immediate help. Listening includes introducing yourself, asking about priorities and hearing what the person wants to tell you. Linking includes helping the person connect to credible information, services and supportive people they choose. These actions can be adapted to an accessible setting and communication method. The person's right to decline or end contact is part of the interaction. [S209] [S210]",
+            "In Kalo River, someone waiting to clarify school enrolment is visibly distressed after recent flooding and displacement. Introduce your role in plain language and ask whether they would like to talk somewhere suitable, a support person or practical information. Allow silence and avoid questions that invite graphic details. Ask what help matters now. A person may want a quiet space or assistance contacting a trusted person before considering another service. If urgent medical or protection needs are evident, follow the local emergency or safeguarding procedure and use trained support. Keep the person informed within the constraints of the situation. [S209] [S213]",
+            "Manage expectations honestly. Clarify what the team can offer today, what needs a specialist and how to ask for follow-up. Keep case notes proportionate and explain limits to confidentiality before taking sensitive information. Avoid diagnosing from an observed reaction, asking everyone to recount the event or claiming a short support session prevents a disorder. The systematic review of psychological first aid found a limited and uneven evidence base. Apply established practice guidance and check access and safety while avoiding clinical outcome promises the programme cannot substantiate. [S209] [R162]"
+          ],
+          "example": "Fictional case: A visitor at the enrolment desk becomes upset when asked to state why their family moved.",
+          "activity": "Rehearse a brief introduction and offer two practical support choices. Explain what you will do if an urgent concern emerges.",
+          "feedback": "Use permission and plain language, protect privacy and connect to practical help with a verified handoff when needed.",
+          "sources": [
+            "R162",
+            "S209",
+            "S210",
+            "S213"
+          ]
+        },
+        {
+          "order": 2,
+          "title": "Use layered support and safe referral",
+          "outcome": "Match practical, community, focused and specialist supports to needs and confirm an accessible handoff.",
+          "paragraphs": [
+            "The mental health and psychosocial support approach combines multiple kinds of assistance. Safe, dignified access to basic services supports wellbeing. Family, community and peer networks can offer connection and practical help. Trained and supervised providers deliver focused support within their competence, and qualified clinicians provide specialist care when indicated. These layers often operate at the same time. A person can use practical or family support while pursuing a specialist service. A social worker should verify available services and match the referral to the person's priorities, needs and risk. [S209] [S210]",
+            "At Kalo River, a displaced adult asks for help with transport to a supported appointment. Check eligibility, accessibility and current service capacity in a verified directory, and ask about language, mobility and communication needs. Explain what information would go to the receiver and seek informed consent as appropriate. Agree how the referral can be checked safely. If the person cannot use the chosen service, review barriers and offer suitable alternatives. In circumstances that call for urgent intervention or mandatory safeguarding action, follow applicable protocols and use competent supervision. [S210] [S213]",
+            "Some well-intended activities can cause harm. Avoid requiring public disclosure, conflating normal distress with psychiatric diagnosis or positioning an unsupervised peer group as a treatment service. If a person cannot stay safe or presents an urgent medical concern, activate the applicable urgent pathway rather than continuing a role-play or waiting for an ordinary appointment. A safe handoff includes confirmation of receipt, and tells the person what happens next. Use de-identified trend information to identify service gaps and keep personal case details in the protected system. [S209] [S210] [R164]"
+          ],
+          "example": "Fictional case: A psychosocial support referral was sent, but the provider has moved and no longer offers an accessible appointment onsite.",
+          "activity": "Create a four-layer service map and write the next safe contact for an ordinary referral and for an urgent concern.",
+          "feedback": "Verify what the receiving service can offer, match it to the need and agree a safe confirmation and fallback.",
+          "sources": [
+            "R164",
+            "S209",
+            "S210",
+            "S213"
+          ]
+        },
+        {
+          "order": 3,
+          "title": "Support teams and evaluate psychosocial access",
+          "outcome": "Set supervised practice boundaries and measure quality, accessibility and possible harms.",
+          "paragraphs": [
+            "Train volunteers for the duties they will perform and provide accessible, regular supervision. Practise referral decisions, confidentiality limits and responses to a concern in simulation before working with residents. Ensure there is an on-duty contact for difficult or urgent situations and clarify which work needs specialist competence. Volunteers should be able to ask for reassignment or support. Scheduling, task rotation, check-ins, practical resources and respectful supervision are organisational supports. Team reviews can discuss lessons in aggregate without circulating personal stories that are unnecessary for the discussion. [S209] [S210]",
+            "Assess who can reach the service and what happens once they try. At Kalo River, the team can track the number of people offered a usable appointment, follow-up completion among referrals due in a defined period, and barriers reported by the people missed by existing channels. Use optional and protected feedback. Offer ways to report concerns about staff conduct. Avoid claiming people recovered because a session was attended or asking them to provide private clinical data to demonstrate programme performance. If clinical outcome measures are needed, use qualified oversight, consent and an approved evaluation method. [S210] [S213] [R162]",
+            "Review whether the approach promotes safety, choice, dignity and culturally appropriate support. The IJSDS study on post-conflict resettlement in North-Eastern Nigeria provides local practice context for considering safeguarding and psychosocial support together. Its findings cannot validate the effectiveness of a particular Kalo River referral approach. Compare participant experience with current capacity, record one adjustment and set a date to check the effect. Where the support offer is unsuitable, use the relevant supervision or protection route and communicate the next safe option directly. [R164] [S210]"
+          ],
+          "example": "Fictional case: The team has high session attendance but participants who need interpretation say they cannot use the follow-up line.",
+          "activity": "Design a supervision check and two quality measures, one of which detects barriers not visible in attendance.",
+          "feedback": "Name a responsible supervisor, use meaningful denominators and build a protected channel for improving the programme.",
+          "sources": [
+            "R162",
+            "R164",
+            "S209",
+            "S210",
+            "S213"
+          ]
+        }
+      ],
+      "assessment": {
+        "status": "draft_for_review",
+        "assessment_id": null,
+        "version": "0.1.0",
+        "course_code": "SWP-182",
+        "course_slug": "trauma-informed-support-in-conflict-affected-communities",
+        "title": "Trauma Informed Support in Conflict Affected Communities",
+        "proposed_pass_percent": 70,
+        "minimum_correct": 11,
+        "source_hash_encoding": "canonical-json-sorted-keys-utf8",
+        "authoring_source_sha256": "9488e906df854012b77fd12bf432d104f39ce68c30f855d272a915b43948415d",
+        "catalogue_sha256": "5b591d8f2b1423c246be89bd713051c6be4838ad107fa59d4027a4c3d8eb5063",
+        "modules": [
+          {
+            "order": 1,
+            "title": "Offer practical support with choice and dignity",
+            "outcome": "Use the WHO look, listen and link principles in a supervised non-clinical interaction.",
+            "teaching_points": [
+              {
+                "id": "SWP-182-M1-T1",
+                "text": "Identify an appropriate first action."
+              },
+              {
+                "id": "SWP-182-M1-T2",
+                "text": "Practise respectful listening."
+              },
+              {
+                "id": "SWP-182-M1-T3",
+                "text": "Make a practical link."
+              },
+              {
+                "id": "SWP-182-M1-T4",
+                "text": "Respect refusal."
+              },
+              {
+                "id": "SWP-182-M1-T5",
+                "text": "Describe the strength of evidence."
+              }
+            ]
+          },
+          {
+            "order": 2,
+            "title": "Use layered support and safe referral",
+            "outcome": "Match practical, community, focused and specialist supports to needs and confirm an accessible handoff.",
+            "teaching_points": [
+              {
+                "id": "SWP-182-M2-T1",
+                "text": "Recognise layers of support."
+              },
+              {
+                "id": "SWP-182-M2-T2",
+                "text": "Use concurrent supports."
+              },
+              {
+                "id": "SWP-182-M2-T3",
+                "text": "Confirm accessibility before referral."
+              },
+              {
+                "id": "SWP-182-M2-T4",
+                "text": "Respond to immediate risk."
+              },
+              {
+                "id": "SWP-182-M2-T5",
+                "text": "Verify receipt safely."
+              }
+            ]
+          },
+          {
+            "order": 3,
+            "title": "Support teams and evaluate psychosocial access",
+            "outcome": "Set supervised practice boundaries and measure quality, accessibility and possible harms.",
+            "teaching_points": [
+              {
+                "id": "SWP-182-M3-T1",
+                "text": "Clarify volunteer scope."
+              },
+              {
+                "id": "SWP-182-M3-T2",
+                "text": "Protect team debriefs."
+              },
+              {
+                "id": "SWP-182-M3-T3",
+                "text": "Measure referral completion."
+              },
+              {
+                "id": "SWP-182-M3-T4",
+                "text": "Test an access channel."
+              },
+              {
+                "id": "SWP-182-M3-T5",
+                "text": "Keep clinical claims proportionate."
+              }
+            ]
+          }
+        ],
+        "questions": [
+          {
+            "id": "SWP-182-Q01",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 1,
+            "teaching_point_id": "SWP-182-M1-T1",
+            "question": "What should the practitioner check before approaching someone distressed near a crowded desk?",
+            "options": [
+              {
+                "text": "The person's entire history of distress in public records",
+                "correct": false
+              },
+              {
+                "text": "Whether the person can describe every event from memory",
+                "correct": false
+              },
+              {
+                "text": "Immediate safety, practical needs and whether the setting permits private contact",
+                "correct": true
+              },
+              {
+                "text": "Whether all observers agree on a diagnosis",
+                "correct": false
+              }
+            ],
+            "rationale": "A safe and useful offer starts with immediate context and need."
+          },
+          {
+            "id": "SWP-182-Q02",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 1,
+            "teaching_point_id": "SWP-182-M1-T2",
+            "question": "What is a suitable invitation during a supportive conversation?",
+            "options": [
+              {
+                "text": "Require a full recounting for the benefit of the group",
+                "correct": false
+              },
+              {
+                "text": "Tell the person how they should feel about what happened",
+                "correct": false
+              },
+              {
+                "text": "Promise that the conversation will remove later distress",
+                "correct": false
+              },
+              {
+                "text": "Ask what would help now and allow the person to share only what they choose",
+                "correct": true
+              }
+            ],
+            "rationale": "Choice and paced listening respect the person's needs and control."
+          },
+          {
+            "id": "SWP-182-Q03",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 1,
+            "teaching_point_id": "SWP-182-M1-T3",
+            "question": "Which action illustrates the link component of psychological first aid?",
+            "options": [
+              {
+                "text": "Help the person contact a verified service or a trusted person they choose",
+                "correct": true
+              },
+              {
+                "text": "Diagnose a mental health condition from a short meeting",
+                "correct": false
+              },
+              {
+                "text": "Require group disclosure before arranging support",
+                "correct": false
+              },
+              {
+                "text": "Record sensitive stories for a public learning file",
+                "correct": false
+              }
+            ],
+            "rationale": "Linking connects people with usable support and information."
+          },
+          {
+            "id": "SWP-182-Q04",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 1,
+            "teaching_point_id": "SWP-182-M1-T4",
+            "question": "What should a worker do if a person declines a non-urgent offer of support?",
+            "options": [
+              {
+                "text": "Require a reason before supplying essential services",
+                "correct": false
+              },
+              {
+                "text": "Respect the decision and explain how they can request help later",
+                "correct": true
+              },
+              {
+                "text": "Assume the refusal confirms clinical risk",
+                "correct": false
+              },
+              {
+                "text": "Refer by sharing full case information without checking authority",
+                "correct": false
+              }
+            ],
+            "rationale": "Support is voluntary and access can be offered again safely."
+          },
+          {
+            "id": "SWP-182-Q05",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 1,
+            "teaching_point_id": "SWP-182-M1-T5",
+            "question": "How should a learner describe the effects of psychological first aid?",
+            "options": [
+              {
+                "text": "Guarantee that it prevents post-traumatic stress disorder",
+                "correct": false
+              },
+              {
+                "text": "Claim one conversation works equally well in every setting",
+                "correct": false
+              },
+              {
+                "text": "Describe the practical support purpose and the limits of evidence on clinical outcomes",
+                "correct": true
+              },
+              {
+                "text": "Report that any distress afterwards proves the support failed",
+                "correct": false
+              }
+            ],
+            "rationale": "The review does not justify a guaranteed individual clinical outcome."
+          },
+          {
+            "id": "SWP-182-Q06",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 2,
+            "teaching_point_id": "SWP-182-M2-T1",
+            "question": "Which example illustrates the basic-services layer?",
+            "options": [
+              {
+                "text": "A formal clinical assessment undertaken by a qualified specialist",
+                "correct": false
+              },
+              {
+                "text": "A structured counselling session with a trained provider",
+                "correct": false
+              },
+              {
+                "text": "A peer support group for caregivers",
+                "correct": false
+              },
+              {
+                "text": "An accessible, dignified process for receiving essential services",
+                "correct": true
+              }
+            ],
+            "rationale": "The basic-services layer concerns how essential assistance is organised and delivered."
+          },
+          {
+            "id": "SWP-182-Q07",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 2,
+            "teaching_point_id": "SWP-182-M2-T2",
+            "question": "Can someone receive practical community support while pursuing specialist care?",
+            "options": [
+              {
+                "text": "Yes, if both meet their needs and are coordinated safely",
+                "correct": true
+              },
+              {
+                "text": "No, specialist referral automatically ends every other form of support",
+                "correct": false
+              },
+              {
+                "text": "Only if they publicly disclose a diagnosis",
+                "correct": false
+              },
+              {
+                "text": "Only when the programme counts both contacts as one service",
+                "correct": false
+              }
+            ],
+            "rationale": "Different supports can complement one another."
+          },
+          {
+            "id": "SWP-182-Q08",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 2,
+            "teaching_point_id": "SWP-182-M2-T3",
+            "question": "What should be checked when someone needs transport and interpretation?",
+            "options": [
+              {
+                "text": "The receiving provider's publicity photograph",
+                "correct": false
+              },
+              {
+                "text": "The service's current capacity, location, access arrangements and language support",
+                "correct": true
+              },
+              {
+                "text": "Only the number of people sent last year",
+                "correct": false
+              },
+              {
+                "text": "Only whether the form can be signed remotely",
+                "correct": false
+              }
+            ],
+            "rationale": "A referral can succeed only if the person is able to use the service."
+          },
+          {
+            "id": "SWP-182-Q09",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 2,
+            "teaching_point_id": "SWP-182-M2-T4",
+            "question": "How should the team handle a concern that a person cannot stay safe?",
+            "options": [
+              {
+                "text": "Place the person on a routine waiting list without review",
+                "correct": false
+              },
+              {
+                "text": "Ask untrained peers to assume specialist care",
+                "correct": false
+              },
+              {
+                "text": "Activate the competent urgent pathway and follow local safeguarding and supervision procedures",
+                "correct": true
+              },
+              {
+                "text": "Delay action until the next course practice session",
+                "correct": false
+              }
+            ],
+            "rationale": "Urgent safety concerns require an appropriate immediate response."
+          },
+          {
+            "id": "SWP-182-Q10",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 2,
+            "teaching_point_id": "SWP-182-M2-T5",
+            "question": "What completes the minimum follow-up for a planned referral?",
+            "options": [
+              {
+                "text": "Publish the person's appointment location and reason",
+                "correct": false
+              },
+              {
+                "text": "Assume delivery because the form was generated",
+                "correct": false
+              },
+              {
+                "text": "Copy the private record to every programme partner",
+                "correct": false
+              },
+              {
+                "text": "Confirm receipt and next steps through the agreed safe channel",
+                "correct": true
+              }
+            ],
+            "rationale": "A safe confirmation addresses loss at handoff without exposing details."
+          },
+          {
+            "id": "SWP-182-Q11",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 3,
+            "teaching_point_id": "SWP-182-M3-T1",
+            "question": "Which organisational practice best supports safe volunteer work?",
+            "options": [
+              {
+                "text": "Clear duties, supervised rehearsal and a verified route for urgent escalation",
+                "correct": true
+              },
+              {
+                "text": "Independent diagnosis by first-time volunteers",
+                "correct": false
+              },
+              {
+                "text": "Removal of supervision to encourage confidence",
+                "correct": false
+              },
+              {
+                "text": "A public telephone list of confidential service users",
+                "correct": false
+              }
+            ],
+            "rationale": "Training and supervision align actions with competence."
+          },
+          {
+            "id": "SWP-182-Q12",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 3,
+            "teaching_point_id": "SWP-182-M3-T2",
+            "question": "How can the team discuss a recurring access problem in supervision?",
+            "options": [
+              {
+                "text": "Display a named case file for every attendee",
+                "correct": false
+              },
+              {
+                "text": "Use de-identified patterns and enough detail to plan an improvement",
+                "correct": true
+              },
+              {
+                "text": "Share protected details with all service users",
+                "correct": false
+              },
+              {
+                "text": "Move private accounts into a public course worksheet",
+                "correct": false
+              }
+            ],
+            "rationale": "Protect individual details while retaining the information needed to improve practice."
+          },
+          {
+            "id": "SWP-182-Q13",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 3,
+            "teaching_point_id": "SWP-182-M3-T3",
+            "question": "Which measure is easier to interpret?",
+            "options": [
+              {
+                "text": "The number of conversations reported since the service began",
+                "correct": false
+              },
+              {
+                "text": "An assertion that all participants improved",
+                "correct": false
+              },
+              {
+                "text": "Confirmed follow-ups over referrals due that month, with the limitations recorded",
+                "correct": true
+              },
+              {
+                "text": "The number of volunteer badges printed",
+                "correct": false
+              }
+            ],
+            "rationale": "A defined period and denominator support interpretation."
+          },
+          {
+            "id": "SWP-182-Q14",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 3,
+            "teaching_point_id": "SWP-182-M3-T4",
+            "question": "How should the team act on reports that the line lacks interpretation?",
+            "options": [
+              {
+                "text": "Report success based solely on session attendance",
+                "correct": false
+              },
+              {
+                "text": "Remove interpretation requests from the monitoring plan",
+                "correct": false
+              },
+              {
+                "text": "Ask a family member to interpret without considering preferences or risk",
+                "correct": false
+              },
+              {
+                "text": "Verify the barrier with users, offer an accessible route and check whether follow-up improves",
+                "correct": true
+              }
+            ],
+            "rationale": "An accessible channel should be tested with the people it serves."
+          },
+          {
+            "id": "SWP-182-Q15",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 3,
+            "teaching_point_id": "SWP-182-M3-T5",
+            "question": "What can be inferred from high attendance alone?",
+            "options": [
+              {
+                "text": "The service recorded attendance, while clinical change requires distinct evidence",
+                "correct": true
+              },
+              {
+                "text": "Every participant recovered fully",
+                "correct": false
+              },
+              {
+                "text": "The programme prevented all later distress",
+                "correct": false
+              },
+              {
+                "text": "Every absent person declined offered care voluntarily",
+                "correct": false
+              }
+            ],
+            "rationale": "An activity metric cannot demonstrate a clinical outcome."
+          }
+        ]
+      }
+    },
+    {
+      "code": "SWP-183",
+      "title": "Disaster Conflict Nexus and Recovery Planning",
+      "slug": "disaster-conflict-nexus-and-recovery-planning",
+      "cover_title": "Disaster Conflict Nexus\nand Recovery Planning",
+      "school_code": "DCS",
+      "school_name": "School of Social Work in Disasters and Conflict",
+      "school_display": "Social Work in\nDisasters and Conflict",
+      "estimated_minutes": 180,
+      "audience": "Social work learners, community practitioners and recovery staff supporting people affected by disasters, displacement or conflict.",
+      "study_guidance": "Use fictional records only. Use competent local routes for urgent protection, clinical and technical issues. Practise referral and dialogue in supervised simulation. Complete each practice exercise before reading the feedback.",
+      "practice_safety_note": "Use fictional records only. Use competent local routes for urgent protection, clinical and technical issues. Practise referral and dialogue in supervised simulation.",
+      "outcome": "Design a risk-informed recovery plan with shared outcomes, clear roles and safeguards for affected groups.",
+      "modules": [
+        {
+          "order": 1,
+          "title": "Explain how disaster and conflict risks interact",
+          "outcome": "Describe plausible pathways between hazard exposure, social vulnerability, interrupted services and recovery choices.",
+          "paragraphs": [
+            "A hazard can affect people differently depending on where they live, which services they can use and whether they can influence public decisions. Separate the physical event from exposure, vulnerability and capacities for recovery. Conflict can interrupt maintenance, limit access to information or weaken trusted institutions. Disaster impacts can create new service needs and disputes over recovery resources. In Kalo River, floods interrupted access to a water point and some families moved to nearby Lemara. Longer-standing access differences and a dispute about land predate the flood. Keep that sequence explicit when explaining the problem. [S211] [S216]",
+            "Consider multiple pathways before designing a response. Disrupted travel could explain why some users stopped attending the clinic, but opening hours, documentation requirements or fear of discrimination may also matter. Work with competent hazard or infrastructure teams to check technical restrictions and gather safe evidence about access from residents. Identify a capacity that could support recovery, such as an existing inter-settlement maintenance team, and verify who it is able to include. Avoid making a locally unsupported claim that a disaster inevitably leads to conflict or that displaced households cause tensions. [S205] [R163]",
+            "Write a short risk narrative with a plausible pathway, evidence and an implication for one decision. A proposal to repair the water point where it stood could reproduce an exposure or access barrier. A proposal to move it could reduce hazard exposure while creating tenure and travel concerns. Identify what needs specialist validation, who can verify it and how the team will protect essential access during review. Use the Sendai Framework's recovery emphasis to look for risk reduction within the reconstruction decision. [S211] [S212] [S213]"
+          ],
+          "example": "Fictional case: A report claims that the flood caused the water dispute. Dates in minutes suggest that service exclusion and a land dispute began earlier.",
+          "activity": "Draw two plausible pathways linking flood and conflict conditions to restricted access. List a source that could test each pathway.",
+          "feedback": "Keep causes separate from observations, identify existing capacity and route technical questions to competent support.",
+          "sources": [
+            "R163",
+            "S205",
+            "S211",
+            "S212",
+            "S213",
+            "S216"
+          ]
+        },
+        {
+          "order": 2,
+          "title": "Set shared outcomes and assign complementary roles",
+          "outcome": "Develop a phased plan with a collective outcome, assigned contributions and needs-based safeguards.",
+          "paragraphs": [
+            "Start with a result that residents and organisations can understand and measure. For Kalo River, a shared outcome could be reliable, safe water access for users in both settlements throughout the next rainy period. Specify which users, how reliability and access will be measured and which distribution gaps would require adaptation. The OECD recommendation encourages humanitarian, development and peace actors to work toward agreed measurable outcomes within distinct mandates. Coordination does not give every actor access to all information or control over eligibility. Respect needs-based assistance and use only the data each decision requires. [S212] [S213]",
+            "Translate the outcome into complementary contributions. A service operator may maintain interim access, a technical authority can verify site suitability and a local government body can review permissions. Social workers can gather safe participation evidence and support access and referral. Local associations can advise on schedule and communications, while a mediator may support a suitable voluntary discussion if consent and safety permit. Identify the decisions that depend on current approval, credible cost information, land access or specialist capacity. Name the responsible role and a check date for each dependency. [S205] [S208] [S211]",
+            "Sequence the work in practical stages. Maintain essential services while investigating options. Compare recovery designs and approve longer-term investment only after relevant access, technical and tenure questions have been addressed. Confirm maintenance capacity and funding before handover. Agree on a fallback if key permissions or access checks fail. Discuss the plan with residents who rarely attend public meetings, and show how their feedback changed costs, delivery time or the safeguards. Keep a non-sensitive copy of the decision rationale for public use, with a safe route for correction or review. [S211] [S212] [S214]"
+          ],
+          "example": "Fictional case: Different teams propose a repair, an interim service and a voluntary scheduling dialogue. The district has announced an opening date before any approvals.",
+          "activity": "Write a shared outcome and a phased plan with distinct contributions, decision authority and a fallback.",
+          "feedback": "Make the outcome measurable, state what each team can do and protect essential access during approvals.",
+          "sources": [
+            "S205",
+            "S208",
+            "S211",
+            "S212",
+            "S213",
+            "S214"
+          ]
+        },
+        {
+          "order": 3,
+          "title": "Review recovery against triggers and uncertainty",
+          "outcome": "Monitor access and service continuity, check effects on tensions and revise the plan when assumptions change.",
+          "paragraphs": [
+            "Identify review points before committing the entire budget or closing interim arrangements. For each assumption, record what would show it is wrong. At Kalo River, an accessible site might become unusable during sustained rain, or the maintenance team might lose a member with a necessary qualification. State which competent source checks the assumption, the date and what action follows. Consider more than one plausible scenario and maintain the safeguards under each. Early review helps the responsible authority redirect a plan when risk has changed. [S205] [S211] [S216]",
+            "Measure delivery and access separately. A repaired facility count shows a physical output. For service continuity, record operating days over planned days in a defined period. For equitable access, listen to intended users who could not reach the facility and compare safe aggregate results across relevant groups. Check whether a smaller subgroup could be identified before reporting differences. Track adverse effects and confirm the channel for confidential concerns works. Use the same period and a clear definition when comparing locations or changes over time. [S212] [S213]",
+            "Suppose both sites report regular opening and yet residents in Nadi still experience long and unsafe journeys during rain. Discuss plausible causes in the review, confirm route conditions through competent actors and consider adjusted service hours or an interim option. Keep a dated log of the evidence, decision authority and when the alternative will be checked. Share the safe version of the result with affected groups. An outcome framework has value when it changes work in response to evidence at a defined point, with an accountable decision and a way for residents to raise a concern. [S205] [S212] [S216]"
+          ],
+          "example": "Fictional case: The rebuilt service opens every scheduled day, but residents from one settlement report a new access barrier after the first prolonged rains.",
+          "activity": "Design a monitoring table with an output, an access outcome, an assumption and a dated trigger for change.",
+          "feedback": "Name the responsible roles, define comparable periods and describe how different evidence would change the plan.",
+          "sources": [
+            "S205",
+            "S211",
+            "S212",
+            "S213",
+            "S216"
+          ]
+        }
+      ],
+      "assessment": {
+        "status": "draft_for_review",
+        "assessment_id": null,
+        "version": "0.1.0",
+        "course_code": "SWP-183",
+        "course_slug": "disaster-conflict-nexus-and-recovery-planning",
+        "title": "Disaster Conflict Nexus and Recovery Planning",
+        "proposed_pass_percent": 70,
+        "minimum_correct": 11,
+        "source_hash_encoding": "canonical-json-sorted-keys-utf8",
+        "authoring_source_sha256": "9f36d01bfb52a0a779e6922f7249d93209bdbc6bea56e73e61f42bcb2e0f25f5",
+        "catalogue_sha256": "ab07b04a0fbca18dd4a06efa1c1e533658992560278b8f31501a0bf835d8a582",
+        "modules": [
+          {
+            "order": 1,
+            "title": "Explain how disaster and conflict risks interact",
+            "outcome": "Describe plausible pathways between hazard exposure, social vulnerability, interrupted services and recovery choices.",
+            "teaching_points": [
+              {
+                "id": "SWP-183-M1-T1",
+                "text": "Distinguish hazard and exposure."
+              },
+              {
+                "id": "SWP-183-M1-T2",
+                "text": "Trace an interaction."
+              },
+              {
+                "id": "SWP-183-M1-T3",
+                "text": "Avoid single-cause assumptions."
+              },
+              {
+                "id": "SWP-183-M1-T4",
+                "text": "Preserve local capacity."
+              },
+              {
+                "id": "SWP-183-M1-T5",
+                "text": "Apply risk-informed recovery."
+              }
+            ]
+          },
+          {
+            "order": 2,
+            "title": "Set shared outcomes and assign complementary roles",
+            "outcome": "Develop a phased plan with a collective outcome, assigned contributions and needs-based safeguards.",
+            "teaching_points": [
+              {
+                "id": "SWP-183-M2-T1",
+                "text": "Identify a collective outcome."
+              },
+              {
+                "id": "SWP-183-M2-T2",
+                "text": "Respect complementary mandates."
+              },
+              {
+                "id": "SWP-183-M2-T3",
+                "text": "Make a dependency visible."
+              },
+              {
+                "id": "SWP-183-M2-T4",
+                "text": "Protect needs-based assistance."
+              },
+              {
+                "id": "SWP-183-M2-T5",
+                "text": "Plan a handover."
+              }
+            ]
+          },
+          {
+            "order": 3,
+            "title": "Review recovery against triggers and uncertainty",
+            "outcome": "Monitor access and service continuity, check effects on tensions and revise the plan when assumptions change.",
+            "teaching_points": [
+              {
+                "id": "SWP-183-M3-T1",
+                "text": "Specify an assumption test."
+              },
+              {
+                "id": "SWP-183-M3-T2",
+                "text": "Distinguish an output from an access outcome."
+              },
+              {
+                "id": "SWP-183-M3-T3",
+                "text": "Interpret operating logs carefully."
+              },
+              {
+                "id": "SWP-183-M3-T4",
+                "text": "Act when a trigger is met."
+              },
+              {
+                "id": "SWP-183-M3-T5",
+                "text": "Communicate publicly with care."
+              }
+            ]
+          }
+        ],
+        "questions": [
+          {
+            "id": "SWP-183-Q01",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 1,
+            "teaching_point_id": "SWP-183-M1-T1",
+            "question": "Which item describes exposure in the water-point case?",
+            "options": [
+              {
+                "text": "The flood event in isolation",
+                "correct": false
+              },
+              {
+                "text": "A meeting preference with no geographic connection",
+                "correct": false
+              },
+              {
+                "text": "A service route and its users are located in the area affected by flooding",
+                "correct": true
+              },
+              {
+                "text": "The final report's publication schedule",
+                "correct": false
+              }
+            ],
+            "rationale": "Exposure concerns people and assets situated where the hazard can affect them."
+          },
+          {
+            "id": "SWP-183-Q02",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 1,
+            "teaching_point_id": "SWP-183-M1-T2",
+            "question": "Which example illustrates conflict conditions increasing disaster vulnerability?",
+            "options": [
+              {
+                "text": "The flood and a committee meeting occurred in the same calendar year",
+                "correct": false
+              },
+              {
+                "text": "Every household receives the same printed information",
+                "correct": false
+              },
+              {
+                "text": "Staff update a service directory after consulting users",
+                "correct": false
+              },
+              {
+                "text": "An unresolved access dispute delays maintenance of the only usable route",
+                "correct": true
+              }
+            ],
+            "rationale": "A dispute can affect disaster consequences through an identifiable service pathway."
+          },
+          {
+            "id": "SWP-183-Q03",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 1,
+            "teaching_point_id": "SWP-183-M1-T3",
+            "question": "What should the team do when both transport and clinic opening hours might explain missed visits?",
+            "options": [
+              {
+                "text": "Collect relevant evidence for each explanation and keep uncertainty visible",
+                "correct": true
+              },
+              {
+                "text": "Attribute all missed visits to the flood without checking",
+                "correct": false
+              },
+              {
+                "text": "Treat any two different explanations as proof of agreement",
+                "correct": false
+              },
+              {
+                "text": "Remove closing times from the evidence record",
+                "correct": false
+              }
+            ],
+            "rationale": "Comparing plausible mechanisms improves the recovery decision."
+          },
+          {
+            "id": "SWP-183-Q04",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 1,
+            "teaching_point_id": "SWP-183-M1-T4",
+            "question": "What should the team verify before relying on the existing maintenance team?",
+            "options": [
+              {
+                "text": "Only who appears first in the membership register",
+                "correct": false
+              },
+              {
+                "text": "Its actual ability to work across settlements and include users with access barriers",
+                "correct": true
+              },
+              {
+                "text": "Whether every member was appointed on the same day",
+                "correct": false
+              },
+              {
+                "text": "Whether the team can guarantee all outcomes without outside support",
+                "correct": false
+              }
+            ],
+            "rationale": "An apparent connector needs evidence of reach and capacity."
+          },
+          {
+            "id": "SWP-183-Q05",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 1,
+            "teaching_point_id": "SWP-183-M1-T5",
+            "question": "What question should guide the repair-or-relocate comparison?",
+            "options": [
+              {
+                "text": "Which option repeats the previous design most precisely?",
+                "correct": false
+              },
+              {
+                "text": "Which option has the shortest description in the report?",
+                "correct": false
+              },
+              {
+                "text": "Which option reduces future risk while preserving equitable service access?",
+                "correct": true
+              },
+              {
+                "text": "Which option can proceed without involving service users?",
+                "correct": false
+              }
+            ],
+            "rationale": "Recovery decisions should address risk, access and practical conditions."
+          },
+          {
+            "id": "SWP-183-Q06",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 2,
+            "teaching_point_id": "SWP-183-M2-T1",
+            "question": "Which example best describes a collective recovery outcome?",
+            "options": [
+              {
+                "text": "Six organisations attend a coordination call",
+                "correct": false
+              },
+              {
+                "text": "A contractor submits three estimates",
+                "correct": false
+              },
+              {
+                "text": "A handover ceremony takes place before an inspection",
+                "correct": false
+              },
+              {
+                "text": "Residents in both settlements have reliable, accessible water service during the rainy period",
+                "correct": true
+              }
+            ],
+            "rationale": "A collective outcome specifies a measurable change for affected people."
+          },
+          {
+            "id": "SWP-183-Q07",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 2,
+            "teaching_point_id": "SWP-183-M2-T2",
+            "question": "Why name a technical authority and a protection lead separately?",
+            "options": [
+              {
+                "text": "They make different contributions and need different evidence and access",
+                "correct": true
+              },
+              {
+                "text": "A shared objective makes all decision roles interchangeable",
+                "correct": false
+              },
+              {
+                "text": "Each must hold every private case file",
+                "correct": false
+              },
+              {
+                "text": "Role boundaries prevent joint planning",
+                "correct": false
+              }
+            ],
+            "rationale": "Coordination should retain competent decision authority and information safeguards."
+          },
+          {
+            "id": "SWP-183-Q08",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 2,
+            "teaching_point_id": "SWP-183-M2-T3",
+            "question": "How should the plan handle a site whose tenure is unresolved?",
+            "options": [
+              {
+                "text": "Assume earlier use proves current permission",
+                "correct": false
+              },
+              {
+                "text": "Record the required authorised verification, owner, deadline and interim arrangements",
+                "correct": true
+              },
+              {
+                "text": "Remove the site issue from the review notes",
+                "correct": false
+              },
+              {
+                "text": "Commit spending before finding a competent reviewer",
+                "correct": false
+              }
+            ],
+            "rationale": "A plan can advance safe work while making unresolved conditions explicit."
+          },
+          {
+            "id": "SWP-183-Q09",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 2,
+            "teaching_point_id": "SWP-183-M2-T4",
+            "question": "Which decision preserves basic service access when dialogue participation is uneven?",
+            "options": [
+              {
+                "text": "Serve only households that attend a joint meeting",
+                "correct": false
+              },
+              {
+                "text": "Suspend basic services for people who decline mediation",
+                "correct": false
+              },
+              {
+                "text": "Provide essential services by need independently of whether residents join the dialogue",
+                "correct": true
+              },
+              {
+                "text": "Let one interest group determine which service users may apply",
+                "correct": false
+              }
+            ],
+            "rationale": "Essential assistance should not depend on taking a position or joining a discussion."
+          },
+          {
+            "id": "SWP-183-Q10",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 2,
+            "teaching_point_id": "SWP-183-M2-T5",
+            "question": "What helps establish that a rebuilt asset can stay usable?",
+            "options": [
+              {
+                "text": "A date printed on a ceremonial banner",
+                "correct": false
+              },
+              {
+                "text": "A spreadsheet with no responsibility assignments",
+                "correct": false
+              },
+              {
+                "text": "A press release describing the project as resilient",
+                "correct": false
+              },
+              {
+                "text": "A named maintenance body, resources, access checks and a fallback",
+                "correct": true
+              }
+            ],
+            "rationale": "Sustained function needs an accountable operator and feasible resources."
+          },
+          {
+            "id": "SWP-183-Q11",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 3,
+            "teaching_point_id": "SWP-183-M3-T1",
+            "question": "Which item tests the assumption of year-round access?",
+            "options": [
+              {
+                "text": "A competent review of whether intended users can reach the service during sustained rain",
+                "correct": true
+              },
+              {
+                "text": "The number of people attending the opening ceremony",
+                "correct": false
+              },
+              {
+                "text": "A list of planned meeting dates only",
+                "correct": false
+              },
+              {
+                "text": "A record of the original project title",
+                "correct": false
+              }
+            ],
+            "rationale": "The test should correspond to the assumed condition and period."
+          },
+          {
+            "id": "SWP-183-Q12",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 3,
+            "teaching_point_id": "SWP-183-M3-T2",
+            "question": "Which measure is an access outcome?",
+            "options": [
+              {
+                "text": "The number of taps procured",
+                "correct": false
+              },
+              {
+                "text": "The share of sampled intended users who could use the service within the agreed time",
+                "correct": true
+              },
+              {
+                "text": "The number of technical drawings completed",
+                "correct": false
+              },
+              {
+                "text": "The number of handover documents printed",
+                "correct": false
+              }
+            ],
+            "rationale": "Outcome measures reflect the experience of the intended population."
+          },
+          {
+            "id": "SWP-183-Q13",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 3,
+            "teaching_point_id": "SWP-183-M3-T3",
+            "question": "What does 20 operating days out of 20 scheduled days establish?",
+            "options": [
+              {
+                "text": "Every intended user was able to attend",
+                "correct": false
+              },
+              {
+                "text": "Every future rainy period can be predicted exactly",
+                "correct": false
+              },
+              {
+                "text": "Recorded operational continuity over that period, while equitable access needs further evidence",
+                "correct": true
+              },
+              {
+                "text": "No adverse effects are possible",
+                "correct": false
+              }
+            ],
+            "rationale": "A valid measure addresses the attribute it records."
+          },
+          {
+            "id": "SWP-183-Q14",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 3,
+            "teaching_point_id": "SWP-183-M3-T4",
+            "question": "What belongs in a response to a verified new seasonal access barrier?",
+            "options": [
+              {
+                "text": "Removal of the observation to preserve the original result",
+                "correct": false
+              },
+              {
+                "text": "A final conclusion with no evidence or decision role",
+                "correct": false
+              },
+              {
+                "text": "An agreement to close all feedback routes",
+                "correct": false
+              },
+              {
+                "text": "Authorised review, a safe interim option and a dated follow-up check",
+                "correct": true
+              }
+            ],
+            "rationale": "An explicit trigger should lead to a concrete and reviewable decision."
+          },
+          {
+            "id": "SWP-183-Q15",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 3,
+            "teaching_point_id": "SWP-183-M3-T5",
+            "question": "Which information belongs in the recovery review summary?",
+            "options": [
+              {
+                "text": "Aggregate trends, the adjustment and how affected residents can raise concerns",
+                "correct": true
+              },
+              {
+                "text": "A list of individual complaints and case addresses",
+                "correct": false
+              },
+              {
+                "text": "Sensitive details linking a family to a protection report",
+                "correct": false
+              },
+              {
+                "text": "Unverified allegations included as confirmed findings",
+                "correct": false
+              }
+            ],
+            "rationale": "A public report can explain progress without exposing sensitive information."
+          }
+        ]
+      }
+    },
+    {
+      "code": "SWP-184",
+      "title": "Conflict Sensitive Recovery Practicum",
+      "slug": "conflict-sensitive-recovery-practicum",
+      "cover_title": "Conflict Sensitive\nRecovery Practicum",
+      "school_code": "DCS",
+      "school_name": "School of Social Work in Disasters and Conflict",
+      "school_display": "Social Work in\nDisasters and Conflict",
+      "estimated_minutes": 180,
+      "audience": "Social work learners, community practitioners and recovery staff supporting people affected by disasters, displacement or conflict.",
+      "study_guidance": "Use fictional records only. Use competent local routes for urgent protection, clinical and technical issues. Practise referral and dialogue in supervised simulation. Complete each practice exercise before reading the feedback.",
+      "practice_safety_note": "Use fictional records only. Use competent local routes for urgent protection, clinical and technical issues. Practise referral and dialogue in supervised simulation.",
+      "outcome": "Defend and revise an integrated recovery recommendation using evidence, protected referrals and measurable access commitments.",
+      "modules": [
+        {
+          "order": 1,
+          "title": "Build the Kalo River case evidence file",
+          "outcome": "Organise dated observations, protection concerns and information gaps for a supervised recovery decision.",
+          "paragraphs": [
+            "The fictional Kalo River file contains a flood notice, service logs, a meeting summary and de-identified interviews. In a defined review period, 16 of 24 interviewed intended users in Nadi and 18 of 20 in Lemara report being able to use the water service within the agreed collection time. The sample was small and purposive. It excluded some people who never reached the service team. The service logs show opening hours but do not explain individual access. A meeting summary attributes the difference to preferences without providing supporting evidence. [S205] [S213]",
+            "Build an inventory stating which decision each record informs. Include date, collection method, population, what the record supports and the limit on interpretation. The counts describe the people interviewed. They cannot establish a precise district-wide rate or prove why the two groups differ. Ask whether timing, weather, accessibility, previous displacement, documentation or trust in the operator affects access. Seek missing perspectives safely and use qualified sources for hazard or infrastructure checks. Keep the proposed learning records fictional and separate documents that would ordinarily carry protected case information. [S211] [S214] [R163]",
+            "Place unresolved issues in order of urgency and decision relevance. A person with a protection concern needs the applicable referral independently of the recovery programme review. A site condition that affects a proposed investment needs a competent check and an owner. A small access comparison can justify further enquiry or a low-risk adjustment, subject to safeguards. Record which decisions can proceed while verification is pending and how the team will check whether an interim change benefits residents. Keep a short decision log so another reviewer can reconstruct what was known at each point. [S205] [S210] [S213]"
+          ],
+          "example": "Fictional case: A sponsor asks the group to circulate its interview spreadsheet and rank the settlements by need using those counts alone.",
+          "activity": "Make a source inventory, a safe aggregate access comparison and a short list of gaps ranked by urgency and consequence.",
+          "feedback": "Calculate carefully, explain sampling limits and choose evidence appropriate to each unresolved decision.",
+          "sources": [
+            "R163",
+            "S205",
+            "S210",
+            "S211",
+            "S213",
+            "S214"
+          ]
+        },
+        {
+          "order": 2,
+          "title": "Prepare a safe recovery recommendation",
+          "outcome": "Compare feasible options, specify responsibilities and incorporate informed choices and wellbeing safeguards.",
+          "paragraphs": [
+            "The district must compare continued interim access, adapting the existing service point and opening a new service point. Each option has different effects on travel, maintenance, protection risk and access during rain. Identify essential safeguards before ranking options. A site without a verified technical assessment or permission can remain under review, while safe interim provision continues. Include both dispersed displaced households and non-displaced users with similar barriers. Treat access disparities as evidence to investigate and remedy, while eligibility stays needs-based. [S205] [S207] [S211] [S212]",
+            "Start the recommendation with an outcome, baseline and timeframe. For example, the district wants intended users in both settlements to obtain water within the agreed period and through an accessible route over the next rainy season. List the changes needed, where decisions belong and how to monitor results. Use sample counts as preliminary evidence and seek additional information from people currently missed. Refer personal concerns to the appropriate service using verified routes. If a voluntary dialogue could improve scheduling, record the scope, consent safeguards and conditions for postponing a joint session. [S208] [S210] [S213]",
+            "Explain how the plan respects options for families considering return or local integration. Avoid making a water decision appear to require a particular residence choice. Test whether each programme option would shift risks onto caregivers, isolated users or those with fewer records. Include an accessible complaints route, a decision owner and a check date. Identify one fallback if the preferred option cannot proceed. The brief should let a reviewer compare trade-offs and let affected residents understand the decision without disclosing private evidence or naming people who raised concerns. [S206] [S214]"
+          ],
+          "example": "Fictional case: A proposal would require households to register a permanent settlement preference before receiving water access during the pilot.",
+          "activity": "Compare three options and write a recommendation that protects immediate access and voluntariness.",
+          "feedback": "Separate the service decision from residence choice, name the relevant authorities and provide a usable interim arrangement.",
+          "sources": [
+            "S205",
+            "S206",
+            "S207",
+            "S208",
+            "S210",
+            "S211",
+            "S212",
+            "S213",
+            "S214"
+          ]
+        },
+        {
+          "order": 3,
+          "title": "Defend, revise and report the decision",
+          "outcome": "Respond to revised evidence, record the decision and explain how residents can challenge or verify it.",
+          "paragraphs": [
+            "Present the brief to a simulated panel of service operators, protection practitioners and residents. State the decision needed, what the evidence supports and where a conclusion is provisional. Invite each role to examine feasibility and probable harms. A resident may know how a planned timetable affects caregivers, while an operator can verify staffing. Give people a private way to submit concerns. Record which evidence can be shared, and keep enough detail in the protected working record to support review. Explain how a concern outside the panel's mandate will be referred. [S205] [S208] [S213]",
+            "During the simulation the first wet-week checks show that the proposed interim site is usable only at part of the scheduled time. Some families report choosing a different service because transport costs were higher than expected. Reassess the comparison, state what changed and revise one recommendation. Keep an explanation for estimates and record who owns the new check. If access is at risk, preserve the essential interim route or arrange a suitable alternative through the relevant service. Consider whether contact and feedback channels remain usable for people who did not attend the panel. [S211] [S212]",
+            "Close with a revised portfolio containing the context analysis, options and assumptions, a risk register, the protection referral route, an accessible public summary and a monitoring plan. Agree who will check whether changes improve reliable access, informed choice and wellbeing. Track unwanted effects separately from outputs. Use no personal identifying details in submitted coursework. Set a date to report back and an accessible route for challenging a conclusion or sharing new evidence. Demonstrate how a disagreement leads to a verifiable next step and preserve decision authority in the final record. [S207] [S210] [S214]"
+          ],
+          "example": "Fictional case: At the panel, transport estimates change and a resident raises an access issue absent from the published summary.",
+          "activity": "Revise the recovery brief and produce one private handoff note and a safe public feedback message for the fictional case.",
+          "feedback": "Link evidence to changes, keep the appropriate data boundaries and set a verifiable owner and date for follow-through.",
+          "sources": [
+            "S205",
+            "S207",
+            "S208",
+            "S210",
+            "S211",
+            "S212",
+            "S213",
+            "S214"
+          ]
+        }
+      ],
+      "assessment": {
+        "status": "draft_for_review",
+        "assessment_id": null,
+        "version": "0.1.0",
+        "course_code": "SWP-184",
+        "course_slug": "conflict-sensitive-recovery-practicum",
+        "title": "Conflict Sensitive Recovery Practicum",
+        "proposed_pass_percent": 70,
+        "minimum_correct": 11,
+        "source_hash_encoding": "canonical-json-sorted-keys-utf8",
+        "authoring_source_sha256": "1a3d53ab4af007e99d1a2c096a560bab63317a7b8cd6d3dba9b610b849fb19f1",
+        "catalogue_sha256": "e5e8dbe20313ada04121ea7735b670d03683f622d537de30103655a51965c53b",
+        "modules": [
+          {
+            "order": 1,
+            "title": "Build the Kalo River case evidence file",
+            "outcome": "Organise dated observations, protection concerns and information gaps for a supervised recovery decision.",
+            "teaching_points": [
+              {
+                "id": "SWP-184-M1-T1",
+                "text": "Compute a sample fraction."
+              },
+              {
+                "id": "SWP-184-M1-T2",
+                "text": "Calculate a gap carefully."
+              },
+              {
+                "id": "SWP-184-M1-T3",
+                "text": "Interpret the sample properly."
+              },
+              {
+                "id": "SWP-184-M1-T4",
+                "text": "Identify compatible evidence."
+              },
+              {
+                "id": "SWP-184-M1-T5",
+                "text": "Prioritise a safeguarding issue."
+              }
+            ]
+          },
+          {
+            "order": 2,
+            "title": "Prepare a safe recovery recommendation",
+            "outcome": "Compare feasible options, specify responsibilities and incorporate informed choices and wellbeing safeguards.",
+            "teaching_points": [
+              {
+                "id": "SWP-184-M2-T1",
+                "text": "Separate residence and assistance."
+              },
+              {
+                "id": "SWP-184-M2-T2",
+                "text": "Check readiness for investment."
+              },
+              {
+                "id": "SWP-184-M2-T3",
+                "text": "Compare distribution effects."
+              },
+              {
+                "id": "SWP-184-M2-T4",
+                "text": "Plan a bounded dialogue."
+              },
+              {
+                "id": "SWP-184-M2-T5",
+                "text": "Appoint an accountable owner."
+              }
+            ]
+          },
+          {
+            "order": 3,
+            "title": "Defend, revise and report the decision",
+            "outcome": "Respond to revised evidence, record the decision and explain how residents can challenge or verify it.",
+            "teaching_points": [
+              {
+                "id": "SWP-184-M3-T1",
+                "text": "Use new evidence."
+              },
+              {
+                "id": "SWP-184-M3-T2",
+                "text": "Allocate roles across the panel."
+              },
+              {
+                "id": "SWP-184-M3-T3",
+                "text": "Measure a response to high transport costs."
+              },
+              {
+                "id": "SWP-184-M3-T4",
+                "text": "Keep disclosure proportionate."
+              },
+              {
+                "id": "SWP-184-M3-T5",
+                "text": "Close a challenge effectively."
+              }
+            ]
+          }
+        ],
+        "questions": [
+          {
+            "id": "SWP-184-Q01",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 1,
+            "teaching_point_id": "SWP-184-M1-T1",
+            "question": "What proportion of interviewed intended users in Nadi reported timely access?",
+            "options": [
+              {
+                "text": "About 90 per cent",
+                "correct": false
+              },
+              {
+                "text": "About 24 per cent",
+                "correct": false
+              },
+              {
+                "text": "About 67 per cent",
+                "correct": true
+              },
+              {
+                "text": "About 16 per cent",
+                "correct": false
+              }
+            ],
+            "rationale": "Sixteen divided by twenty-four is about two thirds."
+          },
+          {
+            "id": "SWP-184-Q02",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 1,
+            "teaching_point_id": "SWP-184-M1-T2",
+            "question": "What is the approximate difference between the reported sample access proportions?",
+            "options": [
+              {
+                "text": "4 percentage points",
+                "correct": false
+              },
+              {
+                "text": "67 percentage points",
+                "correct": false
+              },
+              {
+                "text": "90 percentage points",
+                "correct": false
+              },
+              {
+                "text": "23 percentage points",
+                "correct": true
+              }
+            ],
+            "rationale": "The approximate difference is 90 per cent minus 67 per cent."
+          },
+          {
+            "id": "SWP-184-Q03",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 1,
+            "teaching_point_id": "SWP-184-M1-T3",
+            "question": "What can be concluded from the Nadi and Lemara interviews?",
+            "options": [
+              {
+                "text": "The sampled groups reported different access and the causes and population rates require further evidence",
+                "correct": true
+              },
+              {
+                "text": "The figures establish exact rates for every resident of the district",
+                "correct": false
+              },
+              {
+                "text": "The figures prove that a named committee intentionally excluded people",
+                "correct": false
+              },
+              {
+                "text": "Anyone missing from the sample had timely access",
+                "correct": false
+              }
+            ],
+            "rationale": "The sampling and evidence limit inference."
+          },
+          {
+            "id": "SWP-184-Q04",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 1,
+            "teaching_point_id": "SWP-184-M1-T4",
+            "question": "Which additional record helps assess whether late opening was a factor?",
+            "options": [
+              {
+                "text": "A list of public meeting attendees only",
+                "correct": false
+              },
+              {
+                "text": "Dated actual opening logs linked by period to de-identified reports of delays",
+                "correct": true
+              },
+              {
+                "text": "An old funding announcement",
+                "correct": false
+              },
+              {
+                "text": "A photograph with no time or place information",
+                "correct": false
+              }
+            ],
+            "rationale": "Matching periods and evidence types helps check an explanation."
+          },
+          {
+            "id": "SWP-184-Q05",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 1,
+            "teaching_point_id": "SWP-184-M1-T5",
+            "question": "Where should an urgent protection issue identified during the evidence review go?",
+            "options": [
+              {
+                "text": "To the public budget feedback spreadsheet",
+                "correct": false
+              },
+              {
+                "text": "To the next routine workshop only",
+                "correct": false
+              },
+              {
+                "text": "To the designated competent pathway independently of the investment timetable",
+                "correct": true
+              },
+              {
+                "text": "To an unverified committee member for immediate disclosure",
+                "correct": false
+              }
+            ],
+            "rationale": "Urgent concerns need appropriate handling outside the planning schedule."
+          },
+          {
+            "id": "SWP-184-Q06",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 2,
+            "teaching_point_id": "SWP-184-M2-T1",
+            "question": "How should essential water access relate to a household's long-term residence preference?",
+            "options": [
+              {
+                "text": "Access should be withheld until the family commits to return",
+                "correct": false
+              },
+              {
+                "text": "Only families choosing the new site should be served",
+                "correct": false
+              },
+              {
+                "text": "A service receipt should double as a settlement agreement",
+                "correct": false
+              },
+              {
+                "text": "Access should be needs-based without requiring a permanent preference decision",
+                "correct": true
+              }
+            ],
+            "rationale": "Essential service access should preserve the household's ability to choose its future."
+          },
+          {
+            "id": "SWP-184-Q07",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 2,
+            "teaching_point_id": "SWP-184-M2-T2",
+            "question": "What belongs in the plan if a new site lacks current technical clearance?",
+            "options": [
+              {
+                "text": "Keep the investment conditional and maintain approved interim access",
+                "correct": true
+              },
+              {
+                "text": "Announce the permanent change immediately",
+                "correct": false
+              },
+              {
+                "text": "Replace the technical check with a survey of preferences",
+                "correct": false
+              },
+              {
+                "text": "Exclude the condition from the risk log",
+                "correct": false
+              }
+            ],
+            "rationale": "Competent approval and continuity can be managed in parallel."
+          },
+          {
+            "id": "SWP-184-Q08",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 2,
+            "teaching_point_id": "SWP-184-M2-T3",
+            "question": "Which question helps distinguish superficially similar options?",
+            "options": [
+              {
+                "text": "Which station name is easiest to advertise?",
+                "correct": false
+              },
+              {
+                "text": "Which users would face extra time, cost or exposure under each option during rain?",
+                "correct": true
+              },
+              {
+                "text": "Which option requires the fewest words to describe?",
+                "correct": false
+              },
+              {
+                "text": "Which option secures the earliest announcement date?",
+                "correct": false
+              }
+            ],
+            "rationale": "Options may deliver similar outputs with different burdens."
+          },
+          {
+            "id": "SWP-184-Q09",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 2,
+            "teaching_point_id": "SWP-184-M2-T4",
+            "question": "What should the proposal establish before using dialogue to discuss schedules?",
+            "options": [
+              {
+                "text": "A rule making attendance a condition of access",
+                "correct": false
+              },
+              {
+                "text": "An agreement to discuss unrelated protected cases in public",
+                "correct": false
+              },
+              {
+                "text": "A defined purpose, voluntary consent, safety conditions and a role for the decision authority",
+                "correct": true
+              },
+              {
+                "text": "A commitment to proceed even if risks increase",
+                "correct": false
+              }
+            ],
+            "rationale": "An appropriate process has a clear, voluntary scope and safeguards."
+          },
+          {
+            "id": "SWP-184-Q10",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 2,
+            "teaching_point_id": "SWP-184-M2-T5",
+            "question": "Which plan entry makes a fallback usable?",
+            "options": [
+              {
+                "text": "A general statement that an alternative might emerge",
+                "correct": false
+              },
+              {
+                "text": "A closed file with no communication plan",
+                "correct": false
+              },
+              {
+                "text": "An informal promise with no authorised role",
+                "correct": false
+              },
+              {
+                "text": "A verified provider, the trigger for use and a date to check continuity",
+                "correct": true
+              }
+            ],
+            "rationale": "A fallback should have a responsible party and a reviewable trigger."
+          },
+          {
+            "id": "SWP-184-Q11",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 3,
+            "teaching_point_id": "SWP-184-M3-T1",
+            "question": "What should the review team do when recent wet-week checks contradict a core access assumption?",
+            "options": [
+              {
+                "text": "Record the evidence and revisit affected options and safeguards",
+                "correct": true
+              },
+              {
+                "text": "Remove the records so the first recommendation stands",
+                "correct": false
+              },
+              {
+                "text": "Treat the finding as proof of misconduct without review",
+                "correct": false
+              },
+              {
+                "text": "End every interim option with no continuity plan",
+                "correct": false
+              }
+            ],
+            "rationale": "A genuine review updates the decision when material assumptions change."
+          },
+          {
+            "id": "SWP-184-Q12",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 3,
+            "teaching_point_id": "SWP-184-M3-T2",
+            "question": "Which contribution is best sought from the service operator?",
+            "options": [
+              {
+                "text": "A clinical diagnosis of a resident from attendance",
+                "correct": false
+              },
+              {
+                "text": "Verification of feasible staffing and opening times",
+                "correct": true
+              },
+              {
+                "text": "An unauthorised ruling on land title",
+                "correct": false
+              },
+              {
+                "text": "Permission to publish someone else's private concern",
+                "correct": false
+              }
+            ],
+            "rationale": "The operator can verify service capacity within its role."
+          },
+          {
+            "id": "SWP-184-Q13",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 3,
+            "teaching_point_id": "SWP-184-M3-T3",
+            "question": "Which result would directly support an access adjustment?",
+            "options": [
+              {
+                "text": "The revised report includes more pages",
+                "correct": false
+              },
+              {
+                "text": "The contractor describes the work as complete",
+                "correct": false
+              },
+              {
+                "text": "Timely service reach improves among intended users facing the verified travel barrier",
+                "correct": true
+              },
+              {
+                "text": "The panel meets at the planned time",
+                "correct": false
+              }
+            ],
+            "rationale": "The adjustment should be evaluated against the barrier it addresses."
+          },
+          {
+            "id": "SWP-184-Q14",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 3,
+            "teaching_point_id": "SWP-184-M3-T4",
+            "question": "Which document can be shared broadly?",
+            "options": [
+              {
+                "text": "The full private intake or handoff notes",
+                "correct": false
+              },
+              {
+                "text": "The attendance list with names and current addresses",
+                "correct": false
+              },
+              {
+                "text": "An unpublished personal safeguarding statement",
+                "correct": false
+              },
+              {
+                "text": "A de-identified summary of the decision, evidence limits and feedback options",
+                "correct": true
+              }
+            ],
+            "rationale": "A public summary should explain action while protecting individuals."
+          },
+          {
+            "id": "SWP-184-Q15",
+            "type": "MCQ",
+            "marks": 1,
+            "module_order": 3,
+            "teaching_point_id": "SWP-184-M3-T5",
+            "question": "How should a material objection be followed up?",
+            "options": [
+              {
+                "text": "Record a verifier, action and date, then explain the result through a safe channel",
+                "correct": true
+              },
+              {
+                "text": "Remove it once most participants agree",
+                "correct": false
+              },
+              {
+                "text": "Treat the first panel decision as final automatically",
+                "correct": false
+              },
+              {
+                "text": "Leave the objector to find an unknown service on their own",
+                "correct": false
+              }
+            ],
+            "rationale": "Follow-through requires an accountable check and appropriate communication."
+          }
+        ]
+      }
+    }
+  ],
+  "evidence_note": "Sources checked 30 November 2026. Kalo River District, Nadi and Lemara are fictional. Apply standards with current local protocols, verified services and competent supervision."
+}

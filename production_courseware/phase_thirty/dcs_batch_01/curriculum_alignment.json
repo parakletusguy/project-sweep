@@ -1,0 +1,306 @@
+{
+  "school_code": "DCS",
+  "evidence_checked_on": "2026-11-30",
+  "retained_courses": [],
+  "curriculum_scope": "Conflict sensitivity, displacement protection, community dialogue, trauma-informed support, recovery planning and integrated practice.",
+  "courses": [
+    {
+      "course_code": "SWP-179",
+      "title": "Conflict Analysis Sensitivity and Do No Harm",
+      "retained": false,
+      "modules": [
+        {
+          "order": 1,
+          "title": "Read the context with multiple perspectives",
+          "outcome": "Distinguish structural pressures, triggers and capacities for cooperation in a limited, evidence-based context analysis.",
+          "evidence_sources": [
+            "R163",
+            "S205",
+            "S213"
+          ],
+          "practice_evidence": "Produce a context note with two differing accounts, one structural pressure, one immediate trigger and one capacity for cooperation.",
+          "school_exam_mcq_slots": 2
+        },
+        {
+          "order": 2,
+          "title": "Assess how programme choices affect tensions",
+          "outcome": "Trace how service design and staff conduct can change perceived fairness, resource access and relationships.",
+          "evidence_sources": [
+            "S205",
+            "S213",
+            "S214"
+          ],
+          "practice_evidence": "Compare two lawful options for collecting minimum eligibility evidence. For each, explain its effect on access, staff conduct and trust.",
+          "school_exam_mcq_slots": 3
+        },
+        {
+          "order": 3,
+          "title": "Monitor and adapt a conflict-sensitive design",
+          "outcome": "Set indicators, feedback channels and escalation triggers that can change a programme decision.",
+          "evidence_sources": [
+            "S205",
+            "S212",
+            "S213"
+          ],
+          "practice_evidence": "Set an access indicator, a privacy trigger and a review date. Include continuity of the service if one registration channel must pause.",
+          "school_exam_mcq_slots": 2
+        }
+      ]
+    },
+    {
+      "course_code": "SWP-180",
+      "title": "Displacement Protection and Durable Solutions",
+      "retained": false,
+      "modules": [
+        {
+          "order": 1,
+          "title": "Identify displacement-related protection needs",
+          "outcome": "Assess immediate barriers and route protection issues with participation and safe information handling.",
+          "evidence_sources": [
+            "S206",
+            "S213",
+            "S214",
+            "S215"
+          ],
+          "practice_evidence": "Draft a minimal intake and referral plan with two safe contact options and one verified source for the service requirements.",
+          "school_exam_mcq_slots": 3
+        },
+        {
+          "order": 2,
+          "title": "Support informed and voluntary choices",
+          "outcome": "Compare return, local integration and settlement elsewhere in the country using credible options and safeguards.",
+          "evidence_sources": [
+            "S206",
+            "S207",
+            "S213",
+            "S214"
+          ],
+          "practice_evidence": "Prepare a neutral options comparison and an outreach note that helps households understand what they can decide and when.",
+          "school_exam_mcq_slots": 2
+        },
+        {
+          "order": 3,
+          "title": "Measure progress without erasing unequal outcomes",
+          "outcome": "Use displacement-specific evidence, comparison groups and protected follow-up to assess whether options are working.",
+          "evidence_sources": [
+            "S207",
+            "S213",
+            "S214"
+          ],
+          "practice_evidence": "Choose three durable-solutions indicators and a safe method to test whether a hidden access gap persists.",
+          "school_exam_mcq_slots": 2
+        }
+      ]
+    },
+    {
+      "course_code": "SWP-181",
+      "title": "Peacebuilding Mediation and Community Dialogue",
+      "retained": false,
+      "modules": [
+        {
+          "order": 1,
+          "title": "Decide whether dialogue is appropriate",
+          "outcome": "Screen for purpose, consent, safety and the limits of a facilitator's authority.",
+          "evidence_sources": [
+            "R161",
+            "S205",
+            "S208",
+            "S210",
+            "S213"
+          ],
+          "practice_evidence": "Write a readiness decision for the opening-hours dialogue and a separate protected response to the complaint.",
+          "school_exam_mcq_slots": 2
+        },
+        {
+          "order": 2,
+          "title": "Facilitate inclusive discussion around interests",
+          "outcome": "Structure a listening process that identifies shared needs, unequal burdens and feasible options.",
+          "evidence_sources": [
+            "R161",
+            "S205",
+            "S208",
+            "S209",
+            "S213"
+          ],
+          "practice_evidence": "Facilitate a fictional discussion in which each group names an interest, checks the other's account and generates a testable option.",
+          "school_exam_mcq_slots": 2
+        },
+        {
+          "order": 3,
+          "title": "Review agreements and track effects",
+          "outcome": "Document a feasible agreement, an accessible challenge route and indicators of change and unintended harm.",
+          "evidence_sources": [
+            "R161",
+            "S205",
+            "S208",
+            "S213"
+          ],
+          "practice_evidence": "Write an agreement and a review note that include authority, access, wellbeing, a safe complaint route and one follow-up decision.",
+          "school_exam_mcq_slots": 2
+        }
+      ]
+    },
+    {
+      "course_code": "SWP-182",
+      "title": "Trauma Informed Support in Conflict Affected Communities",
+      "retained": false,
+      "modules": [
+        {
+          "order": 1,
+          "title": "Offer practical support with choice and dignity",
+          "outcome": "Use the WHO look, listen and link principles in a supervised non-clinical interaction.",
+          "evidence_sources": [
+            "R162",
+            "S209",
+            "S210",
+            "S213"
+          ],
+          "practice_evidence": "Rehearse a brief introduction and offer two practical support choices. Explain what you will do if an urgent concern emerges.",
+          "school_exam_mcq_slots": 2
+        },
+        {
+          "order": 2,
+          "title": "Use layered support and safe referral",
+          "outcome": "Match practical, community, focused and specialist supports to needs and confirm an accessible handoff.",
+          "evidence_sources": [
+            "R164",
+            "S209",
+            "S210",
+            "S213"
+          ],
+          "practice_evidence": "Create a four-layer service map and write the next safe contact for an ordinary referral and for an urgent concern.",
+          "school_exam_mcq_slots": 3
+        },
+        {
+          "order": 3,
+          "title": "Support teams and evaluate psychosocial access",
+          "outcome": "Set supervised practice boundaries and measure quality, accessibility and possible harms.",
+          "evidence_sources": [
+            "R162",
+            "R164",
+            "S209",
+            "S210",
+            "S213"
+          ],
+          "practice_evidence": "Design a supervision check and two quality measures, one of which detects barriers not visible in attendance.",
+          "school_exam_mcq_slots": 2
+        }
+      ]
+    },
+    {
+      "course_code": "SWP-183",
+      "title": "Disaster Conflict Nexus and Recovery Planning",
+      "retained": false,
+      "modules": [
+        {
+          "order": 1,
+          "title": "Explain how disaster and conflict risks interact",
+          "outcome": "Describe plausible pathways between hazard exposure, social vulnerability, interrupted services and recovery choices.",
+          "evidence_sources": [
+            "R163",
+            "S205",
+            "S211",
+            "S212",
+            "S213",
+            "S216"
+          ],
+          "practice_evidence": "Draw two plausible pathways linking flood and conflict conditions to restricted access. List a source that could test each pathway.",
+          "school_exam_mcq_slots": 2
+        },
+        {
+          "order": 2,
+          "title": "Set shared outcomes and assign complementary roles",
+          "outcome": "Develop a phased plan with a collective outcome, assigned contributions and needs-based safeguards.",
+          "evidence_sources": [
+            "S205",
+            "S208",
+            "S211",
+            "S212",
+            "S213",
+            "S214"
+          ],
+          "practice_evidence": "Write a shared outcome and a phased plan with distinct contributions, decision authority and a fallback.",
+          "school_exam_mcq_slots": 2
+        },
+        {
+          "order": 3,
+          "title": "Review recovery against triggers and uncertainty",
+          "outcome": "Monitor access and service continuity, check effects on tensions and revise the plan when assumptions change.",
+          "evidence_sources": [
+            "S205",
+            "S211",
+            "S212",
+            "S213",
+            "S216"
+          ],
+          "practice_evidence": "Design a monitoring table with an output, an access outcome, an assumption and a dated trigger for change.",
+          "school_exam_mcq_slots": 2
+        }
+      ]
+    },
+    {
+      "course_code": "SWP-184",
+      "title": "Conflict Sensitive Recovery Practicum",
+      "retained": false,
+      "modules": [
+        {
+          "order": 1,
+          "title": "Build the Kalo River case evidence file",
+          "outcome": "Organise dated observations, protection concerns and information gaps for a supervised recovery decision.",
+          "evidence_sources": [
+            "R163",
+            "S205",
+            "S210",
+            "S211",
+            "S213",
+            "S214"
+          ],
+          "practice_evidence": "Make a source inventory, a safe aggregate access comparison and a short list of gaps ranked by urgency and consequence.",
+          "school_exam_mcq_slots": 2
+        },
+        {
+          "order": 2,
+          "title": "Prepare a safe recovery recommendation",
+          "outcome": "Compare feasible options, specify responsibilities and incorporate informed choices and wellbeing safeguards.",
+          "evidence_sources": [
+            "S205",
+            "S206",
+            "S207",
+            "S208",
+            "S210",
+            "S211",
+            "S212",
+            "S213",
+            "S214"
+          ],
+          "practice_evidence": "Compare three options and write a recommendation that protects immediate access and voluntariness.",
+          "school_exam_mcq_slots": 2
+        },
+        {
+          "order": 3,
+          "title": "Defend, revise and report the decision",
+          "outcome": "Respond to revised evidence, record the decision and explain how residents can challenge or verify it.",
+          "evidence_sources": [
+            "S205",
+            "S207",
+            "S208",
+            "S210",
+            "S211",
+            "S212",
+            "S213",
+            "S214"
+          ],
+          "practice_evidence": "Revise the recovery brief and produce one private handoff note and a safe public feedback message for the fictional case.",
+          "school_exam_mcq_slots": 3
+        }
+      ]
+    }
+  ],
+  "school_exam": {
+    "courses": 6,
+    "items": 48,
+    "marks": 100,
+    "unbound_mcqs": 40,
+    "ready_for_launch": false
+  }
+}

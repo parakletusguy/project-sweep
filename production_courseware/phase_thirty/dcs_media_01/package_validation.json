@@ -1,0 +1,132 @@
+{
+  "profile": "pdf_slides",
+  "source_package_sha256": "379d7ea5864c15c68b8250a5c465ec61bae9970c3afc5e125fcfe1e3adfc1eae",
+  "summary": {
+    "assets": 24,
+    "asset_courses": 6
+  },
+  "files": [
+    {
+      "path": "pdf/SWP-179-conflict-analysis-sensitivity-and-do-no-harm-learner-guide.pdf",
+      "pages": 6,
+      "sha256": "dc95de264ed528a14f6a8f0cabc52c71cbb7034f6ca81c07f28cf9659ceef4ea"
+    },
+    {
+      "path": "pdf/SWP-179-conflict-analysis-sensitivity-and-do-no-harm-practice-worksheet.pdf",
+      "pages": 3,
+      "sha256": "a0a49b8e984bcdfd09679c8deba60bc6fa2d3ce9d9e2e020571c7649676662d6"
+    },
+    {
+      "path": "pptx/SWP-179-conflict-analysis-sensitivity-and-do-no-harm-course-slides.pptx",
+      "pages": null,
+      "sha256": "87b883ac3da2a145e2ab598df1af391d13351bf61e65bf81bfab367a4c43bea5"
+    },
+    {
+      "path": "pdf/SWP-179-conflict-analysis-sensitivity-and-do-no-harm-course-slides.pdf",
+      "pages": 16,
+      "sha256": "d299115d66890dc4b78e480bff1edbb1c55840bfcad287e81a31fdd0b7ccb772"
+    },
+    {
+      "path": "pdf/SWP-180-displacement-protection-and-durable-solutions-learner-guide.pdf",
+      "pages": 5,
+      "sha256": "bd1182b72de754bac03a034e7a6772cd06c6a25c76c9e83f356edea72e449a0f"
+    },
+    {
+      "path": "pdf/SWP-180-displacement-protection-and-durable-solutions-practice-worksheet.pdf",
+      "pages": 3,
+      "sha256": "0cea2ad757e79b8ce0bf2e76a64d18dcac0ba9881580536703f6915f1c575961"
+    },
+    {
+      "path": "pptx/SWP-180-displacement-protection-and-durable-solutions-course-slides.pptx",
+      "pages": null,
+      "sha256": "f60ec0e497934a7b530400bd68fbf4a4a059b19e520f0a2dec3fb42b20fdef89"
+    },
+    {
+      "path": "pdf/SWP-180-displacement-protection-and-durable-solutions-course-slides.pdf",
+      "pages": 16,
+      "sha256": "ff76e75f87e5281c671f5c9dc67d1714ac8ffdbf4bd36dffb6e1a3df91245d4a"
+    },
+    {
+      "path": "pdf/SWP-181-peacebuilding-mediation-and-community-dialogue-learner-guide.pdf",
+      "pages": 6,
+      "sha256": "7ca0fe13206dda170896b46c356f87f65b46035ec350b1438348cf0066a1eb9b"
+    },
+    {
+      "path": "pdf/SWP-181-peacebuilding-mediation-and-community-dialogue-practice-worksheet.pdf",
+      "pages": 3,
+      "sha256": "8f8b6054f7c800eac4b9cad00db5377fa8964c69b805d2d685352542a7e51f47"
+    },
+    {
+      "path": "pptx/SWP-181-peacebuilding-mediation-and-community-dialogue-course-slides.pptx",
+      "pages": null,
+      "sha256": "b8dd189753846132e4a40dc49df0fe4b7b68617b93b502329095138e482df898"
+    },
+    {
+      "path": "pdf/SWP-181-peacebuilding-mediation-and-community-dialogue-course-slides.pdf",
+      "pages": 16,
+      "sha256": "ebd7b46ae172a012b58eeb33e8dde0314753e8114260df0975a4f476e5cd56a6"
+    },
+    {
+      "path": "pdf/SWP-182-trauma-informed-support-in-conflict-affected-communities-learner-guide.pdf",
+      "pages": 5,
+      "sha256": "8cd2912202e061423bac6de78a33bc3f2da049d53e2a7b559b8cc930878fc244"
+    },
+    {
+      "path": "pdf/SWP-182-trauma-informed-support-in-conflict-affected-communities-practice-worksheet.pdf",
+      "pages": 3,
+      "sha256": "7c59da48bad698966d316a55137642db621a6c1a45cdaea27e849cc86734946d"
+    },
+    {
+      "path": "pptx/SWP-182-trauma-informed-support-in-conflict-affected-communities-course-slides.pptx",
+      "pages": null,
+      "sha256": "46750444db50bfff769cf9ff7782ebf623f9417209826355a1c2c5e9b26e6cdf"
+    },
+    {
+      "path": "pdf/SWP-182-trauma-informed-support-in-conflict-affected-communities-course-slides.pdf",
+      "pages": 16,
+      "sha256": "bede5353c3a93bf17cb73e31b6727cec3f045dd66c91d0dbb8b5516b9e68861e"
+    },
+    {
+      "path": "pdf/SWP-183-disaster-conflict-nexus-and-recovery-planning-learner-guide.pdf",
+      "pages": 6,
+      "sha256": "8b736eb27529c3166deefb3836732cacfaa9efdc1faf0d919462838727c5db05"
+    },
+    {
+      "path": "pdf/SWP-183-disaster-conflict-nexus-and-recovery-planning-practice-worksheet.pdf",
+      "pages": 3,
+      "sha256": "a074b57bb3aaa12135e152b9f3118a702ce41e9b97bd4c12bc328962da42aa9e"
+    },
+    {
+      "path": "pptx/SWP-183-disaster-conflict-nexus-and-recovery-planning-course-slides.pptx",
+      "pages": null,
+      "sha256": "dbd6993ad428a28b1cdb2e05602f053bd34e6b8ca44376017f80642f6ec81f62"
+    },
+    {
+      "path": "pdf/SWP-183-disaster-conflict-nexus-and-recovery-planning-course-slides.pdf",
+      "pages": 17,
+      "sha256": "70ed4d368420a749b9a6d701c77932be40f1a2a70e2297269502a2e3d4afa3cb"
+    },
+    {
+      "path": "pdf/SWP-184-conflict-sensitive-recovery-practicum-learner-guide.pdf",
+      "pages": 7,
+      "sha256": "46fcc4f3f382d5a879bac43b7d92413aced27044458ca7412f40b90225f5d7df"
+    },
+    {
+      "path": "pdf/SWP-184-conflict-sensitive-recovery-practicum-practice-worksheet.pdf",
+      "pages": 3,
+      "sha256": "e78191a3d78df614a4bca01bf9a105cc090299b33a485e9cea03f7476cd42fa5"
+    },
+    {
+      "path": "pptx/SWP-184-conflict-sensitive-recovery-practicum-course-slides.pptx",
+      "pages": null,
+      "sha256": "63e4eecae3dfc8320120cbb64ceba1037fd27843aab2f3c87ae2c4f9a8273862"
+    },
+    {
+      "path": "pdf/SWP-184-conflict-sensitive-recovery-practicum-course-slides.pdf",
+      "pages": 18,
+      "sha256": "91343c76abdb49472ec6661bbca4d518200ed9e8149d3e4d86cb45e6c4df5d99"
+    }
+  ],
+  "video_status": "not_produced",
+  "academic_review": "pending"
+}
