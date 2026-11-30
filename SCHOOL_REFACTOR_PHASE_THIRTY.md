@@ -24,3 +24,20 @@ Course badges require verified completion. The DCS certificate requires all six 
 ## Build
 
 Run `scripts/build_dcs_source.py`, `scripts/build_dcs_six_course_exam.py` with its local private written-items input, and `scripts/build_dcs_media.py`. Run Django tests against isolated SQLite. The established LMS workflow uses `dcs-2026-11-30`. The Phase 30 release covers the final six of 150 planned course additions. Assessment verification and academic approval remain separate from publication.
+
+## Verified release
+
+Phase 30 was approved and published through the production LMS on 30 November 2026. Both Academy domains served the 184-course catalogue and all six DCS pages. The production audit counted 872 published resources and verified all 24 new file checksums and guest download guards. Existing Academy course records and all 34 CBT bindings matched the live baseline. All 25 school-level enrolment settings remain closed.
+
+
+The catalogue audit matched 150 of 150 addition titles and confirmed 25 of 25 schools at their course targets. The title comparison accounts for punctuation and uses the scope documented in the [Phase 11 CPS release](SCHOOL_REFACTOR_PHASE_ELEVEN.md).
+
+The local build passed 235 isolated Django tests and the DCS release smoke test. Visual review covered 152 PDF pages, including 99 slides. The editable PowerPoints passed structural checks. The slide PDFs were exported through LibreOffice.
+
+The first transfer stopped during a PowerPoint upload. A private storage read confirmed the object was absent, and the upload resumed using the original object key. All 24 final file hashes matched before approval.
+
+The six new courses are asset-only. Live verification covered the LMS, private storage and guest access. Signed-in learner downloads, the ParaLearn workspace and native PowerPoint rendering remain unverified. The comprehensive exam remains a private draft for academic review and moderation.
+
+The verified source build was pushed to main as `7f38333b31b4747f4b30f639c8bfb8b58e4e3f2c`. GitHub Actions could not start because of the account billing lock. [GitHub Actions run](https://github.com/remikeks/project-sweep/actions/runs/46398927027)
+
+[One-page report for Prof. Mina](production_courseware/phase_thirty/SWEEP_Phase_30_Report_Prof_Mina.pdf) · [Release record](production_courseware/phase_thirty/build_summary.json)
