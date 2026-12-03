@@ -1185,6 +1185,15 @@ form label { display: block; font-size: 0.85rem; margin-bottom: 4px; color: var(
   box-shadow: var(--shadow);
 }
 
+.hero-list::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  background: rgb(7 22 10 / 58%);
+  pointer-events: none;
+}
+
 .hero-list .hero-grid {
   max-width: 1280px;
   width: 100%;
