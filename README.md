@@ -244,21 +244,23 @@ PARALEARN_WEBHOOK_SIGNING_SECRET=<server-only value>
 
 Also configure the non-secret Supabase and ParaLearn settings listed in
 [SUPABASE_CONTENT_PORTAL.md](SUPABASE_CONTENT_PORTAL.md) and
-[PARALEARN_CBT_INTEGRATION.md](PARALEARN_CBT_INTEGRATION.md). The database
-migrations are applied deliberately from a trusted environment; do not add
-`migrate` to Vercel's build command because preview deployments share the
-production Supabase database.
+[PARALEARN_CBT_INTEGRATION.md](PARALEARN_CBT_INTEGRATION.md). Apply database
+migrations from a trusted environment after verifying the target database.
+Keep migrations outside the Vercel build command.
 
 ### Deploy and verify
 
 1. Create or import the repository as a Vercel project, then add the
    production environment variables above.
-2. Deploy a preview and verify sign-in, content upload, and a signed ParaLearn
-   webhook against its preview URL.
-3. Promote the verified deployment to production, set the exact Vercel URL in
-   `ALLOWED_HOSTS` and `CSRF_TRUSTED_ORIGINS`, and register
-   `https://<production-host>/courses/paralearn/webhook/` in ParaLearn.
-4. Attach a custom domain only after its HTTPS certificate is active.
+2. For the DCS pilot, configure Preview with an isolated Supabase database
+   and private storage. Deploy the candidate to Preview and follow the
+   [DCS pilot checklist](PARALEARN_CBT_INTEGRATION.md#disasters-and-conflict-school-final-pilot)
+   to verify sign-in, course materials and signed ParaLearn delivery.
+3. For a production release, deploy the verified source revision with the
+   Production environment. Set the production hosts in `ALLOWED_HOSTS` and
+   their HTTPS origins in `CSRF_TRUSTED_ORIGINS`. The shared ParaLearn workspace
+   delivers to `/courses/paralearn/webhook/` on the registered production host.
+4. Verify the release and its enabled functions on both academy domains.
 
 ## Notes & next steps for production
 

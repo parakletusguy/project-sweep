@@ -230,9 +230,15 @@ The preview verifies the provider signature again against the original bytes.
    For an authorised release, remove `--dry-run` and recheck the mappings.
 3. Configure the normal ParaLearn server credentials and a DCS entry in
    `PARALEARN_SCHOOL_RELEASES` in pilot mode, with the verified exam ID and exact Django usernames.
-   Keep public school enrolment closed. Test signed delivery with the active
-   secret configured on both sides.
-4. Grant the named examiner and moderator permission to view school final
+   Keep public school enrolment and certificate issuance closed. Deploy the
+   preview and verify its isolation, roster and course materials.
+4. For the shared ParaLearn workspace, verify the registered production
+   webhook runs a relay-capable build with the verified preview as its
+   destination. If an earlier build is serving that route, release the relay
+   before the first real pilot attempt. Keep production school releases and
+   issuance closed. Confirm the existing course bindings and public school
+   enrolment gates before accepting pilot traffic.
+5. Grant the named examiner and moderator permission to view school final
    attempts. Grant the examiner `learning.attest_school_final_marks` and grant
    the independent moderator `learning.moderate_school_final`. In Django admin,
    open the attempt and select **School final review and certificate**. Match the
@@ -241,7 +247,7 @@ The preview verifies the provider signature again against the original bytes.
    attestation. Record the evidence reference with each decision and keep
    sensitive evidence in the authorised examiner system. For an appeal, assign
    a moderator who did not mark or approve the result under appeal.
-5. As the synthetic learner, enrol from the DCS page, complete all six courses
+6. As the synthetic learner, enrol from the DCS page, complete all six courses
    with verified CBT passes, launch the final, and submit it. Confirm receipt
    of the signed submission and graded events against one attempt. Verify the
    grade and that duplicate delivery is harmless before completing the staff
@@ -272,11 +278,18 @@ certificate until the underlying result is eligible again.
 
 ### School certificate release
 
-Keep `certificate_issuance_open` false in the school release until the real
-signed-result pilot and certificate artwork have been approved. Version the approved signatures
-as a pair and set the following on the server. Store signature data through the
-deployment secret manager. Use compact PNGs with the signature cropped, no
-unrelated marks, and no more than 1200 by 480 pixels per image.
+For the isolated pilot, keep `certificate_issuance_open` false while checking
+the signed results and moderation decisions. After the synthetic passing
+learner is eligible, enable issuance in staging with the approved signature
+pair and named issuer. Issue the test certificate there, then verify its
+download and public status on the preview. Keep production issuance closed
+until the completed pilot and certificate artwork have been approved for
+release.
+
+Version the approved signatures as a pair and set the following on the server.
+Store signature data through the deployment secret manager. Use compact PNGs
+with the signature cropped, no unrelated marks, and no more than 1200 by 480
+pixels per image.
 
 ```text
 SWEEP_CERTIFICATE_SIGNATORY_VERSION=<approved version or release reference>
