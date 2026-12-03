@@ -1,31 +1,13 @@
 /**
  * Site-wide feedback widget: a floating button (bottom-right, present on
- * every page via base.html) with an alternating text bubble, opening a
- * modal that posts to /feedback/submit/. No login required — works for
+ * every page via base.html) opens a modal that posts to /feedback/submit/.
+ * No login required — works for
  * anonymous visitors and signed-in users alike.
  */
 (function () {
-  var BUBBLE_MESSAGES = ["Tell us what you think", "Help us improve"];
-  var BUBBLE_INTERVAL_MS = 4000;
-
   function getCookie(name) {
     var match = document.cookie.match("(^|;)\\s*" + name + "\\s*=\\s*([^;]+)");
     return match ? decodeURIComponent(match.pop()) : "";
-  }
-
-  function initBubble(widget) {
-    var bubble = widget.querySelector("[data-feedback-bubble]");
-    if (!bubble) return;
-
-    var index = 0;
-    window.setInterval(function () {
-      index = (index + 1) % BUBBLE_MESSAGES.length;
-      bubble.classList.add("is-fading");
-      window.setTimeout(function () {
-        bubble.textContent = BUBBLE_MESSAGES[index];
-        bubble.classList.remove("is-fading");
-      }, 220);
-    }, BUBBLE_INTERVAL_MS);
   }
 
   function initModal(widget) {
@@ -134,7 +116,6 @@
 
   document.addEventListener("DOMContentLoaded", function () {
     document.querySelectorAll("[data-feedback-widget]").forEach(function (widget) {
-      initBubble(widget);
       initModal(widget);
     });
   });

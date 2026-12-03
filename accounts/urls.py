@@ -2,6 +2,7 @@ from django.contrib.auth import views as auth_views
 from django.urls import path, reverse_lazy
 
 from . import views
+from .forms import AcademyAuthenticationForm
 
 urlpatterns = [
     # Signup & Activation
@@ -10,7 +11,7 @@ urlpatterns = [
     path("resend-activation/", views.resend_activation, name="resend_activation"),
 
     # Login & Logout
-    path("login/", auth_views.LoginView.as_view(template_name="registration/login.html"), name="login"),
+    path("login/", auth_views.LoginView.as_view(authentication_form=AcademyAuthenticationForm), name="login"),
     path("logout/", auth_views.LogoutView.as_view(), name="logout"),
 
     # Password Reset

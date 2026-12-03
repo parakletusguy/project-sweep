@@ -41,14 +41,14 @@
   </section>
 
   <form method="get" class="filter-bar">
-    <input class="sw-input" type="text" name="q" placeholder="Search courses…" value="{{ query }}">
-    <select class="sw-input" name="difficulty">
+    <input class="sw-input" type="text" name="q" aria-label="Search courses" placeholder="Search courses…" value="{{ query }}">
+    <select class="sw-input" name="difficulty" aria-label="Difficulty">
       <option value="">Any difficulty</option>
       {% for value, label in difficulty_choices %}
         <option value="{{ value }}" {% if difficulty == value %}selected{% endif %}>{{ label }}</option>
       {% endfor %}
     </select>
-    <select class="sw-input" name="school">
+    <select class="sw-input" name="school" aria-label="School">
       <option value="">Any school</option>
       {% for school in schools %}
         <option value="{{ school.slug }}" {% if school_slug == school.slug %}selected{% endif %}>{{ school.name }}</option>
