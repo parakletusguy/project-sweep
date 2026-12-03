@@ -4,6 +4,8 @@ from base64 import b64encode
 from io import BytesIO, StringIO
 import json
 from datetime import timedelta
+from pathlib import Path
+from tempfile import TemporaryDirectory
 from unittest.mock import patch
 import uuid
 
@@ -434,10 +436,51 @@ class SchoolFinalPilotTests(TestCase):
             call_command("verify_school_assessment_release", school=["DCS"], provider=True, workspace="ws_test",
                          stdout=StringIO(), stderr=StringIO())
             self.assertEqual(fetch.call_count, 7)
+            fetch.reset_mock()
+            with TemporaryDirectory() as folder:
+                path = Path(folder) / "proposed.json"
+                path.write_text(json.dumps({
+                    "DCS": {"exam_id": "exam_dcs_test", "mode": "open",
+                            "examiners": [self.marker.username], "moderators": [self.moderator.username]},
+                    "VTS": {"exam_id": "exam_vts_test", "mode": "closed"},
+                }), encoding="utf-8")
+                output = StringIO()
+                call_command("verify_school_assessment_release", school=["DCS"], proposed_config=path,
+                             provider=True, workspace="ws_test", stdout=output)
+                self.assertIn("proposed open, 6 courses", output.getvalue())
+                self.assertEqual(fetch.call_count, 7)
+                self.school.refresh_from_db()
+                self.assertFalse(self.school.enrollment_open)
+                self.assertFalse(self.school.accepts_enrollment)
+
+                self.school.enrollment_open = True
+                self.school.save(update_fields=["enrollment_open"])
+                errors = StringIO()
+                with self.assertRaisesMessage(CommandError, "failed validation"):
+                    call_command("verify_school_assessment_release", school=["DCS"], proposed_config=path,
+                                 stdout=StringIO(), stderr=errors)
+                self.assertIn("public enrolment to still be closed", errors.getvalue())
+                self.school.enrollment_open = False
+                self.school.save(update_fields=["enrollment_open"])
             final["accessType"] = "ACCESS_CODE"
             with self.assertRaisesMessage(CommandError, "failed validation"):
                 call_command("verify_school_assessment_release", school=["DCS"], provider=True,
                              stdout=StringIO(), stderr=StringIO())
+
+    def test_proposed_batch_rejects_changes_to_unselected_schools(self):
+        with TemporaryDirectory() as folder:
+            path = Path(folder) / "proposed.json"
+            path.write_text(json.dumps({
+                code: {"exam_id": exam, "mode": "open", "examiners": [self.marker.username],
+                       "moderators": [self.moderator.username]}
+                for code, exam in (("DCS", "exam_dcs_test"), ("VTS", "exam_vts_test"))
+            }), encoding="utf-8")
+            with self.assertRaisesMessage(CommandError, "Select each school"):
+                call_command("verify_school_assessment_release", proposed_config=path)
+            with patch("learning.paralearn.ParaLearnClient.fetch_exam") as fetch:
+                with self.assertRaisesMessage(CommandError, "changes an unselected release for VTS"):
+                    call_command("verify_school_assessment_release", school=["DCS"], proposed_config=path, provider=True)
+            fetch.assert_not_called()
 
     def test_pilot_evidence_requires_three_names_and_keeps_personal_data_out(self):
         other = get_user_model().objects.create_user(username="incomplete-case")

@@ -314,6 +314,13 @@ and assigned accounts:
   learners already enrolled. Public enrolment also requires the school's
   **Enrolment open** switch and all course CBT bindings. New installations have
   no school release configuration.
+- After the signed-result pilot passes, verify each proposed public batch while
+  its schools are still closed. Pass the candidate release registry with
+  `--proposed-config <registry.json>` and repeat `--school` for every school in
+  the batch. Include `--provider --workspace <verified workspace ID>` for the
+  authenticated exam checks. The command checks the proposal without writing
+  the registry or changing enrolment. Existing releases outside the batch must
+  match the current registry.
 - Run `manage.py verify_school_assessment_release --school DCS --provider --workspace <verified workspace ID>`
   before the pilot and after each authorised rollout change. Repeat `--school`
   to verify a batch. The command checks the active approved curriculum, pass

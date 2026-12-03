@@ -1,6 +1,7 @@
 """Read-only validation of the school release gates and provider inventory."""
 
 from collections import Counter
+from pathlib import Path
 
 from django.contrib.auth import get_user_model
 from django.core.management.base import BaseCommand, CommandError
@@ -8,7 +9,7 @@ from django.core.management.base import BaseCommand, CommandError
 from credentials.school_certificates import CertificateIssuanceError, load_approved_signatories
 from learning.paralearn import ParaLearnClient, ParaLearnError
 from learning.school_releases import (
-    SchoolReleaseError, configured_releases, transport_ready,
+    SchoolReleaseError, configured_releases, parse_releases, transport_ready,
 )
 from schools.models import School
 
@@ -20,12 +21,19 @@ class Command(BaseCommand):
         parser.add_argument("--school", action="append", help="Check only the named school code. Repeat to check a batch.")
         parser.add_argument("--provider", action="store_true", help="Also verify the matching exams in ParaLearn.")
         parser.add_argument("--workspace", help="With --provider, require the documented ParaLearn workspace ID.")
+        parser.add_argument(
+            "--proposed-config", type=Path,
+            help="Check a candidate school release JSON file before opening the selected schools' enrolment.",
+        )
 
     def handle(self, *args, **options):
         if options["workspace"] and not options["provider"]:
             raise CommandError("--workspace requires --provider.")
+        proposal = options["proposed_config"]
         try:
             releases = configured_releases()
+            if proposal is not None:
+                releases = self.check_proposal(proposal, options["school"], releases)
         except SchoolReleaseError as exc:
             raise CommandError(str(exc)) from exc
         if not releases:
@@ -40,7 +48,7 @@ class Command(BaseCommand):
         for code in sorted(set(selected)):
             try:
                 release = releases[code]
-                course_exams = self.check_school(schools.get(code), release)
+                course_exams = self.check_school(schools.get(code), release, before_enrolment=proposal is not None)
                 if client is not None:
                     self.check_provider(client, release, course_exams, options["workspace"])
             except (CertificateIssuanceError, CommandError, ParaLearnError) as exc:
@@ -48,12 +56,33 @@ class Command(BaseCommand):
                 self.stderr.write(f"{code}: {exc}")
             else:
                 provider = " and ParaLearn exam checks passed" if client else " checks passed"
-                self.stdout.write(f"{code}: {release.mode}, {len(course_exams)} courses; LMS{provider}.")
+                state = "proposed open" if proposal is not None else release.mode
+                self.stdout.write(f"{code}: {state}, {len(course_exams)} courses; LMS{provider}.")
         if failures:
             raise CommandError(f"{len(failures)} school releases failed validation.")
 
     @staticmethod
-    def check_school(school, release):
+    def check_proposal(path, selected, current):
+        if not selected:
+            raise CommandError("Select each school in the proposed batch with --school.")
+        try:
+            proposed = parse_releases(path.read_text(encoding="utf-8-sig"))
+        except (OSError, UnicodeError) as exc:
+            raise CommandError("Could not read the proposed school release JSON file.") from exc
+        for code in sorted((current.keys() | proposed.keys()) - set(selected)):
+            if code not in current and proposed[code].mode == "closed":
+                continue
+            if current.get(code) != proposed.get(code):
+                raise CommandError(f"The proposal changes an unselected release for {code}.")
+        for code in selected:
+            if code not in proposed or proposed[code].mode != "open":
+                raise CommandError(f"The proposal must set the selected school {code} to open.")
+            if code in current and current[code].mode == "open":
+                raise CommandError(f"The current school release for {code} is already open.")
+        return proposed
+
+    @staticmethod
+    def check_school(school, release, *, before_enrolment=False):
         curriculum = release.curriculum
         if not school or not school.is_active or school.is_historical:
             raise CommandError("No active SWEEP school matches the release.")
@@ -70,7 +99,9 @@ class Command(BaseCommand):
             raise CommandError("The school and course exam IDs must be distinct.")
         if release.mode != "closed" and not transport_ready():
             raise CommandError("ParaLearn launch and signed result delivery must both be configured.")
-        if school.enrollment_open != (release.mode == "open"):
+        if before_enrolment and school.enrollment_open:
+            raise CommandError("The proposed batch requires public enrolment to still be closed.")
+        if not before_enrolment and school.enrollment_open != (release.mode == "open"):
             raise CommandError("The school's public enrolment switch does not match its release mode.")
         if release.mode != "closed":
             Command.check_people(release)
