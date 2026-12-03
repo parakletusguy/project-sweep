@@ -531,9 +531,18 @@ class ParaLearnAssessmentTests(TestCase):
         self.assertEqual(attempt.launch_count, 2)
         self.assertEqual(CourseAssessmentAttempt.objects.count(), 1)
 
-    def test_valid_signed_pass_completes_course_and_awards_badge_once(self):
+    @override_settings(
+        PARALEARN_PILOT_WEBHOOK_URL="https://sweep-isolated-demo.vercel.app/courses/paralearn/webhook/",
+        PARALEARN_PILOT_WEBHOOK_KEY="test-routing-key",
+        PARALEARN_PILOT_WEBHOOK_EXAM_IDS={"pl-course-101"},
+    )
+    @patch("learning.paralearn.urlopen")
+    def test_valid_signed_pass_completes_course_and_awards_badge_once(self, relay):
         attempt = create_assessment_attempt(user=self.user, course=self.course)
-        response = self._post_signed_webhook(self._result_payload(attempt))
+        payload = self._result_payload(attempt)
+        payload["metadata"]["sweepPilotRoute"] = "0" * 64
+        response = self._post_signed_webhook(payload)
+        relay.assert_not_called()
 
         self.assertEqual(response.status_code, 200)
         self.assertJSONEqual(response.content, {
@@ -552,6 +561,8 @@ class ParaLearnAssessmentTests(TestCase):
         self.assertNotIn("candidatePin", event.payload)
         self.assertNotIn("candidateName", event.payload)
         self.assertNotIn("email", event.payload)
+        self.assertNotIn("sweepPilotRoute", event.payload["metadata"])
+        self.assertNotIn("sweepPilotRoute", attempt.result_payload["metadata"])
         progress = CourseProgress.objects.get(user=self.user, course=self.course)
         self.assertEqual(progress.status, CourseProgress.Status.COMPLETED)
         self.assertEqual(progress.best_score, 95)

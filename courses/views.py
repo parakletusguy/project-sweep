@@ -45,6 +45,8 @@ from learning.services import complete_module, course_modules_complete, module_c
 from learning.paralearn import (
     ParaLearnError,
     launch_is_configured,
+    matches_pilot_webhook_route,
+    relay_pilot_webhook,
     result_reconciliation_is_configured,
     verify_webhook_signature,
     webhook_is_configured,
@@ -513,6 +515,14 @@ def paralearn_result_webhook(request):
     try:
         if event_kind != payload.get("event"):
             raise AssessmentResultError("Webhook event type does not match its signed payload.")
+        if matches_pilot_webhook_route(payload):
+            if payload.get("eventId") != event_id:
+                raise AssessmentResultError("Webhook event ID does not match its signed payload.")
+            if not relay_pilot_webhook(
+                raw_payload, request.headers, source_host=request.get_host().split(":", 1)[0].lower(), event_id=event_id,
+            ):
+                return JsonResponse({"detail": "The isolated pilot receiver did not acknowledge this result."}, status=503)
+            return JsonResponse({"event_id": event_id, "pilot_forwarded": True})
         if is_school_event(payload):
             applied = process_school_event(payload=payload, raw_payload=raw_payload, event_id=event_id)
             return JsonResponse({"event_id": event_id, "duplicate": not applied, "result_applied": applied})

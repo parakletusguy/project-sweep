@@ -5,13 +5,16 @@ from __future__ import annotations
 import hashlib
 import hmac
 import json
+import re
 from dataclasses import dataclass
+from http.client import HTTPException
 from typing import Any
 from urllib.error import HTTPError, URLError
 from urllib.parse import quote, urljoin, urlsplit
 from urllib.request import HTTPRedirectHandler, Request, build_opener
 
 from django.conf import settings
+from django.urls import reverse
 
 
 class NoRedirects(HTTPRedirectHandler):
@@ -89,6 +92,57 @@ def verify_webhook_signature(payload: bytes, supplied_signature: str | None) -> 
         hashlib.sha256,
     ).hexdigest()
     return hmac.compare_digest(candidate.strip().lower(), expected)
+
+
+def _pilot_route_token(exam_id: str, attempt_id: str, student_id: str) -> str:
+    message = json.dumps(["sweep-pilot-v1", exam_id, attempt_id, student_id], separators=(",", ":")).encode()
+    return hmac.new(settings.PARALEARN_PILOT_WEBHOOK_KEY.encode(), message, hashlib.sha256).hexdigest()
+
+
+def matches_pilot_webhook_route(payload: dict) -> bool:
+    """Recognise only configured pilot candidates after verification of ParaLearn's signature."""
+    if not settings.PARALEARN_PILOT_WEBHOOK_URL or not settings.PARALEARN_PILOT_WEBHOOK_KEY:
+        return False
+    exam_id, attempt_id, student_id = (payload.get(field) for field in ("examId", "externalAttemptId", "studentId"))
+    if not all(isinstance(value, str) and value for value in (exam_id, attempt_id, student_id)):
+        return False
+    metadata = payload.get("metadata")
+    token = metadata.get("sweepPilotRoute") if isinstance(metadata, dict) else None
+    return bool(
+        exam_id in settings.PARALEARN_PILOT_WEBHOOK_EXAM_IDS
+        and isinstance(token, str) and re.fullmatch(r"[0-9a-f]{64}", token)
+        and hmac.compare_digest(token, _pilot_route_token(exam_id, attempt_id, student_id))
+    )
+
+
+def relay_pilot_webhook(raw_payload: bytes, headers, *, source_host: str, event_id: str) -> bool:
+    """Relay original signed bytes to the configured preview and require its acknowledgement."""
+    destination = settings.PARALEARN_PILOT_WEBHOOK_URL
+    try:
+        target = urlsplit(destination)
+        host = target.hostname or ""
+        if (target.scheme != "https" or not host.endswith((".vercel.app", ".sweepacademy.org"))
+                or host in {"www.sweepacademy.org", source_host}
+                or target.username is not None or target.password is not None
+                or target.port not in (None, 443) or target.query or target.fragment
+                or target.path != reverse("paralearn_result_webhook")):
+            return False
+        request_headers = {key: headers[key] for key in (
+            settings.PARALEARN_WEBHOOK_SIGNATURE_HEADER, settings.PARALEARN_WEBHOOK_EVENT_HEADER,
+            settings.PARALEARN_WEBHOOK_EVENT_ID_HEADER, settings.PARALEARN_WEBHOOK_TIMESTAMP_HEADER,
+        )}
+        request_headers["Content-Type"] = "application/json"
+        if settings.PARALEARN_PILOT_VERCEL_BYPASS_SECRET and host.endswith(".vercel.app"):
+            request_headers["x-vercel-protection-bypass"] = settings.PARALEARN_PILOT_VERCEL_BYPASS_SECRET
+        request = Request(destination, data=raw_payload, headers=request_headers, method="POST")
+        with urlopen(request, timeout=5) as response:
+            reply = json.loads(response.read(4096)) if response.status == 200 else None
+    except (HTTPException, OSError, ValueError):
+        return False
+    return bool(
+        isinstance(reply, dict) and reply.get("event_id") == event_id
+        and (reply.get("result_applied") is True or reply.get("duplicate") is True)
+    )
 
 
 class ParaLearnClient:
@@ -206,20 +260,26 @@ class ParaLearnClient:
 
     def provision_candidate(self, *, exam_id, user, attempt_id, student_id, learner_id) -> LaunchResponse:
         """Provision one course or school candidate using persisted opaque identifiers."""
+        student_ref = str(student_id or learner_id)
+        metadata = {
+            "sweepLearnerId": str(learner_id),
+            "sweepAttemptId": str(attempt_id),
+            **({"sweepCandidateId": str(student_id)} if student_id else {}),
+        }
+        if (settings.PARALEARN_PILOT_WEBHOOK_KEY and not settings.PARALEARN_PILOT_WEBHOOK_URL
+                and exam_id in settings.PARALEARN_PILOT_WEBHOOK_EXAM_IDS
+                and user.get_username() in settings.PARALEARN_PILOT_WEBHOOK_LEARNERS):
+            metadata["sweepPilotRoute"] = _pilot_route_token(exam_id, str(attempt_id), student_ref)
         response = self._request_json(
             "POST",
             settings.PARALEARN_CANDIDATE_PROVISION_PATH,
             {
                 "examId": exam_id,
                 "candidateName": user.get_full_name() or user.get_username(),
-                "studentId": str(student_id or learner_id),
+                "studentId": student_ref,
                 "externalAttemptId": str(attempt_id),
                 "email": user.email,
-                "metadata": {
-                    "sweepLearnerId": str(learner_id),
-                    "sweepAttemptId": str(attempt_id),
-                    **({"sweepCandidateId": str(student_id)} if student_id else {}),
-                },
+                "metadata": metadata,
             },
         )
         return LaunchResponse(

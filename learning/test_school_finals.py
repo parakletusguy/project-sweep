@@ -225,6 +225,66 @@ class SchoolFinalPilotTests(TestCase):
         attempt.refresh_from_db()
         self.assertTrue(certificate_eligible(attempt))
 
+    @override_settings(
+        PARALEARN_PILOT_WEBHOOK_URL="",
+        PARALEARN_PILOT_WEBHOOK_KEY="test-routing-key",
+        PARALEARN_PILOT_WEBHOOK_EXAM_IDS={"exam_dcs_test"},
+        PARALEARN_PILOT_WEBHOOK_LEARNERS={"pilot-learner"},
+    )
+    def test_shared_webhook_forwards_only_the_original_signed_pilot_envelope(self):
+        self.enroll()
+        self.verify_courses()
+        launch_url = "https://pln.ng/take/pilot"
+        with patch("learning.paralearn.ParaLearnClient._request_json", return_value={
+            "id": "candidate-isolated-pilot", "launchUrl": launch_url,
+        }) as provision:
+            self.assertRedirects(self.client.post(self.launch_url), launch_url, fetch_redirect_response=False)
+        _, _, candidate = provision.call_args.args
+        self.assertIn("sweepPilotRoute", candidate["metadata"])
+        attempt = self.learner.school_enrollments.get(school=self.school).final_attempts.get()
+        submitted = self.event(attempt, kind="exam.attempt.completed", event_id="evt_relay_submission",
+                               metadata=candidate["metadata"])
+        grade = self.event(attempt, event_id="evt_relay_grade", metadata=candidate["metadata"])
+        reported = []
+        staging_url = "https://sweep-isolated-demo.vercel.app/courses/paralearn/webhook/"
+
+        with self.settings(PARALEARN_PILOT_WEBHOOK_URL=staging_url), patch(
+            "learning.paralearn.urlopen", side_effect=TimeoutError,
+        ):
+            self.assertEqual(self.deliver(submitted).status_code, 503)
+        self.assertFalse(attempt.events.exists())
+
+        def stage_delivery(request, *, timeout):
+            self.assertEqual(timeout, 5)
+            self.assertEqual(request.get_full_url(), staging_url)
+            headers = dict((key.lower(), value) for key, value in request.header_items())
+            self.assertEqual(headers["x-vercel-protection-bypass"], "preview-test-secret")
+            payload = submitted if headers["x-cbt-event-id"] == submitted["eventId"] else grade
+            self.assertEqual(request.data, json.dumps(payload).encode())
+            with self.settings(PARALEARN_PILOT_WEBHOOK_URL=""):
+                received = self.client.post(
+                    reverse("paralearn_result_webhook"), request.data, content_type="application/json",
+                    headers={key: value for key, value in headers.items() if key.startswith("x-cbt-")},
+                )
+            reported.append(received.json())
+            response = BytesIO(received.content)
+            response.status = received.status_code
+            return response
+
+        with self.settings(
+            PARALEARN_PILOT_WEBHOOK_URL=staging_url,
+            PARALEARN_PILOT_VERCEL_BYPASS_SECRET="preview-test-secret",
+        ), patch("learning.paralearn.urlopen", side_effect=stage_delivery) as relay:
+            self.assertEqual(self.deliver(submitted, signature_key=b"incorrect").status_code, 401)
+            self.assertEqual(self.deliver(dict(submitted, studentId=str(uuid.uuid4()))).status_code, 422)
+            relay.assert_not_called()
+            self.assertTrue(self.deliver(submitted).json()["pilot_forwarded"])
+            self.assertTrue(self.deliver(grade).json()["pilot_forwarded"])
+            self.assertTrue(self.deliver(grade).json()["pilot_forwarded"])
+        self.assertEqual([reply["duplicate"] for reply in reported], [False, False, True])
+        self.assertEqual(attempt.events.count(), 2)
+        self.assertEqual(attempt.events.get(event_id="evt_relay_grade").replay_count, 1)
+
     def test_different_moderator_resolves_appeal_and_a_fail_stays_ineligible(self):
         self.enroll()
         self.verify_courses()

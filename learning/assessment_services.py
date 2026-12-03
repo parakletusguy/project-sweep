@@ -105,7 +105,11 @@ def _stored_score(percentage: Decimal) -> int:
 def _redact_payload(payload: dict[str, Any]) -> dict[str, Any]:
     """Keep result audit facts while never persisting PINs or contact details."""
     secret_fields = {"candidatePin", "candidateName", "email"}
-    return {key: value for key, value in payload.items() if key not in secret_fields}
+    retained = {key: value for key, value in payload.items() if key not in secret_fields}
+    metadata = retained.get("metadata")
+    if isinstance(metadata, dict) and "sweepPilotRoute" in metadata:
+        retained["metadata"] = {key: value for key, value in metadata.items() if key != "sweepPilotRoute"}
+    return retained
 
 
 def _parse_correlation(

@@ -192,9 +192,28 @@ independent moderation before the result can count again.
 
 Use an isolated database for the synthetic pilot. Check which database the
 preview uses before applying migrations or binding its six course exams.
-If using the production ParaLearn workspace, agree how its signed deliveries
-will reach the pilot before changing the webhook URL. The shared workspace
-also sends course results to the production LMS.
+If the pilot uses the shared ParaLearn workspace, keep its webhook registered
+at `https://sweepacademy.org/courses/paralearn/webhook/`. SWEEP can relay only
+the events tied to candidates created for the isolated pilot. The preview adds
+a route token tied to the exact exam, SWEEP attempt and provider student ID
+when provisioning a candidate. Production checks the ParaLearn HMAC and that
+token before passing the original body and signature to the configured preview.
+The preview verifies the provider signature again against the original bytes.
+
+- Configure `PARALEARN_PILOT_WEBHOOK_KEY` with the same dedicated random value
+  in the production and preview secret stores. Set
+  `PARALEARN_PILOT_WEBHOOK_EXAM_IDS` to the seven verified DCS exam IDs in both
+  deployments. Both must have the workspace webhook signing secret.
+- Set `PARALEARN_PILOT_WEBHOOK_LEARNERS` only in the isolated preview, using the
+  exact synthetic Django usernames from the DCS pilot roster. Set
+  `PARALEARN_PILOT_WEBHOOK_URL` only in production, using the verified preview's
+  HTTPS address and `/courses/paralearn/webhook/` path. If the Vercel preview
+  requires an automation bypass, supply `PARALEARN_PILOT_VERCEL_BYPASS_SECRET`
+  in the production secret store so the relay can send it in a request header.
+- Verify the target is the isolated database deployment before the first pilot
+  launch. The relay returns success only after the preview acknowledges the
+  matching event. A delivery failure returns HTTP 503 to ParaLearn. Confirm a
+  matching redelivery in the preview's receipt counts during the audit.
 
 1. Apply the Django migrations in the pilot environment. Confirm row-level
    security and the absence of direct Data API role grants on the three
