@@ -64,6 +64,10 @@ class Command(BaseCommand):
         parser.add_argument("--release", type=Path, required=True)
         parser.add_argument("--manifest", type=Path, required=True)
         parser.add_argument(
+            "--profile", choices=("legacy", "pdf_slides"), default="legacy",
+            help="Validate the eight-asset legacy package or the four-file PDF and slides package.",
+        )
+        parser.add_argument(
             "--commit",
             action="store_true",
             help="Upload and register assets. Without this flag the command validates files and metadata only.",
@@ -84,7 +88,7 @@ class Command(BaseCommand):
         except json.JSONDecodeError as exc:
             raise CommandError("The upload manifest must be valid JSON.") from exc
         try:
-            manifest_summary = validate_manifest(manifest)
+            manifest_summary = validate_manifest(manifest, profile=options["profile"])
         except CurriculumValidationError as exc:
             raise CommandError(str(exc)) from exc
         for entry in manifest:
