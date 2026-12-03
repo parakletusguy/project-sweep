@@ -131,3 +131,13 @@ def school_certificate_verification(certificate):
         issuance and certificate.status == "active" and certificate_eligible(issuance.attempt)
     )
     return issuance, verified
+
+
+def school_certificate_status(certificate):
+    """Describe a coded-school certificate using its current issuance and result."""
+    if certificate.status != "active":
+        return certificate.status
+    issuance, verified = school_certificate_verification(certificate)
+    if verified:
+        return "verified"
+    return "under_review" if issuance else "unavailable"

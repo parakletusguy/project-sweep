@@ -5,7 +5,7 @@ from django.http import Http404
 from core.legacy_catalogue import LEGACY_SCHOOL_REDIRECTS
 from .models import School
 from .catalogue import successor_codes
-from credentials.school_certificates import school_certificate_verification
+from credentials.school_certificates import school_certificate_status
 from learning.school_finals import ReviewKind, certificate_eligible, enrollment_ready
 from learning.school_releases import access_for
 
@@ -62,6 +62,7 @@ def school_detail(request, slug):
     course_progress_map = {}
     completed_course_count = 0
     certificate = None
+    certificate_status = None
     exam_attempt = None
     final_attempt = None
     final_review = None
@@ -88,8 +89,8 @@ def school_detail(request, slug):
             1 for p in course_progress_map.values() if p.status == CourseProgress.Status.COMPLETED
         )
         certificate = Certificate.objects.filter(user=request.user, school=school).first()
-        if certificate and school.code and not school_certificate_verification(certificate)[1]:
-            certificate = None
+        if certificate:
+            certificate_status = school_certificate_status(certificate) if school.code else "verified"
         exam_attempt = (
             SchoolExamAttempt.objects.filter(user=request.user, school=school)
             .order_by("-submitted_at")
@@ -128,6 +129,7 @@ def school_detail(request, slug):
         "completed_course_count": completed_course_count,
         "all_courses_completed": all_courses_completed,
         "certificate": certificate,
+        "certificate_status": certificate_status,
         "exam_attempt": exam_attempt,
         "has_exam_questions": not school.code and school.exam_question_count > 0,
         "final_access": release is not None,

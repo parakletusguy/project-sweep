@@ -65,12 +65,20 @@
       </div>
     {% endif %}
 
-    {% if certificate %}
+    {% if certificate and certificate_status != 'verified' %}
+      <div class="card" style="margin-top:16px;">
+        <strong>{% include "credentials/school_certificate_status.html" with status=certificate_status only %}</strong>
+        <p><a href="{% url 'verify_credential' certificate.uid %}">Check certificate status</a></p>
+      </div>
+    {% endif %}
+
+    {% if certificate_status == 'verified' %}
       <div class="card" style="margin-top:16px; border-left:4px solid var(--gold);">
         <strong>🎓 Certificate earned!</strong>
         <p>You completed {{ school.name }} and passed its certification exam.</p>
         <a href="{% url 'certificate_png' certificate.uid %}" class="btn btn-outline" download>Download PNG</a>
         <a href="{% url 'certificate_pdf' certificate.uid %}" class="btn btn-gold" download>Download PDF</a>
+        {% if school.code %}<p><a href="{% url 'verify_credential' certificate.uid %}">Check certificate status</a></p>{% endif %}
       </div>
     {% elif is_enrolled and final_access or is_enrolled and final_attempt %}
       <div class="card" style="margin-top:16px;">
@@ -79,7 +87,7 @@
           <p>Your result is under review.</p>
         {% elif final_review == 'approved' or final_review == 'upheld' %}
           <p>Final score: {{ final_attempt.score }} / 100.</p>
-          {% if final_eligible %}<p>You meet the academic requirements for a school certificate. Certificate issuance is pending.</p>{% endif %}
+          {% if final_eligible and not certificate %}<p>You meet the academic requirements for a school certificate. Certificate issuance is pending.</p>{% endif %}
         {% elif final_attempt.submitted_at %}
           <p>Your exam was submitted. Written answers require human marking and independent moderation.</p>
         {% elif final_access and final_ready %}

@@ -20,6 +20,7 @@ from pypdf import PdfReader
 
 from courses.models import Course
 from credentials.models import Badge, Certificate, SchoolCertificateIssuance
+from credentials.services import revoke_credential
 from schools.models import School
 from .models import CourseAssessmentAttempt, CourseProgress, SchoolFinalAttempt, SchoolFinalEvent, SchoolFinalReview
 from .paralearn import LaunchResponse
@@ -388,15 +389,34 @@ class SchoolFinalPilotTests(TestCase):
         pdf = self.client.get(pdf_url).content
         self.assertEqual(pdf, bytes(artifact.pdf_bytes))
         self.assertEqual(len(PdfReader(BytesIO(pdf)).pages), 1)
-        self.assertContains(self.client.get(self.school.get_absolute_url()), "Appeal the school final result")
+        school_url = self.school.get_absolute_url()
+        credentials_url = reverse("my_credentials")
+        school_page = self.client.get(school_url)
+        self.assertContains(school_page, "Appeal the school final result")
+        self.assertContains(school_page, verification_url)
         self.assertEqual(self.client.post(appeal_url, {"reason": "Review my written section."}).status_code, 302)
-        self.assertContains(self.client.get(verification_url), "Credential under review")
+        held_public = self.client.get(verification_url)
+        self.assertContains(held_public, "Credential under review")
+        self.assertNotContains(held_public, certificate.issued_to_name)
+        for url in (school_url, credentials_url):
+            held = self.client.get(url)
+            self.assertContains(held, "Certificate under review")
+            self.assertNotContains(held, pdf_url)
         self.assertEqual(self.client.get(pdf_url).status_code, 404)
         self.assertEqual(self.staff_review(self.moderator, attempt, "upheld").status_code, 403)
         self.assertEqual(self.staff_review(self.appeal_reviewer, attempt, "upheld").status_code, 302)
         self.client.force_login(self.learner)
         self.assertEqual(self.client.get(pdf_url).content, pdf)
         self.assertContains(self.client.get(verification_url), "Credential verified")
+        self.assertContains(self.client.get(credentials_url), pdf_url)
+        revoke_credential(certificate, reason="Synthetic pilot lifecycle check")
+        self.assertEqual(self.client.get(pdf_url).status_code, 404)
+        self.assertContains(self.client.get(verification_url), "This credential was revoked")
+        for url in (school_url, credentials_url):
+            revoked = self.client.get(url)
+            self.assertContains(revoked, "Certificate revoked")
+            self.assertNotContains(revoked, "Certificate issuance is pending")
+            self.assertNotContains(revoked, pdf_url)
 
     def test_second_school_full_launch_is_gated_and_uses_its_snapshot(self):
         school = School.objects.create(name="Vocational and Technical Skills", code="VTS", enrollment_open=True)

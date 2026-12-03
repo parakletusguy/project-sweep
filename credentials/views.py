@@ -5,17 +5,18 @@ from django.views.decorators.cache import never_cache
 
 from . import generator
 from .models import Badge, Certificate
-from .school_certificates import FOUNDER, school_certificate_verification
+from .school_certificates import FOUNDER, school_certificate_status, school_certificate_verification
 from .services import get_certificate_score
 
 
 @login_required
+@never_cache
 def my_credentials(request):
     """Where a user views and downloads all their badges and certificates."""
     badges = Badge.objects.filter(user=request.user).select_related("course", "course__school")
     certificates = list(Certificate.objects.filter(user=request.user).select_related("school"))
     for certificate in certificates:
-        certificate.downloadable = not certificate.school.code or school_certificate_verification(certificate)[1]
+        certificate.display_status = school_certificate_status(certificate) if certificate.school.code else "verified"
 
     context = {
         "badges": badges,
@@ -114,5 +115,6 @@ def verify_credential(request, uid):
         "founder": FOUNDER if verified and issuance else "",
         "head_of_learning": issuance.head_of_learning_name if verified and issuance else "",
         "title": title, "issuer": issuer,
-        "holder": credential.issued_to_name or credential.user.get_full_name() or credential.user.get_username(),
+        "holder": (credential.issued_to_name or credential.user.get_full_name() or credential.user.get_username())
+        if verified else "",
     })
