@@ -115,7 +115,7 @@ def matches_pilot_webhook_route(payload: dict) -> bool:
     )
 
 
-def relay_pilot_webhook(raw_payload: bytes, headers, *, source_host: str, event_id: str) -> bool:
+def relay_pilot_webhook(raw_payload: bytes, headers, *, source_host: str, event_id: str, replay=False) -> bool:
     """Relay original signed bytes to the configured preview and require its acknowledgement."""
     destination = settings.PARALEARN_PILOT_WEBHOOK_URL
     try:
@@ -135,14 +135,26 @@ def relay_pilot_webhook(raw_payload: bytes, headers, *, source_host: str, event_
         if settings.PARALEARN_PILOT_VERCEL_BYPASS_SECRET and host.endswith(".vercel.app"):
             request_headers["x-vercel-protection-bypass"] = settings.PARALEARN_PILOT_VERCEL_BYPASS_SECRET
         request = Request(destination, data=raw_payload, headers=request_headers, method="POST")
-        with urlopen(request, timeout=5) as response:
-            reply = json.loads(response.read(4096)) if response.status == 200 else None
+        reply = _pilot_acknowledgement(request, event_id)
+        if reply is None:
+            return False
+        if replay and reply["result_applied"]:
+            duplicate = _pilot_acknowledgement(request, event_id)
+            return duplicate is not None and duplicate["duplicate"]
+        return True
     except (HTTPException, OSError, ValueError):
         return False
-    return bool(
-        isinstance(reply, dict) and reply.get("event_id") == event_id
-        and (reply.get("result_applied") is True or reply.get("duplicate") is True)
-    )
+
+
+def _pilot_acknowledgement(request, event_id):
+    with urlopen(request, timeout=5) as response:
+        reply = json.loads(response.read(4096)) if response.status == 200 else None
+    if not isinstance(reply, dict) or reply.get("event_id") != event_id:
+        return None
+    applied, duplicate = reply.get("result_applied"), reply.get("duplicate")
+    if (applied is True and duplicate is False) or (applied is False and duplicate is True):
+        return reply
+    return None
 
 
 class ParaLearnClient:

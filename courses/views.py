@@ -518,8 +518,11 @@ def paralearn_result_webhook(request):
         if matches_pilot_webhook_route(payload):
             if payload.get("eventId") != event_id:
                 raise AssessmentResultError("Webhook event ID does not match its signed payload.")
+            replay = (event_kind == GRADED_EVENT and payload.get("examCode") == "SWEEP-DCS-FINAL"
+                      and payload["examId"] == settings.PARALEARN_PILOT_REPLAY_EXAM_ID)
             if not relay_pilot_webhook(
-                raw_payload, request.headers, source_host=request.get_host().split(":", 1)[0].lower(), event_id=event_id,
+                raw_payload, request.headers, source_host=request.get_host().split(":", 1)[0].lower(),
+                event_id=event_id, replay=replay,
             ):
                 return JsonResponse({"detail": "The isolated pilot receiver did not acknowledge this result."}, status=503)
             return JsonResponse({"event_id": event_id, "pilot_forwarded": True})

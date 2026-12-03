@@ -256,6 +256,19 @@ class SchoolFinalPilotTests(TestCase):
             self.assertEqual(self.deliver(submitted).status_code, 503)
         self.assertFalse(attempt.events.exists())
 
+        def stage_without_duplicate_check(request, *, timeout):
+            response = BytesIO(json.dumps({
+                "event_id": grade["eventId"], "result_applied": True, "duplicate": False,
+            }).encode())
+            response.status = 200
+            return response
+
+        with self.settings(
+            PARALEARN_PILOT_WEBHOOK_URL=staging_url, PARALEARN_PILOT_REPLAY_EXAM_ID="exam_dcs_test",
+        ), patch("learning.paralearn.urlopen", side_effect=stage_without_duplicate_check) as relay:
+            self.assertEqual(self.deliver(grade).status_code, 503)
+            self.assertEqual(relay.call_count, 2)
+
         def stage_delivery(request, *, timeout):
             self.assertEqual(timeout, 5)
             self.assertEqual(request.get_full_url(), staging_url)
@@ -276,16 +289,20 @@ class SchoolFinalPilotTests(TestCase):
         with self.settings(
             PARALEARN_PILOT_WEBHOOK_URL=staging_url,
             PARALEARN_PILOT_VERCEL_BYPASS_SECRET="preview-test-secret",
+            PARALEARN_PILOT_REPLAY_EXAM_ID="exam_dcs_test",
         ), patch("learning.paralearn.urlopen", side_effect=stage_delivery) as relay:
             self.assertEqual(self.deliver(submitted, signature_key=b"incorrect").status_code, 401)
             self.assertEqual(self.deliver(dict(submitted, studentId=str(uuid.uuid4()))).status_code, 422)
             relay.assert_not_called()
             self.assertTrue(self.deliver(submitted).json()["pilot_forwarded"])
+            self.assertEqual(relay.call_count, 1)
             self.assertTrue(self.deliver(grade).json()["pilot_forwarded"])
+            self.assertEqual(relay.call_count, 3)
             self.assertTrue(self.deliver(grade).json()["pilot_forwarded"])
-        self.assertEqual([reply["duplicate"] for reply in reported], [False, False, True])
+            self.assertEqual(relay.call_count, 4)
+        self.assertEqual([reply["duplicate"] for reply in reported], [False, False, True, True])
         self.assertEqual(attempt.events.count(), 2)
-        self.assertEqual(attempt.events.get(event_id="evt_relay_grade").replay_count, 1)
+        self.assertEqual(attempt.events.get(event_id="evt_relay_grade").replay_count, 2)
 
     def test_different_moderator_resolves_appeal_and_a_fail_stays_ineligible(self):
         self.enroll()
@@ -490,15 +507,20 @@ class SchoolFinalPilotTests(TestCase):
             self.enroll()
             self.verify_courses()
             attempt = self.launch()
-            self.deliver(self.event(attempt, kind="exam.attempt.completed", event_id="evt_submission"))
+            submission = self.event(attempt, kind="exam.attempt.completed", event_id="evt_submission")
+            self.deliver(submission)
+            self.deliver(submission)
             grade = self.event(attempt)
-            self.deliver(grade)
             self.deliver(grade)
             self.staff_review(self.marker, attempt, "marked")
             self.staff_review(self.moderator, attempt, "approved")
             args = {"passing": self.learner.username, "failing": self.outsider.username, "incomplete": other.username}
             output = StringIO()
             with patch("learning.paralearn.ParaLearnClient.fetch_result", return_value=dict(grade, isPassed=True)):
+                call_command("audit_school_final_pilot", **args, provider=True, stdout=output)
+                self.assertFalse(json.loads(output.getvalue())["checks"]["passing"]["signed_delivery_replayed"])
+                self.deliver(grade)
+                output = StringIO()
                 call_command("audit_school_final_pilot", **args, provider=True, stdout=output)
             evidence = json.loads(output.getvalue())
             passing = evidence["checks"]["passing"]

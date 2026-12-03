@@ -212,8 +212,13 @@ The preview verifies the provider signature again against the original bytes.
   in the production secret store so the relay can send it in a request header.
 - Verify the target is the isolated database deployment before the first pilot
   launch. The relay returns success only after the preview acknowledges the
-  matching event. A delivery failure returns HTTP 503 to ParaLearn. Confirm a
-  matching redelivery in the preview's receipt counts during the audit.
+  matching event. A delivery failure returns HTTP 503 to ParaLearn.
+- To exercise replay during the hosted DCS pilot, set
+  `PARALEARN_PILOT_REPLAY_EXAM_ID` in production to the verified DCS final exam
+  ID. After staging acknowledges a genuinely signed pilot grade for the first
+  time, the relay sends the exact same request again and requires a duplicate
+  acknowledgement. The staging audit verifies the matching grade receipt's
+  replay count. Remove the setting after recording the pilot evidence.
 
 1. Apply the Django migrations in the pilot environment. Confirm row-level
    security and the absence of direct Data API role grants on the three

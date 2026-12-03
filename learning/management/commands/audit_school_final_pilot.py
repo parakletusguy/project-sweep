@@ -97,7 +97,7 @@ class Command(BaseCommand):
             attempt.graded_at and not attempt.result_disputed and attempt.score is not None and grade.exists()
         )
         if kind == "passing":
-            checks["signed_delivery_replayed"] = attempt.events.filter(replay_count__gt=0).exists()
+            checks["signed_delivery_replayed"] = grade.filter(replay_count__gt=0).exists()
         marker = attempt.reviews.filter(kind=ReviewKind.MARKED).last()
         latest = attempt.reviews.last()
         checks["independent_moderation"] = bool(
