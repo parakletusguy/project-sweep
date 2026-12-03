@@ -211,8 +211,12 @@ also sends course results to the production LMS.
 4. Grant the named examiner and moderator permission to view school final
    attempts. Grant the examiner `learning.attest_school_final_marks` and grant
    the independent moderator `learning.moderate_school_final`. In Django admin,
-   open the attempt and select **School final review and certificate** to record the rubric
-   or appeal reference. Keep sensitive evidence in the authorised examiner system.
+   open the attempt and select **School final review and certificate**. Match the
+   ParaLearn attempt reference to the marking evidence. The examiner attests
+   the marking, then the moderator approves it or returns it for a fresh
+   attestation. Record the evidence reference with each decision and keep
+   sensitive evidence in the authorised examiner system. For an appeal, assign
+   a moderator who did not mark or approve the result under appeal.
 5. As the synthetic learner, enrol from the DCS page, complete all six courses
    with verified CBT passes, launch the final, and submit it. Confirm receipt
    of the signed submission and graded events against one attempt. Verify the

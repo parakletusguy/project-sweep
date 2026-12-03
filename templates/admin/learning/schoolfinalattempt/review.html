@@ -1,7 +1,12 @@
 {% extends "admin/base_site.html" %}
 {% block content %}
   <p><a href="{{ attempt_url }}">Back to attempt</a></p>
-  <p>Attempt {{ attempt.pk }} · {{ attempt.exam_code }}</p>
+  <dl>
+    <dt>School final</dt><dd>{{ attempt.enrollment.school.name }} · {{ attempt.exam_code }}</dd>
+    <dt>Learner account</dt><dd>{{ attempt.enrollment.user.get_username }}</dd>
+    <dt>SWEEP attempt</dt><dd>{{ attempt.pk }}</dd>
+    {% if attempt.provider_attempt_id %}<dt>ParaLearn attempt</dt><dd>{{ attempt.provider_attempt_id }}</dd>{% endif %}
+  </dl>
   {% if attempt.result_disputed %}
     <p>ParaLearn sent conflicting signed grades. The previously recorded score was {{ attempt.score }} / 100.</p>
     {% if correction %}
@@ -18,7 +23,12 @@
       </form>
     {% endif %}
   {% elif attempt.graded_at %}
-    <p>ParaLearn score {{ attempt.score }} / 100.</p>
+    <p>ParaLearn score {{ attempt.score }} / 100. The required pass mark is {{ attempt.passing_score }} / 100.</p>
+    {% if latest_review %}
+      <p>Latest review · {{ latest_review.get_kind_display }}</p>
+    {% else %}
+      <p>Awaiting examiner attestation.</p>
+    {% endif %}
     {% if eligible %}<p>Academic certificate requirements met.</p>{% endif %}
   {% else %}
     <p>Awaiting the signed result from ParaLearn.</p>
@@ -29,6 +39,8 @@
       {{ form.as_p }}
       <button type="submit">Record decision</button>
     </form>
+  {% elif decision_errors %}
+    {{ decision_errors }}
   {% endif %}
   {% if can_issue %}
     <form method="post" action="{% url 'admin:learning_schoolfinalattempt_issue' attempt.pk %}">

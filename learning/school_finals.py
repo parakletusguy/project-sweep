@@ -30,6 +30,13 @@ from .services import _create_school_enrollment
 
 GRADED_EVENT = "exam.attempt.graded"
 ReviewKind = SchoolFinalReview.Kind
+REVIEW_TRANSITIONS = {
+    ReviewKind.MARKED: {None, ReviewKind.RETURNED, ReviewKind.CORRECTED},
+    ReviewKind.APPROVED: {ReviewKind.MARKED},
+    ReviewKind.RETURNED: {ReviewKind.MARKED, ReviewKind.APPEAL},
+    ReviewKind.APPEAL: {ReviewKind.APPROVED, ReviewKind.UPHELD},
+    ReviewKind.UPHELD: {ReviewKind.APPEAL},
+}
 
 
 def _requirements(enrollment, curriculum):
@@ -280,6 +287,36 @@ def request_appeal(*, attempt_id, learner, reason):
     return SchoolFinalReview.objects.create(attempt=attempt, actor=learner, kind=ReviewKind.APPEAL, reason=reason)
 
 
+def _require_review_transition(attempt, reviewer, kind, latest):
+    if attempt.graded_at is None or attempt.result_disputed:
+        raise AssessmentResultError("This attempt does not have an undisputed signed grade.")
+    previous_kind = latest.kind if latest else None
+    if previous_kind not in REVIEW_TRANSITIONS[kind]:
+        raise AssessmentResultError("This decision is unavailable in the current review state.")
+    if kind in {ReviewKind.APPROVED, ReviewKind.RETURNED, ReviewKind.UPHELD}:
+        marker_id = attempt.reviews.filter(kind=ReviewKind.MARKED).order_by("-id").values_list("actor_id", flat=True).first()
+        if marker_id == reviewer.pk:
+            raise PermissionDenied("The examiner may not moderate their own marking.")
+    if kind == ReviewKind.UPHELD or (kind == ReviewKind.RETURNED and previous_kind == ReviewKind.APPEAL):
+        original_moderator_id = attempt.reviews.filter(
+            kind__in=(ReviewKind.APPROVED, ReviewKind.UPHELD)
+        ).order_by("-id").values_list("actor_id", flat=True).first()
+        if original_moderator_id == reviewer.pk:
+            raise PermissionDenied("Appeals require a different moderator.")
+
+
+def available_review_choices(attempt, reviewer, choices, latest):
+    """Narrow staff choices to the decisions available at the displayed review state."""
+    available = []
+    for kind, label in choices:
+        try:
+            _require_review_transition(attempt, reviewer, kind, latest)
+        except (AssessmentResultError, PermissionDenied):
+            continue
+        available.append((kind, label))
+    return available
+
+
 @transaction.atomic
 def review_result(*, attempt_id, reviewer, kind, reason):
     permissions = {
@@ -301,27 +338,6 @@ def review_result(*, attempt_id, reviewer, kind, reason):
     reason = reason.strip()
     if not reason or len(reason) > 2000:
         raise AssessmentResultError("Record the supporting evidence and reason in 2,000 characters or less.")
-    if attempt.graded_at is None or attempt.result_disputed:
-        raise AssessmentResultError("This attempt does not have an undisputed signed grade.")
     latest = attempt.reviews.order_by("-id").first()
-    previous_kind = latest.kind if latest else None
-    allowed_after = {
-        ReviewKind.MARKED: {None, ReviewKind.RETURNED, ReviewKind.CORRECTED},
-        ReviewKind.APPROVED: {ReviewKind.MARKED},
-        ReviewKind.RETURNED: {ReviewKind.MARKED, ReviewKind.APPEAL},
-        ReviewKind.APPEAL: {ReviewKind.APPROVED, ReviewKind.UPHELD},
-        ReviewKind.UPHELD: {ReviewKind.APPEAL},
-    }
-    if previous_kind not in allowed_after[kind]:
-        raise AssessmentResultError("This decision is unavailable in the current review state.")
-    if kind in {ReviewKind.APPROVED, ReviewKind.RETURNED, ReviewKind.UPHELD}:
-        marker = attempt.reviews.filter(kind=ReviewKind.MARKED).order_by("-id").first()
-        if marker and marker.actor_id == reviewer.pk:
-            raise PermissionDenied("The examiner may not moderate their own marking.")
-    if kind == ReviewKind.UPHELD or (kind == ReviewKind.RETURNED and previous_kind == ReviewKind.APPEAL):
-        original_moderator = attempt.reviews.filter(
-            kind__in=(ReviewKind.APPROVED, ReviewKind.UPHELD)
-        ).order_by("-id").first()
-        if original_moderator and original_moderator.actor_id == reviewer.pk:
-            raise PermissionDenied("Appeals require a different moderator.")
+    _require_review_transition(attempt, reviewer, kind, latest)
     return SchoolFinalReview.objects.create(attempt=attempt, actor=reviewer, kind=kind, reason=reason)
