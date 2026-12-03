@@ -1,3 +1,4 @@
+from django import forms
 from django.contrib import messages
 from django.contrib.auth.decorators import login_required
 from django.shortcuts import get_object_or_404, redirect, render
@@ -7,8 +8,11 @@ from django.core.exceptions import PermissionDenied
 from courses.models import Course
 from schools.models import School, SchoolExamQuestion
 
-from . import services
-from .models import CourseProgress, SchoolExamAttempt
+from . import school_finals, services
+from .assessment_services import AssessmentResultError
+from .models import CourseProgress, SchoolExamAttempt, SchoolFinalAttempt
+from .paralearn import ParaLearnError
+from .school_releases import access_for
 
 
 @login_required
@@ -16,8 +20,14 @@ from .models import CourseProgress, SchoolExamAttempt
 def enroll_in_school_view(request, slug):
     school = get_object_or_404(School, slug=slug, is_active=True)
     try:
-        _, created = services.enroll_in_school(request.user, school)
-    except PermissionError as exc:
+        if school.code:
+            _, created = school_finals.enroll_in_final_school(request.user, school)
+        else:
+            _, created = services.enroll_in_school(request.user, school)
+    except AssessmentResultError as exc:
+        messages.info(request, str(exc))
+        return redirect("school_detail", slug=school.slug)
+    except (PermissionError, PermissionDenied) as exc:
         messages.info(request, str(exc))
         return redirect("school_detail", slug=school.slug)
     if created:
@@ -105,7 +115,15 @@ def school_exam(request, slug):
     """Display and grade a school's certification exam."""
     school = get_object_or_404(School, slug=slug)
     if school.code:
-        messages.info(request, "The integrated ParaLearn school examination is being prepared.")
+        if not access_for(request.user, school):
+            messages.info(request, "The integrated ParaLearn school examination is being prepared.")
+        elif request.method == "POST":
+            try:
+                return redirect(school_finals.launch_school_final(request.user, school))
+            except (PermissionDenied, AssessmentResultError) as exc:
+                messages.info(request, str(exc))
+            except ParaLearnError:
+                messages.error(request, "ParaLearn could not open the school final. Try again from this page.")
         return redirect("school_detail", slug=school.slug)
     if not school.is_active and not (
         school.is_historical and school.enrollments.filter(user=request.user).exists()
@@ -133,3 +151,30 @@ def school_exam(request, slug):
 
     context = {"school": school, "questions": questions}
     return render(request, "schools/school_exam.html", context)
+
+
+class SchoolFinalAppealForm(forms.Form):
+    reason = forms.CharField(
+        label="Reason for appeal", max_length=2000, widget=forms.Textarea(attrs={"rows": 6}),
+    )
+
+
+@login_required
+def school_final_appeal(request, attempt_id):
+    attempt = get_object_or_404(
+        SchoolFinalAttempt.objects.select_related("enrollment__school"), pk=attempt_id, enrollment__user=request.user,
+    )
+    form = SchoolFinalAppealForm(request.POST if request.method == "POST" else None)
+    if request.method == "POST" and form.is_valid():
+        try:
+            school_finals.request_appeal(attempt_id=attempt_id, learner=request.user, **form.cleaned_data)
+        except SchoolFinalAttempt.DoesNotExist:
+            raise PermissionDenied from None
+        except AssessmentResultError as exc:
+            form.add_error(None, str(exc))
+        else:
+            messages.success(request, "Your appeal was submitted for independent review.")
+            return redirect(attempt.enrollment.school.get_absolute_url())
+    return render(request, "schools/school_final_appeal.html", {
+        "school": attempt.enrollment.school, "form": form,
+    })

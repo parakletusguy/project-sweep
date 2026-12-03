@@ -175,3 +175,137 @@ is retained for audit without repeating completion or badge work.
    provider events or award credentials to real learners for verification.
 5. Keep the integration disabled whenever workspace credentials or signing
    details are unavailable.
+
+## Disasters and Conflict school-final pilot
+
+The six-course DCS curriculum uses a separate school-final attempt, review
+history and receipt for each signed result event. The standard course webhook
+also receives school events. Submission records the attempt without a score.
+The graded event records the result, which remains provisional until an
+examiner attests the marking and a different staff member approves it.
+Conflicting signed grades hold eligibility for review. An assigned moderator
+can reconcile an unambiguous latest ParaLearn grade from the attempt's review
+page and record the evidence reference. If the latest deliveries disagree
+at the same timestamp, obtain a new signed grade from ParaLearn. Reconciliation
+records the accepted event and requires fresh examiner attestation and
+independent moderation before the result can count again.
+
+Use an isolated database for the synthetic pilot. Check which database the
+preview uses before applying migrations or binding its six course exams.
+If using the production ParaLearn workspace, agree how its signed deliveries
+will reach the pilot before changing the webhook URL. The shared workspace
+also sends course results to the production LMS.
+
+1. Apply the Django migrations in the pilot environment. Confirm row-level
+   security and the absence of direct Data API role grants on the three
+   school-final tables and the signed certificate artwork table.
+2. Reconcile the published roster-only DCS final and six course CBT IDs against
+   the private ParaLearn verification reports. Bind the six courses in an
+   isolated pilot environment and preserve the existing legacy course mappings.
+   Preview the release with `manage.py map_paralearn_assessments --preserve-existing --dry-run --from-json <verified mapping>`.
+   For an authorised release, remove `--dry-run` and recheck the mappings.
+3. Configure the normal ParaLearn server credentials and a DCS entry in
+   `PARALEARN_SCHOOL_RELEASES` in pilot mode, with the verified exam ID and exact Django usernames.
+   Keep public school enrolment closed. Test signed delivery with the active
+   secret configured on both sides.
+4. Grant the named examiner and moderator permission to view school final
+   attempts. Grant the examiner `learning.attest_school_final_marks` and grant
+   the independent moderator `learning.moderate_school_final`. In Django admin,
+   open the attempt and select **School final review and certificate** to record the rubric
+   or appeal reference. Keep sensitive evidence in the authorised examiner system.
+5. As the synthetic learner, enrol from the DCS page, complete all six courses
+   with verified CBT passes, launch the final, and submit it. Confirm receipt
+   of the signed submission and graded events against one attempt. Verify the
+   grade and that duplicate delivery is harmless before completing the staff
+   review. Confirm eligibility for a moderated pass and ineligibility for an
+   unmoderated or failing result. The pilot currently permits one school-final
+   attempt per learner and provider exam.
+
+Use three named synthetic pilot accounts for the pass, fail and unfinished
+course cases. After exercising signed delivery replay and issuing the test
+certificate, record the audit output:
+
+```text
+manage.py audit_school_final_pilot --school DCS --passing <pilot-pass> --failing <pilot-fail> --incomplete <pilot-incomplete> --provider --require-complete
+```
+
+The audit compares the signed submission and grade receipts with the SWEEP
+attempt and the authenticated ParaLearn result slip. It checks moderation,
+certificate issuance and evidence of a matching delivery being replayed.
+It prints milestone checks without the learner usernames, provider IDs,
+marks or exam content. Record mobile, certificate download and public
+verification checks alongside the audit result.
+
+Academic eligibility appears on the school page after an approved passing
+result and six verified course completions. The pilot learner can appeal from
+the same page. A separate moderator resolves the appeal. An open appeal or
+conflicting signed grade suspends verification and downloads for that
+certificate until the underlying result is eligible again.
+
+### School certificate release
+
+Keep `certificate_issuance_open` false in the school release until the real
+signed-result pilot and certificate artwork have been approved. Version the approved signatures
+as a pair and set the following on the server. Store signature data through the
+deployment secret manager. Use compact PNGs with the signature cropped, no
+unrelated marks, and no more than 1200 by 480 pixels per image.
+
+```text
+SWEEP_CERTIFICATE_SIGNATORY_VERSION=<approved version or release reference>
+SWEEP_CERTIFICATE_HEAD_OF_LEARNING=<approved name>
+SWEEP_CERTIFICATE_FOUNDER_SIGNATURE_PNG=<base64 of the approved Prof. Mina Ogbanga PNG>
+SWEEP_CERTIFICATE_HEAD_SIGNATURE_PNG=<base64 of the approved Head of Learning PNG>
+```
+
+The issuer needs **Can view school final attempt** and **Can issue approved
+school certificates**. In the attempt's **School final review and
+certificate** page, select **Issue school certificate**. SWEEP checks the
+signed grade, human decision and course completions again, records the
+issuer and signatory version, and stores the exact PNG and PDF. The learner
+can download both from **Badges & certificates**. The verification URL
+printed on the certificate lets an external reader check its current status.
+Signature changes apply to future issuance. Use the normal credential
+revocation control if an issued certificate must be withdrawn.
+
+### Releasing schools in batches
+
+Set `PARALEARN_SCHOOL_RELEASES` to a JSON object keyed by school code. For example,
+an isolated DCS pilot can use the following shape with the verified exam ID
+and assigned accounts:
+
+```json
+{
+  "DCS": {
+    "exam_id": "exam_replace_with_verified_id",
+    "mode": "pilot",
+    "learners": ["synthetic_learner"],
+    "examiners": ["assigned_examiner"],
+    "moderators": ["assigned_moderator"],
+    "issuers": ["assigned_issuer"],
+    "certificate_issuance_open": false
+  }
+}
+```
+
+- Use `closed` for future releases, `pilot` for named learners, and `open` for
+  learners already enrolled. Public enrolment also requires the school's
+  **Enrolment open** switch and all course CBT bindings. New installations have
+  no school release configuration.
+- Run `manage.py verify_school_assessment_release --school DCS --provider --workspace <verified workspace ID>`
+  before the pilot and after each authorised rollout change. Repeat `--school`
+  to verify a batch. The command checks the active approved curriculum, pass
+  mark, mapped course exams, and the published roster-only final's 48 items
+  and 100 total marks. It also checks assigned learner and staff accounts,
+  review and issuance permissions, and the approved signatory configuration
+  when issuance is enabled. It performs read-only checks. Use the
+  signed-result pilot to prove event delivery.
+- The approved curriculum register contains course codes, pass marks and
+  version labels. Each launch snapshots the required course IDs and pass
+  mark so later catalogue changes cannot change an existing result.
+- For a quick pause, set that school's release to `closed` and turn its public
+  enrolment switch off. Retain its staff assignments while reviewing
+  existing attempts. The signed result listener can still finish recording
+  submissions already in progress.
+
+The original DCS environment variables remain supported when the new registry
+is unset. The school registry takes precedence as soon as it is configured.

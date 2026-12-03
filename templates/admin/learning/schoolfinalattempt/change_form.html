@@ -1,0 +1,9 @@
+{% extends "admin/change_form.html" %}
+{% block object-tools-items %}
+  {{ block.super }}
+  {% if original %}
+    {% if perms.learning.attest_school_final_marks or perms.learning.moderate_school_final or perms.credentials.issue_school_certificate %}
+      <li><a href="{% url 'admin:learning_schoolfinalattempt_review' original.pk %}">School final review and certificate</a></li>
+    {% endif %}
+  {% endif %}
+{% endblock %}

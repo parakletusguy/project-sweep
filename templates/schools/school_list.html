@@ -55,7 +55,7 @@
         <div class="card-body">
           <h3><a href="{% url 'school_detail' school.slug %}">{{ school.name }}</a></h3>
           {% if school.code %}<p class="badge-pill">{{ school.code }}</p>{% endif %}
-          {% if not school.enrollment_open %}<p class="meta">Pathway in development · {{ school.target_course_count }} courses planned</p>{% endif %}
+          {% if not school.accepts_enrollment %}<p class="meta">Pathway in development · {{ school.target_course_count }} courses planned</p>{% endif %}
           {% if school.tagline %}<p class="tagline">{{ school.tagline }}</p>{% endif %}
           <p class="meta">{{ school.course_count }} course{{ school.course_count|pluralize }} · {{ school.total_estimated_minutes }} min total</p>
           {% if school.id in enrolled_school_ids %}

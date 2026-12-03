@@ -264,3 +264,71 @@ class SchoolExamAttempt(models.Model):
 
     def __str__(self):
         return f"{self.user} / {self.school}: {self.score}% ({'pass' if self.passed else 'fail'})"
+
+
+class SchoolFinalAttempt(models.Model):
+    """Hosted school-final attempt and the two human review decisions."""
+
+    id = models.UUIDField(primary_key=True, default=uuid.uuid4, editable=False)
+    enrollment = models.ForeignKey(SchoolEnrollment, related_name="final_attempts", on_delete=models.PROTECT)
+    provider_exam_id = models.CharField(max_length=200)
+    exam_code = models.CharField(max_length=30)
+    curriculum_version = models.CharField(max_length=100)
+    required_course_ids = models.JSONField(default=list, editable=False)
+    passing_score = models.PositiveSmallIntegerField()
+    provider_student_id = models.UUIDField(default=uuid.uuid4, unique=True, editable=False)
+    provider_candidate_id = models.CharField(max_length=200, blank=True)
+    provider_attempt_id = models.CharField(max_length=200, unique=True, null=True, blank=True)
+    submitted_at = models.DateTimeField(null=True, blank=True)
+    graded_at = models.DateTimeField(null=True, blank=True)
+    score = models.DecimalField(max_digits=5, decimal_places=2, null=True, blank=True)
+    result_disputed = models.BooleanField(default=False)
+    created_at = models.DateTimeField(auto_now_add=True)
+
+    class Meta:
+        constraints = [
+            models.UniqueConstraint(fields=("enrollment", "provider_exam_id"), name="unique_school_final_pilot"),
+            models.CheckConstraint(condition=Q(score__isnull=True) | Q(score__range=(0, 100)),
+                                   name="school_final_score_range"),
+            models.CheckConstraint(condition=Q(passing_score__range=(1, 100)),
+                                   name="school_final_pass_range"),
+        ]
+        permissions = [
+            ("attest_school_final_marks", "Can attest school final marks"),
+            ("moderate_school_final", "Can independently moderate a school final"),
+        ]
+
+
+class SchoolFinalReview(models.Model):
+    """An immutable staff decision or appeal entry tied to an attempt."""
+
+    class Kind(models.TextChoices):
+        MARKED = "marked", "Marking attested"
+        APPROVED = "approved", "Moderation approved"
+        RETURNED = "returned", "Moderation returned"
+        APPEAL = "appeal", "Appeal opened"
+        UPHELD = "upheld", "Result upheld"
+        CORRECTED = "corrected", "Signed grade reconciled"
+
+    attempt = models.ForeignKey(SchoolFinalAttempt, related_name="reviews", on_delete=models.PROTECT)
+    actor = models.ForeignKey(User, on_delete=models.PROTECT)
+    kind = models.CharField(max_length=10, choices=Kind.choices)
+    reason = models.TextField()
+    source_event = models.ForeignKey("SchoolFinalEvent", null=True, blank=True, on_delete=models.PROTECT)
+    created_at = models.DateTimeField(auto_now_add=True)
+
+    class Meta:
+        ordering = ["id"]
+
+
+class SchoolFinalEvent(models.Model):
+    """A signed school result receipt. Store its hash instead of the provider payload."""
+
+    event_id = models.CharField(max_length=200, unique=True)
+    attempt = models.ForeignKey(SchoolFinalAttempt, related_name="events", on_delete=models.PROTECT)
+    digest = models.CharField(max_length=64)
+    kind = models.CharField(max_length=30)
+    score = models.DecimalField(max_digits=5, decimal_places=2, null=True, blank=True)
+    provider_timestamp = models.DateTimeField(null=True, blank=True)
+    replay_count = models.PositiveIntegerField(default=0)
+    received_at = models.DateTimeField(auto_now_add=True)

@@ -64,3 +64,26 @@ class Certificate(models.Model):
 
     def __str__(self):
         return f"Certificate: {self.user} / {self.school}"
+
+
+class SchoolCertificateIssuance(models.Model):
+    """Immutable signed artwork and audit evidence for a coded school certificate."""
+
+    certificate = models.OneToOneField(
+        Certificate, related_name="school_issuance", on_delete=models.CASCADE,
+    )
+    attempt = models.OneToOneField(
+        "learning.SchoolFinalAttempt", related_name="certificate_issuance", on_delete=models.PROTECT,
+    )
+    approved_review = models.ForeignKey("learning.SchoolFinalReview", on_delete=models.PROTECT)
+    issued_by = models.ForeignKey(User, on_delete=models.PROTECT)
+    signatory_version = models.CharField(max_length=100)
+    head_of_learning_name = models.CharField(max_length=120)
+    founder_signature_sha256 = models.CharField(max_length=64)
+    head_signature_sha256 = models.CharField(max_length=64)
+    png_bytes = models.BinaryField(editable=False)
+    pdf_bytes = models.BinaryField(editable=False)
+
+    class Meta:
+        default_permissions = ()
+        permissions = [("issue_school_certificate", "Can issue approved school certificates")]

@@ -37,11 +37,13 @@ _FONT_CANDIDATES_BOLD = [
     "/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf",
     "/usr/share/fonts/truetype/liberation/LiberationSans-Bold.ttf",
     "/usr/share/fonts/truetype/freefont/FreeSansBold.ttf",
+    "C:/Windows/Fonts/arialbd.ttf",
 ]
 _FONT_CANDIDATES_REGULAR = [
     "/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf",
     "/usr/share/fonts/truetype/liberation/LiberationSans-Regular.ttf",
     "/usr/share/fonts/truetype/freefont/FreeSans.ttf",
+    "C:/Windows/Fonts/arial.ttf",
 ]
 
 
@@ -234,6 +236,51 @@ def render_certificate_image(user, school, score=None, awarded_at=None, issued_t
         draw.text((cx - 240, h - margin - 48), f"Verify: {credential_id}", font=_load_font(18), fill=PRIMARY_DARK)
 
     return img
+
+
+def render_signed_school_certificate(*, holder, school_name, awarded_at, verification_url, signatories):
+    """Build the printable and digital copies of the dual-signature certificate."""
+    width, height = 1754, 1240
+    center = width // 2
+    image = Image.new("RGB", (width, height), WHITE)
+    draw = ImageDraw.Draw(image)
+    draw.rectangle((42, 42, width - 42, height - 42), outline=PRIMARY_DARK, width=5)
+    draw.line((94, 92, width - 94, 92), fill=GOLD, width=4)
+    _centered_text(draw, center, 123, "SWEEP ACADEMY", _load_font(30, bold=True), PRIMARY)
+    _centered_text(draw, center, 181, "Certificate of Completion", _load_font(74, bold=True), PRIMARY_DARK)
+    _centered_text(draw, center, 305, "This certifies that", _load_font(32), INK)
+
+    def draw_fitted(text, x, y, area_width, area_height, *, start, minimum, lines):
+        font, rows, line_height = _best_fit_lines(
+            draw, text, area_width, area_height, start_size=start, min_size=minimum, max_lines=lines,
+        )
+        block_y = y + (area_height - len(rows) * line_height) // 2
+        for index, row in enumerate(rows):
+            _centered_text(draw, x, block_y + index * line_height, row, font, PRIMARY_DARK)
+
+    draw_fitted(holder, center, 355, 1430, 135, start=65, minimum=21, lines=4)
+    draw.line((center - 96, 507, center + 96, 507), fill=GOLD, width=4)
+    _centered_text(draw, center, 555, "completed the required courses and passed the school final for",
+                   _load_font(30), INK)
+    draw_fitted(school_name, center, 607, 1430, 104, start=52, minimum=28, lines=2)
+    _centered_text(draw, center, 722, awarded_at.strftime("%d %B %Y"), _load_font(26), INK)
+
+    for x, signatory in zip((510, width - 510), signatories, strict=True):
+        signature = signatory.image.copy()
+        signature.thumbnail((320, 104), Image.Resampling.LANCZOS)
+        image.paste(signature, (x - signature.width // 2, 904 - signature.height), signature)
+        draw.line((x - 228, 920, x + 228, 920), fill=LINE, width=3)
+        draw_fitted(signatory.name, x, 931, 455, 65, start=32, minimum=16, lines=3)
+        _centered_text(draw, x, 1005, signatory.role, _load_font(24), PRIMARY)
+
+    draw.line((94, 1076, width - 94, 1076), fill=LINE, width=2)
+    _centered_text(draw, center, 1100, "Verify this certificate", _load_font(22, bold=True), PRIMARY_DARK)
+    _centered_text(draw, center, 1134, verification_url, _load_font(21), PRIMARY)
+
+    pdf = io.BytesIO()
+    image.save(pdf, format="PDF", resolution=150, title=f"SWEEP Academy certificate for {holder}",
+               author="SWEEP Academy")
+    return _image_to_png_bytes(image), pdf.getvalue()
 
 
 # --------------------------------------------------------------------------

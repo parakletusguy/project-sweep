@@ -1,0 +1,14 @@
+{% extends "base.html" %}
+{% block title %}Appeal your school final · SWEEP Academy{% endblock %}
+{% block content %}
+  <section class="page-header">
+    <p><a href="{{ school.get_absolute_url }}">Back to {{ school.name }}</a></p>
+    <h1>Appeal your school final</h1>
+    <p>Describe the decision you want reviewed and why. Keep other learners’ personal information out of your submission.</p>
+    <form method="post">
+      {% csrf_token %}
+      {{ form.as_p }}
+      <button class="btn btn-primary" type="submit">Submit appeal</button>
+    </form>
+  </section>
+{% endblock %}

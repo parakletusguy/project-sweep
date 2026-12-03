@@ -9,9 +9,17 @@ from dataclasses import dataclass
 from typing import Any
 from urllib.error import HTTPError, URLError
 from urllib.parse import quote, urljoin, urlsplit
-from urllib.request import Request, urlopen
+from urllib.request import HTTPRedirectHandler, Request, build_opener
 
 from django.conf import settings
+
+
+class NoRedirects(HTTPRedirectHandler):
+    def redirect_request(self, req, fp, code, msg, headers, newurl):
+        return None
+
+
+urlopen = build_opener(NoRedirects()).open
 
 
 class ParaLearnError(Exception):
@@ -99,7 +107,7 @@ class ParaLearnClient:
                 "ParaLearn launch is disabled until SWEEP has a workspace API key in its secret manager."
             )
         parsed = urlsplit(settings.PARALEARN_API_BASE_URL)
-        if parsed.scheme != "https" or not parsed.netloc:
+        if parsed.scheme != "https" or not parsed.hostname or parsed.username or parsed.password:
             raise ParaLearnConfigurationError("ParaLearn API base URL must be an absolute HTTPS URL.")
 
     @staticmethod
@@ -114,6 +122,17 @@ class ParaLearnClient:
         if not isinstance(value, str) or not value.strip() or len(value.strip()) > 2000:
             raise ParaLearnProtocolError(f"ParaLearn response is missing a valid {name}.")
         return value.strip()
+
+    @staticmethod
+    def _redirect_url(request, location):
+        target = urljoin(request.full_url, location)
+        source, destination = urlsplit(request.full_url), urlsplit(target)
+        safe_hosts = {source.netloc.lower()}
+        if source.netloc.lower() in {"pln.ng", "www.pln.ng"}:
+            safe_hosts.update({"pln.ng", "www.pln.ng"})
+        if destination.scheme != "https" or destination.netloc.lower() not in safe_hosts:
+            raise ParaLearnProtocolError("ParaLearn redirected outside the configured HTTPS API origin.")
+        return target
 
     def _request_json(self, method: str, path: str, body: dict[str, Any] | None = None) -> dict[str, Any]:
         self._require_launch_configuration()
@@ -131,7 +150,7 @@ class ParaLearnClient:
                 response_body = response.read()
         except HTTPError as exc:
             if exc.code in (301, 302, 307, 308) and exc.headers.get("Location"):
-                redirect_url = exc.headers["Location"]
+                redirect_url = self._redirect_url(request, exc.headers["Location"])
                 req2 = Request(redirect_url, data=data, method=method)
                 req2.add_header("Accept", "application/json")
                 req2.add_header(
@@ -179,19 +198,27 @@ class ParaLearnClient:
 
     def create_launch(self, *, attempt, learner_identity) -> LaunchResponse:
         """Provision one candidate and receive ParaLearn's hosted SSO deep link."""
+        return self.provision_candidate(
+            exam_id=attempt.course.paralearn_assessment_id, user=attempt.user,
+            attempt_id=attempt.id, student_id=attempt.provider_student_id,
+            learner_id=learner_identity.external_id,
+        )
+
+    def provision_candidate(self, *, exam_id, user, attempt_id, student_id, learner_id) -> LaunchResponse:
+        """Provision one course or school candidate using persisted opaque identifiers."""
         response = self._request_json(
             "POST",
             settings.PARALEARN_CANDIDATE_PROVISION_PATH,
             {
-                "examId": attempt.course.paralearn_assessment_id,
-                "candidateName": attempt.user.get_full_name() or attempt.user.get_username(),
-                "studentId": str(attempt.provider_student_id or learner_identity.external_id),
-                "externalAttemptId": str(attempt.id),
-                "email": attempt.user.email,
+                "examId": exam_id,
+                "candidateName": user.get_full_name() or user.get_username(),
+                "studentId": str(student_id or learner_id),
+                "externalAttemptId": str(attempt_id),
+                "email": user.email,
                 "metadata": {
-                    "sweepLearnerId": str(learner_identity.external_id),
-                    "sweepAttemptId": str(attempt.id),
-                    **({"sweepCandidateId": str(attempt.provider_student_id)} if attempt.provider_student_id else {}),
+                    "sweepLearnerId": str(learner_id),
+                    "sweepAttemptId": str(attempt_id),
+                    **({"sweepCandidateId": str(student_id)} if student_id else {}),
                 },
             },
         )
@@ -199,6 +226,10 @@ class ParaLearnClient:
             provider_candidate_id=self._required_text(response, "id"),
             launch_url=self._validate_launch_url(self._required_text(response, "launchUrl")),
         )
+
+    def fetch_exam(self, exam_id: str) -> dict[str, Any]:
+        """Read the current exam configuration and questions through the authenticated API."""
+        return self._request_json("GET", f"/exams/{quote(exam_id, safe='')}")
 
     def fetch_result(self, *, attempt_reference: str) -> dict[str, Any]:
         """Fetch a result slip; current ParaLearn requires its internal attempt ID."""

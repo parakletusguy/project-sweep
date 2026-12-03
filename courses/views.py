@@ -33,11 +33,13 @@ from .content_api import (
 from .content_storage import StorageConfigurationError, StorageRequestError, SupabaseStorageClient, storage_is_configured
 from learning.assessment_services import (
     AssessmentResultError,
+    PARALEARN_COMPLETION_EVENT,
     create_assessment_attempt,
     launch_assessment_attempt,
     process_signed_webhook,
     reconcile_assessment_attempt,
 )
+from learning.school_finals import GRADED_EVENT, is_school_event, process_school_event
 from learning.models import CourseAssessmentAttempt
 from learning.services import complete_module, course_modules_complete, module_completion_state
 from learning.paralearn import (
@@ -487,7 +489,8 @@ def paralearn_result_webhook(request):
     signature = request.headers.get(settings.PARALEARN_WEBHOOK_SIGNATURE_HEADER)
     if not verify_webhook_signature(raw_payload, signature):
         return JsonResponse({"detail": "Invalid webhook signature."}, status=401)
-    if request.headers.get(settings.PARALEARN_WEBHOOK_EVENT_HEADER) != "exam.attempt.completed":
+    event_kind = request.headers.get(settings.PARALEARN_WEBHOOK_EVENT_HEADER)
+    if event_kind not in {PARALEARN_COMPLETION_EVENT, GRADED_EVENT}:
         return JsonResponse({"detail": "Unexpected ParaLearn webhook event."}, status=422)
     event_id = request.headers.get(settings.PARALEARN_WEBHOOK_EVENT_ID_HEADER, "")
     if not event_id:
@@ -508,6 +511,11 @@ def paralearn_result_webhook(request):
         return JsonResponse({"detail": "Webhook timestamp does not match its signed payload."}, status=422)
 
     try:
+        if event_kind != payload.get("event"):
+            raise AssessmentResultError("Webhook event type does not match its signed payload.")
+        if is_school_event(payload):
+            applied = process_school_event(payload=payload, raw_payload=raw_payload, event_id=event_id)
+            return JsonResponse({"event_id": event_id, "duplicate": not applied, "result_applied": applied})
         event, result_applied, badge_awarded = process_signed_webhook(
             payload=payload,
             raw_payload=raw_payload,

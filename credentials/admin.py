@@ -1,4 +1,6 @@
+from django import forms
 from django.contrib import admin
+from django.db.models import Q
 
 from django.contrib import messages
 
@@ -42,8 +44,26 @@ class BadgeAdmin(CredentialLifecycleAdmin):
         return False
 
 
+class CertificateForm(forms.ModelForm):
+    def clean(self):
+        cleaned = super().clean()
+        school = cleaned.get("school")
+        original_school = self.instance.school if self.instance.school_id else None
+        if any(candidate and candidate.code for candidate in (school, original_school)) and (
+            self.instance._state.adding or {"school", "user", "status"}.intersection(self.changed_data)
+        ):
+            raise forms.ValidationError("Coded-school certificates require the approved issuance workflow.")
+        return cleaned
+
+
 @admin.register(Certificate)
 class CertificateAdmin(CredentialLifecycleAdmin):
+    form = CertificateForm
     list_display = ("user", "school", "status", "awarded_at")
     list_filter = ("school",)
     search_fields = ("user__username", "user__email")
+
+    @admin.action(description="Reissue selected legacy school certificates")
+    def reissue_selected_credentials(self, request, queryset):
+        legacy_certificates = queryset.filter(Q(school__code__isnull=True) | Q(school__code=""))
+        super().reissue_selected_credentials(request, legacy_certificates)

@@ -5,6 +5,9 @@ from django.http import Http404
 from core.legacy_catalogue import LEGACY_SCHOOL_REDIRECTS
 from .models import School
 from .catalogue import successor_codes
+from credentials.school_certificates import school_certificate_verification
+from learning.school_finals import ReviewKind, certificate_eligible, enrollment_ready
+from learning.school_releases import access_for
 
 
 def school_list(request):
@@ -29,7 +32,7 @@ def school_list(request):
         "schools": schools,
         "query": query,
         "enrolled_school_ids": enrolled_school_ids,
-        "open_school_count": schools.filter(enrollment_open=True, is_historical=False).count(),
+        "open_school_count": sum(school.accepts_enrollment for school in schools),
     }
     return render(request, "schools/school_list.html", context)
 
@@ -60,6 +63,12 @@ def school_detail(request, slug):
     completed_course_count = 0
     certificate = None
     exam_attempt = None
+    final_attempt = None
+    final_review = None
+    final_ready = False
+    final_eligible = False
+    final_appealable = False
+    release = access_for(request.user, school)
 
     if request.user.is_authenticated:
         is_enrolled = school.enrollments.filter(user=request.user).exists()
@@ -79,11 +88,23 @@ def school_detail(request, slug):
             1 for p in course_progress_map.values() if p.status == CourseProgress.Status.COMPLETED
         )
         certificate = Certificate.objects.filter(user=request.user, school=school).first()
+        if certificate and school.code and not school_certificate_verification(certificate)[1]:
+            certificate = None
         exam_attempt = (
             SchoolExamAttempt.objects.filter(user=request.user, school=school)
             .order_by("-submitted_at")
             .first()
         )
+        if enrollment and school.code:
+            attempts = enrollment.final_attempts.order_by("-created_at")
+            if release:
+                final_ready = enrollment_ready(enrollment, release.curriculum)
+                final_attempt = attempts.filter(provider_exam_id=release.exam_id).first()
+            final_attempt = final_attempt or attempts.first()
+            if final_attempt:
+                final_review = final_attempt.reviews.order_by("-id").values_list("kind", flat=True).first()
+                final_eligible = certificate_eligible(final_attempt)
+                final_appealable = final_review == ReviewKind.APPROVED and not final_attempt.result_disputed
 
     all_courses_completed = bool(courses) and completed_course_count == courses.count()
 
@@ -109,5 +130,12 @@ def school_detail(request, slug):
         "certificate": certificate,
         "exam_attempt": exam_attempt,
         "has_exam_questions": not school.code and school.exam_question_count > 0,
+        "final_access": release is not None,
+        "pilot_enrollment": bool(release and release.mode == "pilot"),
+        "final_attempt": final_attempt,
+        "final_review": final_review,
+        "final_ready": final_ready,
+        "final_eligible": final_eligible,
+        "final_appealable": final_appealable,
     }
     return render(request, "schools/school_detail.html", context)

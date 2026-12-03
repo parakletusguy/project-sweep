@@ -1,9 +1,11 @@
 from django.contrib.auth.decorators import login_required
-from django.http import HttpResponse
+from django.http import Http404, HttpResponse
 from django.shortcuts import get_object_or_404, render
+from django.views.decorators.cache import never_cache
 
 from . import generator
 from .models import Badge, Certificate
+from .school_certificates import FOUNDER, school_certificate_verification
 from .services import get_certificate_score
 
 
@@ -11,7 +13,9 @@ from .services import get_certificate_score
 def my_credentials(request):
     """Where a user views and downloads all their badges and certificates."""
     badges = Badge.objects.filter(user=request.user).select_related("course", "course__school")
-    certificates = Certificate.objects.filter(user=request.user).select_related("school")
+    certificates = list(Certificate.objects.filter(user=request.user).select_related("school"))
+    for certificate in certificates:
+        certificate.downloadable = not certificate.school.code or school_certificate_verification(certificate)[1]
 
     context = {
         "badges": badges,
@@ -56,23 +60,37 @@ def badge_pdf(request, uid):
 
 
 @login_required
+@never_cache
 def certificate_png(request, uid):
     certificate = get_object_or_404(Certificate.objects.select_related("school"), uid=uid, user=request.user)
-    score = get_certificate_score(certificate.user, certificate.school)
-    data = generator.render_certificate_png_bytes(certificate.user, certificate.school, score=score, awarded_at=certificate.awarded_at, issued_to_name=certificate.issued_to_name, credential_id=certificate.uid)
+    data = _certificate_artwork(certificate, "png")
     return HttpResponse(data, content_type="image/png")
 
 
 @login_required
+@never_cache
 def certificate_pdf(request, uid):
     certificate = get_object_or_404(Certificate.objects.select_related("school"), uid=uid, user=request.user)
-    score = get_certificate_score(certificate.user, certificate.school)
-    data = generator.render_certificate_pdf_bytes(certificate.user, certificate.school, score=score, awarded_at=certificate.awarded_at, issued_to_name=certificate.issued_to_name, credential_id=certificate.uid)
+    data = _certificate_artwork(certificate, "pdf")
     response = HttpResponse(data, content_type="application/pdf")
     response["Content-Disposition"] = f'attachment; filename="{certificate.school.slug}-certificate.pdf"'
     return response
 
 
+def _certificate_artwork(certificate, file_format):
+    if certificate.school.code:
+        issuance, verified = school_certificate_verification(certificate)
+        if not verified:
+            raise Http404
+        return bytes(issuance.pdf_bytes if file_format == "pdf" else issuance.png_bytes)
+    renderer = generator.render_certificate_pdf_bytes if file_format == "pdf" else generator.render_certificate_png_bytes
+    return renderer(
+        certificate.user, certificate.school, score=get_certificate_score(certificate.user, certificate.school),
+        awarded_at=certificate.awarded_at, issued_to_name=certificate.issued_to_name, credential_id=certificate.uid,
+    )
+
+
+@never_cache
 def verify_credential(request, uid):
     """Public verification by high-entropy credential ID; never exposes accounts."""
     badge = Badge.objects.filter(uid=uid).select_related("course", "course__school").first()
@@ -80,14 +98,21 @@ def verify_credential(request, uid):
     credential = badge or certificate
     if credential is None:
         return render(request, "credentials/verify.html", {"verified": False}, status=404)
+    verified = credential.status == "active"
+    issuance = None
     if badge:
         title = credential.credential_title or f"{credential.course.title} completion badge"
         issuer = credential.issuer_name or credential.course.school.name
     else:
         title = credential.credential_title or f"{credential.school.name} certificate of completion"
         issuer = credential.issuer_name or credential.school.name
+        if credential.school.code:
+            issuance, verified = school_certificate_verification(credential)
     return render(request, "credentials/verify.html", {
-        "verified": credential.status == "active", "credential": credential,
+        "verified": verified, "credential": credential,
+        "under_review": bool(issuance and credential.status == "active" and not verified),
+        "founder": FOUNDER if verified and issuance else "",
+        "head_of_learning": issuance.head_of_learning_name if verified and issuance else "",
         "title": title, "issuer": issuer,
         "holder": credential.issued_to_name or credential.user.get_full_name() or credential.user.get_username(),
     })

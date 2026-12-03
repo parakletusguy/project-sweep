@@ -1,0 +1,336 @@
+{
+  "ADI": {
+    "curriculum_version": "ADI-proposed-eight-course-0.1.0",
+    "course_codes": [
+      "SWP-010",
+      "SWP-011",
+      "SWP-012",
+      "SWP-144",
+      "SWP-145",
+      "SWP-146",
+      "SWP-147",
+      "SWP-148"
+    ],
+    "passing_score": 70
+  },
+  "AHR": {
+    "curriculum_version": "AHR-proposed-eight-course-0.1.0",
+    "course_codes": [
+      "SWP-022",
+      "SWP-023",
+      "SWP-024",
+      "SWP-029",
+      "SWP-129",
+      "SWP-130",
+      "SWP-131",
+      "SWP-132"
+    ],
+    "passing_score": 70
+  },
+  "BLU": {
+    "curriculum_version": "BLU-proposed-six-course-0.1.0",
+    "course_codes": [
+      "SWP-091",
+      "SWP-092",
+      "SWP-093",
+      "SWP-094",
+      "SWP-095",
+      "SWP-096"
+    ],
+    "passing_score": 70
+  },
+  "CPS": {
+    "curriculum_version": "CPS-proposed-eight-course-0.1.0",
+    "course_codes": [
+      "SWP-001",
+      "SWP-002",
+      "SWP-003",
+      "SWP-066",
+      "SWP-067",
+      "SWP-068",
+      "SWP-069",
+      "SWP-070"
+    ],
+    "passing_score": 70
+  },
+  "DAI": {
+    "curriculum_version": "DAI-proposed-eight-course-0.1.0",
+    "course_codes": [
+      "SWP-031",
+      "SWP-084",
+      "SWP-085",
+      "SWP-086",
+      "SWP-087",
+      "SWP-088",
+      "SWP-089",
+      "SWP-090"
+    ],
+    "passing_score": 70
+  },
+  "DCS": {
+    "curriculum_version": "DCS-proposed-six-course-0.1.0",
+    "course_codes": [
+      "SWP-179",
+      "SWP-180",
+      "SWP-181",
+      "SWP-182",
+      "SWP-183",
+      "SWP-184"
+    ],
+    "passing_score": 70
+  },
+  "EIL": {
+    "curriculum_version": "EIL-proposed-eight-course-0.1.0",
+    "course_codes": [
+      "SWP-097",
+      "SWP-098",
+      "SWP-099",
+      "SWP-100",
+      "SWP-101",
+      "SWP-102",
+      "SWP-103",
+      "SWP-104"
+    ],
+    "passing_score": 70
+  },
+  "ERT": {
+    "curriculum_version": "ERT-proposed-eight-course-0.1.0",
+    "course_codes": [
+      "SWP-032",
+      "SWP-042",
+      "SWP-043",
+      "SWP-044",
+      "SWP-045",
+      "SWP-046",
+      "SWP-047",
+      "SWP-048"
+    ],
+    "passing_score": 70
+  },
+  "FGR": {
+    "curriculum_version": "FGR-proposed-six-course-0.1.0",
+    "course_codes": [
+      "SWP-123",
+      "SWP-124",
+      "SWP-125",
+      "SWP-126",
+      "SWP-127",
+      "SWP-128"
+    ],
+    "passing_score": 70
+  },
+  "FSW": {
+    "curriculum_version": "FSW-proposed-ten-course-0.1.0",
+    "course_codes": [
+      "SWP-016",
+      "SWP-017",
+      "SWP-018",
+      "SWP-035",
+      "SWP-036",
+      "SWP-037",
+      "SWP-038",
+      "SWP-039",
+      "SWP-040",
+      "SWP-041"
+    ],
+    "passing_score": 70
+  },
+  "GBV": {
+    "curriculum_version": "GBV-proposed-eight-course-0.1.0",
+    "course_codes": [
+      "SWP-049",
+      "SWP-050",
+      "SWP-051",
+      "SWP-052",
+      "SWP-053",
+      "SWP-054",
+      "SWP-055",
+      "SWP-056"
+    ],
+    "passing_score": 70
+  },
+  "GPS": {
+    "curriculum_version": "GPS-proposed-six-course-0.1.0",
+    "course_codes": [
+      "SWP-149",
+      "SWP-150",
+      "SWP-151",
+      "SWP-152",
+      "SWP-153",
+      "SWP-154"
+    ],
+    "passing_score": 70
+  },
+  "HDR": {
+    "curriculum_version": "HDR-proposed-eight-course-0.1.0",
+    "course_codes": [
+      "SWP-025",
+      "SWP-026",
+      "SWP-027",
+      "SWP-105",
+      "SWP-106",
+      "SWP-107",
+      "SWP-108",
+      "SWP-109"
+    ],
+    "passing_score": 70
+  },
+  "LMI": {
+    "curriculum_version": "LMI-proposed-eight-course-0.1.0",
+    "course_codes": [
+      "SWP-033",
+      "SWP-116",
+      "SWP-117",
+      "SWP-118",
+      "SWP-119",
+      "SWP-120",
+      "SWP-121",
+      "SWP-122"
+    ],
+    "passing_score": 70
+  },
+  "MHP": {
+    "curriculum_version": "MHP-proposed-ten-course-0.1.0",
+    "course_codes": [
+      "SWP-004",
+      "SWP-005",
+      "SWP-006",
+      "SWP-007",
+      "SWP-008",
+      "SWP-009",
+      "SWP-057",
+      "SWP-058",
+      "SWP-059",
+      "SWP-060"
+    ],
+    "passing_score": 70
+  },
+  "PCEI": {
+    "curriculum_version": "PCEI-proposed-eight-course-0.1.0",
+    "course_codes": [
+      "SWP-013",
+      "SWP-014",
+      "SWP-015",
+      "SWP-061",
+      "SWP-062",
+      "SWP-063",
+      "SWP-064",
+      "SWP-065"
+    ],
+    "passing_score": 70
+  },
+  "RDS": {
+    "curriculum_version": "RDS-proposed-eight-course-0.1.0",
+    "course_codes": [
+      "SWP-030",
+      "SWP-034",
+      "SWP-110",
+      "SWP-111",
+      "SWP-112",
+      "SWP-113",
+      "SWP-114",
+      "SWP-115"
+    ],
+    "passing_score": 70
+  },
+  "SDG": {
+    "curriculum_version": "SDG-proposed-six-course-0.1.0",
+    "course_codes": [
+      "SWP-161",
+      "SWP-162",
+      "SWP-163",
+      "SWP-164",
+      "SWP-165",
+      "SWP-166"
+    ],
+    "passing_score": 70
+  },
+  "SEE": {
+    "curriculum_version": "SEE-proposed-six-course-0.1.0",
+    "course_codes": [
+      "SWP-078",
+      "SWP-079",
+      "SWP-080",
+      "SWP-081",
+      "SWP-082",
+      "SWP-083"
+    ],
+    "passing_score": 70
+  },
+  "SNC": {
+    "curriculum_version": "SNC-proposed-six-course-0.1.0",
+    "course_codes": [
+      "SWP-167",
+      "SWP-168",
+      "SWP-169",
+      "SWP-170",
+      "SWP-171",
+      "SWP-172"
+    ],
+    "passing_score": 70
+  },
+  "SPG": {
+    "curriculum_version": "SPG-proposed-eight-course-0.1.0",
+    "course_codes": [
+      "SWP-028",
+      "SWP-071",
+      "SWP-072",
+      "SWP-073",
+      "SWP-074",
+      "SWP-075",
+      "SWP-076",
+      "SWP-077"
+    ],
+    "passing_score": 70
+  },
+  "SPIA": {
+    "curriculum_version": "SPIA-proposed-six-course-0.1.0",
+    "course_codes": [
+      "SWP-173",
+      "SWP-174",
+      "SWP-175",
+      "SWP-176",
+      "SWP-177",
+      "SWP-178"
+    ],
+    "passing_score": 70
+  },
+  "SUS": {
+    "curriculum_version": "SUS-proposed-six-course-0.1.0",
+    "course_codes": [
+      "SWP-155",
+      "SWP-156",
+      "SWP-157",
+      "SWP-158",
+      "SWP-159",
+      "SWP-160"
+    ],
+    "passing_score": 70
+  },
+  "VTS": {
+    "curriculum_version": "VTS-proposed-six-course-0.1.0",
+    "course_codes": [
+      "SWP-133",
+      "SWP-134",
+      "SWP-135",
+      "SWP-136",
+      "SWP-137",
+      "SWP-138"
+    ],
+    "passing_score": 70
+  },
+  "YDE": {
+    "curriculum_version": "YDE-proposed-eight-course-0.1.0",
+    "course_codes": [
+      "SWP-019",
+      "SWP-020",
+      "SWP-021",
+      "SWP-139",
+      "SWP-140",
+      "SWP-141",
+      "SWP-142",
+      "SWP-143"
+    ],
+    "passing_score": 70
+  }
+}

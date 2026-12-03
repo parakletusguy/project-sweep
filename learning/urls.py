@@ -7,4 +7,5 @@ urlpatterns = [
     path("schools/<slug:slug>/enroll/", views.enroll_in_school_view, name="enroll_in_school"),
     path("courses/<slug:slug>/enroll/", views.enroll_in_course_view, name="enroll_in_course"),
     path("schools/<slug:slug>/exam/", views.school_exam, name="school_exam"),
+    path("school-finals/<uuid:attempt_id>/appeal/", views.school_final_appeal, name="school_final_appeal"),
 ]

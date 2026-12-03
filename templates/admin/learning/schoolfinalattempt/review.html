@@ -1,0 +1,39 @@
+{% extends "admin/base_site.html" %}
+{% block content %}
+  <p><a href="{{ attempt_url }}">Back to attempt</a></p>
+  <p>Attempt {{ attempt.pk }} · {{ attempt.exam_code }}</p>
+  {% if attempt.result_disputed %}
+    <p>ParaLearn sent conflicting signed grades. The previously recorded score was {{ attempt.score }} / 100.</p>
+    {% if correction %}
+      <p>Latest signed grade {{ correction.score }} / 100, received for event {{ correction.event_id }}.</p>
+    {% else %}
+      <p>Ask ParaLearn to send a new signed result that resolves the conflicting grades.</p>
+      {{ correction_form.non_field_errors }}
+    {% endif %}
+    {% if correction and correction_form %}
+      <form method="post">
+        {% csrf_token %}
+        {{ correction_form.as_p }}
+        <button type="submit">Reconcile signed grade</button>
+      </form>
+    {% endif %}
+  {% elif attempt.graded_at %}
+    <p>ParaLearn score {{ attempt.score }} / 100.</p>
+    {% if eligible %}<p>Academic certificate requirements met.</p>{% endif %}
+  {% else %}
+    <p>Awaiting the signed result from ParaLearn.</p>
+  {% endif %}
+  {% if form %}
+    <form method="post">
+      {% csrf_token %}
+      {{ form.as_p }}
+      <button type="submit">Record decision</button>
+    </form>
+  {% endif %}
+  {% if can_issue %}
+    <form method="post" action="{% url 'admin:learning_schoolfinalattempt_issue' attempt.pk %}">
+      {% csrf_token %}
+      <button type="submit">Issue school certificate</button>
+    </form>
+  {% endif %}
+{% endblock %}

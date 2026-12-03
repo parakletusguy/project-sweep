@@ -1,6 +1,8 @@
 import copy
 from unittest.mock import patch
-from django.test import SimpleTestCase
+from urllib.error import HTTPError
+
+from django.test import SimpleTestCase, override_settings
 from learning.paralearn import ParaLearnClient, ParaLearnProtocolError, ParaLearnResultNotFoundError
 
 
@@ -47,3 +49,12 @@ class ParaLearnMonitorResolutionTests(SimpleTestCase):
         self.monitor['candidates'][0]['candidatePin']=''
         self.monitor['participants'][0]['candidatePin']=''
         with self.assertRaises(ParaLearnProtocolError): self.resolve(self.monitor)
+
+    @override_settings(PARALEARN_API_BASE_URL="https://cbt.pln.ng/api/cbt", PARALEARN_API_KEY="test-key")
+    def test_live_exam_check_keeps_its_key_on_the_configured_https_origin(self):
+        source = "https://cbt.pln.ng/api/cbt/exams/exam_test"
+        redirect = HTTPError(source, 307, "Redirect", {"Location": "https://example.com/other"}, None)
+        with patch("learning.paralearn.urlopen", side_effect=redirect) as open_request:
+            with self.assertRaisesMessage(ParaLearnProtocolError, "outside the configured HTTPS API origin"):
+                ParaLearnClient().fetch_exam("exam_test")
+        self.assertEqual(open_request.call_count, 1)

@@ -70,7 +70,14 @@ class School(models.Model):
 
     @property
     def accepts_enrollment(self):
-        return self.is_active and not self.is_historical and self.enrollment_open
+        if not (self.is_active and not self.is_historical and self.enrollment_open):
+            return False
+        if not self.code:
+            return True
+        from learning.school_releases import release_for, transport_ready
+
+        release = release_for(self.code)
+        return bool(release and release.mode == "open" and transport_ready())
 
     @property
     def active_courses(self):

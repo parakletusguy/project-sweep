@@ -40,14 +40,14 @@
   {% if school.description %}<p class="section-intro">{{ school.description }}</p>{% endif %}
   {% if school.is_historical %}
     <p class="section-intro">This is your original school curriculum. Your enrolment, course progress and certification route remain available.</p>
-  {% elif not school.enrollment_open %}
+  {% elif not school.accepts_enrollment and not pilot_enrollment %}
     <p class="section-intro">School pathway in development{% if school.target_course_count %} · {{ school.target_course_count }} courses planned{% endif %}. You can study the available courses individually. Full school enrolment and its ParaLearn certification exam will open when the curriculum is ready.</p>
   {% endif %}
 
   {% if user.is_authenticated %}
     {% if is_enrolled %}
       <p class="badge-pill status-completed">You're enrolled in this school</p>
-    {% elif school.accepts_enrollment %}
+    {% elif school.accepts_enrollment or pilot_enrollment %}
       <form method="post" action="{% url 'enroll_in_school' school.slug %}">
         {% csrf_token %}
         <button type="submit" class="btn btn-primary">Enroll in all {{ courses|length }} courses</button>
@@ -72,6 +72,25 @@
         <a href="{% url 'certificate_png' certificate.uid %}" class="btn btn-outline" download>Download PNG</a>
         <a href="{% url 'certificate_pdf' certificate.uid %}" class="btn btn-gold" download>Download PDF</a>
       </div>
+    {% elif is_enrolled and final_access or is_enrolled and final_attempt %}
+      <div class="card" style="margin-top:16px;">
+        <strong>School final</strong>
+        {% if final_attempt.result_disputed or final_review == 'appeal' %}
+          <p>Your result is under review.</p>
+        {% elif final_review == 'approved' or final_review == 'upheld' %}
+          <p>Final score: {{ final_attempt.score }} / 100.</p>
+          {% if final_eligible %}<p>You meet the academic requirements for a school certificate. Certificate issuance is pending.</p>{% endif %}
+        {% elif final_attempt.submitted_at %}
+          <p>Your exam was submitted. Written answers require human marking and independent moderation.</p>
+        {% elif final_access and final_ready %}
+          <form method="post" action="{% url 'school_exam' school.slug %}">
+            {% csrf_token %}
+            <button class="btn btn-gold" type="submit">{% if final_attempt %}Open{% else %}Launch{% endif %} the ParaLearn final</button>
+          </form>
+        {% else %}
+          <p>Complete all required courses and pass their CBTs to unlock this exam.</p>
+        {% endif %}
+      </div>
     {% elif all_courses_completed and has_exam_questions %}
       <div class="card" style="margin-top:16px; border-left:4px solid var(--gold);">
         <strong>All courses complete — you're ready for certification.</strong>
@@ -87,6 +106,9 @@
       <div class="card" style="margin-top:16px;">
         <p>All courses complete. The certification exam for this school hasn't been configured yet.</p>
       </div>
+    {% endif %}
+    {% if final_appealable %}
+      <p><a href="{% url 'school_final_appeal' final_attempt.pk %}">Appeal the school final result</a></p>
     {% endif %}
   {% else %}
     {% if school.accepts_enrollment %}<p><a href="{% url 'login' %}">Log in</a> or <a href="{% url 'signup' %}">sign up</a> to enroll in this school.</p>{% endif %}
