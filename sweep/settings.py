@@ -8,6 +8,9 @@ import json
 from pathlib import Path
 
 import dj_database_url
+from django.core.exceptions import ImproperlyConfigured
+
+from sweep.pilot_database import require_isolated_pilot_database, require_isolated_pilot_storage
 
 BASE_DIR = Path(__file__).resolve().parent.parent
 
@@ -360,6 +363,13 @@ PARALEARN_PILOT_WEBHOOK_EXAM_IDS = frozenset(filter(None, (
 PARALEARN_PILOT_WEBHOOK_LEARNERS = frozenset(filter(None, (
     value.strip() for value in os.environ.get("PARALEARN_PILOT_WEBHOOK_LEARNERS", "").split(",")
 )))
+SWEEP_DCS_PILOT_PROJECT_REF = os.environ.get("SWEEP_DCS_PILOT_PROJECT_REF", "").strip()
+if PARALEARN_PILOT_WEBHOOK_LEARNERS or SWEEP_DCS_PILOT_PROJECT_REF:
+    if PARALEARN_PILOT_WEBHOOK_URL:
+        raise ImproperlyConfigured("Configure the DCS pilot receiver and the shared webhook relay separately.")
+    require_isolated_pilot_database(DATABASES["default"], SWEEP_DCS_PILOT_PROJECT_REF)
+    require_isolated_pilot_storage(SUPABASE_URL, SWEEP_DCS_PILOT_PROJECT_REF)
+
 PARALEARN_PILOT_VERCEL_BYPASS_SECRET = os.environ.get("PARALEARN_PILOT_VERCEL_BYPASS_SECRET", "")
 PARALEARN_PILOT_REPLAY_EXAM_ID = os.environ.get("PARALEARN_PILOT_REPLAY_EXAM_ID", "").strip()
 PARALEARN_SCHOOL_RELEASES = os.environ.get("PARALEARN_SCHOOL_RELEASES", "").strip()

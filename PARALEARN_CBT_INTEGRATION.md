@@ -206,6 +206,9 @@ The preview verifies the provider signature again against the original bytes.
   deployments. Both must have the workspace webhook signing secret.
 - Set `PARALEARN_PILOT_WEBHOOK_LEARNERS` only in the isolated preview, using the
   exact synthetic Django usernames from the DCS pilot roster. Set
+  `SWEEP_DCS_PILOT_PROJECT_REF` in the same environment to the isolated
+  Supabase project reference. The receiver checks `DATABASE_URL` and
+  `SUPABASE_URL` against that reference during startup. Set
   `PARALEARN_PILOT_WEBHOOK_URL` only in production, using the verified preview's
   HTTPS address and `/courses/paralearn/webhook/` path. If the Vercel preview
   requires an automation bypass, supply `PARALEARN_PILOT_VERCEL_BYPASS_SECRET`
