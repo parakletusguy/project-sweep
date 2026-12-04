@@ -111,6 +111,8 @@ class Command(BaseCommand):
 
     @staticmethod
     def check_people(release):
+        if release.moderators is not None and len(release.moderators) < 2:
+            raise CommandError("Assign a second moderator so an independent reviewer can resolve an appeal.")
         User = get_user_model()
         roles = {
             "examiners": (release.examiners, "learning.attest_school_final_marks"),

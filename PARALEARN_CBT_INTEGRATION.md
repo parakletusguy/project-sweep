@@ -243,7 +243,9 @@ The preview verifies the provider signature again against the original bytes.
    enrolment gates before accepting pilot traffic.
 5. Grant the named examiner and moderator permission to view school final
    attempts. Grant the examiner `learning.attest_school_final_marks` and grant
-   the independent moderator `learning.moderate_school_final`. In Django admin,
+   both the independent moderator and the appeal reviewer
+   `learning.moderate_school_final`. Include both in the school's moderator
+   list. In Django admin,
    open the attempt and select **School final review and certificate**. Match the
    ParaLearn attempt reference to the marking evidence. The examiner attests
    the marking, then the moderator approves it or returns it for a fresh
@@ -324,7 +326,7 @@ and assigned accounts:
     "mode": "pilot",
     "learners": ["synthetic_learner"],
     "examiners": ["assigned_examiner"],
-    "moderators": ["assigned_moderator"],
+    "moderators": ["assigned_moderator", "assigned_appeal_reviewer"],
     "issuers": ["assigned_issuer"],
     "certificate_issuance_open": false
   }
@@ -347,8 +349,9 @@ and assigned accounts:
   to verify a batch. The command checks the active approved curriculum, pass
   mark, mapped course exams, and the published roster-only final's 48 items
   and 100 total marks. It also checks assigned learner and staff accounts,
-  review and issuance permissions, and the approved signatory configuration
-  when issuance is enabled. It performs read-only checks. Use the
+  review and issuance permissions, including at least two authorised moderators
+  for independent appeals, and the approved signatory configuration when
+  issuance is enabled. It performs read-only checks. Use the
   signed-result pilot to prove event delivery.
 - The approved curriculum register contains course codes, pass marks and
   version labels. Each launch snapshots the required course IDs and pass

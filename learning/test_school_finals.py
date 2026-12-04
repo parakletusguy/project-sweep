@@ -478,7 +478,8 @@ class SchoolFinalPilotTests(TestCase):
                 path = Path(folder) / "proposed.json"
                 path.write_text(json.dumps({
                     "DCS": {"exam_id": "exam_dcs_test", "mode": "open",
-                            "examiners": [self.marker.username], "moderators": [self.moderator.username]},
+                            "examiners": [self.marker.username],
+                            "moderators": [self.moderator.username, self.appeal_reviewer.username]},
                     "VTS": {"exam_id": "exam_vts_test", "mode": "closed"},
                 }), encoding="utf-8")
                 output = StringIO()
@@ -562,7 +563,8 @@ class SchoolFinalPilotTests(TestCase):
             Course.objects.filter(pk=course.pk).update(paralearn_assessment_id=f"exam_{course.course_code}")
         entry = {
             "exam_id": "exam_dcs_test", "mode": "pilot", "learners": [self.learner.username],
-            "examiners": [self.marker.username], "moderators": [self.moderator.username],
+            "examiners": [self.marker.username],
+            "moderators": [self.moderator.username, self.appeal_reviewer.username],
         }
 
         def verify(**updates):
@@ -576,6 +578,10 @@ class SchoolFinalPilotTests(TestCase):
             return output.getvalue()
 
         self.assertIn("LMS checks passed", verify())
+        self.assertIn("Assign a second moderator", verify(moderators=[self.moderator.username]))
+        self.assertIn("moderators lacks an active staff account", verify(
+            moderators=[self.moderator.username, self.outsider.username],
+        ))
         self.assertIn("learner is missing or inactive", verify(learners=["missing-user"]))
         self.assertIn("examiners lacks an active staff account", verify(examiners=[self.outsider.username]))
         self.assertIn("issuers lacks an active staff account", verify(
