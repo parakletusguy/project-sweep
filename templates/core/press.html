@@ -1,0 +1,34 @@
+{% load static %}
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>SWEEP Academy Press — The Ogbanga Collection</title>
+  <meta name="description" content="Browse books by Professor Mina Margaret Ogbanga on social work, sustainability and community development. Find print and digital editions at SWEEP Academy Press.">
+  <link rel="icon" type="image/svg+xml" href="{% static 'img/logo.svg' %}">
+  <style>
+    body { margin: 0; height: 100vh; height: 100dvh; display: flex; flex-direction: column; color: #24450d; font: 600 0.9rem system-ui, sans-serif; }
+    header { display: flex; align-items: center; justify-content: space-between; gap: 8px; padding: 4px clamp(12px, 4vw, 64px); }
+    h1 { margin: 0; font: bold 1.25rem Georgia, serif; }
+    a { display: inline-flex; align-items: center; gap: 8px; min-height: 44px; color: inherit; text-decoration: none; }
+    a:hover, a:focus-visible { text-decoration: underline; text-underline-offset: 3px; }
+    main { flex: 1; min-height: 0; }
+    iframe { display: block; width: 100%; height: 100%; border: 0; }
+    @media (max-width: 480px) {
+      h1 { font-size: 1rem; }
+      a { font-size: 0.8rem; gap: 4px; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <a href="{% url 'home' %}"><span aria-hidden="true">←</span> SWEEP Academy</a>
+    <h1>Press</h1>
+    <a href="{{ bookstore_url }}" target="_blank" rel="noopener">Open store <span aria-hidden="true">↗</span></a>
+  </header>
+  <main>
+    <iframe src="{{ bookstore_url }}" title="SWEEP Academy Global Book Store — The Ogbanga Collection" allowfullscreen></iframe>
+  </main>
+</body>
+</html>

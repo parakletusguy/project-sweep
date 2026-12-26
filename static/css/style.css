@@ -2106,6 +2106,8 @@ footer.sw-footer {
 }
 
 @media (max-width: 480px) {
+  /* Keep the social links above the floating SweepCare button at page end. */
+  footer.sw-footer { padding-bottom: 60px; }
   .sweepcare-widget { right: 14px; bottom: 70px; }
   .sweepcare-fab { padding: 12px 14px; font-size: 0.8rem; gap: 8px; }
 }

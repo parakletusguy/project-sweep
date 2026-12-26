@@ -281,6 +281,10 @@ def services(request):
     return render(request, "core/services.html", context)
 
 
+def press(request):
+    return render(request, "core/press.html", {"bookstore_url": "https://sweepacademybooks.netlify.app/"})
+
+
 def about(request):
     """Public 'About' page — no login required."""
     stats = {

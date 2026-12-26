@@ -16,11 +16,24 @@ class HeaderNavigationTests(TestCase):
         self.assertIn('aria-controls="sw-nav-links"', header)
         self.assertIn('aria-expanded="false"', header)
         self.assertIn('aria-current="page">Courses</a>', header)
-        for name in ['Start Here', 'Schools', 'Courses', 'Resources', 'Services', 'About Us', 'Our Team', 'Log in', 'Sign up']:
+        for name in ['Start Here', 'Schools', 'Courses', 'Resources', 'Press', 'Services', 'About Us', 'Our Team', 'Log in', 'Sign up']:
             self.assertIn(name, header)
         self.assertContains(response, 'href="#main-content"')
         self.assertContains(response, 'id="main-content" tabindex="-1"')
         self.assertContains(response, 'js/navigation.js')
+
+    def test_sweepcare_widget_links_to_the_academy_subdomain(self):
+        response = self.client.get(reverse('home'))
+        self.assertContains(response, 'href="https://careai.sweepacademy.org/" class="sweepcare-widget"', count=1)
+
+    def test_press_is_public_and_linked_from_the_header_and_footer(self):
+        self.assertEqual(reverse('press'), '/press/')
+        home = self.client.get(reverse('home'))
+        self.assertContains(home, 'href="/press/">Press</a>', count=2)
+        response = self.client.get('/press/')
+        self.assertContains(response, '<iframe src="https://sweepacademybooks.netlify.app/"')
+        self.assertContains(response, 'href="https://sweepacademybooks.netlify.app/" target="_blank"')
+        self.assertContains(response, f'href="{reverse("home")}"')
 
     def test_authenticated_navigation_has_one_account_menu_and_post_logout(self):
         user = get_user_model().objects.create_user(username='header-test')
