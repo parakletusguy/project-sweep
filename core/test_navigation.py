@@ -22,6 +22,11 @@ class HeaderNavigationTests(TestCase):
         self.assertContains(response, 'id="main-content" tabindex="-1"')
         self.assertContains(response, 'js/navigation.js')
 
+    def test_footer_links_to_the_official_contact_email(self):
+        response = self.client.get(reverse('home'))
+        footer = response.content.decode().split('<footer', 1)[1].split('</footer>', 1)[0]
+        self.assertIn('href="mailto:info@sweepacademy.org">info@sweepacademy.org</a>', footer)
+
     def test_sweepcare_widget_links_to_the_academy_subdomain(self):
         response = self.client.get(reverse('home'))
         self.assertContains(response, 'href="https://careai.sweepacademy.org/" class="sweepcare-widget"', count=1)

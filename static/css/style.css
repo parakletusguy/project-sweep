@@ -585,6 +585,15 @@ form label { display: block; font-size: 0.85rem; margin-bottom: 4px; color: var(
   text-decoration: none;
 }
 
+.sw-footer .footer-email {
+  width: fit-content;
+  margin-top: 12px;
+  overflow-wrap: anywhere;
+  font-weight: 600;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
 .sw-footer-social {
   display: flex;
   flex-wrap: wrap;
