@@ -3,6 +3,7 @@
 from collections import Counter
 from pathlib import Path
 
+from django.conf import settings
 from django.contrib.auth import get_user_model
 from django.core.management.base import BaseCommand, CommandError
 
@@ -84,6 +85,8 @@ class Command(BaseCommand):
     @staticmethod
     def check_school(school, release, *, before_enrolment=False):
         curriculum = release.curriculum
+        if curriculum.code == "DCS" and release.mode == "open" and settings.PARALEARN_DCS_COURSE_PILOT_ONLY:
+            raise CommandError("The DCS course assessments are still restricted to the pilot roster.")
         if not school or not school.is_active or school.is_historical:
             raise CommandError("No active SWEEP school matches the release.")
         if school.passing_score != curriculum.passing_score:
@@ -161,3 +164,6 @@ class Command(BaseCommand):
                 or not course.get("questions")
             ):
                 raise CommandError(f"{code}: live course CBT is not published in the expected workspace.")
+            if (release.curriculum.code == "DCS" and release.mode == "pilot"
+                    and course.get("accessType") != "ROSTER_ONLY"):
+                raise CommandError(f"{code}: DCS pilot course CBTs require roster-only access in ParaLearn.")

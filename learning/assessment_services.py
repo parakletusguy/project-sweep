@@ -8,6 +8,7 @@ from dataclasses import dataclass
 from decimal import Decimal, InvalidOperation, ROUND_HALF_UP
 from typing import Any
 
+from django.core.exceptions import PermissionDenied
 from django.db import IntegrityError, transaction
 from django.utils import timezone
 from django.utils.dateparse import parse_datetime
@@ -231,9 +232,13 @@ def parse_result_slip(
 
 def create_assessment_attempt(*, user, course) -> CourseAssessmentAttempt:
     """Create an attempt with stable learner and per-attempt provider identities."""
+    if not course.can_launch_assessment(user):
+        raise PermissionDenied("This course assessment is available only to the pilot roster.")
     with transaction.atomic():
         ParaLearnLearnerIdentity.objects.get_or_create(user=user)
-        return CourseAssessmentAttempt.objects.create(user=user, course=course, provider_student_id=uuid.uuid4())
+        return CourseAssessmentAttempt.objects.create(
+            user=user, course=course, provider_student_id=uuid.uuid4(), is_pilot_test=course.assessment_is_pilot_only,
+        )
 
 
 def _set_launch_failure(attempt_id, message: str) -> CourseAssessmentAttempt:
@@ -253,6 +258,12 @@ def _set_launch_failure(attempt_id, message: str) -> CourseAssessmentAttempt:
 
 def launch_assessment_attempt(*, attempt: CourseAssessmentAttempt, client=None):
     """Provision a ParaLearn candidate and redirect to its hosted launch URL."""
+    if not attempt.course.can_launch_assessment(attempt.user):
+        raise PermissionDenied("This course assessment is available only to the pilot roster.")
+    if attempt.course.assessment_is_pilot_only and not attempt.is_pilot_test:
+        # Save before provisioning in case a signed result arrives immediately.
+        attempt.is_pilot_test = True
+        attempt.save(update_fields=["is_pilot_test"])
     identity, _ = ParaLearnLearnerIdentity.objects.get_or_create(user=attempt.user)
     client = client or ParaLearnClient()
     try:

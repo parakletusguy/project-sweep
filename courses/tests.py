@@ -31,7 +31,7 @@ from learning.paralearn import (
 )
 from learning.services import enroll_in_course, grade_course_quiz
 from credentials.models import Badge
-from credentials.services import award_badge
+from credentials.services import award_badge, reissue_credential
 from schools.models import School
 
 
@@ -506,6 +506,47 @@ class ParaLearnAssessmentTests(TestCase):
         progress = CourseProgress.objects.get(user=self.user, course=self.course)
         self.assertEqual(progress.status, CourseProgress.Status.IN_PROGRESS)
         self.assertEqual(progress.attempts_count, 1)
+
+    @patch("learning.assessment_services.ParaLearnClient.create_launch")
+    def test_dcs_pilot_controls_course_launches_and_retries(self, create_launch):
+        self.school.code = "DCS"
+        self.school.save(update_fields=["code"])
+        self.course.course_code = "SWP-179"
+        self.course.save(update_fields=["course_code"])
+        prior_attempt = create_assessment_attempt(user=self.user, course=self.course)
+        prior_attempt.status = CourseAssessmentAttempt.Status.LAUNCH_FAILED
+        prior_attempt.save(update_fields=["status"])
+        launch_url = reverse("paralearn_launch", args=[self.course.slug])
+        retry_url = reverse("paralearn_retry_launch", args=[prior_attempt.pk])
+        registry = {"DCS": {"exam_id": "exam_dcs_pilot", "mode": "pilot", "learners": ["another-learner"],
+                            "examiners": ["instructor"], "moderators": ["moderator", "appeal-reviewer"]}}
+        with self.settings(PARALEARN_DCS_COURSE_PILOT_ONLY=True):
+            for config in (json.dumps(registry), "{}", "invalid"):
+                with self.subTest(registry=config), self.settings(PARALEARN_SCHOOL_RELEASES=config):
+                    self.assertContains(self.client.get(self.course.get_absolute_url()), "Assessment pending")
+                    self.assertEqual(self.client.post(launch_url).status_code, 403)
+                    self.assertEqual(self.client.post(retry_url).status_code, 403)
+            create_launch.assert_not_called()
+            self.assertEqual(CourseAssessmentAttempt.objects.count(), 1)
+
+            registry["DCS"]["learners"] = [self.user.get_username()]
+            create_launch.return_value = LaunchResponse("cand-pilot", "https://pln.ng/take/pilot")
+            with self.settings(PARALEARN_SCHOOL_RELEASES=json.dumps(registry)):
+                self.assertContains(self.client.get(self.course.get_absolute_url()), "Verified assessment")
+                self.assertRedirects(self.client.post(launch_url), "https://pln.ng/take/pilot", fetch_redirect_response=False)
+            create_launch.assert_called_once()
+        attempt = CourseAssessmentAttempt.objects.exclude(pk=prior_attempt.pk).get()
+        self.assertTrue(attempt.is_pilot_test)
+        self.assertEqual(self._post_signed_webhook(self._result_payload(attempt)).status_code, 200)
+        badge = Badge.objects.get()
+        self.assertTrue(badge.is_pilot_test)
+        replacement = reissue_credential(badge, reason="Pilot replacement test")
+        self.assertTrue(replacement.is_pilot_test)
+        verification_url = reverse("verify_credential", args=[replacement.uid])
+        self.assertContains(self.client.get(verification_url), "Pilot test credential verified")
+        self.assertEqual(self.client.get(reverse("badge_png", args=[replacement.uid])).status_code, 200)
+        self.client.logout()
+        self.assertEqual(self.client.get(verification_url).status_code, 404)
 
     @patch("learning.assessment_services.ParaLearnClient.create_launch")
     def test_retry_reuses_local_attempt_and_idempotency_key(self, create_launch):

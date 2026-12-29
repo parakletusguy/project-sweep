@@ -41,20 +41,22 @@ def my_credentials(request):
 # --------------------------------------------------------------------------
 
 @login_required
+@never_cache
 def badge_png(request, uid):
     badge = get_object_or_404(
         Badge.objects.select_related("course", "course__school"), uid=uid, user=request.user
     )
-    data = generator.render_badge_png_bytes(badge.user, badge.course)
+    data = generator.render_badge_png_bytes(badge.user, badge.course, is_pilot_test=badge.is_pilot_test)
     return HttpResponse(data, content_type="image/png")
 
 
 @login_required
+@never_cache
 def badge_pdf(request, uid):
     badge = get_object_or_404(
         Badge.objects.select_related("course", "course__school"), uid=uid, user=request.user
     )
-    data = generator.render_badge_pdf_bytes(badge.user, badge.course)
+    data = generator.render_badge_pdf_bytes(badge.user, badge.course, is_pilot_test=badge.is_pilot_test)
     response = HttpResponse(data, content_type="application/pdf")
     response["Content-Disposition"] = f'attachment; filename="{badge.course.slug}-badge.pdf"'
     return response
@@ -97,7 +99,7 @@ def verify_credential(request, uid):
     badge = Badge.objects.filter(uid=uid).select_related("course", "course__school").first()
     certificate = Certificate.objects.filter(uid=uid).select_related("school").first()
     credential = badge or certificate
-    if credential is None:
+    if credential is None or (credential.is_pilot_test and credential.user_id != request.user.pk):
         return render(request, "credentials/verify.html", {"verified": False}, status=404)
     verified = credential.status == "active"
     issuance = None

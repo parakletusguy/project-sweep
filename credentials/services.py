@@ -35,6 +35,7 @@ def award_badge(user, course, *, verified_attempt):
         defaults={
             "issued_to_name": _holder_name(user),
             "credential_title": f"{course.title} completion badge",
+            "is_pilot_test": verified_attempt.is_pilot_test,
         },
     )
     return badge, created
@@ -93,6 +94,7 @@ def reissue_credential(credential, *, reason: str):
             "issued_to_name": credential.issued_to_name or _holder_name(credential.user),
             "credential_title": credential.credential_title,
             "issuer_name": credential.issuer_name,
+            "is_pilot_test": credential.is_pilot_test,
         }
         if isinstance(credential, Badge):
             fields["course"] = credential.course

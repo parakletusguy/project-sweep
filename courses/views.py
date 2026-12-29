@@ -245,6 +245,7 @@ def course_detail(request, slug):
         _, completed_module_ids, current_mod = module_completion_state(request.user, course)
         current_unlocked_module_id = current_mod.id if current_mod else None
 
+    assessment_available = bool(course.paralearn_assessment_id and course.can_launch_assessment(request.user))
     context = {
         "course": course,
         "modules": modules,
@@ -255,8 +256,8 @@ def course_detail(request, slug):
         "badge": badge,
         "latest_attempt": latest_attempt,
         "verified_completion": verified_completion,
-        "paralearn_assessment_ready": bool(course.paralearn_assessment_id),
-        "paralearn_assessment_configured": bool(course.paralearn_assessment_id),
+        "paralearn_assessment_ready": assessment_available,
+        "paralearn_assessment_configured": assessment_available,
         "first_module": first_module,
         "modules_complete": modules_complete,
         "course_assets": course_assets,
@@ -325,7 +326,9 @@ def course_module_detail(request, slug, module_order):
         "prev_module": prev_module,
         "next_module": next_module,
         "next_course": next_course,
-        "paralearn_assessment_ready": bool(course.paralearn_assessment_id),
+        "paralearn_assessment_ready": bool(
+            course.paralearn_assessment_id and course.can_launch_assessment(request.user),
+        ),
         "is_course_completed": is_course_completed,
         "assets": assets,
         "module_completed": module.id in completed_module_ids,

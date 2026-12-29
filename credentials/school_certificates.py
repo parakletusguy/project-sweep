@@ -108,11 +108,12 @@ def issue_school_certificate(*, attempt_id, actor):
     certificate = Certificate.objects.create(
         user=user, school=school, issued_to_name=holder, issuer_name="SWEEP Academy",
         credential_title=f"{school.name} certificate of completion",
+        is_pilot_test=attempt.is_pilot_test,
     )
     url = PUBLIC_ORIGIN + reverse("verify_credential", args=[certificate.uid])
     png, pdf = render_signed_school_certificate(
         holder=holder, school_name=school.name, awarded_at=certificate.awarded_at,
-        verification_url=url, signatories=(founder, head),
+        verification_url=url, signatories=(founder, head), is_pilot_test=certificate.is_pilot_test,
     )
     SchoolCertificateIssuance.objects.create(
         certificate=certificate, attempt=attempt, approved_review=latest, issued_by=actor,

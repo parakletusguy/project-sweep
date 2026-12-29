@@ -130,7 +130,7 @@ def _image_to_pdf_bytes(image: Image.Image) -> bytes:
 # Badge (per-course completion badge)
 # --------------------------------------------------------------------------
 
-def render_badge_image(user, course) -> Image.Image:
+def render_badge_image(user, course, *, is_pilot_test=False) -> Image.Image:
     """
     Badge artwork = the bundled SWEEP Academy badge template with the
     generic "COURSE COMPLETED" line replaced by the specific course that
@@ -162,6 +162,13 @@ def render_badge_image(user, course) -> Image.Image:
     for line in lines:
         _centered_text(draw, cx, y, line, font, PRIMARY_DARK)
         y += line_height
+
+    if is_pilot_test:
+        band_y = int(h * 0.63)
+        band_height = int(h * 0.06)
+        draw.rectangle((box_left, band_y, box_right, band_y + band_height), fill=PRIMARY_DARK)
+        _centered_text(draw, cx, band_y + band_height // 4, "PILOT TEST BADGE",
+                       _load_font(int(h * 0.028), bold=True), WHITE)
 
     return img
 
@@ -238,7 +245,8 @@ def render_certificate_image(user, school, score=None, awarded_at=None, issued_t
     return img
 
 
-def render_signed_school_certificate(*, holder, school_name, awarded_at, verification_url, signatories):
+def render_signed_school_certificate(*, holder, school_name, awarded_at, verification_url, signatories,
+                                     is_pilot_test=False):
     """Build the printable and digital copies of the dual-signature certificate."""
     width, height = 1754, 1240
     center = width // 2
@@ -248,6 +256,8 @@ def render_signed_school_certificate(*, holder, school_name, awarded_at, verific
     draw.line((94, 92, width - 94, 92), fill=GOLD, width=4)
     _centered_text(draw, center, 123, "SWEEP ACADEMY", _load_font(30, bold=True), PRIMARY)
     _centered_text(draw, center, 181, "Certificate of Completion", _load_font(74, bold=True), PRIMARY_DARK)
+    if is_pilot_test:
+        _centered_text(draw, center, 276, "PILOT TEST CERTIFICATE", _load_font(22, bold=True), PRIMARY_DARK)
     _centered_text(draw, center, 305, "This certifies that", _load_font(32), INK)
 
     def draw_fitted(text, x, y, area_width, area_height, *, start, minimum, lines):
@@ -274,7 +284,8 @@ def render_signed_school_certificate(*, holder, school_name, awarded_at, verific
         _centered_text(draw, x, 1005, signatory.role, _load_font(24), PRIMARY)
 
     draw.line((94, 1076, width - 94, 1076), fill=LINE, width=2)
-    _centered_text(draw, center, 1100, "Verify this certificate", _load_font(22, bold=True), PRIMARY_DARK)
+    verification_label = "Private pilot verification" if is_pilot_test else "Verify this certificate"
+    _centered_text(draw, center, 1100, verification_label, _load_font(22, bold=True), PRIMARY_DARK)
     _centered_text(draw, center, 1134, verification_url, _load_font(21), PRIMARY)
 
     pdf = io.BytesIO()
@@ -306,12 +317,12 @@ def generate_certificate_files(user, school, score=None):
 # file that was previously saved to disk. See credentials/views.py for why.
 # --------------------------------------------------------------------------
 
-def render_badge_png_bytes(user, course) -> bytes:
-    return _image_to_png_bytes(render_badge_image(user, course))
+def render_badge_png_bytes(user, course, *, is_pilot_test=False) -> bytes:
+    return _image_to_png_bytes(render_badge_image(user, course, is_pilot_test=is_pilot_test))
 
 
-def render_badge_pdf_bytes(user, course) -> bytes:
-    return _image_to_pdf_bytes(render_badge_image(user, course))
+def render_badge_pdf_bytes(user, course, *, is_pilot_test=False) -> bytes:
+    return _image_to_pdf_bytes(render_badge_image(user, course, is_pilot_test=is_pilot_test))
 
 
 def render_certificate_png_bytes(user, school, score=None, **kwargs) -> bytes:

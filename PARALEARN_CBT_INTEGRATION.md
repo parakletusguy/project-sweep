@@ -363,3 +363,28 @@ and assigned accounts:
 
 The original DCS environment variables remain supported when the new registry
 is unset. The school registry takes precedence as soon as it is configured.
+
+An authorised DCS pilot can also restrict course assessments on the shared
+deployment. Set `PARALEARN_DCS_COURSE_PILOT_ONLY=1` and verify access before
+binding the six course exams. Only learners in a configured DCS `pilot`
+release can launch or retry the six CBTs. Without that pilot roster, launches
+stay closed for those courses. Public catalogue cards show the assessments as
+pending. The ParaLearn preflight also checks roster-only access for each of
+the six exams. The public school-release check fails while this setting is
+enabled. Keep the restriction in place until the course assessments are
+approved for public access.
+
+Use dedicated synthetic accounts for a shared-deployment DCS pilot. Course
+and school-final attempts retain their pilot designation, and school finals
+using pilot course passes produce pilot certificates. The resulting badges
+and certificates show a test label and are verifiable only by their signed-in
+holder. Apply the pilot credential migrations before enabling the course
+restriction. Use the normal approved issuance process for the test case.
+
+For the shared-deployment replay check, set `PARALEARN_PILOT_REPLAY_EXAM_ID`
+to the verified DCS final ID. On the first authenticated grade for a DCS
+test attempt, SWEEP passes the same bytes through its result handler again
+and verifies that the handler recognises a duplicate. The first grade and
+the replay check are recorded together. This exercises replay inside SWEEP
+after a real ParaLearn delivery. Remove the setting once the evidence is
+recorded.

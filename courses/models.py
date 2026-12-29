@@ -5,6 +5,7 @@ from django.db import models
 from django.urls import reverse
 from django.utils.text import slugify
 
+from learning.school_releases import access_for, approved_curricula
 from schools.models import School
 
 
@@ -90,6 +91,17 @@ class Course(models.Model):
 
     def get_absolute_url(self):
         return reverse("course_detail", kwargs={"slug": self.slug})
+
+    @property
+    def assessment_is_pilot_only(self):
+        return (settings.PARALEARN_DCS_COURSE_PILOT_ONLY
+                and self.course_code in approved_curricula()["DCS"].course_codes)
+
+    def can_launch_assessment(self, user):
+        if not self.assessment_is_pilot_only:
+            return True
+        release = access_for(user, self.school)
+        return bool(release and release.mode == "pilot" and release.curriculum.code == "DCS")
 
     @property
     def question_count(self):

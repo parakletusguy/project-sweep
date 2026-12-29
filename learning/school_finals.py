@@ -4,6 +4,7 @@ from decimal import Decimal
 import re
 import uuid
 
+from django.conf import settings
 from django.core.exceptions import PermissionDenied
 from django.db import IntegrityError, transaction
 
@@ -98,15 +99,25 @@ def launch_school_final(user, school):
         required_ids = _requirements(enrollment, release.curriculum) if enrollment else set()
         if not enrollment or not courses_verified(enrollment, required_ids):
             raise PermissionDenied("Complete and pass the CBTs for all required courses first.")
+        is_pilot_test = (release.curriculum.code == "DCS" and settings.PARALEARN_DCS_COURSE_PILOT_ONLY) or (
+            CourseAssessmentAttempt.objects.filter(
+                user=user, course_id__in=required_ids, is_pilot_test=True, passed=True,
+                status=CourseAssessmentAttempt.Status.PASSED, result_verified_at__isnull=False,
+            ).exists()
+        )
         attempt, _ = SchoolFinalAttempt.objects.get_or_create(
             enrollment=enrollment, provider_exam_id=release.exam_id,
             defaults={"exam_code": release.curriculum.exam_code, "curriculum_version": release.curriculum.version,
-                      "passing_score": release.curriculum.passing_score, "required_course_ids": sorted(required_ids)},
+                      "passing_score": release.curriculum.passing_score, "required_course_ids": sorted(required_ids),
+                      "is_pilot_test": is_pilot_test},
         )
         if attempt.curriculum_version != release.curriculum.version or set(attempt.required_course_ids) != required_ids:
             raise AssessmentResultError("The saved attempt belongs to a different curriculum version.")
         if attempt.submitted_at or attempt.result_disputed:
             raise PermissionDenied("The school final has already been submitted.")
+        if is_pilot_test and not attempt.is_pilot_test:
+            attempt.is_pilot_test = True
+            attempt.save(update_fields=["is_pilot_test"])
         identity, _ = ParaLearnLearnerIdentity.objects.get_or_create(user=user)
     launch = ParaLearnClient().provision_candidate(
         exam_id=attempt.provider_exam_id, user=user, attempt_id=attempt.pk,
@@ -137,15 +148,23 @@ def is_school_event(payload):
     return SchoolFinalAttempt.objects.filter(pk=reference).exists()
 
 
+@transaction.atomic
 def process_school_event(*, payload, raw_payload, event_id):
     """Apply an event after the shared webhook has authenticated its raw bytes."""
     try:
-        return _apply_school_event(payload, raw_payload, event_id)
+        applied, is_pilot_test = _apply_school_event(payload, raw_payload, event_id)
+        if (applied and is_pilot_test and settings.PARALEARN_DCS_COURSE_PILOT_ONLY
+                and not settings.PARALEARN_PILOT_WEBHOOK_URL
+                and payload.get("event") == GRADED_EVENT and payload.get("examCode") == "SWEEP-DCS-FINAL"
+                and payload.get("examId") == settings.PARALEARN_PILOT_REPLAY_EXAM_ID):
+            replay_applied, _ = _apply_school_event(payload, raw_payload, event_id)
+            if replay_applied:
+                raise AssessmentResultError("The pilot grade replay was not recognized as a duplicate.")
+        return applied
     except IntegrityError as exc:
         raise AssessmentResultError("This school result conflicts with an existing attempt.") from exc
 
 
-@transaction.atomic
 def _apply_school_event(payload, raw_payload, event_id):
     kind = _text(payload, "event")
     if kind not in {PARALEARN_COMPLETION_EVENT, GRADED_EVENT} or _text(payload, "eventId") != event_id:
@@ -202,7 +221,7 @@ def _apply_school_event(payload, raw_payload, event_id):
             raise AssessmentResultError("Webhook event ID was reused with a different payload.")
         event.replay_count += 1
         event.save(update_fields=["replay_count"])
-        return False
+        return False, attempt.is_pilot_test
     attempt.provider_attempt_id = provider_attempt_id
     attempt.submitted_at = submitted
     if score is not None and (attempt.graded_at is None or timestamp >= attempt.graded_at):
@@ -213,7 +232,7 @@ def _apply_school_event(payload, raw_payload, event_id):
         elif not attempt.result_disputed:
             attempt.graded_at = timestamp
     attempt.save(update_fields=["provider_attempt_id", "submitted_at", "score", "graded_at", "result_disputed"])
-    return True
+    return True, attempt.is_pilot_test
 
 
 def grade_for_reconciliation(attempt):

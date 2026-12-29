@@ -20,6 +20,7 @@ from pypdf import PdfReader
 
 from courses.models import Course
 from credentials.models import Badge, Certificate, SchoolCertificateIssuance
+from credentials.school_certificates import issue_school_certificate
 from credentials.services import revoke_credential
 from schools.models import School
 from .models import CourseAssessmentAttempt, CourseProgress, SchoolFinalAttempt, SchoolFinalEvent, SchoolFinalReview
@@ -418,6 +419,64 @@ class SchoolFinalPilotTests(TestCase):
             self.assertNotContains(revoked, "Certificate issuance is pending")
             self.assertNotContains(revoked, pdf_url)
 
+    def test_direct_replay_check_uses_only_an_authenticated_pilot_grade(self):
+        self.enroll()
+        self.verify_courses()
+        with self.settings(PARALEARN_DCS_COURSE_PILOT_ONLY=True, PARALEARN_PILOT_WEBHOOK_URL="",
+                           PARALEARN_PILOT_REPLAY_EXAM_ID="exam_dcs_test"):
+            attempt = self.launch()
+            self.assertTrue(attempt.is_pilot_test)
+            submitted = self.event(attempt, kind="exam.attempt.completed", event_id="direct-submit")
+            grade = self.event(attempt, event_id="direct-grade")
+            self.assertEqual(self.deliver(grade, signature_key=b"unauthenticated").status_code, 401)
+            self.assertFalse(attempt.events.exists())
+            self.assertTrue(self.deliver(submitted).json()["result_applied"])
+            self.assertEqual(attempt.events.get(event_id="direct-submit").replay_count, 0)
+            with self.settings(PARALEARN_PILOT_REPLAY_EXAM_ID="exam_other"):
+                self.assertTrue(self.deliver(self.event(attempt, event_id="outside-replay-check")).json()["result_applied"])
+            self.assertEqual(attempt.events.get(event_id="outside-replay-check").replay_count, 0)
+            self.assertEqual(self.deliver(grade).json(), {
+                "event_id": "direct-grade", "duplicate": False, "result_applied": True,
+            })
+            self.assertEqual(attempt.events.get(event_id="direct-grade").replay_count, 1)
+            self.assertTrue(self.deliver(grade).json()["duplicate"])
+            self.assertEqual(attempt.events.get(event_id="direct-grade").replay_count, 2)
+            self.assertFalse(attempt.reviews.exists())
+
+    def test_school_certificate_from_pilot_course_passes_stays_private(self):
+        self.enroll()
+        self.verify_courses()
+        CourseAssessmentAttempt.objects.filter(user=self.learner).update(is_pilot_test=True)
+        # A later release configuration must not make these verified pilot results public.
+        attempt = self.launch()
+        self.assertTrue(attempt.is_pilot_test)
+        self.assertEqual(self.deliver(self.event(attempt)).status_code, 200)
+        self.staff_review(self.marker, attempt, "marked")
+        self.staff_review(self.moderator, attempt, "approved")
+        issuer = get_user_model().objects.create_user(username="test-credential-issuer", is_staff=True)
+        issuer.user_permissions.add(Permission.objects.get(
+            content_type__app_label="credentials", codename="issue_school_certificate",
+        ))
+        with self.settings(
+            SWEEP_DCS_CERTIFICATE_ISSUANCE_OPEN=True,
+            SWEEP_CERTIFICATE_SIGNATORY_VERSION="local-pilot-test",
+            SWEEP_CERTIFICATE_HEAD_OF_LEARNING="Sample Head of Learning",
+            SWEEP_CERTIFICATE_FOUNDER_SIGNATURE_PNG=self.sample_signature("navy"),
+            SWEEP_CERTIFICATE_HEAD_SIGNATURE_PNG=self.sample_signature("green"),
+        ):
+            certificate, created = issue_school_certificate(attempt_id=attempt.id, actor=issuer)
+        self.assertTrue(created)
+        self.assertTrue(certificate.is_pilot_test)
+        verification_url = reverse("verify_credential", args=[certificate.uid])
+        self.client.logout()
+        self.assertEqual(self.client.get(verification_url).status_code, 404)
+        self.client.force_login(self.outsider)
+        self.assertEqual(self.client.get(verification_url).status_code, 404)
+        self.assertEqual(self.client.get(reverse("certificate_pdf", args=[certificate.uid])).status_code, 404)
+        self.client.force_login(self.learner)
+        self.assertContains(self.client.get(verification_url), "Pilot test credential verified")
+        self.assertEqual(self.client.get(reverse("certificate_pdf", args=[certificate.uid])).status_code, 200)
+
     def test_second_school_full_launch_is_gated_and_uses_its_snapshot(self):
         school = School.objects.create(name="Vocational and Technical Skills", code="VTS", enrollment_open=True)
         curriculum = approved_curricula()["VTS"]
@@ -466,7 +525,7 @@ class SchoolFinalPilotTests(TestCase):
         }
         exams = {f"exam_{course.course_code}": {
             "id": f"exam_{course.course_code}", "workspaceId": "ws_test",
-            "accessCode": course.course_code, "isPublished": True, "questions": [{}],
+            "accessCode": course.course_code, "accessType": "ROSTER_ONLY", "isPublished": True, "questions": [{}],
         } for course in self.courses}
         exams[final["id"]] = final
         with patch("learning.paralearn.ParaLearnClient.fetch_exam", side_effect=exams.__getitem__) as fetch:
@@ -487,6 +546,12 @@ class SchoolFinalPilotTests(TestCase):
                              provider=True, workspace="ws_test", stdout=output)
                 self.assertIn("proposed open, 6 courses", output.getvalue())
                 self.assertEqual(fetch.call_count, 7)
+                errors = StringIO()
+                with self.settings(PARALEARN_DCS_COURSE_PILOT_ONLY=True):
+                    with self.assertRaisesMessage(CommandError, "failed validation"):
+                        call_command("verify_school_assessment_release", school=["DCS"], proposed_config=path,
+                                     stdout=StringIO(), stderr=errors)
+                self.assertIn("still restricted to the pilot roster", errors.getvalue())
                 self.school.refresh_from_db()
                 self.assertFalse(self.school.enrollment_open)
                 self.assertFalse(self.school.accepts_enrollment)
@@ -500,6 +565,14 @@ class SchoolFinalPilotTests(TestCase):
                 self.assertIn("public enrolment to still be closed", errors.getvalue())
                 self.school.enrollment_open = False
                 self.school.save(update_fields=["enrollment_open"])
+            course = exams[f"exam_{self.courses[0].course_code}"]
+            course["accessType"] = "ACCESS_CODE"
+            errors = StringIO()
+            with self.assertRaisesMessage(CommandError, "failed validation"):
+                call_command("verify_school_assessment_release", school=["DCS"], provider=True,
+                             stdout=StringIO(), stderr=errors)
+            self.assertIn("DCS pilot course CBTs require roster-only access", errors.getvalue())
+            course["accessType"] = "ROSTER_ONLY"
             final["accessType"] = "ACCESS_CODE"
             with self.assertRaisesMessage(CommandError, "failed validation"):
                 call_command("verify_school_assessment_release", school=["DCS"], provider=True,
