@@ -159,7 +159,7 @@ class CourseAssessmentAttempt(models.Model):
     id = models.UUIDField(primary_key=True, default=uuid.uuid4, editable=False)
     user = models.ForeignKey(User, related_name="course_assessment_attempts", on_delete=models.CASCADE)
     course = models.ForeignKey(Course, related_name="assessment_attempts", on_delete=models.CASCADE)
-    is_pilot_test = models.BooleanField(default=False, editable=False)
+    is_pilot_test = models.BooleanField(default=False, db_default=False, editable=False)
     provider = models.CharField(max_length=30, choices=Provider.choices, default=Provider.PARALEARN)
     # Retained as a local audit/correlation key. ParaLearn receives ``id`` as
     # ``externalAttemptId`` and uses that stable UUID for relaunch correlation.
@@ -284,7 +284,7 @@ class SchoolFinalAttempt(models.Model):
     graded_at = models.DateTimeField(null=True, blank=True)
     score = models.DecimalField(max_digits=5, decimal_places=2, null=True, blank=True)
     result_disputed = models.BooleanField(default=False)
-    is_pilot_test = models.BooleanField(default=False, editable=False)
+    is_pilot_test = models.BooleanField(default=False, db_default=False, editable=False)
     created_at = models.DateTimeField(auto_now_add=True)
 
     class Meta:

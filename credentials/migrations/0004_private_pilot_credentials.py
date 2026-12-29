@@ -9,15 +9,16 @@ class Migration(migrations.Migration):
         ('credentials', '0003_school_certificate_issuance'),
     ]
 
+    # Older deployments still insert badges and certificates during rollout.
     operations = [
         migrations.AddField(
             model_name='badge',
             name='is_pilot_test',
-            field=models.BooleanField(default=False, editable=False),
+            field=models.BooleanField(default=False, db_default=False, editable=False),
         ),
         migrations.AddField(
             model_name='certificate',
             name='is_pilot_test',
-            field=models.BooleanField(default=False, editable=False),
+            field=models.BooleanField(default=False, db_default=False, editable=False),
         ),
     ]

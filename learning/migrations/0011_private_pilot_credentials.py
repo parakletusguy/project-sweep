@@ -9,15 +9,16 @@ class Migration(migrations.Migration):
         ('learning', '0010_school_final_replay_count'),
     ]
 
+    # Older deployments still insert assessment attempts during rollout.
     operations = [
         migrations.AddField(
             model_name='courseassessmentattempt',
             name='is_pilot_test',
-            field=models.BooleanField(default=False, editable=False),
+            field=models.BooleanField(default=False, db_default=False, editable=False),
         ),
         migrations.AddField(
             model_name='schoolfinalattempt',
             name='is_pilot_test',
-            field=models.BooleanField(default=False, editable=False),
+            field=models.BooleanField(default=False, db_default=False, editable=False),
         ),
     ]

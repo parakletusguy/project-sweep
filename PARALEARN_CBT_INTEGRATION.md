@@ -378,8 +378,11 @@ Use dedicated synthetic accounts for a shared-deployment DCS pilot. Course
 and school-final attempts retain their pilot designation, and school finals
 using pilot course passes produce pilot certificates. The resulting badges
 and certificates show a test label and are verifiable only by their signed-in
-holder. Apply the pilot credential migrations before enabling the course
-restriction. Use the normal approved issuance process for the test case.
+holder. Apply the pilot credential migrations before deploying the pilot
+build. The database defaults keep assessment and credential writes from
+the existing build valid during deployment. Verify the pilot build before
+enabling the course restriction. Use the normal approved issuance process
+for the test case.
 
 For the shared-deployment replay check, set `PARALEARN_PILOT_REPLAY_EXAM_ID`
 to the verified DCS final ID. On the first authenticated grade for a DCS
